@@ -1,0 +1,3417 @@
+{
+ "country": "ZA",
+ "recipes": [
+  {
+   "id": "za-bobotie",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 25,
+   "cookMinutes": 50,
+   "difficulty": "MEDIUM",
+   "popularity": 60,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥘",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bobotie",
+    "en": "Bobotie"
+   },
+   "description": {
+    "pt": "Carne moída temperada com curry e frutas secas, coberta com creme de leite e ovos e assada, servida com arroz amarelo.",
+    "en": "Curried ground meat with dried fruit, topped with milk and eggs and baked, served with yellow rice."
+   },
+   "culturalContext": {
+    "pt": "O bobotie é um prato sul-africano de carne moída temperada assada com uma cobertura de ovos e leite, adotado pela comunidade malaia do Cabo e conhecido na região do Cabo da Boa Esperança desde o século XVII. A origem do nome é discutida: pode vir do malaio boemboe (especiarias de curry) ou do indonésio bobotok. Receitas antigas levavam gengibre, manjerona e casca de limão. Costuma ser servido com arroz amarelo (cozido com açafrão-da-terra) e chutney.",
+    "en": "Bobotie is a South African dish of spiced ground meat baked with an egg and milk topping, adopted by the Cape Malay community and known around the Cape of Good Hope since the 17th century. The origin of the name is debated: it may come from the Malay boemboe (curry spices) or the Indonesian bobotok. Old recipes included ginger, marjoram and lemon peel. It is usually served with yellow rice (cooked with turmeric) and chutney."
+   },
+   "ingredients": [
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "pao-amanhecido",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "fatias, sem casca",
+      "en": "slices, crusts removed"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 400,
+     "note": {
+      "pt": "200 ml para o pão e 200 ml para a cobertura",
+      "en": "200 ml for the bread and 200 ml for the topping"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "curry-em-po",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3,
+     "note": {
+      "pt": "mais 3 g para o arroz",
+      "en": "plus 3 g for the rice"
+     }
+    },
+    {
+     "id": "gengibre-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "acucar-mascavo",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "amendoas-laminadas",
+     "unit": "G",
+     "qty": 30,
+     "note": {
+      "pt": "opcional",
+      "en": "optional"
+     },
+     "optional": true
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "1 na carne e 2 na cobertura",
+      "en": "1 in the meat and 2 in the topping"
+     }
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "para o arroz amarelo",
+      "en": "for the yellow rice"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "PINCH",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o forno a 180 °C. Deixe o pão de molho em 200 ml de leite e depois esprema, guardando o leite que sobrar.",
+     "en": "Heat the oven to 180 °C. Soak the bread in 200 ml of milk, then squeeze it, keeping the leftover milk."
+    },
+    {
+     "pt": "Refogue a cebola e o alho no óleo por 5 minutos. Junte a carne e frite até perder a cor crua.",
+     "en": "Sauté the onion and garlic in the oil for 5 minutes. Add the meat and fry until no longer raw."
+    },
+    {
+     "pt": "Acrescente o curry, o açafrão-da-terra, o gengibre, o açúcar, sal e pimenta. Junte as passas, as amêndoas, o suco de limão, o pão espremido e 1 ovo e misture bem.",
+     "en": "Add the curry, turmeric, ginger, sugar, salt and pepper. Add the raisins, almonds, lemon juice, squeezed bread and 1 egg and mix well."
+    },
+    {
+     "pt": "Passe para uma travessa untada, alise a superfície e distribua folhas de louro por cima.",
+     "en": "Transfer to a greased dish, smooth the surface and lay bay leaves on top."
+    },
+    {
+     "pt": "Bata os outros 2 ovos com 200 ml de leite (inclua o que sobrou do pão) e uma pitada de sal e despeje sobre a carne.",
+     "en": "Beat the other 2 eggs with 200 ml of milk (include what was left from the bread) and a pinch of salt and pour over the meat."
+    },
+    {
+     "pt": "Asse por cerca de 35 minutos, até a cobertura firmar e dourar.",
+     "en": "Bake for about 35 minutes, until the topping sets and browns."
+    },
+    {
+     "pt": "Enquanto isso, cozinhe o arroz com 3 g de açafrão-da-terra e água até ficar solto e amarelo. Sirva junto com o bobotie.",
+     "en": "Meanwhile, cook the rice with 3 g of turmeric and water until fluffy and yellow. Serve with the bobotie."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A cobertura deve ficar firme, mas ainda macia: tire do forno assim que o centro estiver só firme ao toque.",
+     "en": "The topping should be set but still soft: take it out of the oven as soon as the center is just firm to the touch."
+    },
+    {
+     "pt": "Chutney de manga e banana fatiada são acompanhamentos comuns.",
+     "en": "Mango chutney and sliced banana are common accompaniments."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/za-bobotie.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Bobotie (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Bobotie",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Cabo",
+    "en": "Cape"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "za-bunny-chow",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 90,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍞",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bunny chow",
+    "en": "Bunny chow"
+   },
+   "description": {
+    "pt": "Pão de forma escavado e recheado com curry de carneiro e batata.",
+    "en": "Hollowed-out loaf of bread filled with lamb and potato curry."
+   },
+   "culturalContext": {
+    "pt": "O bunny chow nasceu em Durban, cidade com a maior comunidade de origem indiana da África do Sul, por volta dos anos 1940. As explicações para o nome e a origem variam, mas a mais comum diz que era uma forma prática de vender curry para levar, usando o pão como recipiente, numa época de segregação. O miolo retirado vai por cima e serve para molhar no curry.",
+    "en": "Bunny chow was born in Durban, the city with South Africa's largest community of Indian origin, around the 1940s. Explanations for the name and origin vary, but the most common says it was a practical way to sell takeaway curry, using the bread as a container, in a time of segregation. The removed bread goes on top and is used to dip in the curry."
+   },
+   "ingredients": [
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "em cubos",
+      "en": "cubed"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 45
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes, ralados",
+      "en": "cloves, grated"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "curry-em-po",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "garam-masala",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "picados",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "em cubos",
+      "en": "cubed"
+     }
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pao-de-forma-inteiro",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "cortados ao meio",
+      "en": "halved"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Frite a canela, o cardamomo e o louro no óleo por 30 segundos. Junte a cebola e doure.",
+     "en": "Fry the cinnamon, cardamom and bay leaves in the oil for 30 seconds. Add the onion and brown."
+    },
+    {
+     "pt": "Acrescente o alho, o gengibre, o curry e o garam masala e mexa por 1 minuto. Junte a carne e doure.",
+     "en": "Add the garlic, ginger, curry and garam masala and stir for 1 minute. Add the meat and brown."
+    },
+    {
+     "pt": "Adicione o tomate e a água, tampe e cozinhe por 1 hora.",
+     "en": "Add the tomato and water, cover and cook for 1 hour."
+    },
+    {
+     "pt": "Junte a batata e cozinhe por mais 20 minutos, até o molho engrossar. Acerte o sal e finalize com o coentro.",
+     "en": "Add the potato and cook for 20 more minutes, until the sauce thickens. Adjust the salt and finish with the cilantro."
+    },
+    {
+     "pt": "Retire o miolo de cada metade de pão, deixando uma parede grossa. Encha com o curry e coloque o miolo por cima.",
+     "en": "Remove the crumb from each half loaf, leaving a thick wall. Fill with the curry and place the crumb on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use pão de forma inteiro e firme, de um dia.",
+     "en": "Use a whole, firm sandwich loaf, a day old."
+    },
+    {
+     "pt": "O curry deve ser espesso, para não encharcar o pão.",
+     "en": "The curry should be thick so it doesn't soak the bread."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bunny chow (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Bunny_chow",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Durban",
+    "en": "Durban"
+   }
+  },
+  {
+   "id": "za-malva-pudding",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 15,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍮",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Malva pudding",
+    "en": "Malva pudding"
+   },
+   "description": {
+    "pt": "Bolo quente, fofo e caramelizado com geleia de damasco, encharcado numa calda de creme e manteiga.",
+    "en": "Warm, fluffy caramelized sponge with apricot jam, soaked in a cream and butter sauce."
+   },
+   "culturalContext": {
+    "pt": "O malva pudding é uma sobremesa sul-africana de origem holandesa do Cabo. O bolo, feito com geleia de damasco, sai do forno e recebe uma calda quente de creme, manteiga e açúcar, que deixa a massa úmida e caramelizada. É servido quente, com creme de baunilha ou sorvete.",
+    "en": "Malva pudding is a South African dessert of Cape Dutch origin. The cake, made with apricot jam, comes out of the oven and is soaked with a hot sauce of cream, butter and sugar, which makes the sponge moist and caramelized. It is served warm, with custard or ice cream."
+   },
+   "ingredients": [
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "200 g no bolo, 100 g na calda",
+      "en": "200 g in the cake, 100 g in the sauce"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "geleia-de-damasco",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 130,
+     "note": {
+      "pt": "30 g no bolo, 100 g na calda",
+      "en": "30 g in the cake, 100 g in the sauce"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "bicarbonato",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 80
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata o açúcar com o ovo até clarear e junte a geleia de damasco.",
+     "en": "Beat the sugar with the egg until pale and add the apricot jam."
+    },
+    {
+     "pt": "Misture o vinagre e a manteiga derretida e junte, alternando, a farinha com o bicarbonato e o leite.",
+     "en": "Mix in the vinegar and melted butter and add, alternating, the flour with the baking soda and the milk."
+    },
+    {
+     "pt": "Despeje num refratário untado e asse a 180 °C por 35 a 40 minutos, até dourar.",
+     "en": "Pour into a greased baking dish and bake at 180 °C for 35 to 40 minutes, until golden."
+    },
+    {
+     "pt": "Enquanto isso, aqueça o creme de leite, a manteiga, o açúcar e a água até derreter.",
+     "en": "Meanwhile, heat the cream, butter, sugar and water until melted."
+    },
+    {
+     "pt": "Fure o bolo quente e despeje a calda por cima. Sirva quente.",
+     "en": "Prick the hot cake and pour the sauce over it. Serve warm."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Despeje a calda assim que o bolo sair do forno, para ele absorver tudo.",
+     "en": "Pour the sauce as soon as the cake comes out of the oven, so it absorbs everything."
+    },
+    {
+     "pt": "Fure o bolo com um palito para a calda entrar bem.",
+     "en": "Prick the cake with a skewer so the sauce soaks in well."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Malva pudding (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Malva%20pudding",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "za-chakalaka",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌶️",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Chakalaka",
+    "en": "Chakalaka"
+   },
+   "description": {
+    "pt": "Molho picante de legumes com cebola, pimentão, cenoura, curry e feijão em molho de tomate.",
+    "en": "Spicy vegetable relish with onion, peppers, carrot, curry and baked beans."
+   },
+   "culturalContext": {
+    "pt": "A chakalaka é um acompanhamento picante que, segundo a história mais contada, surgiu nos bairros de Joanesburgo, entre trabalhadores das minas de ouro, que cozinhavam legumes enlatados com pimenta. Hoje é presença certa no braai, o churrasco sul-africano, servida com pap e carnes.",
+    "en": "Chakalaka is a spicy relish that, according to the most told story, arose in the townships of Johannesburg among gold mine workers, who cooked canned vegetables with chili. Today it is a fixture at the braai, the South African barbecue, served with pap and meats."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "pimenta-dedo-de-moca",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "curry-em-po",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "raladas",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picados",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "feijao-em-molho-de-tomate",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola no óleo, junte o alho, o gengibre, a pimenta e o curry e refogue por 2 minutos.",
+     "en": "Sauté the onion in the oil, add the garlic, ginger, chili and curry powder and sauté for 2 minutes."
+    },
+    {
+     "pt": "Acrescente os pimentões em cubos e a cenoura ralada e cozinhe por 8 minutos.",
+     "en": "Add the diced peppers and grated carrot and cook for 8 minutes."
+    },
+    {
+     "pt": "Junte o tomate picado e cozinhe por 5 minutos.",
+     "en": "Add the chopped tomatoes and cook for 5 minutes."
+    },
+    {
+     "pt": "Acrescente o feijão em molho de tomate e o sal e cozinhe por mais 10 minutos.",
+     "en": "Add the baked beans and the salt and cook for 10 more minutes."
+    },
+    {
+     "pt": "Sirva quente ou frio, com pap e carnes grelhadas.",
+     "en": "Serve hot or cold, with pap and grilled meats."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Fica ainda melhor no dia seguinte.",
+     "en": "It's even better the next day."
+    },
+    {
+     "pt": "Ajuste a pimenta ao gosto: a chakalaka costuma ser bem picante.",
+     "en": "Adjust the chili to taste: chakalaka is usually quite spicy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chakalaka (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Chakalaka",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Joanesburgo",
+    "en": "Johannesburg"
+   }
+  },
+  {
+   "id": "za-pap",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 5,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Pap",
+    "en": "Pap"
+   },
+   "description": {
+    "pt": "Mingau firme de milho branco, o acompanhamento básico das refeições sul-africanas.",
+    "en": "Firm white maize porridge, the basic side of South African meals."
+   },
+   "culturalContext": {
+    "pt": "O pap, também chamado mieliepap, é um mingau de milho branco que está na base da alimentação de grande parte dos sul-africanos. Pode ser mole, para o café da manhã, ou firme (stywe pap), para acompanhar carnes e molhos. No braai, é servido com chakalaka ou com molho de tomate e cebola.",
+    "en": "Pap, also called mieliepap, is a white maize porridge at the base of the diet of a large share of South Africans. It can be soft, for breakfast, or firm (stywe pap), to go with meats and sauces. At a braai, it is served with chakalaka or tomato and onion sauce."
+   },
+   "ingredients": [
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "fuba",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "de preferência de milho branco",
+      "en": "preferably white maize"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva a água com o sal.",
+     "en": "Boil the water with the salt."
+    },
+    {
+     "pt": "Despeje o fubá no centro, sem mexer, tampe e cozinhe por 5 minutos.",
+     "en": "Pour the cornmeal into the center without stirring, cover and cook for 5 minutes."
+    },
+    {
+     "pt": "Mexa bem com uma colher de pau, desfazendo os grumos.",
+     "en": "Stir well with a wooden spoon, breaking up the lumps."
+    },
+    {
+     "pt": "Tampe e cozinhe em fogo baixo por 20 a 25 minutos, mexendo a cada 5 minutos.",
+     "en": "Cover and cook over low heat for 20 to 25 minutes, stirring every 5 minutes."
+    },
+    {
+     "pt": "Sirva com chakalaka, carnes grelhadas ou molhos.",
+     "en": "Serve with chakalaka, grilled meats or sauces."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Para um pap mais firme, use menos água; para o café da manhã, mais.",
+     "en": "For firmer pap, use less water; for breakfast, more."
+    },
+    {
+     "pt": "Tampe e deixe cozinhar devagar, mexendo de vez em quando.",
+     "en": "Cover and let it cook slowly, stirring occasionally."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pap (food) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pap%20%28food%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "za-melktert",
+   "category": "sobremesas",
+   "servings": 10,
+   "prepMinutes": 30,
+   "cookMinutes": 35,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥧",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Melktert",
+    "en": "Melktert (South African milk tart)"
+   },
+   "description": {
+    "pt": "Torta de creme de leite com canela sobre massa amanteigada, servida fria.",
+    "en": "Cinnamon milk custard tart on a buttery crust, served cold."
+   },
+   "culturalContext": {
+    "pt": "A melktert, torta de leite em africâner, tem raízes na comunidade holandesa que se instalou no Cabo no século XVII. Desde 2009, 27 de fevereiro é celebrado como o dia nacional da melktert na África do Sul.",
+    "en": "Melktert, milk tart in Afrikaans, has roots in the Dutch community that settled at the Cape in the 17th century. Since 2009, 27 February has been celebrated as National Milk Tart Day in South Africa."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 230,
+     "note": {
+      "pt": "200 g para a massa e 30 g para o creme",
+      "en": "200 g for the crust and 30 g for the custard"
+     }
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 180,
+     "note": {
+      "pt": "60 g para a massa e 120 g para o creme",
+      "en": "60 g for the crust and 120 g for the custard"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 130,
+     "note": {
+      "pt": "100 g para a massa e 30 g para o creme",
+      "en": "100 g for the crust and 30 g for the custard"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "1 para a massa e 2 para o creme",
+      "en": "1 for the crust and 2 for the custard"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 750
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 3
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o fermento, o açúcar e a manteiga, junte o ovo e forme uma massa. Forre uma forma de 24 cm e asse a 180 °C por 15 minutos.",
+     "en": "Mix the flour, baking powder, sugar and butter, add the egg and form a dough. Line a 24 cm pan and bake at 180 °C for 15 minutes."
+    },
+    {
+     "pt": "Aqueça o leite com a canela em pau e a manteiga.",
+     "en": "Heat the milk with the cinnamon stick and butter."
+    },
+    {
+     "pt": "Bata os ovos com o açúcar, o amido e a farinha. Junte o leite quente aos poucos, mexendo.",
+     "en": "Whisk the eggs with the sugar, cornstarch and flour. Add the hot milk gradually, stirring."
+    },
+    {
+     "pt": "Volte ao fogo e cozinhe, mexendo sem parar, até engrossar bem. Retire a canela e junte a baunilha.",
+     "en": "Return to the heat and cook, stirring constantly, until very thick. Remove the cinnamon and add the vanilla."
+    },
+    {
+     "pt": "Despeje na massa, polvilhe canela em pó e leve à geladeira por pelo menos 3 horas.",
+     "en": "Pour into the crust, dust with ground cinnamon and refrigerate for at least 3 hours."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o creme até ficar bem espesso antes de despejar na massa.",
+     "en": "Cook the custard until very thick before pouring into the crust."
+    },
+    {
+     "pt": "Polvilhe a canela ainda com o creme quente, para grudar.",
+     "en": "Dust the cinnamon while the custard is still hot so it sticks."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Melktert (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Melktert",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "za-vetkoek",
+   "category": "paes-e-salgados",
+   "servings": 8,
+   "prepMinutes": 30,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥯",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Vetkoek",
+    "en": "Vetkoek (South African fried bread)"
+   },
+   "description": {
+    "pt": "Bolinhos de massa de pão fritos, abertos e recheados com carne moída ao curry ou geleia.",
+    "en": "Fried dough balls split open and filled with curried mince or jam."
+   },
+   "culturalContext": {
+    "pt": "Vetkoek quer dizer bolo de gordura em africâner. Esses pães fritos são vendidos em mercados e beiras de estrada na África do Sul, recheados com carne moída temperada (mince) ou com geleia e queijo.",
+    "en": "Vetkoek means fat cake in Afrikaans. These fried breads are sold at markets and roadsides in South Africa, filled with spiced minced meat or with jam and cheese."
+   },
+   "ingredients": [
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "morna",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para refogar e fritar",
+      "en": "for sautéing and frying"
+     }
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "curry-em-po",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Dissolva o fermento na água morna com o açúcar. Junte a farinha e o sal e sove até ficar macia. Deixe crescer por 1 hora.",
+     "en": "Dissolve the yeast in the warm water with the sugar. Add the flour and salt and knead until soft. Let rise for 1 hour."
+    },
+    {
+     "pt": "Refogue a cebola no óleo, junte a carne e doure. Adicione o curry, o tomate e sal e cozinhe por 15 minutos.",
+     "en": "Sauté the onion in oil, add the meat and brown. Add the curry powder, tomato and salt and cook for 15 minutes."
+    },
+    {
+     "pt": "Divida a massa em 8 bolas, achate um pouco e deixe descansar por 15 minutos.",
+     "en": "Divide the dough into 8 balls, flatten slightly and rest for 15 minutes."
+    },
+    {
+     "pt": "Frite em óleo a 170 °C por 4 a 5 minutos de cada lado, até dourarem.",
+     "en": "Fry in oil at 170 °C for 4 to 5 minutes per side, until golden."
+    },
+    {
+     "pt": "Abra ao meio e recheie com a carne.",
+     "en": "Split in half and fill with the mince."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "O óleo deve estar a 170 °C: mais quente, os bolinhos ficam crus por dentro.",
+     "en": "The oil should be at 170 °C: hotter, and the centres stay raw."
+    },
+    {
+     "pt": "Abra os vetkoek ainda quentes para rechear.",
+     "en": "Split the vetkoek while still hot to fill them."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Vetkoek (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Vetkoek",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "za-umngqusho",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 150,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Umngqusho",
+    "en": "Umngqusho (samp and beans)"
+   },
+   "description": {
+    "pt": "Cozido cremoso de milho branco quebrado (samp) com feijão, manteiga e cebola.",
+    "en": "Creamy stew of cracked white maize (samp) with beans, butter and onion."
+   },
+   "culturalContext": {
+    "pt": "O umngqusho é um prato tradicional do povo xhosa, da província do Cabo Oriental. É frequentemente lembrado como um dos pratos preferidos de Nelson Mandela.",
+    "en": "Umngqusho is a traditional dish of the Xhosa people of the Eastern Cape province. It is often remembered as one of Nelson Mandela's favourite dishes."
+   },
+   "ingredients": [
+    {
+     "id": "milho-de-canjica",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "quebrado (samp)",
+      "en": "cracked (samp)"
+     }
+    },
+    {
+     "id": "feijao-manteiga",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3000
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Deixe o milho e o feijão de molho de um dia para o outro.",
+     "en": "Soak the maize and beans overnight."
+    },
+    {
+     "pt": "Cozinhe juntos em bastante água por 2 horas a 2 horas e 30 minutos, até ficarem macios, juntando água se precisar.",
+     "en": "Cook them together in plenty of water for 2 hours to 2 hours 30 minutes, until tender, adding water if needed."
+    },
+    {
+     "pt": "Refogue a cebola na manteiga até dourar.",
+     "en": "Sauté the onion in the butter until golden."
+    },
+    {
+     "pt": "Junte a cebola ao milho com feijão, tempere com sal e pimenta e mexa bem até ficar cremoso.",
+     "en": "Add the onion to the maize and beans, season with salt and pepper and stir well until creamy."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o milho e o feijão de molho na véspera.",
+     "en": "Soak the maize and beans the day before."
+    },
+    {
+     "pt": "Mexa no fim para o milho soltar o amido e o cozido ficar cremoso.",
+     "en": "Stir well at the end so the maize releases its starch and turns creamy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Umngqusho (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Umngqusho",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Província do Cabo Oriental",
+    "en": "Eastern Cape province"
+   }
+  },
+  {
+   "id": "za-koeksisters",
+   "category": "sobremesas",
+   "servings": 20,
+   "prepMinutes": 40,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥨",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Koeksisters",
+    "en": "Koeksisters (South African syrup braids)"
+   },
+   "description": {
+    "pt": "Tranças de massa fritas e mergulhadas numa calda gelada de açúcar com limão e gengibre.",
+    "en": "Fried dough braids dipped in an ice-cold sugar syrup with lemon and ginger."
+   },
+   "culturalContext": {
+    "pt": "Os koeksisters são um doce da comunidade africâner, e o nome vem do holandês koekje, biscoitinho. A comunidade malaia do Cabo faz uma versão diferente, mais macia e com coco, chamada koesister.",
+    "en": "Koeksisters are an Afrikaner sweet, and the name comes from the Dutch koekje, little cake. The Cape Malay community makes a different, softer version with coconut, called koesister."
+   },
+   "ingredients": [
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "o suco",
+      "en": "juice"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 220
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Calda (na véspera): ferva o açúcar, a água, o gengibre, a canela e o suco de limão por 5 minutos e leve à geladeira.",
+     "en": "Syrup (the day before): boil the sugar, water, ginger, cinnamon and lemon juice for 5 minutes and refrigerate."
+    },
+    {
+     "pt": "Misture a farinha, o fermento e o sal, esfarele com a manteiga e junte o leite até formar uma massa macia. Descanse por 30 minutos.",
+     "en": "Mix the flour, baking powder and salt, rub in the butter and add the milk until a soft dough forms. Rest for 30 minutes."
+    },
+    {
+     "pt": "Abra com 1 cm, corte tiras, faça tranças de 3 tiras de 8 cm e aperte as pontas.",
+     "en": "Roll out 1 cm thick, cut strips, braid 3 strips of 8 cm and pinch the ends."
+    },
+    {
+     "pt": "Frite em óleo a 175 °C até dourarem.",
+     "en": "Fry in oil at 175 °C until golden."
+    },
+    {
+     "pt": "Mergulhe as tranças quentes na calda gelada por 30 segundos e escorra numa grade.",
+     "en": "Dip the hot braids in the cold syrup for 30 seconds and drain on a rack."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A calda deve estar gelada e a massa, quente: é o choque que deixa crocante.",
+     "en": "The syrup must be ice-cold and the dough hot: the contrast makes them crisp."
+    },
+    {
+     "pt": "Mantenha a calda na geladeira entre as levas.",
+     "en": "Keep the syrup in the fridge between batches."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Koeksister (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Koeksister",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "za-sosaties",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 25,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍢",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Sosaties",
+    "en": "Sosaties (Cape Malay lamb skewers)"
+   },
+   "description": {
+    "pt": "Espetinhos de cordeiro marinados num molho de curry agridoce com damasco, alternados com cebola.",
+    "en": "Lamb skewers marinated in a sweet-sour apricot curry sauce, alternated with onion."
+   },
+   "culturalContext": {
+    "pt": "As sosaties são espetinhos de origem malaia do Cabo, na África do Sul. A marinada agridoce de curry e damasco mostra a mistura de influências da culinária do Cabo, e o espeto é presença certa no braai, o churrasco sul-africano.",
+    "en": "Sosaties are skewers of Cape Malay origin in South Africa. The sweet-sour curry and apricot marinade shows the blend of influences in Cape cooking, and the skewers are a fixture at the braai, the South African barbecue."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "curry-em-po",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "geleia-de-damasco",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "de pernil, em cubos",
+      "en": "leg, cubed"
+     }
+    },
+    {
+     "id": "frutas-secas-mistas",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "damascos secos",
+      "en": "dried apricots"
+     },
+     "optional": true
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola picada no óleo, junte o curry, a cúrcuma, o alho e o louro.",
+     "en": "Sauté the chopped onion in the oil, add the curry powder, turmeric, garlic and bay leaves."
+    },
+    {
+     "pt": "Adicione a geleia de damasco, o vinagre, o açúcar e a água e ferva por 5 minutos. Deixe esfriar.",
+     "en": "Add the apricot jam, vinegar, sugar and water and boil for 5 minutes. Let cool."
+    },
+    {
+     "pt": "Marine o cordeiro em cubos nessa mistura por pelo menos 12 horas.",
+     "en": "Marinate the cubed lamb in this mixture for at least 12 hours."
+    },
+    {
+     "pt": "Monte os espetos alternando carne, damascos e pedaços de cebola.",
+     "en": "Thread onto skewers alternating meat, apricots and pieces of onion."
+    },
+    {
+     "pt": "Grelhe na brasa por 12 a 15 minutos, virando, e sirva com a marinada fervida.",
+     "en": "Grill over embers for 12 to 15 minutes, turning, and serve with the boiled marinade."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine por pelo menos uma noite.",
+     "en": "Marinate for at least one night."
+    },
+    {
+     "pt": "Ferva a marinada restante para servir como molho.",
+     "en": "Boil the leftover marinade to serve as a sauce."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sosatie (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sosatie",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Cabo Ocidental",
+    "en": "Western Cape"
+   }
+  },
+  {
+   "id": "za-potjiekos",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 180,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Potjiekos",
+    "en": "Potjiekos (South African pot stew)"
+   },
+   "description": {
+    "pt": "Ensopado em camadas de carne e legumes cozido devagar numa panela de ferro de três pés, sobre brasas.",
+    "en": "Layered stew of meat and vegetables slowly cooked in a three-legged cast-iron pot over coals."
+   },
+   "culturalContext": {
+    "pt": "O potjiekos, comida de panelinha em africâner, é feito em encontros ao ar livre na África do Sul. A regra é não mexer: os ingredientes ficam em camadas e cozinham no vapor da própria panela.",
+    "en": "Potjiekos, little pot food in Afrikaans, is made at outdoor gatherings in South Africa. The rule is not to stir: the ingredients stay in layers and steam in the pot's own moisture."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "ou cordeiro",
+      "en": "or lamb"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "vinho-tinto-seco",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "feijao-vagem",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "champignon",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a carne no óleo na panela de ferro com a cebola e o alho.",
+     "en": "Brown the meat in the oil in the cast-iron pot with the onion and garlic."
+    },
+    {
+     "pt": "Junte o caldo, o vinho, o louro e as especiarias e cozinhe tampado por 1 hora e 30 minutos.",
+     "en": "Add the stock, wine, bay leaf and spices and cook covered for 1 hour 30 minutes."
+    },
+    {
+     "pt": "Arrume por cima, em camadas, a batata, a cenoura, a abóbora e o feijão-vagem e os cogumelos por último.",
+     "en": "Layer on top the potato, carrot, pumpkin and green beans, with the mushrooms last."
+    },
+    {
+     "pt": "Tampe e cozinhe em fogo baixo por mais 1 hora, sem mexer.",
+     "en": "Cover and cook over low heat 1 more hour, without stirring."
+    },
+    {
+     "pt": "Sirva direto da panela com arroz ou pão.",
+     "en": "Serve straight from the pot with rice or bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não mexa depois de montar as camadas.",
+     "en": "Don't stir after layering."
+    },
+    {
+     "pt": "Sem panela de três pés, use uma panela de ferro em fogo baixo ou no forno.",
+     "en": "Without a three-legged pot, use a cast-iron pot over low heat or in the oven."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Potjiekos (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Potjiekos",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "za-geelrys",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 5,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Geelrys",
+    "en": "Geelrys (Cape yellow rice)"
+   },
+   "description": {
+    "pt": "Arroz amarelo com cúrcuma, canela, açúcar e passas, da cozinha do Cabo.",
+    "en": "Yellow rice with turmeric, cinnamon, sugar and raisins, from Cape cooking."
+   },
+   "culturalContext": {
+    "pt": "O geelrys, arroz amarelo em africâner, é um acompanhamento da cozinha malaia do Cabo, na Cidade do Cabo, servido com bobotie e em almoços de domingo. A doçura das passas equilibra os pratos condimentados.",
+    "en": "Geelrys, yellow rice in Afrikaans, is a side dish of Cape Malay cooking in Cape Town, served with bobotie and at Sunday lunches. The sweetness of the raisins balances spiced dishes."
+   },
+   "ingredients": [
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 800
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 80
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Coloque o arroz, a água, a cúrcuma, a canela, o açúcar, a manteiga e o sal numa panela.",
+     "en": "Put the rice, water, turmeric, cinnamon, sugar, butter and salt in a pot."
+    },
+    {
+     "pt": "Leve à fervura, tampe e cozinhe em fogo baixo por 15 minutos.",
+     "en": "Bring to a boil, cover and cook over low heat for 15 minutes."
+    },
+    {
+     "pt": "Junte as passas por cima, tampe e cozinhe por mais 5 minutos.",
+     "en": "Add the raisins on top, cover and cook 5 more minutes."
+    },
+    {
+     "pt": "Retire a canela, solte com um garfo e sirva.",
+     "en": "Remove the cinnamon, fluff with a fork and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "As passas devem estufar no vapor do arroz.",
+     "en": "The raisins should plump in the steam of the rice."
+    },
+    {
+     "pt": "Sirva com bobotie ou carnes ensopadas.",
+     "en": "Serve with bobotie or stews."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Yellow rice (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Yellow%20rice",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Cidade do Cabo",
+    "en": "Cape Town"
+   }
+  },
+  {
+   "id": "za-braaibroodjie",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥪",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Braaibroodjie",
+    "en": "Braaibroodjie (South African braai sandwich)"
+   },
+   "description": {
+    "pt": "Sanduíche de queijo, tomate e cebola com chutney, tostado na grelha do churrasco.",
+    "en": "Cheese, tomato and onion sandwich with chutney, toasted on the barbecue grill."
+   },
+   "culturalContext": {
+    "pt": "O braaibroodjie, sanduíche de braai, é o acompanhamento obrigatório do churrasco sul-africano, tostado na grelha no fim, quando as brasas estão mais fracas.",
+    "en": "Braaibroodjie, braai sandwich, is the essential side of the South African barbecue, toasted on the grill at the end, when the coals are lower."
+   },
+   "ingredients": [
+    {
+     "id": "pao-de-forma-inteiro",
+     "unit": "UNIT",
+     "qty": 8,
+     "note": {
+      "pt": "fatias",
+      "en": "slices"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "geleia-de-damasco",
+     "unit": "G",
+     "qty": 60,
+     "note": {
+      "pt": "ou chutney de frutas",
+      "en": "or fruit chutney"
+     }
+    },
+    {
+     "id": "queijo-cheddar",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Passe manteiga por fora das fatias de pão.",
+     "en": "Butter the outside of the bread slices."
+    },
+    {
+     "pt": "Do lado de dentro, espalhe o chutney.",
+     "en": "On the inside, spread the chutney."
+    },
+    {
+     "pt": "Recheie com queijo, tomate e cebola fatiados e tempere com sal e pimenta.",
+     "en": "Fill with sliced cheese, tomato and onion and season with salt and pepper."
+    },
+    {
+     "pt": "Toste na grelha em brasa fraca por 4 a 5 minutos de cada lado.",
+     "en": "Toast on the grill over low coals for 4 to 5 minutes per side."
+    },
+    {
+     "pt": "Corte ao meio e sirva com as carnes.",
+     "en": "Cut in half and serve with the meats."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste em brasa fraca para o queijo derreter sem queimar o pão.",
+     "en": "Toast over low coals so the cheese melts without burning the bread."
+    },
+    {
+     "pt": "Use uma grelha dupla para virar com facilidade.",
+     "en": "Use a hinged grill to turn easily."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Braai (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Braai",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "za-tomato-bredie",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 120,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍅",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Tomato bredie",
+    "en": "Tomato bredie (Cape lamb and tomato stew)"
+   },
+   "description": {
+    "pt": "Ensopado de cordeiro e tomate com cebola, batata, canela, cravo e um toque de açúcar.",
+    "en": "Lamb and tomato stew with onion, potato, cinnamon, cloves and a touch of sugar."
+   },
+   "culturalContext": {
+    "pt": "O bredie é um ensopado da cozinha do Cabo, com influência malaia e africâner. O de tomate é o mais famoso, cozido devagar até o molho engrossar.",
+    "en": "Bredie is a stew of Cape cooking, with Malay and Afrikaner influence. The tomato one is the most famous, slow-cooked until the sauce thickens."
+   },
+   "ingredients": [
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "com osso",
+      "en": "bone-in"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure o cordeiro no óleo e reserve.",
+     "en": "Brown the lamb in the oil and set aside."
+    },
+    {
+     "pt": "Refogue a cebola, o alho e o gengibre, junte a canela, o cravo e a pimenta.",
+     "en": "Sauté the onion, garlic and ginger, add the cinnamon, cloves and chilli."
+    },
+    {
+     "pt": "Volte a carne, junte o tomate, o açúcar e um pouco de água e cozinhe tampado por 1 hora e 30 minutos.",
+     "en": "Return the meat, add the tomato, sugar and a little water and simmer covered for 1 hour 30 minutes."
+    },
+    {
+     "pt": "Adicione a batata e cozinhe por mais 30 minutos.",
+     "en": "Add the potato and cook 30 more minutes."
+    },
+    {
+     "pt": "Sirva com arroz.",
+     "en": "Serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe devagar: o bredie fica melhor de um dia para o outro.",
+     "en": "Cook slowly: bredie is better the next day."
+    },
+    {
+     "pt": "Use carne com osso para mais sabor.",
+     "en": "Use bone-in meat for more flavour."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bredie (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bredie",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "za-pampoenkoekies",
+   "category": "sobremesas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🎃",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Pampoenkoekies",
+    "en": "Pampoenkoekies (South African pumpkin fritters)"
+   },
+   "description": {
+    "pt": "Bolinhos fritos de abóbora cozida, servidos com calda de caramelo ou açúcar com canela.",
+    "en": "Fried fritters of cooked pumpkin, served with caramel sauce or cinnamon sugar."
+   },
+   "culturalContext": {
+    "pt": "Os pampoenkoekies, bolinhos de abóbora em africâner, são servidos como acompanhamento doce no almoço de domingo sul-africano ou como sobremesa.",
+    "en": "Pampoenkoekies, pumpkin fritters in Afrikaans, are served as a sweet side at the South African Sunday lunch or as dessert."
+   },
+   "ingredients": [
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "cozida",
+      "en": "cooked"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Amasse a abóbora cozida e escorrida.",
+     "en": "Mash the cooked, drained pumpkin."
+    },
+    {
+     "pt": "Junte o ovo, a farinha, o fermento e o sal.",
+     "en": "Add the egg, flour, baking powder and salt."
+    },
+    {
+     "pt": "Frite colheradas em pouco óleo até dourar dos dois lados.",
+     "en": "Fry spoonfuls in a little oil until golden on both sides."
+    },
+    {
+     "pt": "Ferva o açúcar, a manteiga, o leite e a canela até virar calda.",
+     "en": "Boil the sugar, butter, milk and cinnamon into a syrup."
+    },
+    {
+     "pt": "Sirva os bolinhos com a calda.",
+     "en": "Serve the fritters with the syrup."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Escorra bem a abóbora cozida.",
+     "en": "Drain the cooked pumpkin well."
+    },
+    {
+     "pt": "Frite em pouco óleo, como panquecas.",
+     "en": "Fry in a little oil, like pancakes."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pumpkin fritter (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pumpkin%20fritter",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "za-roosterkoek",
+   "category": "paes-e-salgados",
+   "servings": 8,
+   "prepMinutes": 30,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍞",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Roosterkoek",
+    "en": "Roosterkoek (South African grill bread)"
+   },
+   "description": {
+    "pt": "Pãezinhos de massa fermentada assados na grelha do braai, servidos com manteiga, geleia e queijo.",
+    "en": "Yeast bread rolls baked on the braai grill, served with butter, jam and cheese."
+   },
+   "culturalContext": {
+    "pt": "O roosterkoek, bolo de grelha em africâner, é assado no fim do braai sul-africano, sobre as brasas mais fracas.",
+    "en": "Roosterkoek, grill cake in Afrikaans, is baked at the end of the South African braai, over the lower coals."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "morna",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "geleia-de-damasco",
+     "unit": "G",
+     "qty": 80,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, o fermento, o açúcar, o sal, o óleo e a água morna. Deixe crescer por 1 hora.",
+     "en": "Make the dough with the flour, yeast, sugar, salt, oil and warm water. Let rise for 1 hour."
+    },
+    {
+     "pt": "Divida em 8 bolas e achate levemente.",
+     "en": "Divide into 8 balls and flatten slightly."
+    },
+    {
+     "pt": "Deixe crescer por 15 minutos.",
+     "en": "Let rise for 15 minutes."
+    },
+    {
+     "pt": "Asse sobre a grelha em brasa fraca por 12 a 15 minutos, virando.",
+     "en": "Bake on the grill over low coals for 12 to 15 minutes, turning."
+    },
+    {
+     "pt": "Sirva quente com manteiga, geleia e queijo.",
+     "en": "Serve hot with butter, jam and cheese."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Asse em brasa fraca, virando sempre.",
+     "en": "Bake over low coals, turning often."
+    },
+    {
+     "pt": "Bata no pão: se soar oco, está pronto.",
+     "en": "Tap the bread: if it sounds hollow, it's done."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Roosterkoek (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Roosterkoek",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "za-mealie-bread",
+   "category": "paes-e-salgados",
+   "servings": 10,
+   "prepMinutes": 15,
+   "cookMinutes": 50,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Mealie bread",
+    "en": "Mealie bread (South African sweetcorn bread)"
+   },
+   "description": {
+    "pt": "Pão úmido de milho verde, ovos e farinha, cozido no vapor ou assado, servido no braai.",
+    "en": "Moist bread of sweetcorn, eggs and flour, steamed or baked, served at the braai."
+   },
+   "culturalContext": {
+    "pt": "Mealie é o nome sul-africano para milho. O mealie bread é tradicionalmente cozido no vapor em latas sobre o fogo, e acompanha o braai.",
+    "en": "Mealie is the South African word for corn. Mealie bread is traditionally steamed in tins over the fire and accompanies the braai."
+   },
+   "ingredients": [
+    {
+     "id": "milho-cozido",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "metade batido",
+      "en": "half blended"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o milho, os ovos, o leite e a manteiga derretida.",
+     "en": "Mix the corn, eggs, milk and melted butter."
+    },
+    {
+     "pt": "Junte a farinha, o fermento, o açúcar e o sal.",
+     "en": "Add the flour, baking powder, sugar and salt."
+    },
+    {
+     "pt": "Despeje numa forma de pão untada.",
+     "en": "Pour into a greased loaf tin."
+    },
+    {
+     "pt": "Asse a 180 °C por 45 a 50 minutos, ou cozinhe no vapor em lata por 1 hora.",
+     "en": "Bake at 180 °C for 45 to 50 minutes, or steam in a tin for 1 hour."
+    },
+    {
+     "pt": "Sirva morno com manteiga.",
+     "en": "Serve warm with butter."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use milho cremoso ou bata metade do milho.",
+     "en": "Use creamed corn or blend half the corn."
+    },
+    {
+     "pt": "Deixe esfriar um pouco antes de cortar.",
+     "en": "Let it cool slightly before slicing."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — South African cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=South%20African%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "za-cape-malay-curry",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍛",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Cape Malay chicken curry",
+    "en": "Cape Malay chicken curry"
+   },
+   "description": {
+    "pt": "Curry suave e aromático de frango com batata, tomate e especiarias, levemente adocicado, da Cidade do Cabo.",
+    "en": "Mild, aromatic chicken curry with potato, tomato and spices, slightly sweet, from Cape Town."
+   },
+   "culturalContext": {
+    "pt": "A cozinha malaia do Cabo nasceu de pessoas trazidas do Sudeste Asiático pelos holandeses nos séculos 17 e 18. O curry é suave, aromático e levemente doce.",
+    "en": "Cape Malay cooking was born from people brought from Southeast Asia by the Dutch in the 17th and 18th centuries. The curry is mild, aromatic and slightly sweet."
+   },
+   "ingredients": [
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cardamomo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "anis-estrelado",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "curry-em-po",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "geleia-de-damasco",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Frite a canela, o cardamomo, o cravo e o anis-estrelado no óleo com a cebola.",
+     "en": "Fry the cinnamon, cardamom, cloves and star anise in the oil with the onion."
+    },
+    {
+     "pt": "Junte o alho, o gengibre, o curry, a cúrcuma, o cominho e o coentro em pó.",
+     "en": "Add the garlic, ginger, curry powder, turmeric, cumin and ground coriander."
+    },
+    {
+     "pt": "Adicione o frango e doure.",
+     "en": "Add the chicken and brown."
+    },
+    {
+     "pt": "Junte o tomate, a batata, a água e a geleia de damasco e cozinhe por 40 minutos.",
+     "en": "Add the tomato, potato, water and apricot jam and cook for 40 minutes."
+    },
+    {
+     "pt": "Sirva com arroz amarelo (geelrys) e sambals.",
+     "en": "Serve with yellow rice (geelrys) and sambals."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Frite bem as especiarias.",
+     "en": "Fry the spices well."
+    },
+    {
+     "pt": "Um pouco de chutney ou geleia de damasco dá o toque doce.",
+     "en": "A little chutney or apricot jam gives the sweet touch."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Malay cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Malay%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "za-hertzoggies",
+   "category": "sobremesas",
+   "servings": 24,
+   "prepMinutes": 25,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥥",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Hertzoggies",
+    "en": "Hertzoggies (South African jam and coconut tartlets)"
+   },
+   "description": {
+    "pt": "Tortinhas de massa amanteigada com geleia de damasco cobertas com merengue de coco.",
+    "en": "Buttery pastry tartlets with apricot jam topped with coconut meringue."
+   },
+   "culturalContext": {
+    "pt": "Os hertzoggies levam o nome de J. B. M. Hertzog, primeiro-ministro sul-africano dos anos 1920 e 1930, de quem se diz que eram os favoritos. São servidos na hora do chá.",
+    "en": "Hertzoggies are named after J. B. M. Hertzog, South African prime minister in the 1920s and 1930s, said to have loved them. They're served at teatime."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 230,
+     "note": {
+      "pt": "30 g na massa e 200 g no merengue",
+      "en": "30 g in the pastry and 200 g in the meringue"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "separados",
+      "en": "separated"
+     }
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "geleia-de-damasco",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, a manteiga, o açúcar, as gemas, o fermento e o leite e forre forminhas.",
+     "en": "Make the pastry with the flour, butter, sugar, yolks, baking powder and milk and line tartlet tins."
+    },
+    {
+     "pt": "Coloque uma colher de geleia de damasco em cada uma.",
+     "en": "Put a spoonful of apricot jam in each."
+    },
+    {
+     "pt": "Bata as claras em neve com o açúcar e junte o coco ralado.",
+     "en": "Whip the whites with the sugar and fold in the coconut."
+    },
+    {
+     "pt": "Cubra a geleia com o merengue de coco.",
+     "en": "Cover the jam with the coconut meringue."
+    },
+    {
+     "pt": "Asse a 180 °C por 18 a 20 minutos, até dourar.",
+     "en": "Bake at 180 °C for 18 to 20 minutes, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não encha demais as forminhas.",
+     "en": "Don't overfill the cases."
+    },
+    {
+     "pt": "Asse até o coco dourar levemente.",
+     "en": "Bake until the coconut is lightly golden."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Hertzoggie (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Hertzoggie",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "za-denningvleis",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍖",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Denningvleis",
+    "en": "Denningvleis (Cape Malay sweet-sour lamb)"
+   },
+   "description": {
+    "pt": "Ensopado agridoce de cordeiro com tamarindo, louro, pimenta-da-jamaica, cravo e noz-moscada, da cozinha do Cabo.",
+    "en": "Sweet-sour lamb stew with tamarind, bay leaves, allspice, cloves and nutmeg, from Cape cooking."
+   },
+   "culturalContext": {
+    "pt": "O denningvleis é um prato da cozinha malaia do Cabo, criada pelos escravizados trazidos do Sudeste Asiático para a Cidade do Cabo. O nome pode vir do javanês dendeng, carne.",
+    "en": "Denningvleis is a dish of Cape Malay cooking, created by enslaved people brought from Southeast Asia to Cape Town. The name may come from Javanese dendeng, meat."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "pernil-de-cordeiro",
+     "unit": "G",
+     "qty": 1200,
+     "note": {
+      "pt": "em pedaços com osso",
+      "en": "in bone-in pieces"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "tamarindo",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "acucar-mascavo",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a cebola fatiada no óleo.",
+     "en": "Brown the sliced onion in the oil."
+    },
+    {
+     "pt": "Junte o cordeiro, o alho, o louro, a pimenta-da-jamaica, o cravo, a pimenta e o sal e doure.",
+     "en": "Add the lamb, garlic, bay leaves, allspice, cloves, pepper and salt and brown."
+    },
+    {
+     "pt": "Adicione a água e cozinhe tampado por 1 hora e 30 minutos.",
+     "en": "Add the water and cook covered for 1 hour 30 minutes."
+    },
+    {
+     "pt": "Junte o tamarindo dissolvido em água, o açúcar e a noz-moscada e cozinhe por 20 minutos.",
+     "en": "Add the tamarind dissolved in water, the sugar and the nutmeg and cook for 20 minutes."
+    },
+    {
+     "pt": "Sirva com arroz amarelo.",
+     "en": "Serve with yellow rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "O tamarindo dá o azedo característico.",
+     "en": "Tamarind gives the characteristic sourness."
+    },
+    {
+     "pt": "Cozinhe devagar até a carne desmanchar.",
+     "en": "Cook slowly until the meat falls apart."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Malay cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Malay%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Cabo Ocidental",
+    "en": "Western Cape"
+   }
+  },
+  {
+   "id": "za-ingelegde-vis",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Ingelegde vis",
+    "en": "Ingelegde vis (Cape Malay pickled fish)"
+   },
+   "description": {
+    "pt": "Peixe frito conservado numa marinada de vinagre com cebola, curry, cúrcuma, louro e açúcar, servido frio.",
+    "en": "Fried fish preserved in a vinegar marinade with onion, curry, turmeric, bay leaf and sugar, served cold."
+   },
+   "culturalContext": {
+    "pt": "O ingelegde vis, peixe em conserva ao curry, é tradição da Sexta-Feira Santa na Cidade do Cabo, feito dias antes. É herança malaia do Cabo.",
+    "en": "Ingelegde vis, curried pickled fish, is a Good Friday tradition in Cape Town, made days ahead. It's a Cape Malay legacy."
+   },
+   "ingredients": [
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "curry-em-po",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o peixe, passe na farinha e frite até dourar.",
+     "en": "Season the fish, dust in flour and fry until golden."
+    },
+    {
+     "pt": "Cozinhe a cebola em rodelas no vinagre com a água, o açúcar, o curry, a cúrcuma, o louro e a pimenta-da-jamaica por 10 minutos.",
+     "en": "Simmer the sliced onion in the vinegar with the water, sugar, curry, turmeric, bay leaf and allspice for 10 minutes."
+    },
+    {
+     "pt": "Arrume o peixe num pote.",
+     "en": "Arrange the fish in a container."
+    },
+    {
+     "pt": "Cubra com a marinada quente.",
+     "en": "Cover with the hot marinade."
+    },
+    {
+     "pt": "Leve à geladeira por 2 dias e sirva com pão e manteiga.",
+     "en": "Refrigerate for 2 days and serve with bread and butter."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Prepare 2 dias antes para pegar sabor.",
+     "en": "Make it 2 days ahead so it absorbs flavour."
+    },
+    {
+     "pt": "Use peixe de carne firme.",
+     "en": "Use firm-fleshed fish."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pickled fish (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pickled%20fish",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Cabo Ocidental",
+    "en": "Western Cape"
+   }
+  },
+  {
+   "id": "za-snoek-braai",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Snoek braai",
+    "en": "Snoek braai (South African grilled snoek)"
+   },
+   "description": {
+    "pt": "Peixe aberto grelhado na brasa com cobertura de geleia de damasco, manteiga, alho e limão.",
+    "en": "Butterflied fish grilled over coals with an apricot jam, butter, garlic and lemon glaze."
+   },
+   "culturalContext": {
+    "pt": "O snoek é um peixe da costa do Cabo Ocidental, e o snoek braai é tradição dos churrascos (braai) da região. A geleia de damasco é o toque doce típico.",
+    "en": "Snoek is a fish from the Western Cape coast, and snoek braai is a tradition of the region's barbecues (braai). Apricot jam is the typical sweet touch."
+   },
+   "ingredients": [
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 1200,
+     "note": {
+      "pt": "inteiro, aberto (snoek)",
+      "en": "whole, butterflied (snoek)"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "geleia-de-damasco",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "batata-doce",
+     "unit": "G",
+     "qty": 600
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Abra o peixe em borboleta e tempere com sal e pimenta.",
+     "en": "Butterfly the fish and season with salt and pepper."
+    },
+    {
+     "pt": "Derreta a manteiga com a geleia de damasco, o alho e o suco de limão.",
+     "en": "Melt the butter with the apricot jam, garlic and lemon juice."
+    },
+    {
+     "pt": "Grelhe o peixe com a pele para baixo em brasa média por 12 minutos.",
+     "en": "Grill the fish skin side down over medium coals for 12 minutes."
+    },
+    {
+     "pt": "Pincele a cobertura e vire por 3 minutos.",
+     "en": "Brush with the glaze and turn for 3 minutes."
+    },
+    {
+     "pt": "Sirva com batata-doce assada e pão.",
+     "en": "Serve with roast sweet potato and bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Grelhe com a pele para baixo a maior parte do tempo.",
+     "en": "Grill skin side down most of the time."
+    },
+    {
+     "pt": "Pincele a cobertura no fim para não queimar.",
+     "en": "Brush on the glaze at the end so it doesn't burn."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Snoek (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Snoek",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Cabo Ocidental",
+    "en": "Western Cape"
+   }
+  },
+  {
+   "id": "za-rusks",
+   "category": "cafe-da-manha",
+   "servings": 30,
+   "prepMinutes": 30,
+   "cookMinutes": 240,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍞",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Rusks (beskuit)",
+    "en": "Rusks (South African beskuit)"
+   },
+   "description": {
+    "pt": "Biscoitos secos de leitelho assados duas vezes, para molhar no café ou chá.",
+    "en": "Dry buttermilk biscuits baked twice, for dunking in coffee or tea."
+   },
+   "culturalContext": {
+    "pt": "Os rusks (beskuit em africâner) vêm dos pioneiros bôeres, que precisavam de pão que durasse nas viagens. Hoje são comidos no café da manhã, molhados no café.",
+    "en": "Rusks (beskuit in Afrikaans) come from the Boer pioneers, who needed bread that would last on journeys. Today they're eaten at breakfast, dunked in coffee."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 25
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "leitelho",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o açúcar, o fermento e o sal.",
+     "en": "Mix the flour, sugar, baking powder and salt."
+    },
+    {
+     "pt": "Junte a manteiga derretida, o leitelho e o ovo e misture numa massa mole.",
+     "en": "Add the melted butter, buttermilk and egg and mix into a soft dough."
+    },
+    {
+     "pt": "Espalhe numa forma retangular e asse a 180 °C por 45 minutos.",
+     "en": "Spread in a rectangular tin and bake at 180 °C for 45 minutes."
+    },
+    {
+     "pt": "Esfrie, corte em barras e arrume deitadas numa assadeira.",
+     "en": "Cool, cut into bars and lay flat on a tray."
+    },
+    {
+     "pt": "Seque a 80 °C por 4 horas, até ficarem bem secas.",
+     "en": "Dry at 80 °C for 4 hours, until very dry."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Seque no forno baixo por várias horas.",
+     "en": "Dry in a low oven for several hours."
+    },
+    {
+     "pt": "Guarde em pote fechado.",
+     "en": "Store in an airtight jar."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Rusk (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Rusk",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "za-biltong",
+   "category": "entradas",
+   "servings": 10,
+   "prepMinutes": 30,
+   "cookMinutes": 0,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥩",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Biltong",
+    "en": "Biltong (South African dried beef)"
+   },
+   "description": {
+    "pt": "Tiras de carne bovina curadas em vinagre, sal e coentro tostado e secas ao ar por dias, petisco sul-africano.",
+    "en": "Strips of beef cured in vinegar, salt and toasted coriander and air-dried for days, a South African snack."
+   },
+   "culturalContext": {
+    "pt": "O biltong vem dos pioneiros bôeres e dos povos locais, que secavam carne para as viagens. É vendido em açougues e lojas especializadas e comido em jogos de rúgbi e churrascos.",
+    "en": "Biltong comes from the Boer pioneers and local peoples, who dried meat for journeys. It's sold at butchers and specialist shops and eaten at rugby matches and braais."
+   },
+   "ingredients": [
+    {
+     "id": "alcatra",
+     "unit": "G",
+     "qty": 1500,
+     "note": {
+      "pt": "ou patinho",
+      "en": "or topside"
+     }
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 150,
+     "note": {
+      "pt": "ou vinagre de maçã",
+      "en": "or cider vinegar"
+     }
+    },
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "em grão, tostado",
+      "en": "seeds, toasted"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "acucar-mascavo",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte a carne em tiras de 2 cm a favor da fibra.",
+     "en": "Cut the beef into 2 cm strips along the grain."
+    },
+    {
+     "pt": "Regue com o vinagre e deixe por 1 hora.",
+     "en": "Pour over the vinegar and leave for 1 hour."
+    },
+    {
+     "pt": "Toste e moa grosseiramente o coentro em grão e misture com o sal, o açúcar mascavo e a pimenta.",
+     "en": "Toast and coarsely grind the coriander seeds and mix with the salt, brown sugar and pepper."
+    },
+    {
+     "pt": "Cubra a carne com a mistura e deixe na geladeira por 12 horas.",
+     "en": "Cover the meat with the mixture and refrigerate for 12 hours."
+    },
+    {
+     "pt": "Pendure em lugar seco e ventilado por 4 a 7 dias, até secar por fora e ficar macia por dentro, e fatie fino.",
+     "en": "Hang in a dry, ventilated place for 4 to 7 days, until dry outside and tender inside, and slice thinly."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Seque num lugar arejado e seco, com ventilador.",
+     "en": "Dry in an airy, dry place, with a fan."
+    },
+    {
+     "pt": "Corte a favor da fibra em tiras grossas.",
+     "en": "Cut along the grain into thick strips."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Biltong (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Biltong",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "za-sousboontjies",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 20,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sousboontjies",
+    "en": "Sousboontjies (South African sweet-sour beans)"
+   },
+   "description": {
+    "pt": "Salada agridoce de feijão-manteiga cozido com vinagre, açúcar e cebola, servida fria no braai.",
+    "en": "Sweet-sour salad of cooked butter beans with vinegar, sugar and onion, served cold at a braai."
+   },
+   "culturalContext": {
+    "pt": "Os sousboontjies, feijões com molho, são um acompanhamento tradicional dos braais e da cozinha africâner. Guardados em potes, duram vários dias.",
+    "en": "Sousboontjies, sauce beans, are a traditional side at braais and in Afrikaner cooking. Kept in jars, they last several days."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "feijao-branco",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "cozido (feijão-manteiga)",
+      "en": "cooked (butter beans)"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola picada na manteiga.",
+     "en": "Sauté the chopped onion in the butter."
+    },
+    {
+     "pt": "Junte o vinagre, o açúcar, o sal e a pimenta e ferva até dissolver.",
+     "en": "Add the vinegar, sugar, salt and pepper and boil until dissolved."
+    },
+    {
+     "pt": "Adicione o feijão cozido e cozinhe por 10 minutos, amassando um pouco.",
+     "en": "Add the cooked beans and cook for 10 minutes, mashing slightly."
+    },
+    {
+     "pt": "Esfrie.",
+     "en": "Cool."
+    },
+    {
+     "pt": "Guarde em pote na geladeira e sirva frio.",
+     "en": "Keep in a jar in the fridge and serve cold."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Faça na véspera.",
+     "en": "Make it the day before."
+    },
+    {
+     "pt": "Ajuste o doce e o azedo.",
+     "en": "Adjust the sweet and sour."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — South African cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=South%20African%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

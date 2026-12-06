@@ -1,0 +1,3529 @@
+{
+ "country": "SY",
+ "recipes": [
+  {
+   "id": "sy-muhammara",
+   "category": "entradas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌶️",
+   "dietaryTags": [
+    "VEGAN"
+   ],
+   "name": {
+    "pt": "Muhammara (محمرة)",
+    "en": "Muhammara (محمرة)"
+   },
+   "description": {
+    "pt": "Pasta de pimentão vermelho assado com nozes, melaço de romã e farinha de rosca.",
+    "en": "Roasted red pepper dip with walnuts, pomegranate molasses and breadcrumbs."
+   },
+   "culturalContext": {
+    "pt": "A muhammara é uma pasta originária de Alepo, na Síria, cidade famosa pela gastronomia e pela pimenta que leva seu nome. Faz parte dos mezze, as pequenas porções servidas no início da refeição, e é comida com pão sírio. O melaço de romã dá o equilíbrio entre doce e azedo.",
+    "en": "Muhammara is a dip from Aleppo, in Syria, a city famous for its food and for the chili that bears its name. It is part of the mezze, the small dishes served at the start of a meal, and is eaten with pita. Pomegranate molasses provides the balance between sweet and sour."
+   },
+   "ingredients": [
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 120,
+     "note": {
+      "pt": "torradas",
+      "en": "toasted"
+     }
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "melaco-de-roma",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "dente",
+      "en": "clove"
+     }
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-calabresa",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 0.5,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 60,
+     "note": {
+      "pt": "mais um fio para servir",
+      "en": "plus a drizzle to serve"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "pao-sirio",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "para servir",
+      "en": "to serve"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Asse os pimentões no forno a 230 °C ou direto na chama até a pele escurecer. Abafe numa tigela coberta por 10 minutos e descasque.",
+     "en": "Roast the peppers in the oven at 230 °C or directly over the flame until the skin blackens. Steam in a covered bowl for 10 minutes and peel."
+    },
+    {
+     "pt": "Bata as nozes no processador até ficarem em pedaços pequenos.",
+     "en": "Pulse the walnuts in the food processor into small pieces."
+    },
+    {
+     "pt": "Junte os pimentões, a farinha de rosca, o melaço de romã, o alho, o cominho, a pimenta, o limão e o sal e pulse até formar uma pasta rústica.",
+     "en": "Add the peppers, breadcrumbs, pomegranate molasses, garlic, cumin, chili, lemon and salt and pulse into a rustic paste."
+    },
+    {
+     "pt": "Com o processador ligado, adicione o azeite em fio.",
+     "en": "With the processor running, drizzle in the olive oil."
+    },
+    {
+     "pt": "Sirva com um fio de azeite e pão sírio.",
+     "en": "Serve with a drizzle of olive oil and pita."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Asse os pimentões até a pele ficar preta: ela sai fácil depois de abafados.",
+     "en": "Roast the peppers until the skin is black: it slips off easily after steaming."
+    },
+    {
+     "pt": "Deixe a textura um pouco rústica, sem bater demais.",
+     "en": "Keep the texture a bit rustic, without overblending."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Muhammara (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Muhammara",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Alepo",
+    "en": "Aleppo"
+   }
+  },
+  {
+   "id": "sy-fatteh",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Fatteh (fatteh hummus)",
+    "en": "Fatteh (fatteh hummus)"
+   },
+   "description": {
+    "pt": "Pão sírio torrado coberto com grão-de-bico quente, iogurte com tahine e pinoli na manteiga.",
+    "en": "Toasted pita topped with warm chickpeas, tahini yogurt and pine nuts in butter."
+   },
+   "culturalContext": {
+    "pt": "Fatteh vem do verbo árabe que quer dizer esmigalhar, por causa do pão quebrado na base. É um prato comum na Síria, especialmente em Damasco, e no restante do Levante. A versão com grão-de-bico é um café da manhã de fim de semana; existem outras com berinjela, frango ou carne.",
+    "en": "Fatteh comes from the Arabic verb meaning to crumble, because of the broken bread at its base. It is a common dish in Syria, especially in Damascus, and across the rest of the Levant. The chickpea version is a weekend breakfast; others are made with eggplant, chicken or meat."
+   },
+   "ingredients": [
+    {
+     "id": "pao-sirio",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "grao-de-bico-cozido",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "com um pouco do caldo",
+      "en": "with some of the liquid"
+     }
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "tahine",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "dente, amassado",
+      "en": "clove, crushed"
+     }
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "pinhao-europeu",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "PINCH",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte o pão em quadrados e torre no forno ou frite até ficar crocante.",
+     "en": "Cut the bread into squares and toast in the oven or fry until crisp."
+    },
+    {
+     "pt": "Aqueça o grão-de-bico com um pouco do caldo, o cominho e o sal.",
+     "en": "Heat the chickpeas with a little of their liquid, the cumin and salt."
+    },
+    {
+     "pt": "Misture o iogurte com o tahine, o alho amassado e o suco de limão.",
+     "en": "Mix the yogurt with the tahini, crushed garlic and lemon juice."
+    },
+    {
+     "pt": "Num prato fundo, coloque o pão, cubra com o grão-de-bico e o caldo e espalhe o molho de iogurte.",
+     "en": "In a deep dish, layer the bread, cover with the chickpeas and their liquid and spread the yogurt sauce."
+    },
+    {
+     "pt": "Doure os pinoli na manteiga e despeje por cima, com uma pitada de páprica.",
+     "en": "Brown the pine nuts in the butter and pour on top, with a pinch of paprika."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Monte na hora de servir, para o pão ficar crocante por baixo.",
+     "en": "Assemble just before serving, so the bread stays crunchy underneath."
+    },
+    {
+     "pt": "O contraste do grão-de-bico quente com o iogurte frio é a graça do prato.",
+     "en": "The contrast of warm chickpeas and cold yogurt is the dish's charm."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Fatteh (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Fatteh",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Damasco",
+    "en": "Damascus"
+   }
+  },
+  {
+   "id": "sy-shakriyeh",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍖",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Shakriyeh",
+    "en": "Shakriyeh"
+   },
+   "description": {
+    "pt": "Cordeiro cozido lentamente num molho quente de iogurte, servido com arroz.",
+    "en": "Lamb slowly cooked in a hot yogurt sauce, served with rice."
+   },
+   "culturalContext": {
+    "pt": "A shakriyeh é um prato sírio de carne cozida em molho de iogurte, típico de Damasco e Aleppo. Para o iogurte não talhar no fogo, ele é estabilizado com amido e ovo e mexido sempre na mesma direção até ferver. É servida com arroz com aletria.",
+    "en": "Shakriyeh is a Syrian dish of meat cooked in yogurt sauce, typical of Damascus and Aleppo. To keep the yogurt from curdling over heat, it is stabilized with starch and egg and stirred in the same direction until it boils. It is served with vermicelli rice."
+   },
+   "ingredients": [
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cardamomo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "natural",
+      "en": "plain"
+     }
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes, amassados",
+      "en": "cloves, crushed"
+     }
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 5,
+     "note": {
+      "pt": "seca ou fresca",
+      "en": "dried or fresh"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "cozido, para servir",
+      "en": "cooked, to serve"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o cordeiro na água com a cebola, o louro, o cardamomo e o sal por 1h30, até ficar macio. Reserve 250 ml do caldo.",
+     "en": "Cook the lamb in the water with the onion, bay leaf, cardamom and salt for 1 hour 30 minutes, until tender. Reserve 250 ml of the broth."
+    },
+    {
+     "pt": "Bata o iogurte com o amido e o ovo até ficar liso.",
+     "en": "Whisk the yogurt with the starch and egg until smooth."
+    },
+    {
+     "pt": "Leve o iogurte ao fogo médio, mexendo sempre no mesmo sentido, até levantar fervura.",
+     "en": "Heat the yogurt over medium heat, stirring always in the same direction, until it comes to a boil."
+    },
+    {
+     "pt": "Junte a carne e o caldo reservado e cozinhe por 10 minutos em fogo baixo.",
+     "en": "Add the meat and reserved broth and simmer for 10 minutes."
+    },
+    {
+     "pt": "Frite o alho com a hortelã na manteiga, despeje por cima e sirva com arroz.",
+     "en": "Fry the garlic with the mint in the butter, pour on top and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa o iogurte sempre no mesmo sentido até ferver: é o segredo para não talhar.",
+     "en": "Stir the yogurt always in the same direction until it boils: that's the secret to keep it from curdling."
+    },
+    {
+     "pt": "Não tampe a panela depois de juntar o iogurte.",
+     "en": "Don't cover the pot after adding the yogurt."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Shakriyeh (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Shakriyeh",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sy-mujaddara",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 50,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧅",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Mujaddara",
+    "en": "Mujaddara"
+   },
+   "description": {
+    "pt": "Lentilha cozida com arroz, coberta com muita cebola frita até caramelizar.",
+    "en": "Lentils cooked with rice, topped with plenty of onions fried until caramelized."
+   },
+   "culturalContext": {
+    "pt": "A mujaddara é um dos pratos mais antigos e baratos do Levante, comida em casas sírias, libanesas e palestinas. Lentilha e arroz, ou trigo, cozinham juntos, e a cobertura generosa de cebola frita bem escura dá todo o sabor. Costuma ser servida com iogurte e salada.",
+    "en": "Mujaddara is one of the oldest and cheapest dishes in the Levant, eaten in Syrian, Lebanese and Palestinian homes. Lentils and rice, or wheat, cook together, and the generous topping of deeply fried onions gives all the flavor. It is usually served with yogurt and salad."
+   },
+   "ingredients": [
+    {
+     "id": "lentilha",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "em fatias",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "para servir",
+      "en": "to serve"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a lentilha em 800 ml de água por 15 minutos.",
+     "en": "Cook the lentils in 800 ml of water for 15 minutes."
+    },
+    {
+     "pt": "Frite a cebola em fatias no azeite em fogo médio por 25 a 30 minutos, até ficar marrom-escura. Escorra, reservando o azeite.",
+     "en": "Fry the sliced onions in the olive oil over medium heat for 25 to 30 minutes, until dark brown. Drain, reserving the oil."
+    },
+    {
+     "pt": "Junte à lentilha o arroz, o cominho, o sal, 30 ml do azeite da cebola e metade da cebola frita.",
+     "en": "Add the rice, cumin, salt, 30 ml of the onion oil and half the fried onions to the lentils."
+    },
+    {
+     "pt": "Acrescente o restante da água se precisar e cozinhe tampado em fogo baixo por 18 a 20 minutos.",
+     "en": "Add the rest of the water if needed and cook covered over low heat for 18 to 20 minutes."
+    },
+    {
+     "pt": "Sirva coberta com o resto da cebola, com iogurte e salada.",
+     "en": "Serve topped with the rest of the onions, with yogurt and salad."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Frite a cebola até ficar bem escura, quase queimada: é ela que dá o sabor.",
+     "en": "Fry the onions until very dark, almost burnt: they give the flavor."
+    },
+    {
+     "pt": "Use parte do óleo da cebola para cozinhar o arroz.",
+     "en": "Use some of the onion oil to cook the rice."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Mujaddara (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Mujaddara",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sy-shish-barak",
+   "category": "massas",
+   "servings": 4,
+   "prepMinutes": 60,
+   "cookMinutes": 40,
+   "difficulty": "HARD",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Shish barak",
+    "en": "Shish barak (dumplings in yogurt)"
+   },
+   "description": {
+    "pt": "Pequenos pastéis recheados de carne, cozidos num molho quente de iogurte com hortelã e alho.",
+    "en": "Small meat-filled dumplings cooked in a hot yogurt sauce with mint and garlic."
+   },
+   "culturalContext": {
+    "pt": "O shish barak é um prato festivo de Damasco e de todo o Levante, parente dos mantı turcos e das klepe bósnias. Os pastéis são dourados no forno antes de irem para o iogurte.",
+    "en": "Shish barak is a festive dish of Damascus and the whole Levant, a relative of Turkish mantı and Bosnian klepe. The dumplings are browned in the oven before going into the yogurt."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 130
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cordeiro-moido",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "pinhao-europeu",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "seca ou fresca",
+      "en": "dried or fresh"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, a água, o azeite e o sal até formar uma massa lisa. Descanse por 30 minutos.",
+     "en": "Mix the flour, water, olive oil and salt into a smooth dough. Rest for 30 minutes."
+    },
+    {
+     "pt": "Refogue a cebola, junte a carne e doure. Tempere com sal, pimenta e os pinhões.",
+     "en": "Sauté the onion, add the meat and brown. Season with salt, pepper and the pine nuts."
+    },
+    {
+     "pt": "Abra a massa fina, corte círculos de 5 cm, recheie, feche em meia-lua e una as pontas formando um anel. Asse a 200 °C por 10 minutos.",
+     "en": "Roll the dough thin, cut 5 cm circles, fill, fold into half-moons and join the tips into a ring. Bake at 200 °C for 10 minutes."
+    },
+    {
+     "pt": "Bata o iogurte com o ovo e o amido, aqueça mexendo sempre até ferver e engrossar. Junte os pastéis e cozinhe por 10 minutos.",
+     "en": "Whisk the yogurt with the egg and cornstarch, heat stirring constantly until it boils and thickens. Add the dumplings and cook for 10 minutes."
+    },
+    {
+     "pt": "Frite o alho amassado e a hortelã na manteiga e despeje por cima ao servir.",
+     "en": "Fry the crushed garlic and mint in the butter and pour over when serving."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa o iogurte sempre numa só direção enquanto aquece: assim ele não talha.",
+     "en": "Stir the yogurt always in one direction as it heats: that keeps it from curdling."
+    },
+    {
+     "pt": "Doure os pastéis no forno antes: eles ficam firmes no molho.",
+     "en": "Brown the dumplings in the oven first: they stay firm in the sauce."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Shish barak (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Shish%20barak",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sy-mamounia",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 5,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Mamounia",
+    "en": "Mamounia (semolina pudding)"
+   },
+   "description": {
+    "pt": "Creme quente de semolina tostada na manteiga e calda, servido com canela no café da manhã.",
+    "en": "Warm pudding of semolina toasted in butter and syrup, served with cinnamon for breakfast."
+   },
+   "culturalContext": {
+    "pt": "A mamounia é um café da manhã tradicional de Alepo, servido em casas e lanchonetes com queijo branco e pão. Uma das explicações do nome liga o doce ao califa abássida al-Ma'mun.",
+    "en": "Mamounia is a traditional Aleppo breakfast, served at home and in snack shops with white cheese and bread. One explanation of the name links it to the Abbasid caliph al-Ma'mun."
+   },
+   "ingredients": [
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "semolina",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "para servir",
+      "en": "for serving"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva a água com o açúcar por 5 minutos.",
+     "en": "Boil the water with the sugar for 5 minutes."
+    },
+    {
+     "pt": "Derreta a manteiga e toste a semolina em fogo baixo por 8 minutos, mexendo, até dourar levemente.",
+     "en": "Melt the butter and toast the semolina over low heat for 8 minutes, stirring, until lightly golden."
+    },
+    {
+     "pt": "Junte a calda quente aos poucos, mexendo sem parar, até engrossar.",
+     "en": "Add the hot syrup gradually, stirring constantly, until thick."
+    },
+    {
+     "pt": "Sirva quente com canela e, se quiser, queijo branco ao lado.",
+     "en": "Serve hot with cinnamon and, if you like, white cheese on the side."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste a semolina devagar, até cheirar a nozes, sem escurecer.",
+     "en": "Toast the semolina slowly until it smells nutty, without darkening."
+    },
+    {
+     "pt": "Despeje a calda quente aos poucos: ela espirra no contato com a semolina.",
+     "en": "Pour in the hot syrup gradually: it spatters when it hits the semolina."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Mamounia (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Mamounia",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Alepo",
+    "en": "Aleppo"
+   }
+  },
+  {
+   "id": "sy-baba-ghanoush",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍆",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Baba ghanoush",
+    "en": "Baba ghanoush (Syrian style)"
+   },
+   "description": {
+    "pt": "Salada de berinjela defumada picada com tomate, pimentão, salsinha, romã e azeite.",
+    "en": "Chopped smoky eggplant salad with tomato, pepper, parsley, pomegranate and olive oil."
+   },
+   "culturalContext": {
+    "pt": "Os nomes das pastas de berinjela mudam de um país para outro no Levante. Na Síria, baba ghanoush costuma ser esta salada sem tahine, com legumes picados e melaço de romã; a versão cremosa com tahine é chamada de mutabbal.",
+    "en": "The names of eggplant dishes change from country to country in the Levant. In Syria, baba ghanoush is usually this tahini-free salad with chopped vegetables and pomegranate molasses; the creamy tahini version is called mutabbal."
+   },
+   "ingredients": [
+    {
+     "id": "berinjela",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "dente",
+      "en": "clove"
+     }
+    },
+    {
+     "id": "melaco-de-roma",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 0.5,
+     "note": {
+      "pt": "o suco",
+      "en": "juice"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "roma",
+     "unit": "UNIT",
+     "qty": 0.5,
+     "note": {
+      "pt": "as sementes",
+      "en": "seeds"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Asse as berinjelas inteiras direto na chama ou no forno bem quente até a casca queimar e a polpa amolecer.",
+     "en": "Roast the whole eggplants over a flame or in a very hot oven until the skin chars and the flesh softens."
+    },
+    {
+     "pt": "Descasque, escorra a polpa numa peneira e pique grosseiramente.",
+     "en": "Peel, drain the flesh in a sieve and chop roughly."
+    },
+    {
+     "pt": "Misture com o tomate, o pimentão e a cebola picados em cubinhos e a salsinha.",
+     "en": "Mix with the finely diced tomato, pepper and onion and the parsley."
+    },
+    {
+     "pt": "Tempere com o alho amassado, o melaço de romã, o suco de limão, o azeite e sal.",
+     "en": "Season with the crushed garlic, pomegranate molasses, lemon juice, olive oil and salt."
+    },
+    {
+     "pt": "Sirva com sementes de romã por cima e pão sírio.",
+     "en": "Serve topped with pomegranate seeds and flatbread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Queime a berinjela direto na chama para o sabor defumado.",
+     "en": "Char the eggplant directly over a flame for the smoky flavour."
+    },
+    {
+     "pt": "Escorra a polpa numa peneira para a salada não ficar aguada.",
+     "en": "Drain the flesh in a sieve so the salad isn't watery."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Baba ghanoush (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Baba%20ghanoush",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sy-maamoul",
+   "category": "sobremesas",
+   "servings": 30,
+   "prepMinutes": 50,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍪",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Ma'amoul",
+    "en": "Ma'amoul (date and walnut cookies)"
+   },
+   "description": {
+    "pt": "Biscoitos amanteigados de semolina recheados com tâmara ou nozes, moldados em formas de madeira.",
+    "en": "Buttery semolina cookies filled with dates or walnuts, shaped in wooden moulds."
+   },
+   "culturalContext": {
+    "pt": "O ma'amoul é preparado em toda a Síria e no Levante para as grandes festas: o Eid no fim do Ramadã e a Páscoa cristã. As formas de madeira entalhada indicam o recheio de cada biscoito.",
+    "en": "Ma'amoul is made throughout Syria and the Levant for major holidays: Eid at the end of Ramadan and Christian Easter. The carved wooden moulds show each cookie's filling."
+   },
+   "ingredients": [
+    {
+     "id": "semolina",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "derretida",
+      "en": "melted"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 80,
+     "note": {
+      "pt": "50 g para a massa e 30 g para o recheio",
+      "en": "50 g for the dough and 30 g for the filling"
+     }
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "agua-de-rosas",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "agua-de-flor-de-laranjeira",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "tamara",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "sem caroço",
+      "en": "pitted"
+     }
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 30
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a semolina com a farinha e a manteiga derretida, cubra e deixe descansar por 8 horas.",
+     "en": "Mix the semolina with the flour and melted butter, cover and rest for 8 hours."
+    },
+    {
+     "pt": "Junte o açúcar, o fermento, a água de rosas e a água de flor e amasse até formar uma massa.",
+     "en": "Add the sugar, baking powder, rose water and orange blossom water and knead into a dough."
+    },
+    {
+     "pt": "Amasse as tâmaras com a canela. Misture as nozes picadas com o açúcar do recheio.",
+     "en": "Mash the dates with the cinnamon. Mix the chopped walnuts with the filling sugar."
+    },
+    {
+     "pt": "Faça bolinhas de massa, abra uma cavidade, recheie, feche e pressione numa forma de ma'amoul ou decore com um garfo.",
+     "en": "Shape balls of dough, make a hollow, fill, close and press into a ma'amoul mould or decorate with a fork."
+    },
+    {
+     "pt": "Asse a 180 °C por 15 a 20 minutos, sem dourar. Polvilhe açúcar de confeiteiro nos de nozes.",
+     "en": "Bake at 180 °C for 15 to 20 minutes, without browning. Dust the walnut ones with icing sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a semolina descansar com a manteiga de um dia para o outro: os biscoitos ficam mais macios.",
+     "en": "Let the semolina rest with the butter overnight: the cookies will be more tender."
+    },
+    {
+     "pt": "Não deixe dourar: o ma'amoul deve ficar claro.",
+     "en": "Don't let them brown: ma'amoul should stay pale."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Maamoul (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Maamoul",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sy-kebab-halabi",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 25,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍢",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kebab halabi",
+    "en": "Kebab halabi (Aleppo kebab)"
+   },
+   "description": {
+    "pt": "Espetos de cordeiro moído com pimenta de Alepo, servidos com tomates grelhados e pão.",
+    "en": "Skewers of minced lamb with Aleppo pepper, served with grilled tomatoes and bread."
+   },
+   "culturalContext": {
+    "pt": "Halabi quer dizer de Alepo, cidade do norte da Síria famosa pela culinária e pela pimenta que leva seu nome, vermelha, frutada e de ardor suave. Alepo tem dezenas de tipos de kebab.",
+    "en": "Halabi means from Aleppo, a city in northern Syria famous for its cuisine and for the pepper named after it, red, fruity and mildly hot. Aleppo has dozens of kinds of kebab."
+   },
+   "ingredients": [
+    {
+     "id": "cordeiro-moido",
+     "unit": "G",
+     "qty": 700
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "pimenta-calabresa",
+     "unit": "G",
+     "qty": 8,
+     "note": {
+      "pt": "ou pimenta de Alepo",
+      "en": "or Aleppo pepper"
+     }
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "pao-sirio",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "sumac",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a carne com a cebola ralada e espremida, a salsinha, a pimenta, a páprica, a pimenta-da-jamaica e sal. Sove por 5 minutos.",
+     "en": "Mix the meat with the grated, squeezed onion, parsley, chilli, paprika, allspice and salt. Knead for 5 minutes."
+    },
+    {
+     "pt": "Modele em volta de espetos largos e leve à geladeira por 30 minutos.",
+     "en": "Shape around wide skewers and chill for 30 minutes."
+    },
+    {
+     "pt": "Grelhe na brasa ou na chapa por 10 a 12 minutos, virando, junto com os tomates e as pimentas verdes.",
+     "en": "Grill over embers or on a griddle for 10 to 12 minutes, turning, with the tomatoes and green chillies."
+    },
+    {
+     "pt": "Sirva sobre pão sírio, com os tomates, cebola com sumac e salsinha.",
+     "en": "Serve on flatbread with the tomatoes, sumac onions and parsley."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pique a carne bem fina e sove até ficar pegajosa.",
+     "en": "Mince the meat finely and knead until sticky."
+    },
+    {
+     "pt": "A pimenta calabresa substitui a de Alepo, mas use menos.",
+     "en": "Chilli flakes stand in for Aleppo pepper, but use less."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kebab (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kebab",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sy-harak-osbao",
+   "category": "massas",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 50,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍝",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Harak osbao",
+    "en": "Harak osbao (lentils and pasta in tamarind)"
+   },
+   "description": {
+    "pt": "Lentilhas e tiras de massa caseira num caldo azedo de tamarindo e romã, com cebola e pão fritos.",
+    "en": "Lentils and homemade pasta strips in a sour broth of tamarind and pomegranate, topped with fried onion and pasta."
+   },
+   "culturalContext": {
+    "pt": "O nome quer dizer queimou o dedo, porque é difícil esperar o prato esfriar. É uma receita de Damasco, servida morna ou fria, muito feita nos dias de jejum cristão.",
+    "en": "The name means he burned his finger, because it is hard to wait for the dish to cool. It is a Damascus recipe, served warm or cold, often made on Christian fasting days."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500,
+     "note": {
+      "pt": "100 ml para a massa e o resto para cozinhar",
+      "en": "100 ml for the dough and the rest for cooking"
+     }
+    },
+    {
+     "id": "lentilha",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "tamarindo",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "melaco-de-roma",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 30
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o sal e a água até formar uma massa firme. Abra fina e corte em tiras curtas.",
+     "en": "Mix the flour, salt and water into a firm dough. Roll thin and cut into short strips."
+    },
+    {
+     "pt": "Cozinhe a lentilha em água por 25 minutos, até ficar quase macia.",
+     "en": "Cook the lentils in water for 25 minutes, until almost tender."
+    },
+    {
+     "pt": "Junte metade das tiras de massa e cozinhe por 10 minutos. Adicione o tamarindo, o melaço de romã, o cominho e sal.",
+     "en": "Add half the pasta strips and cook for 10 minutes. Add the tamarind, pomegranate molasses, cumin and salt."
+    },
+    {
+     "pt": "Frite a cebola fatiada e as tiras de massa restantes no óleo até dourarem. Frite o alho com o coentro.",
+     "en": "Fry the sliced onion and the remaining pasta strips in the oil until golden. Fry the garlic with the coriander."
+    },
+    {
+     "pt": "Junte o alho e o coentro à panela e sirva coberto com a cebola e a massa fritas.",
+     "en": "Stir the garlic and coriander into the pot and serve topped with the fried onion and pasta."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Frite metade das tiras de massa: elas dão crocância por cima.",
+     "en": "Fry half of the pasta strips: they add crunch on top."
+    },
+    {
+     "pt": "Ajuste o azedo com mais tamarindo ou melaço.",
+     "en": "Adjust the sourness with more tamarind or molasses."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Harak osbao (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Harak%20osbao",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sy-kibbeh-bil-sanieh",
+   "category": "pratos-principais",
+   "servings": 8,
+   "prepMinutes": 40,
+   "cookMinutes": 45,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥧",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kibbeh bil sanieh",
+    "en": "Kibbeh bil sanieh (baked kibbeh)"
+   },
+   "description": {
+    "pt": "Quibe assado em camadas na assadeira, recheado com carne refogada, cebola e pinhões.",
+    "en": "Kibbeh baked in layers in a tray, filled with sautéed meat, onion and pine nuts."
+   },
+   "culturalContext": {
+    "pt": "O quibe de assadeira é a forma mais prática de fazer quibe em casa na Síria e no Líbano, sem modelar um por um. É cortado em losangos antes de assar.",
+    "en": "Tray kibbeh is the most practical way to make kibbeh at home in Syria and Lebanon, without shaping them one by one. It is cut into diamonds before baking."
+   },
+   "ingredients": [
+    {
+     "id": "trigo-para-quibe",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "magra",
+      "en": "lean"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "pinhao-europeu",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 200,
+     "optional": true
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Deixe o trigo de molho por 20 minutos e esprema. Misture com metade da carne, a cebola ralada, a pimenta-da-jamaica e sal e sove até ficar liso.",
+     "en": "Soak the bulgur for 20 minutes and squeeze. Mix with half the meat, grated onion, allspice and salt and knead until smooth."
+    },
+    {
+     "pt": "Refogue a outra cebola na manteiga, junte o restante da carne, a canela e os pinhões e doure.",
+     "en": "Sauté the other onion in butter, add the rest of the meat, the cinnamon and pine nuts and brown."
+    },
+    {
+     "pt": "Espalhe metade da massa numa assadeira untada, cubra com o recheio e depois com o restante da massa, alisando com as mãos molhadas.",
+     "en": "Spread half the dough in a greased tray, cover with the filling and then the rest of the dough, smoothing with wet hands."
+    },
+    {
+     "pt": "Corte em losangos, regue com a manteiga derretida.",
+     "en": "Cut into diamonds and drizzle with the melted butter."
+    },
+    {
+     "pt": "Asse a 200 °C por 35 a 40 minutos, até dourar. Sirva com iogurte.",
+     "en": "Bake at 200 °C for 35 to 40 minutes, until golden. Serve with yogurt."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte em losangos antes de assar.",
+     "en": "Cut into diamonds before baking."
+    },
+    {
+     "pt": "Regue com manteiga derretida para ficar dourado.",
+     "en": "Drizzle with melted butter so it turns golden."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kibbeh (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kibbeh",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sy-shawarma-de-frango",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 25,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 55,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌯",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Shawarma de frango",
+    "en": "Chicken shawarma"
+   },
+   "description": {
+    "pt": "Frango marinado em iogurte e especiarias, grelhado e enrolado no pão sírio com toum e picles.",
+    "en": "Chicken marinated in yogurt and spices, grilled and wrapped in flatbread with toum and pickles."
+   },
+   "culturalContext": {
+    "pt": "O shawarma descende do döner otomano e é um dos lanches de rua mais comuns de Damasco, Beirute e todo o Levante. O de frango é servido com toum, um creme forte de alho, e picles.",
+    "en": "Shawarma descends from Ottoman döner and is one of the most common street foods in Damascus, Beirut and the Levant. The chicken version is served with toum, a strong garlic cream, and pickles."
+   },
+   "ingredients": [
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "desossada",
+      "en": "boneless"
+     }
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 8,
+     "note": {
+      "pt": "dentes, 2 para a marinada e 6 para o toum",
+      "en": "cloves, 2 for marinade and 6 for toum"
+     }
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "pao-sirio",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "pepino-em-conserva",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Marine as coxas no iogurte com o alho, o limão, o cominho, a páprica, o cardamomo, a canela, a cúrcuma e sal.",
+     "en": "Marinate the thighs in the yogurt with the garlic, lemon, cumin, paprika, cardamom, cinnamon, turmeric and salt."
+    },
+    {
+     "pt": "Grelhe ou asse em forno bem quente até dourar e tostar nas bordas. Fatie fino.",
+     "en": "Grill or roast in a very hot oven until browned and charred at the edges. Slice thinly."
+    },
+    {
+     "pt": "Toum: bata o alho com o sal e o limão e junte o óleo em fio até virar um creme branco.",
+     "en": "Toum: blend the garlic with the salt and lemon and add the oil in a stream until it becomes a white cream."
+    },
+    {
+     "pt": "Espalhe toum no pão, coloque o frango, os picles e batata frita, se quiser.",
+     "en": "Spread toum on the bread, add the chicken, pickles and fries if you like."
+    },
+    {
+     "pt": "Enrole e toste rapidamente na chapa.",
+     "en": "Roll up and toast briefly on a griddle."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine o frango por pelo menos 4 horas.",
+     "en": "Marinate the chicken for at least 4 hours."
+    },
+    {
+     "pt": "Para o toum, junte o óleo em fio bem fino, para emulsionar.",
+     "en": "For the toum, add the oil in a very thin stream to emulsify."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Shawarma (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Shawarma",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sy-halawet-el-jibn",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 40,
+   "cookMinutes": 15,
+   "difficulty": "HARD",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Halawet el jibn",
+    "en": "Halawet el jibn (sweet cheese rolls)"
+   },
+   "description": {
+    "pt": "Rolinhos doces de massa de queijo e semolina recheados com creme (ashta), com calda e pistache.",
+    "en": "Sweet rolls of cheese and semolina dough filled with cream (ashta), with syrup and pistachios."
+   },
+   "culturalContext": {
+    "pt": "A halawet el jibn, doce de queijo, é uma especialidade das cidades sírias de Hama e Homs. A massa elástica de queijo e semolina é aberta quente e enrolada em volta do creme.",
+    "en": "Halawet el jibn, cheese sweet, is a speciality of the Syrian cities of Hama and Homs. The stretchy cheese and semolina dough is rolled out hot and wrapped around the cream."
+   },
+   "ingredients": [
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 330,
+     "note": {
+      "pt": "30 g para o creme e 300 g para a calda",
+      "en": "30 g for the cream and 300 g for the syrup"
+     }
+    },
+    {
+     "id": "agua-de-rosas",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "mussarela-de-bufala",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "ou outro queijo sem sal que estique",
+      "en": "or another unsalted stretchy cheese"
+     }
+    },
+    {
+     "id": "semolina",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "agua-de-flor-de-laranjeira",
+     "unit": "ML",
+     "qty": 10
+    },
+    {
+     "id": "pistache",
+     "unit": "G",
+     "qty": 40
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a ashta: cozinhe o leite com o amido e o açúcar até engrossar, junte a água de rosas e deixe esfriar.",
+     "en": "Make the ashta: cook the milk with the cornstarch and sugar until thick, add the rose water and let cool."
+    },
+    {
+     "pt": "Ferva o açúcar da calda com a água e o limão por 10 minutos.",
+     "en": "Boil the syrup sugar with the water and lemon for 10 minutes."
+    },
+    {
+     "pt": "Derreta o queijo picado com metade da calda, junte a semolina e mexa até formar uma massa elástica.",
+     "en": "Melt the chopped cheese with half the syrup, add the semolina and stir into a stretchy dough."
+    },
+    {
+     "pt": "Abra a massa quente entre plásticos untados, corte em retângulos, recheie com a ashta e enrole.",
+     "en": "Roll the hot dough between greased plastic sheets, cut into rectangles, fill with ashta and roll up."
+    },
+    {
+     "pt": "Regue com calda e água de flor e decore com pistache.",
+     "en": "Drizzle with syrup and orange blossom water and garnish with pistachios."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Trabalhe a massa ainda quente, com as mãos untadas de calda.",
+     "en": "Work the dough while still hot, with hands greased with syrup."
+    },
+    {
+     "pt": "Use queijo sem sal, que derreta e estique.",
+     "en": "Use unsalted cheese that melts and stretches."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Halawet el jibn (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Halawet%20el%20jibn",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Hama e Homs",
+    "en": "Hama and Homs"
+   }
+  },
+  {
+   "id": "sy-kabab-hindi",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍅",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Kabab hindi",
+    "en": "Kabab hindi (Syrian meatballs in tomato)"
+   },
+   "description": {
+    "pt": "Almôndegas de carne cozidas num molho de tomate com cebola e pimentão, servidas com arroz.",
+    "en": "Meatballs simmered in a tomato sauce with onion and bell pepper, served with rice."
+   },
+   "culturalContext": {
+    "pt": "O kabab hindi é um prato caseiro de Damasco e Alepo. Apesar do nome, que quer dizer kebab indiano, a origem da palavra não é clara.",
+    "en": "Kabab hindi is a home dish of Damascus and Aleppo. Despite the name, meaning Indian kebab, the origin of the word is unclear."
+   },
+   "ingredients": [
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "1 ralada e 1 fatiada",
+      "en": "1 grated and 1 sliced"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 3,
+     "note": {
+      "pt": "ou pimenta síria",
+      "en": "or seven spice"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "arroz-cozido",
+     "unit": "G",
+     "qty": 600,
+     "optional": true
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a carne com a cebola ralada, a salsinha, a pimenta síria e o sal e modele almôndegas alongadas.",
+     "en": "Mix the meat with the grated onion, parsley, seven spice and salt and shape oval meatballs."
+    },
+    {
+     "pt": "Doure as almôndegas no óleo e reserve.",
+     "en": "Brown the meatballs in the oil and set aside."
+    },
+    {
+     "pt": "Refogue a cebola fatiada e o pimentão, junte o tomate, o extrato e a água.",
+     "en": "Sauté the sliced onion and pepper, add the tomato, paste and water."
+    },
+    {
+     "pt": "Volte as almôndegas e cozinhe por 25 minutos.",
+     "en": "Return the meatballs and simmer for 25 minutes."
+    },
+    {
+     "pt": "Sirva com arroz.",
+     "en": "Serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Doure as almôndegas antes de juntar ao molho.",
+     "en": "Brown the meatballs before adding to the sauce."
+    },
+    {
+     "pt": "Sirva com arroz com aletria.",
+     "en": "Serve with vermicelli rice."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Syrian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Syrian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sy-awameh",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍯",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Awameh",
+    "en": "Awameh (Levantine syrup-soaked fritters)"
+   },
+   "description": {
+    "pt": "Bolinhas de massa fermentada fritas até ficarem crocantes e mergulhadas em calda de açúcar.",
+    "en": "Yeast dough balls fried until crisp and dipped in sugar syrup."
+   },
+   "culturalContext": {
+    "pt": "As awameh, que flutuam, são vendidas em toda a Síria e no Levante e feitas no Ramadã e em festas cristãs, como a Epifania. Lembram as loukoumades gregas.",
+    "en": "Awameh, floaters, are sold all over Syria and the Levant and made during Ramadan and at Christian feasts such as Epiphany. They resemble Greek loukoumades."
+   },
+   "ingredients": [
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 550,
+     "note": {
+      "pt": "300 ml na calda e 250 ml morna na massa",
+      "en": "300 ml in the syrup and 250 ml warm in the dough"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 410,
+     "note": {
+      "pt": "400 g na calda e 10 g na massa",
+      "en": "400 g in the syrup and 10 g in the dough"
+     }
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 5,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva a água com o açúcar e o limão por 10 minutos e deixe esfriar.",
+     "en": "Boil the water with the sugar and lemon for 10 minutes and let cool."
+    },
+    {
+     "pt": "Misture a farinha, o amido, o fermento, o açúcar, o iogurte e a água morna até formar uma massa mole. Deixe crescer por 1 hora.",
+     "en": "Mix the flour, starch, yeast, sugar, yogurt and warm water into a soft dough. Let rise for 1 hour."
+    },
+    {
+     "pt": "Com a mão ou uma colher, solte bolinhas no óleo quente.",
+     "en": "With your hand or a spoon, drop balls into the hot oil."
+    },
+    {
+     "pt": "Frite, mexendo, até dourarem e ficarem crocantes.",
+     "en": "Fry, stirring, until golden and crisp."
+    },
+    {
+     "pt": "Escorra e mergulhe na calda fria. Sirva.",
+     "en": "Drain and dip in the cold syrup. Serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A massa deve ser mole e grudenta.",
+     "en": "The dough should be soft and sticky."
+    },
+    {
+     "pt": "Mergulhe as bolinhas quentes na calda fria.",
+     "en": "Dip the hot balls into cold syrup."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Luqaimat (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Luqaimat",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sy-mahshi-batinjan",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 40,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍆",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Mahshi batinjan",
+    "en": "Mahshi batinjan (Syrian stuffed eggplant)"
+   },
+   "description": {
+    "pt": "Berinjelas pequenas recheadas com arroz e carne moída, cozidas num molho de tomate com alho e hortelã.",
+    "en": "Small eggplants stuffed with rice and minced meat, cooked in a tomato sauce with garlic and mint."
+   },
+   "culturalContext": {
+    "pt": "Os mahshi, legumes recheados, são um dos pratos mais trabalhosos e apreciados da cozinha síria, feitos em família. A berinjela pequena é esvaziada com um utensílio próprio.",
+    "en": "Mahshi, stuffed vegetables, are among the most laborious and prized dishes of Syrian cooking, made as a family. The small eggplant is hollowed with a special tool."
+   },
+   "ingredients": [
+    {
+     "id": "berinjela",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "pequenas",
+      "en": "small"
+     }
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 3,
+     "note": {
+      "pt": "ou pimenta síria",
+      "en": "or seven spice"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 3,
+     "note": {
+      "pt": "seca",
+      "en": "dried"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte o topo das berinjelas e esvazie com uma colher.",
+     "en": "Cut off the tops of the eggplants and hollow them with a spoon."
+    },
+    {
+     "pt": "Misture o arroz cru com a carne, a pimenta síria, a manteiga e o sal.",
+     "en": "Mix the raw rice with the meat, seven spice, butter and salt."
+    },
+    {
+     "pt": "Recheie as berinjelas até 3/4 e feche com o topo.",
+     "en": "Fill the eggplants three-quarters full and cap with the tops."
+    },
+    {
+     "pt": "Arrume numa panela, cubra com o tomate batido, a água, o alho e a hortelã seca.",
+     "en": "Arrange in a pot, cover with the blended tomato, water, garlic and dried mint."
+    },
+    {
+     "pt": "Cozinhe tampado em fogo baixo por 50 a 60 minutos.",
+     "en": "Cook covered over low heat for 50 to 60 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esvazie as berinjelas com cuidado para não furar.",
+     "en": "Hollow the eggplants carefully so they don't split."
+    },
+    {
+     "pt": "Não encha demais: o arroz cresce.",
+     "en": "Don't overfill: the rice expands."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Mahshi (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Mahshi",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sy-kibbeh-labanieh",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 60,
+   "cookMinutes": 30,
+   "difficulty": "HARD",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kibbeh labanieh",
+    "en": "Kibbeh labanieh (kibbeh in yogurt sauce)"
+   },
+   "description": {
+    "pt": "Bolinhos de quibe recheados cozidos num molho quente de iogurte com alho e hortelã.",
+    "en": "Stuffed kibbeh balls cooked in a hot yogurt sauce with garlic and mint."
+   },
+   "culturalContext": {
+    "pt": "A kibbeh labanieh é um prato de Alepo e Damasco, em que os quibes são cozidos no iogurte. O iogurte é estabilizado com amido e ovo para não talhar.",
+    "en": "Kibbeh labanieh is a dish of Aleppo and Damascus in which the kibbeh is cooked in yogurt. The yogurt is stabilised with starch and egg so it doesn't curdle."
+   },
+   "ingredients": [
+    {
+     "id": "trigo-para-quibe",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "fino, hidratado",
+      "en": "fine, soaked"
+     }
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "magra; 200 g para o recheio",
+      "en": "lean; 200 g for the filling"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pinhao-europeu",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 3,
+     "note": {
+      "pt": "seca",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o trigo hidratado com a carne magra, a cebola e o sal e sove até formar uma massa. Faça o recheio refogando carne, cebola e pinhões.",
+     "en": "Mix the soaked bulgur with the lean meat, onion and salt and knead into a dough. Make the filling by frying meat, onion and pine nuts."
+    },
+    {
+     "pt": "Modele bolinhas ocas, recheie e feche.",
+     "en": "Shape hollow balls, fill and close."
+    },
+    {
+     "pt": "Bata o iogurte com o amido, o ovo e a água e aqueça mexendo sempre numa direção até ferver.",
+     "en": "Whisk the yogurt with the starch, egg and water and heat, stirring in one direction, until boiling."
+    },
+    {
+     "pt": "Junte os quibes e cozinhe em fogo baixo por 15 minutos.",
+     "en": "Add the kibbeh and simmer for 15 minutes."
+    },
+    {
+     "pt": "Frite o alho com a hortelã seca na manteiga e junte ao molho.",
+     "en": "Fry the garlic with dried mint in butter and add to the sauce."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Estabilize o iogurte com amido e mexa sempre numa só direção.",
+     "en": "Stabilise the yogurt with starch and always stir in one direction."
+    },
+    {
+     "pt": "Não deixe ferver forte depois de juntar o quibe.",
+     "en": "Don't let it boil hard after adding the kibbeh."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kibbeh (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kibbeh",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sy-msabbaha",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Msabbaha",
+    "en": "Msabbaha (warm chickpeas with tahini)"
+   },
+   "description": {
+    "pt": "Grão-de-bico morno e inteiro com tahine, limão, alho e azeite, servido no café da manhã.",
+    "en": "Warm whole chickpeas with tahini, lemon, garlic and olive oil, served at breakfast."
+   },
+   "culturalContext": {
+    "pt": "A msabbaha é um café da manhã de Damasco e do Levante, primo do homus, mas com os grãos inteiros e mornos misturados ao molho de tahine.",
+    "en": "Msabbaha is a breakfast of Damascus and the Levant, cousin of hummus but with whole warm chickpeas mixed into the tahini sauce."
+   },
+   "ingredients": [
+    {
+     "id": "grao-de-bico-cozido",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "com o caldo",
+      "en": "with liquid"
+     }
+    },
+    {
+     "id": "tahine",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "dente",
+      "en": "clove"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "pao-sirio",
+     "unit": "UNIT",
+     "qty": 4,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o grão-de-bico no próprio caldo.",
+     "en": "Warm the chickpeas in their liquid."
+    },
+    {
+     "pt": "Bata o tahine com o suco de limão, o alho, o sal e um pouco do caldo até ficar cremoso.",
+     "en": "Whisk the tahini with the lemon juice, garlic, salt and a little liquid until creamy."
+    },
+    {
+     "pt": "Misture metade do grão com o molho, amassando levemente alguns grãos.",
+     "en": "Mix half the chickpeas with the sauce, lightly crushing some."
+    },
+    {
+     "pt": "Coloque num prato e cubra com o restante dos grãos inteiros.",
+     "en": "Put on a plate and top with the rest of the whole chickpeas."
+    },
+    {
+     "pt": "Regue com azeite, polvilhe cominho e páprica e sirva com pão.",
+     "en": "Drizzle with olive oil, sprinkle with cumin and paprika and serve with bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Sirva com os grãos bem quentes.",
+     "en": "Serve with the chickpeas piping hot."
+    },
+    {
+     "pt": "Regue com azeite generoso.",
+     "en": "Drizzle generously with olive oil."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Msabbaha (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Msabbaha",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sy-kebab-karaz",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍒",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kebab karaz",
+    "en": "Kebab karaz (Aleppo cherry kebab)"
+   },
+   "description": {
+    "pt": "Almôndegas de cordeiro cozidas num molho agridoce de cerejas ácidas com canela, servidas sobre pão.",
+    "en": "Lamb meatballs cooked in a sweet-sour sour cherry sauce with cinnamon, served on bread."
+   },
+   "culturalContext": {
+    "pt": "O kebab karaz, kebab de cereja, é um prato festivo de Aleppo, feito na época das cerejas ácidas (wishna) que crescem na região. É servido sobre pão sírio.",
+    "en": "Kebab karaz, cherry kebab, is a festive dish from Aleppo, made in the season of the sour cherries (wishna) grown in the region. It is served on Syrian flatbread."
+   },
+   "ingredients": [
+    {
+     "id": "cordeiro-moido",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "cerejas-em-calda",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "melaco-de-roma",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pao-sirio",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o cordeiro com o sal, a pimenta-da-jamaica e a pimenta e faça bolinhas pequenas.",
+     "en": "Mix the lamb with the salt, allspice and pepper and shape small balls."
+    },
+    {
+     "pt": "Doure as almôndegas na manteiga e reserve.",
+     "en": "Brown the meatballs in butter and set aside."
+    },
+    {
+     "pt": "Cozinhe as cerejas com a calda, o melaço de romã, a canela e o limão por 15 minutos.",
+     "en": "Cook the cherries with the syrup, pomegranate molasses, cinnamon and lemon for 15 minutes."
+    },
+    {
+     "pt": "Volte as almôndegas e cozinhe por 10 minutos no molho.",
+     "en": "Return the meatballs and cook for 10 minutes in the sauce."
+    },
+    {
+     "pt": "Sirva sobre pão sírio com salsinha e pinhole torrado.",
+     "en": "Serve on Syrian flatbread with parsley and toasted pine nuts."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use cerejas ácidas; com cerejas doces, junte suco de limão.",
+     "en": "Use sour cherries; with sweet cherries, add lemon juice."
+    },
+    {
+     "pt": "Sirva sobre pão para absorver o molho.",
+     "en": "Serve on bread to soak up the sauce."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kebab karaz (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kebab%20karaz",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Aleppo",
+    "en": "Aleppo"
+   }
+  },
+  {
+   "id": "sy-fattet-makdous",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 40,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍆",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Fattet makdous",
+    "en": "Fattet makdous (Syrian eggplant fatteh)"
+   },
+   "description": {
+    "pt": "Camadas de pão sírio frito, berinjelas recheadas com carne em molho de tomate e iogurte com tahine, coberto com pinhole.",
+    "en": "Layers of fried flatbread, eggplants stuffed with meat in tomato sauce and tahini yoghurt, topped with toasted nuts."
+   },
+   "culturalContext": {
+    "pt": "A fatteh, de fatta, esmigalhar, é a família de pratos sírios montados sobre pão frito ou torrado. A de berinjela com carne é típica de Damasco.",
+    "en": "Fatteh, from fatta, to crumble, is the family of Syrian dishes built on fried or toasted bread. The eggplant and meat one is typical of Damascus."
+   },
+   "ingredients": [
+    {
+     "id": "berinjela",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "pequenas",
+      "en": "small"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "pao-sirio",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "tahine",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "amendoas-laminadas",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Frite a berinjela em rodelas grossas ou metades e recheie com a carne refogada com cebola e especiarias.",
+     "en": "Fry the eggplant in thick slices or halves and stuff with the meat sautéed with onion and spices."
+    },
+    {
+     "pt": "Cozinhe as berinjelas no molho de tomate por 20 minutos.",
+     "en": "Cook the eggplants in the tomato sauce for 20 minutes."
+    },
+    {
+     "pt": "Corte o pão em quadrados e frite ou toste até ficar crocante.",
+     "en": "Cut the bread into squares and fry or toast until crisp."
+    },
+    {
+     "pt": "Bata o iogurte com o tahine, o alho e o sal.",
+     "en": "Whisk the yoghurt with the tahini, garlic and salt."
+    },
+    {
+     "pt": "Monte o pão, as berinjelas com o molho e o iogurte por cima e cubra com amêndoas torradas e salsinha.",
+     "en": "Layer the bread, the eggplants with sauce and the yoghurt on top and finish with toasted almonds and parsley."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Monte na hora de servir para o pão ficar crocante.",
+     "en": "Assemble at serving time so the bread stays crisp."
+    },
+    {
+     "pt": "Aqueça o iogurte levemente, sem ferver.",
+     "en": "Warm the yoghurt lightly, without boiling."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Fatteh (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Fatteh",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Damasco",
+    "en": "Damascus"
+   }
+  },
+  {
+   "id": "sy-shaibiyat",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 30,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🔺",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Shaibiyat",
+    "en": "Shaibiyat (Syrian cream filo triangles)"
+   },
+   "description": {
+    "pt": "Triângulos de massa filo amanteigada recheados com creme de leite e semolina, regados com calda e pistache.",
+    "en": "Triangles of buttered filo filled with milk and semolina cream, soaked in syrup and topped with pistachio."
+   },
+   "culturalContext": {
+    "pt": "Os shaibiyat são doces de confeitaria de Damasco e Aleppo, muito vendidos no Ramadã. O recheio imita a ashta, a nata espessa usada nos doces do Levante.",
+    "en": "Shaibiyat are pastry-shop sweets from Damascus and Aleppo, sold widely during Ramadan. The filling imitates ashta, the thick cream used in Levantine sweets."
+   },
+   "ingredients": [
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "semolina",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "50 g no creme e 200 g na calda",
+      "en": "50 g in the cream and 200 g in the syrup"
+     }
+    },
+    {
+     "id": "agua-de-flor-de-laranjeira",
+     "unit": "ML",
+     "qty": 10
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 0.25
+    },
+    {
+     "id": "massa-filo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "pistache",
+     "unit": "G",
+     "qty": 30
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o leite com a semolina, o amido, o açúcar e a água de flor de laranjeira, mexendo, até ficar bem espesso. Esfrie.",
+     "en": "Cook the milk with the semolina, starch, sugar and orange blossom water, stirring, until very thick. Cool."
+    },
+    {
+     "pt": "Ferva o açúcar da calda com a água e o limão por 10 minutos.",
+     "en": "Boil the syrup sugar with the water and lemon for 10 minutes."
+    },
+    {
+     "pt": "Pincele folhas de filo com manteiga, dobre em tiras, coloque o creme e dobre em triângulos.",
+     "en": "Brush filo sheets with butter, fold into strips, add the cream and fold into triangles."
+    },
+    {
+     "pt": "Arrume numa assadeira e asse a 190 °C por 20 minutos.",
+     "en": "Arrange on a tray and bake at 190 °C for 20 minutes."
+    },
+    {
+     "pt": "Regue com a calda fria e cubra com pistache.",
+     "en": "Pour over the cold syrup and top with pistachio."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esfrie bem o creme antes de rechear.",
+     "en": "Cool the cream well before filling."
+    },
+    {
+     "pt": "Regue a calda fria sobre o doce quente.",
+     "en": "Pour cold syrup over the hot pastries."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Shaabiyat (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Shaabiyat",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sy-barazek",
+   "category": "sobremesas",
+   "servings": 30,
+   "prepMinutes": 30,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍪",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Barazek",
+    "en": "Barazek (Damascus sesame pistachio cookies)"
+   },
+   "description": {
+    "pt": "Biscoitos finos e crocantes de Damasco cobertos com gergelim de um lado e pistache do outro.",
+    "en": "Thin, crisp Damascus cookies covered in sesame on one side and pistachio on the other."
+   },
+   "culturalContext": {
+    "pt": "Os barazek são biscoitos tradicionais de Damasco, vendidos em latas nas confeitarias e servidos com chá. O gergelim é caramelizado com um pouco de mel ou calda.",
+    "en": "Barazek are traditional Damascus cookies, sold in tins at sweet shops and served with tea. The sesame is caramelised with a little honey or syrup."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "mel",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "pistache",
+     "unit": "G",
+     "qty": 60
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, a manteiga, o açúcar, o fermento, o leite e a baunilha.",
+     "en": "Make the dough with the flour, butter, sugar, baking powder, milk and vanilla."
+    },
+    {
+     "pt": "Misture o gergelim com o mel.",
+     "en": "Mix the sesame with the honey."
+    },
+    {
+     "pt": "Faça bolinhas, aperte um lado no pistache picado e o outro no gergelim.",
+     "en": "Shape balls, press one side into chopped pistachio and the other into the sesame."
+    },
+    {
+     "pt": "Achate bem fino numa assadeira, com o gergelim para cima.",
+     "en": "Flatten very thin on a tray, sesame side up."
+    },
+    {
+     "pt": "Asse a 180 °C por 12 a 15 minutos, até dourar.",
+     "en": "Bake at 180 °C for 12 to 15 minutes, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Abra os biscoitos bem finos.",
+     "en": "Roll the cookies very thin."
+    },
+    {
+     "pt": "Asse até o gergelim dourar.",
+     "en": "Bake until the sesame is golden."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Barazek (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Barazek",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Damasco",
+    "en": "Damascus"
+   }
+  },
+  {
+   "id": "sy-freekeh-bi-djaj",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Freekeh bi djaj",
+    "en": "Freekeh bi djaj (Syrian green wheat with chicken)"
+   },
+   "description": {
+    "pt": "Trigo verde tostado (freekeh) cozido em caldo de frango com especiarias, servido com o frango e amêndoas torradas.",
+    "en": "Roasted green wheat (freekeh) cooked in spiced chicken broth, served with the chicken and toasted almonds."
+   },
+   "culturalContext": {
+    "pt": "O freekeh é trigo colhido verde e tostado no fogo, típico da Síria, da Palestina e da Jordânia. Com frango, é prato de festa e de convidados.",
+    "en": "Freekeh is wheat harvested green and roasted over fire, typical of Syria, Palestine and Jordan. With chicken, it's a feast and guest dish."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "trigo-partido-grosso",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "ou freekeh",
+      "en": "or freekeh"
+     }
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "amendoas-laminadas",
+     "unit": "G",
+     "qty": 40
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o frango em água com a cebola, o cardamomo, a canela e o louro por 40 minutos. Reserve o caldo.",
+     "en": "Simmer the chicken in water with the onion, cardamom, cinnamon and bay leaf for 40 minutes. Keep the broth."
+    },
+    {
+     "pt": "Refogue a cebola picada na manteiga e junte o freekeh lavado.",
+     "en": "Sauté the chopped onion in the butter and add the rinsed freekeh."
+    },
+    {
+     "pt": "Adicione o caldo, a pimenta-da-jamaica e o sal e cozinhe por 30 minutos.",
+     "en": "Add the broth, allspice and salt and cook for 30 minutes."
+    },
+    {
+     "pt": "Doure o frango no forno ou na frigideira.",
+     "en": "Brown the chicken in the oven or a pan."
+    },
+    {
+     "pt": "Sirva o freekeh com o frango e amêndoas torradas.",
+     "en": "Serve the freekeh with the chicken and toasted almonds."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Lave bem o freekeh e tire as impurezas.",
+     "en": "Rinse the freekeh well and pick out debris."
+    },
+    {
+     "pt": "Sem freekeh, use trigo partido grosso.",
+     "en": "Without freekeh, use coarse bulgur."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Freekeh (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Freekeh",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sy-makdous",
+   "category": "entradas",
+   "servings": 20,
+   "prepMinutes": 40,
+   "cookMinutes": 10,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍆",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Makdous",
+    "en": "Makdous (Syrian stuffed pickled eggplants)"
+   },
+   "description": {
+    "pt": "Berinjelas pequenas cozidas, recheadas com nozes, pimentão vermelho e alho, conservadas no azeite.",
+    "en": "Small boiled eggplants stuffed with walnuts, red pepper and garlic, preserved in olive oil."
+   },
+   "culturalContext": {
+    "pt": "O makdous é a conserva de berinjela da Síria, feita no fim do verão para durar o inverno inteiro. É comido no café da manhã com pão.",
+    "en": "Makdous is Syria's eggplant preserve, made at the end of summer to last all winter. It's eaten at breakfast with bread."
+   },
+   "ingredients": [
+    {
+     "id": "berinjela",
+     "unit": "UNIT",
+     "qty": 20,
+     "note": {
+      "pt": "pequenas",
+      "en": "small"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 8,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-calabresa",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 500
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe as berinjelas inteiras por 10 minutos e faça um corte lateral.",
+     "en": "Boil the whole eggplants for 10 minutes and make a side slit."
+    },
+    {
+     "pt": "Salgue por dentro e deixe escorrer, prensadas, por 24 horas.",
+     "en": "Salt inside and leave to drain, pressed, for 24 hours."
+    },
+    {
+     "pt": "Misture as nozes picadas, o pimentão em cubinhos, o alho, a pimenta e o sal.",
+     "en": "Mix the chopped walnuts, diced pepper, garlic, chilli and salt."
+    },
+    {
+     "pt": "Recheie as berinjelas e arrume bem apertadas num pote.",
+     "en": "Stuff the eggplants and pack tightly into a jar."
+    },
+    {
+     "pt": "Cubra com azeite e deixe curar por 1 semana antes de comer.",
+     "en": "Cover with olive oil and cure for 1 week before eating."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esprema bem a água das berinjelas.",
+     "en": "Squeeze the water out of the eggplants well."
+    },
+    {
+     "pt": "Cubra totalmente com azeite.",
+     "en": "Cover completely with olive oil."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Makdous (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Makdous",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sy-mafroukeh",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🟩",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Mafroukeh",
+    "en": "Mafroukeh (Syrian semolina pistachio sweet)"
+   },
+   "description": {
+    "pt": "Doce de semolina tostada na manteiga com calda, coberto com creme (ashta) e muito pistache.",
+    "en": "Sweet of semolina toasted in butter with syrup, topped with cream (ashta) and lots of pistachio."
+   },
+   "culturalContext": {
+    "pt": "A mafroukeh, esfregada, é um doce de festa da Síria e do Líbano, de Damasco e Beirute. A semolina é tostada e misturada à calda até virar uma massa.",
+    "en": "Mafroukeh, rubbed, is a festive sweet of Syria and Lebanon, from Damascus and Beirut. The semolina is toasted and mixed with syrup until it becomes a paste."
+   },
+   "ingredients": [
+    {
+     "id": "semolina",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "200 g na calda e 50 g no creme",
+      "en": "200 g in the syrup and 50 g in the cream"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "agua-de-flor-de-laranjeira",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "pistache",
+     "unit": "G",
+     "qty": 100
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Toste a semolina na manteiga em fogo baixo até dourar.",
+     "en": "Toast the semolina in the butter over low heat until golden."
+    },
+    {
+     "pt": "Ferva o açúcar com a água e a flor de laranjeira e junte à semolina, mexendo até virar uma massa.",
+     "en": "Boil the sugar with the water and orange blossom and add to the semolina, stirring until it forms a paste."
+    },
+    {
+     "pt": "Espalhe numa travessa.",
+     "en": "Spread on a platter."
+    },
+    {
+     "pt": "Cozinhe o leite com o amido e o açúcar até ficar um creme espesso e espalhe por cima.",
+     "en": "Cook the milk with the starch and sugar into a thick cream and spread on top."
+    },
+    {
+     "pt": "Cubra com pistache picado e gele.",
+     "en": "Cover with chopped pistachio and chill."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste a semolina devagar.",
+     "en": "Toast the semolina slowly."
+    },
+    {
+     "pt": "Pistache verde bem picado por cima.",
+     "en": "Finely chopped green pistachio on top."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Syrian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Syrian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Damasco",
+    "en": "Damascus"
+   }
+  },
+  {
+   "id": "sy-sheikh-el-mahshi",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 40,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥒",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sheikh el mahshi",
+    "en": "Sheikh el mahshi (Syrian courgettes in yoghurt)"
+   },
+   "description": {
+    "pt": "Abobrinhas escavadas recheadas com carne moída e pinhões, cozidas num molho quente de iogurte com hortelã.",
+    "en": "Hollowed courgettes stuffed with minced meat and nuts, cooked in a hot yoghurt sauce with mint."
+   },
+   "culturalContext": {
+    "pt": "O sheikh el mahshi, rei dos recheados, é um prato de Damasco e Aleppo. Diferente de outros mahshi, o recheio é só carne, sem arroz, e o molho é de iogurte.",
+    "en": "Sheikh el mahshi, king of stuffed dishes, is a dish from Damascus and Aleppo. Unlike other mahshi, the filling is only meat, without rice, and the sauce is yoghurt."
+   },
+   "ingredients": [
+    {
+     "id": "abobrinha",
+     "unit": "UNIT",
+     "qty": 8,
+     "note": {
+      "pt": "pequenas",
+      "en": "small"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "amendoas-laminadas",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 4,
+     "note": {
+      "pt": "seca",
+      "en": "dried"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Escave as abobrinhas e doure-as no azeite.",
+     "en": "Hollow the courgettes and brown them in olive oil."
+    },
+    {
+     "pt": "Refogue a carne com a cebola, a pimenta-da-jamaica e o sal e junte as amêndoas tostadas.",
+     "en": "Sauté the meat with the onion, allspice and salt and add the toasted almonds."
+    },
+    {
+     "pt": "Recheie as abobrinhas.",
+     "en": "Stuff the courgettes."
+    },
+    {
+     "pt": "Bata o iogurte com o amido, a água e o ovo e aqueça mexendo até ferver.",
+     "en": "Whisk the yoghurt with the starch, water and egg and heat, stirring, until it boils."
+    },
+    {
+     "pt": "Junte as abobrinhas ao molho, cozinhe por 15 minutos e finalize com alho frito e hortelã.",
+     "en": "Add the courgettes to the sauce, cook for 15 minutes and finish with fried garlic and mint."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Estabilize o iogurte com amido para não talhar.",
+     "en": "Stabilise the yoghurt with starch so it doesn't split."
+    },
+    {
+     "pt": "Mexa sempre numa direção.",
+     "en": "Stir constantly in one direction."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Mahshi (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Mahshi",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

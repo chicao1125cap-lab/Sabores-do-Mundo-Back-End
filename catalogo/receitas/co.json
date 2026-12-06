@@ -1,0 +1,3366 @@
+{
+ "country": "CO",
+ "recipes": [
+  {
+   "id": "co-ajiaco-santafereno",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 25,
+   "cookMinutes": 75,
+   "difficulty": "MEDIUM",
+   "popularity": 65,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Ajiaco santafereño",
+    "en": "Ajiaco santafereño"
+   },
+   "description": {
+    "pt": "Sopa cremosa de frango com três tipos de batata e guascas, servida com milho, abacate, alcaparras e creme.",
+    "en": "Creamy chicken soup with three kinds of potato and guascas, served with corn, avocado, capers and cream."
+   },
+   "culturalContext": {
+    "pt": "O ajiaco santafereño é o prato mais popular de Bogotá: leva frango, três variedades de batata e guascas, erva que dá o sabor característico. A espiga de milho é guarnição, e o prato é servido com alcaparras, fatias de abacate e creme de leite. O nome ajiaco existe em outros países com receitas bem diferentes: em Cuba é um ensopado de carnes e raízes, e no Peru, batatas cozidas com alho e pimentas secas. A origem do nome é debatida; um ex-presidente cubano o ligou à palavra taíno para pimenta, ají.",
+    "en": "Ajiaco santafereño is Bogotá's most popular dish: it has chicken, three potato varieties and guascas, an herb that gives the signature flavor. The ear of corn is a garnish, and the dish is served with capers, avocado slices and cream. The name ajiaco exists in other countries with very different recipes: in Cuba it is a stew of meats and root vegetables, and in Peru, potatoes cooked with garlic and dried chilies. The origin of the name is debated; a former Cuban president linked it to the Taíno word for chili, ají."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "espiga-de-milho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "cortadas em rodelas",
+      "en": "cut into rounds"
+     }
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "em rodelas finas",
+      "en": "thinly sliced"
+     }
+    },
+    {
+     "id": "batata-bolinha",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "inteiras ou em metades",
+      "en": "whole or halved"
+     }
+    },
+    {
+     "id": "guascas",
+     "unit": "G",
+     "qty": 5,
+     "note": {
+      "pt": "secas",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 150,
+     "note": {
+      "pt": "para servir",
+      "en": "to serve"
+     }
+    },
+    {
+     "id": "alcaparras",
+     "unit": "G",
+     "qty": 30,
+     "note": {
+      "pt": "para servir",
+      "en": "to serve"
+     }
+    },
+    {
+     "id": "abacate",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em fatias, para servir",
+      "en": "sliced, to serve"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o frango na água com a cebola, o alho e sal por 30 minutos. Retire o frango, desfie e reserve, descartando ossos e pele.",
+     "en": "Cook the chicken in the water with the onion, garlic and salt for 30 minutes. Remove the chicken, shred it and set aside, discarding bones and skin."
+    },
+    {
+     "pt": "Junte ao caldo a batata em rodelas finas e as espigas de milho e cozinhe por 20 minutos.",
+     "en": "Add the thinly sliced potato and the corn ears to the broth and cook for 20 minutes."
+    },
+    {
+     "pt": "Acrescente a batata bolinha e as guascas e cozinhe por mais 20 minutos, até as batatas finas se desmancharem e o caldo ficar cremoso.",
+     "en": "Add the baby potatoes and guascas and cook for 20 more minutes, until the thin potatoes fall apart and the broth is creamy."
+    },
+    {
+     "pt": "Devolva o frango à panela, acerte o sal e cozinhe por 5 minutos.",
+     "en": "Return the chicken to the pot, adjust the salt and cook for 5 minutes."
+    },
+    {
+     "pt": "Sirva em tigelas, com o milho em cada prato, e leve à mesa o creme de leite, as alcaparras e o abacate para cada um se servir.",
+     "en": "Serve in bowls, with corn in each, and bring the cream, capers and avocado to the table so everyone can help themselves."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "As batatas macias se desmancham e engrossam o caldo, e as firmes ficam em pedaços: por isso a mistura de tipos.",
+     "en": "The soft potatoes fall apart and thicken the broth, while the firm ones stay in pieces: that's why the mix of types."
+    },
+    {
+     "pt": "Sem guascas, use orégano seco: o sabor muda, mas ainda fica gostoso.",
+     "en": "Without guascas, use dried oregano: the flavor changes, but it's still delicious."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/co-ajiaco-santafereno.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Ajiaco (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Ajiaco",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Bogotá",
+    "en": "Bogotá"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "co-patacones",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 60,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍌",
+   "dietaryTags": [
+    "VEGAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Patacones",
+    "en": "Patacones"
+   },
+   "description": {
+    "pt": "Rodelas de banana-da-terra verde fritas, achatadas e fritas de novo até ficarem crocantes.",
+    "en": "Green plantain slices fried, flattened and fried again until crisp."
+   },
+   "culturalContext": {
+    "pt": "Os patacones são banana-da-terra verde frita duas vezes, muito comuns na costa do Caribe colombiano e em boa parte da América Latina, onde também se chamam tostones. Acompanham peixe frito, carnes, arroz com coco ou servem de base para molhos e guacamole.",
+    "en": "Patacones are green plantain fried twice, very common on Colombia's Caribbean coast and across much of Latin America, where they are also called tostones. They accompany fried fish, meats and coconut rice or serve as a base for sauces and guacamole."
+   },
+   "ingredients": [
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "verdes",
+      "en": "green"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "dente amassado",
+      "en": "clove, crushed"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Descasque as bananas e corte em rodelas de 3 cm.",
+     "en": "Peel the plantains and cut into 3 cm slices."
+    },
+    {
+     "pt": "Frite em óleo a 160 °C por 4 minutos, até amaciar, sem dourar. Escorra.",
+     "en": "Fry in oil at 160 °C for 4 minutes, until soft, without browning. Drain."
+    },
+    {
+     "pt": "Achate cada rodela entre duas tábuas ou com o fundo de um copo.",
+     "en": "Flatten each slice between two boards or with the bottom of a glass."
+    },
+    {
+     "pt": "Mergulhe rapidamente na água com sal e alho e seque.",
+     "en": "Dip quickly in the salted garlic water and dry."
+    },
+    {
+     "pt": "Frite de novo a 180 °C até dourar e ficar crocante. Salgue e sirva.",
+     "en": "Fry again at 180 °C until golden and crisp. Salt and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use banana bem verde: a madura não fica crocante.",
+     "en": "Use very green plantain: ripe ones don't get crisp."
+    },
+    {
+     "pt": "Mergulhe as rodelas achatadas em água com sal e alho antes da segunda fritura.",
+     "en": "Dip the flattened slices in salted garlic water before the second fry."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/co-patacones.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Tostones (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Tostones",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Costa caribenha",
+    "en": "Caribbean coast"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "co-bandeja-paisa",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 40,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍳",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bandeja paisa",
+    "en": "Bandeja paisa"
+   },
+   "description": {
+    "pt": "Prato farto com feijão, arroz, carne moída, torresmo, linguiça, ovo frito, banana, abacate e arepa.",
+    "en": "Hearty platter with beans, rice, ground beef, crispy pork, sausage, fried egg, plantain, avocado and arepa."
+   },
+   "culturalContext": {
+    "pt": "A bandeja paisa é o prato emblemático da região de Antioquia, na Colômbia, cujos habitantes são chamados paisas. Nasceu como a refeição farta dos camponeses e tropeiros da região e reúne num prato grande feijão, arroz, carne moída, torresmo, linguiça, ovo frito, banana-da-terra madura, abacate e uma arepa.",
+    "en": "Bandeja paisa is the emblematic dish of Colombia's Antioquia region, whose people are called paisas. It was born as the hearty meal of the region's farmers and muleteers and brings together on one large platter beans, rice, ground beef, crispy pork, sausage, fried egg, ripe plantain, avocado and an arepa."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-vermelho",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "barriga-suina-com-pele",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picados",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "linguica-calabresa",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "maduras",
+      "en": "ripe"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "abacate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-milho-pre-cozida",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "para as arepas",
+      "en": "for the arepas"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o feijão com a cenoura, metade da cebola e o sal por 1h30, até ficar macio e com caldo grosso.",
+     "en": "Cook the beans with the carrot, half the onion and the salt for 1 hour 30 minutes, until tender with a thick broth."
+    },
+    {
+     "pt": "Cozinhe a barriga em cubos com água até secar e doure na própria gordura até virar torresmo.",
+     "en": "Cook the cubed pork belly with water until dry and brown in its own fat into crispy chicharrón."
+    },
+    {
+     "pt": "Refogue a carne moída com o resto da cebola, o tomate e o cominho. Grelhe a linguiça.",
+     "en": "Sauté the ground beef with the rest of the onion, tomato and cumin. Grill the sausage."
+    },
+    {
+     "pt": "Frite a banana em fatias e os ovos. Prepare as arepas e o arroz.",
+     "en": "Fry the sliced plantain and the eggs. Make the arepas and rice."
+    },
+    {
+     "pt": "Monte cada bandeja com arroz, feijão, carne, torresmo, linguiça, ovo, banana, abacate e arepa.",
+     "en": "Assemble each platter with rice, beans, beef, chicharrón, sausage, egg, plantain, avocado and arepa."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o feijão na véspera.",
+     "en": "Cook the beans the day before."
+    },
+    {
+     "pt": "É um prato para dividir ou para um dia de muita fome.",
+     "en": "It's a dish to share or for a very hungry day."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bandeja paisa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bandeja%20paisa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Antioquia",
+    "en": "Antioquia"
+   }
+  },
+  {
+   "id": "co-arepa-de-huevo",
+   "category": "comidas-de-rua",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 20,
+   "difficulty": "HARD",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥚",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Arepa de huevo",
+    "en": "Arepa de huevo"
+   },
+   "description": {
+    "pt": "Arepa frita que estufa e é recheada com um ovo inteiro, depois frita de novo.",
+    "en": "Fried arepa that puffs up and is filled with a whole egg, then fried again."
+   },
+   "culturalContext": {
+    "pt": "A arepa de huevo é uma comida de rua da costa caribenha da Colômbia, associada a Luruaco, no Atlântico, que celebra um festival em sua homenagem. A arepa é frita até estufar, aberta com cuidado, recheada com um ovo cru e frita outra vez para cozinhar o ovo por dentro.",
+    "en": "Arepa de huevo is a street food from Colombia's Caribbean coast, associated with Luruaco, in Atlántico, which holds a festival in its honor. The arepa is fried until it puffs, carefully opened, filled with a raw egg and fried again to cook the egg inside."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-milho-pre-cozida",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "morna",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 6
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha de milho com a água morna e o sal e sove até ficar macia. Descanse por 10 minutos.",
+     "en": "Mix the corn flour with the warm water and salt and knead until soft. Rest for 10 minutes."
+    },
+    {
+     "pt": "Faça discos de 12 cm com 0,5 cm de espessura.",
+     "en": "Make 12 cm rounds 0.5 cm thick."
+    },
+    {
+     "pt": "Frite em óleo a 170 °C até estufarem e dourarem levemente. Escorra.",
+     "en": "Fry in oil at 170 °C until puffed and lightly golden. Drain."
+    },
+    {
+     "pt": "Abra uma fenda na borda de cada arepa, quebre um ovo dentro e feche apertando a massa.",
+     "en": "Cut a slit in the edge of each arepa, crack an egg inside and seal by pressing the dough."
+    },
+    {
+     "pt": "Frite de novo por 2 a 3 minutos, até o ovo cozinhar. Escorra e sirva.",
+     "en": "Fry again for 2 to 3 minutes, until the egg is cooked. Drain and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Frite primeiro em óleo médio para a arepa estufar.",
+     "en": "Fry first in medium-hot oil so the arepa puffs up."
+    },
+    {
+     "pt": "Abra só uma pequena fenda na borda para colocar o ovo.",
+     "en": "Cut only a small slit in the edge to add the egg."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Arepa de huevo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Arepa%20de%20huevo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Costa caribenha",
+    "en": "Caribbean coast"
+   }
+  },
+  {
+   "id": "co-changua",
+   "category": "cafe-da-manha",
+   "servings": 2,
+   "prepMinutes": 5,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥛",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Changua",
+    "en": "Changua"
+   },
+   "description": {
+    "pt": "Sopa de leite com ovos escalfados, cebolinha e coentro, servida com pão amanhecido.",
+    "en": "Milk soup with poached eggs, scallions and cilantro, served with stale bread."
+   },
+   "culturalContext": {
+    "pt": "A changua é uma sopa de café da manhã típica de Bogotá e do altiplano cundiboyacense, na Colômbia. Leite e água fervem com cebolinha, e os ovos cozinham inteiros no caldo. É servida com coentro e pão amanhecido no fundo do prato, e é tradicional depois de noites de festa.",
+    "en": "Changua is a breakfast soup typical of Bogotá and the Cundiboyacense highlands, in Colombia. Milk and water boil with scallions, and the eggs cook whole in the broth. It is served with cilantro and stale bread at the bottom of the bowl, and is traditional after nights of partying."
+   },
+   "ingredients": [
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "pao-amanhecido",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva o leite com a água, a cebolinha e o sal.",
+     "en": "Bring the milk to a boil with the water, scallions and salt."
+    },
+    {
+     "pt": "Abaixe o fogo e quebre os ovos um a um no caldo.",
+     "en": "Lower the heat and crack the eggs one at a time into the broth."
+    },
+    {
+     "pt": "Cozinhe por 3 a 4 minutos, sem mexer, até as claras firmarem.",
+     "en": "Cook for 3 to 4 minutes, without stirring, until the whites set."
+    },
+    {
+     "pt": "Coloque o pão amanhecido no fundo das tigelas.",
+     "en": "Place the stale bread in the bottom of the bowls."
+    },
+    {
+     "pt": "Despeje o caldo com os ovos e finalize com coentro picado.",
+     "en": "Pour in the broth with the eggs and finish with chopped cilantro."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Quebre os ovos numa xícara antes, para escorregarem inteiros no caldo.",
+     "en": "Crack the eggs into a cup first so they slide whole into the broth."
+    },
+    {
+     "pt": "Não deixe o leite ferver forte, para não derramar.",
+     "en": "Don't let the milk boil hard, so it doesn't boil over."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Changua (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Changua",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Bogotá",
+    "en": "Bogotá"
+   }
+  },
+  {
+   "id": "co-bunuelos",
+   "category": "comidas-de-rua",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Buñuelos colombianos",
+    "en": "Colombian buñuelos (cheese fritters)"
+   },
+   "description": {
+    "pt": "Bolinhas fritas de queijo e amido de mandioca, douradas por fora e macias por dentro.",
+    "en": "Fried balls of cheese and cassava starch, golden outside and soft inside."
+   },
+   "culturalContext": {
+    "pt": "Os buñuelos são o lanche da manhã nas padarias da Colômbia e o acompanhamento obrigatório da natilla no Natal. Levam queijo costeño, um queijo branco salgado da costa caribenha.",
+    "en": "Buñuelos are a morning snack in Colombian bakeries and the must-have partner of natilla at Christmas. They use queso costeño, a salty white cheese from the Caribbean coast."
+   },
+   "ingredients": [
+    {
+     "id": "queijo-meia-cura",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "ou queijo costeño",
+      "en": "or queso costeño"
+     }
+    },
+    {
+     "id": "polvilho-doce",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "fuba",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Rale o queijo bem fino e misture com o polvilho, o fubá, o açúcar e o fermento.",
+     "en": "Finely grate the cheese and mix with the starch, cornmeal, sugar and baking powder."
+    },
+    {
+     "pt": "Junte o ovo e o leite aos poucos e amasse até ficar macia e lisa.",
+     "en": "Add the egg and the milk gradually and knead until soft and smooth."
+    },
+    {
+     "pt": "Faça bolinhas de 4 cm, bem lisas, sem rachaduras.",
+     "en": "Shape 4 cm balls, very smooth, with no cracks."
+    },
+    {
+     "pt": "Frite em óleo a 160 °C por 8 a 10 minutos, até crescerem e dourarem por igual.",
+     "en": "Fry in oil at 160 °C for 8 to 10 minutes, until puffed and evenly golden."
+    },
+    {
+     "pt": "Escorra e sirva mornos.",
+     "en": "Drain and serve warm."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "O óleo deve estar em temperatura média: os buñuelos devem rolar sozinhos ao ficarem prontos.",
+     "en": "The oil should be medium hot: the buñuelos should roll over by themselves when ready."
+    },
+    {
+     "pt": "Se a massa rachar, junte um pouco de leite.",
+     "en": "If the dough cracks, add a little milk."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Buñuelo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bu%C3%B1uelo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "co-arroz-con-coco",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 40,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥥",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Arroz con coco",
+    "en": "Arroz con coco (Colombian coconut rice)"
+   },
+   "description": {
+    "pt": "Arroz escuro cozido no leite de coco caramelizado, levemente doce, da costa caribenha colombiana.",
+    "en": "Dark rice cooked in caramelised coconut milk, slightly sweet, from Colombia's Caribbean coast."
+   },
+   "culturalContext": {
+    "pt": "O arroz com coco é o acompanhamento do peixe frito na costa caribenha da Colômbia, em Cartagena e Barranquilla. A cor escura vem do titoté, os resíduos do coco cozido até caramelizar.",
+    "en": "Coconut rice is the side for fried fish on Colombia's Caribbean coast, in Cartagena and Barranquilla. The dark colour comes from titoté, coconut solids cooked until caramelised."
+   },
+   "ingredients": [
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 800
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 50,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe metade do leite de coco com o açúcar em fogo médio, mexendo, até a água evaporar e o coco virar grumos marrons (titoté), cerca de 15 minutos.",
+     "en": "Cook half the coconut milk with the sugar over medium heat, stirring, until the water evaporates and the coconut turns to brown curds (titoté), about 15 minutes."
+    },
+    {
+     "pt": "Junte o restante do leite de coco, a água e o sal e ferva até dissolver o titoté.",
+     "en": "Add the rest of the coconut milk, the water and salt and boil until the titoté dissolves."
+    },
+    {
+     "pt": "Adicione o arroz lavado e as passas e cozinhe destampado até o líquido baixar ao nível do arroz.",
+     "en": "Add the rinsed rice and raisins and cook uncovered until the liquid drops to the level of the rice."
+    },
+    {
+     "pt": "Tampe e cozinhe em fogo mínimo por 20 minutos. Solte com um garfo e sirva com peixe frito.",
+     "en": "Cover and cook on the lowest heat for 20 minutes. Fluff with a fork and serve with fried fish."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa sempre enquanto o coco carameliza: ele passa de dourado a queimado rápido.",
+     "en": "Stir constantly while the coconut caramelises: it goes from golden to burnt quickly."
+    },
+    {
+     "pt": "Junte o arroz quando o caldo estiver bem escuro.",
+     "en": "Add the rice once the liquid is very dark."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Coconut rice (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Coconut%20rice",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Costa caribenha colombiana",
+    "en": "Colombian Caribbean coast"
+   }
+  },
+  {
+   "id": "co-empanadas-colombianas",
+   "category": "comidas-de-rua",
+   "servings": 16,
+   "prepMinutes": 40,
+   "cookMinutes": 25,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Empanadas colombianas",
+    "en": "Colombian empanadas"
+   },
+   "description": {
+    "pt": "Pasteizinhos crocantes de massa de milho recheados com batata e carne, servidos com ají.",
+    "en": "Crisp corn-dough turnovers filled with potato and beef, served with ají."
+   },
+   "culturalContext": {
+    "pt": "Na Colômbia as empanadas são feitas com massa de milho, fritas e vendidas nas ruas, em padarias e festas. O ají, um molho picante de pimenta, cebolinha e coentro, acompanha sempre.",
+    "en": "In Colombia empanadas are made with corn dough, fried and sold on the streets, in bakeries and at parties. Ají, a spicy sauce of chilli, spring onion and coriander, always comes along."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "farinha-de-milho-pre-cozida",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "amarela",
+      "en": "yellow"
+     }
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 550,
+     "note": {
+      "pt": "500 ml morna para a massa e 50 ml para o ají",
+      "en": "500 ml warm for the dough and 50 ml for the ají"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "pimenta-dedo-de-moca",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a batata, amasse grosseiramente e misture com a carne refogada com o tomate, a cebolinha, o alho, o cominho e sal.",
+     "en": "Boil the potato, mash roughly and mix with the beef sautéed with the tomato, spring onion, garlic, cumin and salt."
+    },
+    {
+     "pt": "Misture a farinha de milho com a cúrcuma, o sal e a água morna até formar uma massa macia. Descanse por 10 minutos.",
+     "en": "Mix the corn flour with the turmeric, salt and warm water into a soft dough. Rest for 10 minutes."
+    },
+    {
+     "pt": "Abra bolinhas de massa entre dois plásticos, recheie, feche em meia-lua e corte a borda com um copo.",
+     "en": "Flatten balls of dough between two sheets of plastic, fill, fold into half-moons and trim the edge with a glass."
+    },
+    {
+     "pt": "Frite em óleo a 180 °C até ficarem crocantes.",
+     "en": "Fry in oil at 180 °C until crisp."
+    },
+    {
+     "pt": "Para o ají, misture a pimenta, a cebolinha e o coentro picados com o vinagre, a água e sal. Sirva com as empanadas.",
+     "en": "For the ají, mix the chopped chilli, spring onion and coriander with the vinegar, water and salt. Serve with the empanadas."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Abra a massa entre dois plásticos para não grudar.",
+     "en": "Roll the dough between two sheets of plastic so it doesn't stick."
+    },
+    {
+     "pt": "Deixe o recheio bem sequinho.",
+     "en": "Keep the filling quite dry."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Empanada (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Empanada",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "co-posta-negra",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 150,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥩",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Posta negra cartagenera",
+    "en": "Posta negra cartagenera (Cartagena black beef)"
+   },
+   "description": {
+    "pt": "Peça de carne cozida devagar num molho escuro e agridoce de rapadura, molho inglês e vinagre.",
+    "en": "Beef roast slowly braised in a dark sweet-sour sauce of panela, Worcestershire sauce and vinegar."
+   },
+   "culturalContext": {
+    "pt": "A posta negra é um prato de Cartagena, na costa caribenha da Colômbia. A cor escura vem da panela (rapadura) caramelizada, e a carne é servida com arroz com coco e banana frita.",
+    "en": "Posta negra is a dish from Cartagena on Colombia's Caribbean coast. The dark colour comes from caramelised panela, and the beef is served with coconut rice and fried plantain."
+   },
+   "ingredients": [
+    {
+     "id": "lagarto-bovino",
+     "unit": "G",
+     "qty": 1500
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "molho-ingles",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "rapadura",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere a carne com o alho, a cebola ralada, o molho inglês, o vinagre, sal e pimenta e deixe marinando por 4 horas.",
+     "en": "Season the beef with the garlic, grated onion, Worcestershire sauce, vinegar, salt and pepper and marinate for 4 hours."
+    },
+    {
+     "pt": "Derreta a rapadura no óleo até virar um caramelo escuro.",
+     "en": "Melt the panela in the oil into a dark caramel."
+    },
+    {
+     "pt": "Doure a carne no caramelo por todos os lados.",
+     "en": "Brown the beef in the caramel on all sides."
+    },
+    {
+     "pt": "Junte a marinada, o louro e a água, tampe e cozinhe em fogo baixo por 2 horas e 30 minutos, virando às vezes.",
+     "en": "Add the marinade, bay leaf and water, cover and cook over low heat for 2 hours 30 minutes, turning now and then."
+    },
+    {
+     "pt": "Fatie e sirva com o molho reduzido, arroz com coco e banana frita.",
+     "en": "Slice and serve with the reduced sauce, coconut rice and fried plantain."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Caramelize a rapadura até escurecer, sem queimar.",
+     "en": "Caramelise the panela until dark without burning."
+    },
+    {
+     "pt": "Cozinhe tampado em fogo baixo até a carne ficar macia.",
+     "en": "Cook covered over low heat until the beef is tender."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Posta negra (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Posta%20negra",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Cartagena",
+    "en": "Cartagena"
+   }
+  },
+  {
+   "id": "co-aborrajados",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍌",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Aborrajados",
+    "en": "Aborrajados (cheese-stuffed fried plantain)"
+   },
+   "description": {
+    "pt": "Banana-da-terra madura frita recheada com queijo, empanada numa massa doce e frita de novo.",
+    "en": "Fried ripe plantain stuffed with cheese, coated in a sweet batter and fried again."
+   },
+   "culturalContext": {
+    "pt": "Os aborrajados são um lanche do Vale do Cauca, no sudoeste da Colômbia, vendidos em padarias e barracas de Cali. A combinação de banana madura doce com queijo salgado é muito apreciada no país.",
+    "en": "Aborrajados are a snack from the Cauca Valley in southwestern Colombia, sold in bakeries and stalls in Cali. The pairing of sweet ripe plantain with salty cheese is much loved in the country."
+   },
+   "ingredients": [
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "bem maduras",
+      "en": "very ripe"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "queijo-mussarela",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "em fatias",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte as bananas em 3 pedaços no comprimento e frite até dourarem. Escorra.",
+     "en": "Cut the plantains lengthwise into 3 slices and fry until golden. Drain."
+    },
+    {
+     "pt": "Junte duas fatias de banana com uma fatia de queijo no meio, como sanduíche.",
+     "en": "Sandwich a slice of cheese between two plantain slices."
+    },
+    {
+     "pt": "Bata a farinha, o ovo, o leite, o açúcar e o sal até formar uma massa grossa.",
+     "en": "Whisk the flour, egg, milk, sugar and salt into a thick batter."
+    },
+    {
+     "pt": "Passe os sanduíches de banana na massa e frite até dourarem.",
+     "en": "Dip the plantain sandwiches in the batter and fry until golden."
+    },
+    {
+     "pt": "Sirva quentes.",
+     "en": "Serve hot."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use banana bem madura, de casca quase preta.",
+     "en": "Use very ripe plantains, with almost black skins."
+    },
+    {
+     "pt": "Feche bem para o queijo não vazar.",
+     "en": "Seal well so the cheese doesn't leak."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Aborrajado (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Aborrajado",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Vale do Cauca",
+    "en": "Cauca Valley"
+   }
+  },
+  {
+   "id": "co-sancocho-de-gallina",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 90,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sancocho de gallina",
+    "en": "Sancocho de gallina (Colombian hen soup)"
+   },
+   "description": {
+    "pt": "Sopa espessa de galinha com mandioca, banana-da-terra, batata, milho e coentro.",
+    "en": "Hearty chicken soup with cassava, plantain, potato, corn and coriander."
+   },
+   "culturalContext": {
+    "pt": "O sancocho é uma sopa de domingo e de encontros de família na Colômbia, muitas vezes cozida ao ar livre em panelas grandes. Cada região tem sua versão, de galinha, peixe ou carne.",
+    "en": "Sancocho is a Sunday and family-gathering soup in Colombia, often cooked outdoors in large pots. Each region has its version, with chicken, fish or beef."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200,
+     "note": {
+      "pt": "de preferência galinha caipira",
+      "en": "ideally stewing hen"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3000
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "verdes",
+      "en": "green"
+     }
+    },
+    {
+     "id": "espiga-de-milho",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "mandioca",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "abacate",
+     "unit": "UNIT",
+     "qty": 1,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a galinha em água com a cebolinha, o alho, o cominho e o sal por 40 minutos.",
+     "en": "Simmer the chicken in water with the spring onions, garlic, cumin and salt for 40 minutes."
+    },
+    {
+     "pt": "Junte a banana-da-terra verde e o milho em pedaços e cozinhe por 15 minutos.",
+     "en": "Add the green plantain and corn pieces and cook for 15 minutes."
+    },
+    {
+     "pt": "Adicione a mandioca e a batata e cozinhe por mais 25 minutos.",
+     "en": "Add the cassava and potato and cook 25 more minutes."
+    },
+    {
+     "pt": "Junte o coentro picado e acerte o sal.",
+     "en": "Add the chopped coriander and season."
+    },
+    {
+     "pt": "Sirva com arroz, abacate e limão.",
+     "en": "Serve with rice, avocado and lime."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte os ingredientes por tempo de cozimento.",
+     "en": "Add the ingredients in order of cooking time."
+    },
+    {
+     "pt": "Sirva com arroz, abacate e limão.",
+     "en": "Serve with rice, avocado and lime."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sancocho (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sancocho",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "co-natilla",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 10,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍮",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Natilla colombiana",
+    "en": "Natilla colombiana (Colombian Christmas custard)"
+   },
+   "description": {
+    "pt": "Creme firme de leite, rapadura e amido de milho com canela, cortado em quadrados.",
+    "en": "Firm custard of milk, panela and cornstarch with cinnamon, cut into squares."
+   },
+   "culturalContext": {
+    "pt": "A natilla é o doce do Natal na Colômbia, servido com buñuelos na novena, os nove dias de orações antes do Natal. Fica firme o bastante para cortar.",
+    "en": "Natilla is the Christmas sweet of Colombia, served with buñuelos during the novena, the nine days of prayers before Christmas. It sets firm enough to cut."
+   },
+   "ingredients": [
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "rapadura",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o leite com a rapadura e a canela até dissolver.",
+     "en": "Heat the milk with the panela and cinnamon until dissolved."
+    },
+    {
+     "pt": "Dissolva o amido num pouco de leite frio e junte, mexendo.",
+     "en": "Dissolve the starch in a little cold milk and add, stirring."
+    },
+    {
+     "pt": "Cozinhe em fogo médio por 15 minutos, mexendo, até ficar bem grosso.",
+     "en": "Cook over medium heat for 15 minutes, stirring, until very thick."
+    },
+    {
+     "pt": "Junte a manteiga e o coco, retire a canela e despeje numa forma.",
+     "en": "Add the butter and coconut, remove the cinnamon and pour into a dish."
+    },
+    {
+     "pt": "Deixe esfriar, polvilhe canela e corte em quadrados.",
+     "en": "Let cool, dust with cinnamon and cut into squares."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa sem parar para não empelotar nem grudar.",
+     "en": "Stir constantly so it doesn't go lumpy or stick."
+    },
+    {
+     "pt": "Use rapadura (panela) para o sabor tradicional.",
+     "en": "Use panela (unrefined cane sugar) for the traditional flavour."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Natillas (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Natillas",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "co-calentado",
+   "category": "cafe-da-manha",
+   "servings": 2,
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍳",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Calentado",
+    "en": "Calentado (Colombian breakfast rice and beans)"
+   },
+   "description": {
+    "pt": "Sobras de arroz e feijão requentadas na frigideira com hogao, servidas com ovo frito, arepa e chocolate quente.",
+    "en": "Leftover rice and beans reheated in a pan with hogao, served with fried egg, arepa and hot chocolate."
+   },
+   "culturalContext": {
+    "pt": "O calentado, requentado, é o café da manhã de Antioquia e da região paisa, feito com o arroz e o feijão da véspera. É servido com ovo, arepa e às vezes carne.",
+    "en": "Calentado, reheated, is the breakfast of Antioquia and the paisa region, made with the previous day's rice and beans. It is served with egg, arepa and sometimes meat."
+   },
+   "ingredients": [
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "feijao-vermelho",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "cozido",
+      "en": "cooked"
+     }
+    },
+    {
+     "id": "arroz-cozido",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "do dia anterior",
+      "en": "day-old"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebolinha e o tomate no óleo para o hogao.",
+     "en": "Sauté the spring onion and tomato in the oil for the hogao."
+    },
+    {
+     "pt": "Junte o feijão e o arroz e misture.",
+     "en": "Add the beans and rice and mix."
+    },
+    {
+     "pt": "Cozinhe em fogo médio por 8 minutos, mexendo pouco.",
+     "en": "Cook over medium heat for 8 minutes, stirring little."
+    },
+    {
+     "pt": "Frite os ovos.",
+     "en": "Fry the eggs."
+    },
+    {
+     "pt": "Sirva com o ovo por cima, arepa e chocolate quente.",
+     "en": "Serve with the egg on top, arepa and hot chocolate."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use arroz e feijão do dia anterior.",
+     "en": "Use day-old rice and beans."
+    },
+    {
+     "pt": "Deixe formar um pouco de crosta no fundo.",
+     "en": "Let a little crust form on the bottom."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Calentado (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Calentado",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "co-pandebono",
+   "category": "paes-e-salgados",
+   "servings": 12,
+   "prepMinutes": 15,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Pandebono",
+    "en": "Pandebono (Colombian cheese bread)"
+   },
+   "description": {
+    "pt": "Pãezinhos de polvilho, farinha de milho e queijo, macios e elásticos por dentro.",
+    "en": "Little breads of cassava starch, cornmeal and cheese, soft and chewy inside."
+   },
+   "culturalContext": {
+    "pt": "O pandebono é do Valle del Cauca, no sudoeste da Colômbia. Uma das histórias sobre o nome cita um padeiro italiano que vendia pan del bono, mas a origem não é confirmada.",
+    "en": "Pandebono comes from Valle del Cauca in southwestern Colombia. One story about the name mentions an Italian baker who sold pan del bono, but the origin is unconfirmed."
+   },
+   "ingredients": [
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "polvilho-azedo",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "farinha-de-milho-pre-cozida",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 30
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Esfarele o queijo e misture com o polvilho, a farinha de milho, o açúcar e o fermento.",
+     "en": "Crumble the cheese and mix with the cassava starch, cornmeal, sugar and baking powder."
+    },
+    {
+     "pt": "Junte o ovo e amasse, acrescentando leite até a massa ficar lisa.",
+     "en": "Add the egg and knead, adding milk until the dough is smooth."
+    },
+    {
+     "pt": "Faça bolinhas ou rosquinhas.",
+     "en": "Shape balls or rings."
+    },
+    {
+     "pt": "Asse a 200 °C por 15 a 20 minutos, até dourar levemente.",
+     "en": "Bake at 200 °C for 15 to 20 minutes, until lightly golden."
+    },
+    {
+     "pt": "Sirva morno.",
+     "en": "Serve warm."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use queijo fresco firme e salgado.",
+     "en": "Use a firm, salty fresh cheese."
+    },
+    {
+     "pt": "Coma morno, logo depois de assar.",
+     "en": "Eat warm, right after baking."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pandebono (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pandebono",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "co-sudado-de-pollo",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 45,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sudado de pollo",
+    "en": "Sudado de pollo (Colombian braised chicken)"
+   },
+   "description": {
+    "pt": "Frango abafado com tomate, cebola, alho, cominho e batata, cozido no próprio vapor.",
+    "en": "Chicken braised with tomato, onion, garlic, cumin and potato, cooked in its own steam."
+   },
+   "culturalContext": {
+    "pt": "O sudado, ou sudao, é um guisado caseiro da Colômbia, feito com frango, carne ou peixe cozidos tampados no vapor dos legumes. É servido com arroz branco.",
+    "en": "Sudado, or sudao, is a Colombian home stew of chicken, beef or fish cooked covered in the steam of the vegetables. It is served with white rice."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "arroz-cozido",
+     "unit": "G",
+     "qty": 600,
+     "optional": true
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o frango com alho, cominho e sal.",
+     "en": "Season the chicken with garlic, cumin and salt."
+    },
+    {
+     "pt": "Refogue a cebola e o tomate no óleo até formar um hogao.",
+     "en": "Sauté the onion and tomato in the oil into a hogao."
+    },
+    {
+     "pt": "Junte o frango e a batata em pedaços e um pouco de água.",
+     "en": "Add the chicken and potato pieces and a little water."
+    },
+    {
+     "pt": "Tampe e cozinhe em fogo baixo por 35 minutos.",
+     "en": "Cover and cook over low heat for 35 minutes."
+    },
+    {
+     "pt": "Finalize com coentro e sirva com arroz.",
+     "en": "Finish with coriander and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mantenha a panela tampada para o frango suar.",
+     "en": "Keep the pot covered so the chicken sweats."
+    },
+    {
+     "pt": "Use pouca água: o tomate solta líquido.",
+     "en": "Use little water: the tomato releases liquid."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Colombian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Colombian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "co-arroz-atollado",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 45,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Arroz atollado",
+    "en": "Arroz atollado (Colombian creamy rice)"
+   },
+   "description": {
+    "pt": "Arroz úmido e cremoso com frango, porco, linguiça, batata e hogao, do Valle del Cauca.",
+    "en": "Moist, creamy rice with chicken, pork, sausage, potato and hogao, from Valle del Cauca."
+   },
+   "culturalContext": {
+    "pt": "O arroz atollado, arroz atolado, é um prato do Valle del Cauca, no sudoeste da Colômbia. Fica cremoso, entre um risoto e um ensopado.",
+    "en": "Arroz atollado, stuck rice, is a dish from Valle del Cauca in southwestern Colombia. It turns creamy, between a risotto and a stew."
+   },
+   "ingredients": [
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "desossada",
+      "en": "boneless"
+     }
+    },
+    {
+     "id": "lombo-suino",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "linguica-calabresa",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pasta-de-urucum",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "caldo-de-galinha",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "abacate",
+     "unit": "UNIT",
+     "qty": 1,
+     "optional": true
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure o frango, o porco e a linguiça no óleo.",
+     "en": "Brown the chicken, pork and sausage in the oil."
+    },
+    {
+     "pt": "Junte a cebolinha, o tomate, o alho e o urucum para o hogao.",
+     "en": "Add the spring onion, tomato, garlic and annatto for the hogao."
+    },
+    {
+     "pt": "Adicione o arroz e a batata em cubos e refogue.",
+     "en": "Add the rice and cubed potato and sauté."
+    },
+    {
+     "pt": "Junte o caldo e cozinhe em fogo baixo por 25 minutos, mexendo de vez em quando, até ficar cremoso.",
+     "en": "Add the stock and cook over low heat for 25 minutes, stirring occasionally, until creamy."
+    },
+    {
+     "pt": "Finalize com coentro e sirva com abacate.",
+     "en": "Finish with coriander and serve with avocado."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa de vez em quando para soltar o amido.",
+     "en": "Stir occasionally to release the starch."
+    },
+    {
+     "pt": "Sirva logo, enquanto cremoso.",
+     "en": "Serve right away, while creamy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Arroz atollado (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Arroz%20atollado",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "co-cazuela-de-mariscos",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🦐",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Cazuela de mariscos",
+    "en": "Cazuela de mariscos (Colombian seafood stew)"
+   },
+   "description": {
+    "pt": "Ensopado cremoso de frutos do mar no leite de coco com tomate, cebola, pimentão e coentro, da costa caribenha.",
+    "en": "Creamy seafood stew in coconut milk with tomato, onion, pepper and coriander, from the Caribbean coast."
+   },
+   "culturalContext": {
+    "pt": "A cazuela de mariscos é servida em Cartagena e na costa caribenha da Colômbia, com arroz de coco e patacones.",
+    "en": "Cazuela de mariscos is served in Cartagena and on Colombia's Caribbean coast, with coconut rice and patacones."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "caldo-de-legumes",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "lula",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "camarao",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "mexilhao",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola, o pimentão, o alho e o tomate na manteiga.",
+     "en": "Sauté the onion, pepper, garlic and tomato in the butter."
+    },
+    {
+     "pt": "Junte o caldo e o leite de coco e cozinhe por 10 minutos.",
+     "en": "Add the stock and coconut milk and cook for 10 minutes."
+    },
+    {
+     "pt": "Adicione o peixe e a lula e cozinhe por 5 minutos.",
+     "en": "Add the fish and squid and cook for 5 minutes."
+    },
+    {
+     "pt": "Junte o camarão e os mexilhões e cozinhe até as conchas abrirem.",
+     "en": "Add the shrimp and mussels and cook until the shells open."
+    },
+    {
+     "pt": "Finalize com o creme e o coentro e sirva com arroz de coco.",
+     "en": "Finish with the cream and coriander and serve with coconut rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte os frutos do mar por tempo de cozimento.",
+     "en": "Add the seafood in order of cooking time."
+    },
+    {
+     "pt": "Não deixe o leite de coco ferver forte.",
+     "en": "Don't let the coconut milk boil hard."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Colombian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Colombian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "co-salpicon-de-frutas",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍉",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Salpicón de frutas",
+    "en": "Salpicón de frutas (Colombian fruit cocktail)"
+   },
+   "description": {
+    "pt": "Salada de frutas picadas em suco de frutas gelado, servida em copo com sorvete ou leite condensado.",
+    "en": "Diced fruit salad in chilled fruit juice, served in a cup with ice cream or condensed milk."
+   },
+   "culturalContext": {
+    "pt": "O salpicón de frutas é vendido nas ruas e sorveterias da Colômbia, sobretudo em Bogotá e Cali, servido em copo com sorvete, queijo ralado ou leite condensado.",
+    "en": "Salpicón de frutas is sold on the streets and in ice cream parlours of Colombia, especially Bogotá and Cali, served in a cup with ice cream, grated cheese or condensed milk."
+   },
+   "ingredients": [
+    {
+     "id": "abacaxi",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "manga",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "mamao-papaia",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "banana",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "morango",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "laranja",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "o suco",
+      "en": "juice"
+     }
+    },
+    {
+     "id": "maca",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "leite-condensado",
+     "unit": "G",
+     "qty": 100,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte o abacaxi, a manga, o mamão, a maçã, a banana e o morango em cubinhos.",
+     "en": "Dice the pineapple, mango, papaya, apple, banana and strawberry."
+    },
+    {
+     "pt": "Bata parte do mamão com o suco de laranja e coe.",
+     "en": "Blend part of the papaya with the orange juice and strain."
+    },
+    {
+     "pt": "Misture as frutas com o suco.",
+     "en": "Mix the fruit with the juice."
+    },
+    {
+     "pt": "Leve à geladeira por 1 hora.",
+     "en": "Chill for 1 hour."
+    },
+    {
+     "pt": "Sirva em copos com sorvete ou leite condensado por cima.",
+     "en": "Serve in cups with ice cream or condensed milk on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte as frutas em cubinhos iguais.",
+     "en": "Cut the fruit into even cubes."
+    },
+    {
+     "pt": "Sirva bem gelado.",
+     "en": "Serve very cold."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Salpicón (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Salpic%C3%B3n",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "co-mote-de-queso",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Mote de queso",
+    "en": "Mote de queso (Colombian yam and cheese soup)"
+   },
+   "description": {
+    "pt": "Sopa espessa de inhame com queijo costeño em cubos, alho, cebola e soro de leite com limão.",
+    "en": "Thick soup of yam with cubes of costeño cheese, garlic, onion and a touch of lime."
+   },
+   "culturalContext": {
+    "pt": "O mote de queso é a sopa da costa caribenha da Colômbia, de Córdoba e Sucre. O inhame se desmancha e engrossa o caldo, e o queijo amolece sem derreter totalmente.",
+    "en": "Mote de queso is the soup of Colombia's Caribbean coast, from Córdoba and Sucre. The yam breaks down to thicken the broth, and the cheese softens without fully melting."
+   },
+   "ingredients": [
+    {
+     "id": "inhame",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "queijo-coalho",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "ou queijo costeño",
+      "en": "or costeño cheese"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "abacate",
+     "unit": "UNIT",
+     "qty": 1,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o inhame em cubos em água por 25 minutos, até começar a desmanchar.",
+     "en": "Cook the cubed yam in water for 25 minutes, until it starts to fall apart."
+    },
+    {
+     "pt": "Refogue a cebola, o alho e a cebolinha no óleo e junte à sopa.",
+     "en": "Sauté the onion, garlic and spring onion in the oil and add to the soup."
+    },
+    {
+     "pt": "Amasse parte do inhame para engrossar.",
+     "en": "Mash part of the yam to thicken."
+    },
+    {
+     "pt": "Junte o queijo em cubos e o suco de limão e cozinhe por 5 minutos.",
+     "en": "Add the cubed cheese and lime juice and cook for 5 minutes."
+    },
+    {
+     "pt": "Sirva com arroz e abacate.",
+     "en": "Serve with rice and avocado."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o inhame desmanchar para engrossar.",
+     "en": "Let the yam break down to thicken."
+    },
+    {
+     "pt": "Junte o queijo só no fim.",
+     "en": "Add the cheese only at the end."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Mote de queso (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Mote%20de%20queso",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Costa caribenha",
+    "en": "Caribbean coast"
+   }
+  },
+  {
+   "id": "co-sobrebarriga",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 150,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥩",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sobrebarriga en salsa criolla",
+    "en": "Sobrebarriga en salsa criolla (Colombian flank steak)"
+   },
+   "description": {
+    "pt": "Fraldinha cozida lentamente com legumes e depois servida num molho de tomate e cebola (hogao).",
+    "en": "Flank steak slowly simmered with vegetables and then served in a tomato and onion sauce (hogao)."
+   },
+   "culturalContext": {
+    "pt": "A sobrebarriga é um corte de carne muito usado em Bogotá e no interior da Colômbia. É cozida até ficar macia e depois assada, frita ou coberta com molho criollo.",
+    "en": "Sobrebarriga is a beef cut widely used in Bogotá and inland Colombia. It's simmered until tender and then baked, fried or covered in criollo sauce."
+   },
+   "ingredients": [
+    {
+     "id": "alcatra",
+     "unit": "G",
+     "qty": 1200,
+     "note": {
+      "pt": "ou fraldinha",
+      "en": "or flank"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 500
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne em água com a cebola, o alho, a cenoura, o louro e o sal por 2 horas.",
+     "en": "Simmer the meat in water with the onion, garlic, carrot, bay leaf and salt for 2 hours."
+    },
+    {
+     "pt": "Retire e reserve o caldo.",
+     "en": "Remove and keep the broth."
+    },
+    {
+     "pt": "Refogue a cebola e o tomate picados no óleo com o cominho até virar um molho (hogao).",
+     "en": "Sauté the chopped onion and tomato in the oil with the cumin until saucy (hogao)."
+    },
+    {
+     "pt": "Junte um pouco de caldo e a carne fatiada e cozinhe por 15 minutos.",
+     "en": "Add a little broth and the sliced meat and cook for 15 minutes."
+    },
+    {
+     "pt": "Sirva com arroz, batata e banana-da-terra frita.",
+     "en": "Serve with rice, potato and fried plantain."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe até a carne ficar macia antes do molho.",
+     "en": "Simmer until the meat is tender before the sauce."
+    },
+    {
+     "pt": "O hogao é a base de muitos pratos colombianos.",
+     "en": "Hogao is the base of many Colombian dishes."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Colombian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Colombian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Bogotá",
+    "en": "Bogotá"
+   }
+  },
+  {
+   "id": "co-chocolate-santafereno",
+   "category": "bebidas",
+   "servings": 4,
+   "prepMinutes": 5,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "☕",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Chocolate santafereño",
+    "en": "Chocolate santafereño (Bogotá hot chocolate with cheese)"
+   },
+   "description": {
+    "pt": "Chocolate quente espumoso batido no molinillo, servido com queijo branco em cubos para derreter dentro e pão.",
+    "en": "Frothy hot chocolate whisked with a molinillo, served with cubes of white cheese to melt inside and bread."
+   },
+   "culturalContext": {
+    "pt": "O chocolate santafereño é o lanche tradicional de Bogotá, a antiga Santa Fé. O costume é mergulhar pedaços de queijo no chocolate quente e comê-los com colher.",
+    "en": "Chocolate santafereño is the traditional snack of Bogotá, the old Santa Fe. The custom is to drop pieces of cheese into the hot chocolate and eat them with a spoon."
+   },
+   "ingredients": [
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "chocolate-amargo",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "pao-de-forma-inteiro",
+     "unit": "UNIT",
+     "qty": 4,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o leite e a água.",
+     "en": "Heat the milk and water."
+    },
+    {
+     "pt": "Junte o chocolate picado, o açúcar e a canela.",
+     "en": "Add the chopped chocolate, sugar and cinnamon."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo, mexendo, até dissolver.",
+     "en": "Cook over low heat, stirring, until dissolved."
+    },
+    {
+     "pt": "Bata com um batedor ou molinillo até espumar.",
+     "en": "Whisk with a whisk or molinillo until frothy."
+    },
+    {
+     "pt": "Sirva com cubos de queijo e pão.",
+     "en": "Serve with cheese cubes and bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata com um batedor para fazer espuma.",
+     "en": "Whisk to make foam."
+    },
+    {
+     "pt": "Use queijo branco que amolece sem derreter totalmente.",
+     "en": "Use a white cheese that softens without fully melting."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Colombian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Colombian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Bogotá",
+    "en": "Bogotá"
+   }
+  },
+  {
+   "id": "co-arepa-de-choclo",
+   "category": "cafe-da-manha",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Arepa de choclo",
+    "en": "Arepa de choclo (Colombian sweet corn arepa)"
+   },
+   "description": {
+    "pt": "Arepa doce e macia de milho verde batido, assada na chapa e recheada com queijo derretido.",
+    "en": "Sweet, soft arepa of blended fresh corn, cooked on a griddle and filled with melted cheese."
+   },
+   "culturalContext": {
+    "pt": "A arepa de choclo é feita com milho verde (choclo) e é vendida em barracas de rua e estradas da Colômbia, recheada com queijo campesino que derrete.",
+    "en": "Arepa de choclo is made with fresh corn (choclo) and sold at street stalls and roadsides in Colombia, filled with melting campesino cheese."
+   },
+   "ingredients": [
+    {
+     "id": "milho-cozido",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-milho-pre-cozida",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "queijo-mussarela",
+     "unit": "G",
+     "qty": 200
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata o milho com o leite, a manteiga derretida, o açúcar e o sal até ficar uma massa grossa.",
+     "en": "Blend the corn with the milk, melted butter, sugar and salt into a coarse batter."
+    },
+    {
+     "pt": "Junte a farinha de milho até dar ponto.",
+     "en": "Add corn flour until it holds."
+    },
+    {
+     "pt": "Despeje porções numa chapa untada, formando discos.",
+     "en": "Pour portions onto a greased griddle, forming discs."
+    },
+    {
+     "pt": "Cozinhe por 4 minutos de cada lado.",
+     "en": "Cook for 4 minutes per side."
+    },
+    {
+     "pt": "Coloque uma fatia de queijo entre duas arepas ou dobre e sirva quente.",
+     "en": "Put a slice of cheese between two arepas or fold and serve hot."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata o milho até ficar grosso, sem virar suco.",
+     "en": "Blend the corn until coarse, not runny."
+    },
+    {
+     "pt": "Fogo médio para cozinhar sem queimar.",
+     "en": "Medium heat so it cooks without burning."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Arepa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Arepa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "co-obleas",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍪",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Obleas",
+    "en": "Obleas (Colombian wafer sandwiches)"
+   },
+   "description": {
+    "pt": "Wafers finos e crocantes recheados com arequipe (doce de leite) e coberturas como geleia, queijo e coco.",
+    "en": "Thin, crisp wafers filled with arequipe (dulce de leche) and toppings like jam, cheese and coconut."
+   },
+   "culturalContext": {
+    "pt": "As obleas são vendidas em carrinhos nas praças da Colômbia, sobretudo em Bogotá e Floridablanca. O vendedor monta na hora com arequipe e o que o cliente escolher.",
+    "en": "Obleas are sold from carts in Colombian plazas, especially in Bogotá and Floridablanca. The vendor assembles them to order with arequipe and whatever the customer picks."
+   },
+   "ingredients": [
+    {
+     "id": "doce-de-leite",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "arequipe",
+      "en": "arequipe"
+     }
+    },
+    {
+     "id": "geleia-de-morango",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 60,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     },
+     "optional": true
+    },
+    {
+     "id": "biscoito-maisena",
+     "unit": "G",
+     "qty": 120,
+     "note": {
+      "pt": "ou obleas (wafers)",
+      "en": "or obleas (wafers)"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Espalhe o arequipe sobre uma oblea.",
+     "en": "Spread the arequipe on a wafer."
+    },
+    {
+     "pt": "Junte a geleia, o coco ralado ou o queijo ralado.",
+     "en": "Add the jam, grated coconut or grated cheese."
+    },
+    {
+     "pt": "Cubra com outra oblea.",
+     "en": "Cover with another wafer."
+    },
+    {
+     "pt": "Aperte levemente.",
+     "en": "Press lightly."
+    },
+    {
+     "pt": "Sirva na hora.",
+     "en": "Serve at once."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Monte na hora para não amolecer.",
+     "en": "Assemble at once so they don't soften."
+    },
+    {
+     "pt": "Não exagere nas coberturas para fechar.",
+     "en": "Don't overdo the toppings so they close."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Oblea (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Oblea",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "co-arepa-boyacense",
+   "category": "cafe-da-manha",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 20,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫓",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Arepa boyacense",
+    "en": "Arepa boyacense (Colombian sweet cheese arepa)"
+   },
+   "description": {
+    "pt": "Arepas grossas e levemente doces de farinha de milho, queijo e manteiga, recheadas com mais queijo, de Boyacá.",
+    "en": "Thick, slightly sweet arepas of cornmeal, cheese and butter, filled with more cheese, from Boyacá."
+   },
+   "culturalContext": {
+    "pt": "A arepa boyacense é típica do departamento de Boyacá, no centro da Colômbia. É mais doce que outras arepas e vendida em beiras de estrada.",
+    "en": "Arepa boyacense is typical of Boyacá department, in central Colombia. It's sweeter than other arepas and sold at roadside stalls."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-milho-pre-cozida",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 350
+    },
+    {
+     "id": "queijo-mussarela",
+     "unit": "G",
+     "qty": 250
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha de milho com o açúcar, o sal, a manteiga derretida e o leite morno.",
+     "en": "Mix the cornmeal with the sugar, salt, melted butter and warm milk."
+    },
+    {
+     "pt": "Junte metade do queijo e sove até ficar lisa.",
+     "en": "Add half the cheese and knead until smooth."
+    },
+    {
+     "pt": "Faça discos finos, coloque queijo no meio de um e cubra com outro, fechando as bordas.",
+     "en": "Make thin discs, put cheese on one and cover with another, sealing the edges."
+    },
+    {
+     "pt": "Asse numa chapa untada em fogo baixo por 8 a 10 minutos de cada lado.",
+     "en": "Cook on a greased griddle over low heat for 8 to 10 minutes each side."
+    },
+    {
+     "pt": "Sirva quente.",
+     "en": "Serve hot."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Massa macia, sem rachar.",
+     "en": "Soft dough, without cracks."
+    },
+    {
+     "pt": "Asse em fogo baixo para o queijo derreter.",
+     "en": "Cook over low heat so the cheese melts."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Arepa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Arepa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Boyacá",
+    "en": "Boyacá"
+   }
+  },
+  {
+   "id": "co-frijoles-antioquenos",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 120,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Frijoles antioqueños",
+    "en": "Frijoles antioqueños (Colombian red beans)"
+   },
+   "description": {
+    "pt": "Feijão vermelho cozido com bacon, banana-da-terra verde e cenoura, num refogado (hogao) de tomate e cebolinha.",
+    "en": "Red beans cooked with bacon, green plantain and carrot, in a tomato and spring onion base (hogao)."
+   },
+   "culturalContext": {
+    "pt": "Os frijoles antioqueños são a base da bandeja paisa, de Antioquia, no noroeste da Colômbia. O hogao, refogado de tomate e cebolinha, é o tempero da região.",
+    "en": "Frijoles antioqueños are the base of the bandeja paisa, from Antioquia, in northwest Colombia. Hogao, a tomato and spring onion sauté, is the region's seasoning."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-vermelho",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "seco, demolhado",
+      "en": "dried, soaked"
+     }
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    },
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "verde",
+      "en": "green"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "abacate",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o feijão demolhado com o bacon em água por 1 hora e 30 minutos.",
+     "en": "Cook the soaked beans with the bacon in water for 1 hour 30 minutes."
+    },
+    {
+     "pt": "Junte a banana verde e a cenoura em pedaços e cozinhe por 20 minutos.",
+     "en": "Add the green plantain and carrot pieces and cook for 20 minutes."
+    },
+    {
+     "pt": "Faça o hogao refogando o tomate, a cebolinha, o alho e o cominho no óleo.",
+     "en": "Make the hogao by sautéing the tomato, spring onion, garlic and cumin in oil."
+    },
+    {
+     "pt": "Junte o hogao ao feijão e cozinhe por 10 minutos.",
+     "en": "Add the hogao to the beans and cook for 10 minutes."
+    },
+    {
+     "pt": "Sirva com arroz, abacate e arepa.",
+     "en": "Serve with rice, avocado and arepa."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o feijão de molho de véspera.",
+     "en": "Soak the beans overnight."
+    },
+    {
+     "pt": "A banana engrossa o caldo.",
+     "en": "The plantain thickens the broth."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bandeja paisa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bandeja%20paisa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Antioquia",
+    "en": "Antioquia"
+   }
+  },
+  {
+   "id": "co-limonada-de-coco",
+   "category": "bebidas",
+   "servings": 4,
+   "prepMinutes": 5,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥥",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Limonada de coco",
+    "en": "Limonada de coco (Colombian coconut lemonade)"
+   },
+   "description": {
+    "pt": "Limonada cremosa batida com leite de coco, açúcar e gelo, da costa caribenha da Colômbia.",
+    "en": "Creamy lemonade blended with coconut milk, sugar and ice, from Colombia's Caribbean coast."
+   },
+   "culturalContext": {
+    "pt": "A limonada de coco é a bebida de Cartagena e da costa caribenha da Colômbia, servida em restaurantes e na praia.",
+    "en": "Coconut lemonade is the drink of Cartagena and Colombia's Caribbean coast, served in restaurants and on the beach."
+   },
+   "ingredients": [
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 5
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "gelo",
+     "unit": "G",
+     "qty": 400
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Esprema os limões.",
+     "en": "Juice the limes."
+    },
+    {
+     "pt": "Coloque no liquidificador com o leite de coco, o açúcar e a água.",
+     "en": "Put in the blender with the coconut milk, sugar and water."
+    },
+    {
+     "pt": "Junte o gelo.",
+     "en": "Add the ice."
+    },
+    {
+     "pt": "Bata até ficar cremoso e espumante.",
+     "en": "Blend until creamy and frothy."
+    },
+    {
+     "pt": "Sirva na hora.",
+     "en": "Serve at once."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata muito bem com o gelo.",
+     "en": "Blend very well with the ice."
+    },
+    {
+     "pt": "Sirva na hora.",
+     "en": "Serve at once."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Colombian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Colombian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Cartagena",
+    "en": "Cartagena"
+   }
+  }
+ ]
+}

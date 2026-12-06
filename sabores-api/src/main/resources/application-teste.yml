@@ -1,0 +1,41 @@
+# Testes automáticos (Testcontainers sobe o PostgreSQL; o endereço entra por @ServiceConnection).
+spring:
+  # O Testcontainers troca o endereço do banco (@ServiceConnection); estes valores só evitam placeholder vazio.
+  datasource:
+    url: jdbc:postgresql://localhost:5432/substituido-pelo-testcontainers
+    username: test
+    password: test
+  flyway:
+    user: ${FLYWAY_USER:test}
+    password: ${FLYWAY_PASSWORD:test}
+
+sabores:
+  seguranca:
+    jwt-chave: dGVzdGUtand0LWNoYXZlLWRlLTMyLWJ5dGVzLW9rISE=
+    cripto-chave: dGVzdGUtY3JpcHRvLWNoYXZlLWRlLTMyLWJ5dGVzISE=
+    indice-cego-chave: dGVzdGUtaW5kaWNlLWNlZ28tY2hhdmUtMzJieXRlcyE=
+    cookie-seguro: false
+  cors:
+    origens-permitidas: http://localhost:5173
+  app:
+    url-front: http://localhost:5173
+  armazenamento:
+    endpoint: http://localhost:9
+    regiao: us-east-1
+    bucket: teste
+    chave-acesso: teste
+    chave-secreta: teste
+    criar-bucket-se-faltar: false
+    tempo-limite-segundos: 1
+  pagamento:
+    provedor: demo
+    webhook-segredo: teste-webhook-segredo
+  tarefas:
+    segredo: teste-tarefas-segredo
+    agendadas: false
+  email:
+    modo: log
+  limites:
+    geral-por-minuto-por-ip: 100000
+    auth-por-minuto-por-ip: 100000
+

@@ -1,0 +1,3350 @@
+{
+ "country": "SA",
+ "recipes": [
+  {
+   "id": "sa-kabsa",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Kabsa (كبسة)",
+    "en": "Kabsa (كبسة)"
+   },
+   "description": {
+    "pt": "Arroz basmati cozido com frango, tomate e especiarias, coberto com amêndoas e passas.",
+    "en": "Basmati rice cooked with chicken, tomato and spices, topped with almonds and raisins."
+   },
+   "culturalContext": {
+    "pt": "A kabsa é considerada o prato nacional da Arábia Saudita e é comum em toda a Península Arábica. Leva arroz de grão longo cozido com carne e uma mistura de especiarias que inclui cardamomo, cravo, canela, pimenta-do-reino e limão seco. É servida em grandes travessas compartilhadas, coberta com amêndoas e passas.",
+    "en": "Kabsa is considered Saudi Arabia's national dish and is common throughout the Arabian Peninsula. It has long-grain rice cooked with meat and a spice blend that includes cardamom, cloves, cinnamon, black pepper and dried lime. It is served on large shared platters, topped with almonds and raisins."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1500
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "picados",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "ralada",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "limao-persa-seco",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "furados",
+      "en": "pierced"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 12
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "de molho por 30 minutos",
+      "en": "soaked for 30 minutes"
+     }
+    },
+    {
+     "id": "amendoas-laminadas",
+     "unit": "G",
+     "qty": 50,
+     "note": {
+      "pt": "torradas",
+      "en": "toasted"
+     }
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 50
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure o frango no óleo e reserve.",
+     "en": "Brown the chicken in the oil and set aside."
+    },
+    {
+     "pt": "Refogue a cebola e o alho, junte o tomate, o extrato, a cenoura, as especiarias, os limões secos e o sal e cozinhe por 5 minutos.",
+     "en": "Sauté the onion and garlic, add the tomato, tomato paste, carrot, spices, dried limes and salt and cook for 5 minutes."
+    },
+    {
+     "pt": "Volte com o frango, adicione a água e cozinhe tampado por 30 minutos. Retire o frango e leve-o ao forno a 200 °C por 15 minutos para dourar.",
+     "en": "Return the chicken, add the water and cook covered for 30 minutes. Remove the chicken and roast it at 200 °C for 15 minutes to brown."
+    },
+    {
+     "pt": "Junte o arroz escorrido ao caldo (cerca de 900 ml) e cozinhe tampado em fogo baixo por 20 minutos.",
+     "en": "Add the drained rice to the broth (about 900 ml) and cook covered over low heat for 20 minutes."
+    },
+    {
+     "pt": "Sirva o arroz numa travessa com o frango por cima, as amêndoas e as passas.",
+     "en": "Serve the rice on a platter with the chicken on top, almonds and raisins."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Doure o frango antes e termine-o no forno enquanto o arroz cozinha: a pele fica dourada.",
+     "en": "Brown the chicken first and finish it in the oven while the rice cooks: the skin gets golden."
+    },
+    {
+     "pt": "Deixe o arroz de molho por 30 minutos para os grãos ficarem soltos.",
+     "en": "Soak the rice for 30 minutes so the grains stay separate."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kabsa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Kabsa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sa-jareesh",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 90,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Jareesh",
+    "en": "Jareesh"
+   },
+   "description": {
+    "pt": "Trigo partido cozido lentamente com frango e iogurte até ficar cremoso, coberto com cebola dourada.",
+    "en": "Cracked wheat slowly cooked with chicken and yogurt until creamy, topped with golden onions."
+   },
+   "culturalContext": {
+    "pt": "O jareesh é um dos pratos mais antigos da Arábia Saudita, típico da região de Najd. O trigo partido grosso cozinha devagar com carne ou frango e iogurte até virar um creme espesso. É comum no Ramadã e nas reuniões de família, coberto com cebola frita e manteiga clarificada.",
+    "en": "Jareesh is one of Saudi Arabia's oldest dishes, typical of the Najd region. Coarse cracked wheat cooks slowly with meat or chicken and yogurt into a thick porridge. It is common during Ramadan and at family gatherings, topped with fried onions and clarified butter."
+   },
+   "ingredients": [
+    {
+     "id": "trigo-partido-grosso",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "peito-de-frango",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1800
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cardamomo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "manteiga-de-garrafa",
+     "unit": "G",
+     "qty": 40
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Lave o trigo e deixe de molho por 2 horas.",
+     "en": "Rinse the wheat and soak for 2 hours."
+    },
+    {
+     "pt": "Cozinhe o frango na água com metade da cebola, o cardamomo e o sal por 30 minutos. Desfie e reserve o caldo.",
+     "en": "Cook the chicken in the water with half the onion, the cardamom and salt for 30 minutes. Shred and keep the broth."
+    },
+    {
+     "pt": "Cozinhe o trigo escorrido no caldo em fogo baixo por 50 minutos, mexendo de vez em quando.",
+     "en": "Cook the drained wheat in the broth over low heat for 50 minutes, stirring occasionally."
+    },
+    {
+     "pt": "Junte o frango, o iogurte, o leite e o cominho e cozinhe até ficar cremoso.",
+     "en": "Add the chicken, yogurt, milk and cumin and cook until creamy."
+    },
+    {
+     "pt": "Doure o resto da cebola em fatias na manteiga clarificada e sirva por cima.",
+     "en": "Brown the rest of the sliced onion in the clarified butter and serve on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o trigo de molho por algumas horas: ele cozinha mais rápido.",
+     "en": "Soak the wheat for a few hours: it cooks faster."
+    },
+    {
+     "pt": "Mexa de vez em quando para não grudar no fundo.",
+     "en": "Stir occasionally so it doesn't stick to the bottom."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Jareesh (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Jareesh",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Najd",
+    "en": "Najd"
+   }
+  },
+  {
+   "id": "sa-saleeg",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Saleeg",
+    "en": "Saleeg"
+   },
+   "description": {
+    "pt": "Arroz cremoso cozido no caldo de frango e no leite, servido com o frango assado por cima.",
+    "en": "Creamy rice cooked in chicken broth and milk, served with roasted chicken on top."
+   },
+   "culturalContext": {
+    "pt": "O saleeg é um prato da região do Hejaz, no oeste da Arábia Saudita, associado à cidade de Taif. O arroz cozinha no caldo de frango e depois no leite até ficar cremoso, como um risoto. Por cima vai o frango cozido e dourado, e a manteiga clarificada dá o toque final.",
+    "en": "Saleeg is a dish from the Hejaz region, in western Saudi Arabia, associated with the city of Taif. The rice cooks in chicken broth and then in milk until creamy, like a risotto. The cooked and browned chicken goes on top, and clarified butter gives the final touch."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cardamomo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 12
+    },
+    {
+     "id": "arroz-curto",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "manteiga-de-garrafa",
+     "unit": "G",
+     "qty": 50
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o frango na água com a cebola, o cardamomo, o louro e o sal por 40 minutos. Reserve o caldo.",
+     "en": "Cook the chicken in the water with the onion, cardamom, bay leaf and salt for 40 minutes. Keep the broth."
+    },
+    {
+     "pt": "Cozinhe o arroz em 800 ml do caldo por 15 minutos.",
+     "en": "Cook the rice in 800 ml of the broth for 15 minutes."
+    },
+    {
+     "pt": "Junte o leite e cozinhe em fogo baixo, mexendo, por mais 15 minutos, até ficar cremoso.",
+     "en": "Add the milk and simmer, stirring, for 15 more minutes, until creamy."
+    },
+    {
+     "pt": "Pincele o frango com manteiga clarificada e doure no forno a 220 °C por 10 minutos.",
+     "en": "Brush the chicken with clarified butter and brown in the oven at 220 °C for 10 minutes."
+    },
+    {
+     "pt": "Sirva o arroz com o frango por cima e regue com o restante da manteiga.",
+     "en": "Serve the rice with the chicken on top and drizzle with the rest of the butter."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa sempre depois de juntar o leite: o arroz deve ficar cremoso.",
+     "en": "Stir constantly once the milk is in: the rice should turn creamy."
+    },
+    {
+     "pt": "Doure o frango no forno para dar cor.",
+     "en": "Brown the chicken in the oven for color."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Saleeg (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Saleeg",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Hejaz",
+    "en": "Hejaz"
+   }
+  },
+  {
+   "id": "sa-mutabbaq",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥙",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Mutabbaq",
+    "en": "Mutabbaq"
+   },
+   "description": {
+    "pt": "Massa fina dobrada em envelope, recheada com carne moída, ovo e cebolinha e frita na chapa.",
+    "en": "Thin dough folded into an envelope, filled with ground meat, egg and scallions and fried on a griddle."
+   },
+   "culturalContext": {
+    "pt": "O mutabbaq, que quer dizer dobrado, é uma comida de rua muito popular no Hejaz, com versões no Iêmen e no Sudeste Asiático, onde é chamado murtabak. A massa é esticada bem fina, recheada com carne moída, ovos e cebolinha, dobrada em envelope e frita na chapa até ficar crocante.",
+    "en": "Mutabbaq, meaning folded, is a very popular street food in the Hejaz, with versions in Yemen and Southeast Asia, where it is called murtabak. The dough is stretched very thin, filled with ground meat, eggs and scallions, folded into an envelope and fried on a griddle until crisp."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 170
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "batidos",
+      "en": "beaten"
+     }
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 30,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, a água, o sal e o óleo e sove até ficar macia. Divida em 4 bolinhas, unte e descanse por 30 minutos.",
+     "en": "Mix the flour, water, salt and oil and knead until soft. Divide into 4 balls, oil them and rest for 30 minutes."
+    },
+    {
+     "pt": "Refogue a cebola e a carne com o sal e a pimenta até cozinhar. Esfrie e misture com os ovos batidos e a cebolinha.",
+     "en": "Sauté the onion and meat with the salt and pepper until cooked. Cool and mix with the beaten eggs and scallions."
+    },
+    {
+     "pt": "Estique cada bolinha sobre a bancada untada até ficar bem fina.",
+     "en": "Stretch each ball on the oiled counter until very thin."
+    },
+    {
+     "pt": "Coloque o recheio no centro e dobre as bordas formando um envelope.",
+     "en": "Place the filling in the center and fold the edges into an envelope."
+    },
+    {
+     "pt": "Frite numa chapa untada por 3 a 4 minutos de cada lado, até dourar. Corte em quadrados.",
+     "en": "Fry on an oiled griddle for 3 to 4 minutes per side, until golden. Cut into squares."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Unte bem a massa e a bancada para esticá-la sem rasgar.",
+     "en": "Oil the dough and counter well to stretch it without tearing."
+    },
+    {
+     "pt": "Frite em fogo médio, para cozinhar o ovo do recheio.",
+     "en": "Fry over medium heat so the egg in the filling cooks."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Murtabak (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Murtabak",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Hejaz",
+    "en": "Hejaz"
+   }
+  },
+  {
+   "id": "sa-kleeja",
+   "category": "sobremesas",
+   "servings": 24,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍪",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Kleeja",
+    "en": "Kleeja (Saudi date cookies)"
+   },
+   "description": {
+    "pt": "Biscoitos de cardamomo e açafrão recheados com pasta de tâmara.",
+    "en": "Cardamom and saffron cookies filled with date paste."
+   },
+   "culturalContext": {
+    "pt": "A kleeja é o biscoito símbolo da região de Qassim, no centro da Arábia Saudita, onde acontece um festival anual dedicado a ele. É servida com café árabe, perfumado com cardamomo.",
+    "en": "Kleeja is the signature cookie of the Qassim region in central Saudi Arabia, which hosts an annual festival dedicated to it. It is served with Arabic coffee scented with cardamom."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 6,
+     "note": {
+      "pt": "moído",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 170,
+     "note": {
+      "pt": "150 g para a massa e 20 g para o recheio",
+      "en": "150 g for the dough and 20 g for the filling"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "tamara",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "sem caroço",
+      "en": "pitted"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o açúcar, o cardamomo, o açafrão, o fermento e o sal. Junte a manteiga derretida e esfregue com os dedos.",
+     "en": "Mix the flour, sugar, cardamom, saffron, baking powder and salt. Add the melted butter and rub in with your fingers."
+    },
+    {
+     "pt": "Adicione o leite aos poucos até formar uma massa macia. Descanse por 20 minutos.",
+     "en": "Add the milk gradually until a soft dough forms. Rest for 20 minutes."
+    },
+    {
+     "pt": "Aqueça as tâmaras sem caroço com a manteiga do recheio e o cardamomo, amassando até virar pasta.",
+     "en": "Warm the pitted dates with the filling butter and cardamom, mashing into a paste."
+    },
+    {
+     "pt": "Abra a massa, espalhe a pasta de tâmara, enrole como rocambole e corte em rodelas de 1,5 cm. Achate levemente.",
+     "en": "Roll out the dough, spread the date paste, roll up like a Swiss roll and cut into 1.5 cm slices. Flatten slightly."
+    },
+    {
+     "pt": "Asse a 180 °C por 18 a 20 minutos.",
+     "en": "Bake at 180 °C for 18 to 20 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Aqueça as tâmaras com um pouco de manteiga para virarem uma pasta fácil de espalhar.",
+     "en": "Warm the dates with a little butter so they turn into an easy-to-spread paste."
+    },
+    {
+     "pt": "Não deixe dourar demais: a kleeja fica dourada clara.",
+     "en": "Don't over-brown: kleeja should be light golden."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kleicha (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kleicha",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Qassim",
+    "en": "Qassim"
+   }
+  },
+  {
+   "id": "sa-margoog",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 40,
+   "cookMinutes": 90,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Margoog",
+    "en": "Margoog (lamb stew with dough)"
+   },
+   "description": {
+    "pt": "Ensopado de cordeiro e legumes com pedaços finos de massa cozidos no próprio caldo.",
+    "en": "Lamb and vegetable stew with thin pieces of dough cooked in the broth."
+   },
+   "culturalContext": {
+    "pt": "O margoog é um prato caseiro do centro da Arábia Saudita, feito em dias frios e no Ramadã. Os quadrados finos de massa cozinham no caldo temperado e engrossam o ensopado.",
+    "en": "Margoog is a home dish of central Saudi Arabia, made on cold days and during Ramadan. The thin squares of dough cook in the spiced broth and thicken the stew."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2130,
+     "note": {
+      "pt": "130 ml para a massa e 2 litros para o caldo",
+      "en": "130 ml for the dough and 2 litres for the broth"
+     }
+    },
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 700
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "limao-persa-seco",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "abobrinha",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "berinjela",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o sal e a água até formar uma massa. Descanse por 30 minutos.",
+     "en": "Mix the flour, salt and water into a dough. Rest for 30 minutes."
+    },
+    {
+     "pt": "Doure o cordeiro no óleo com a cebola. Junte o extrato, o tomate e as especiarias e refogue.",
+     "en": "Brown the lamb in the oil with the onion. Add the tomato paste, tomato and spices and sauté."
+    },
+    {
+     "pt": "Cubra com a água, junte o limão seco furado e cozinhe por 1 hora.",
+     "en": "Cover with the water, add the pierced dried lime and cook for 1 hour."
+    },
+    {
+     "pt": "Adicione a abobrinha, a berinjela e a cenoura em cubos e cozinhe por 15 minutos.",
+     "en": "Add the cubed zucchini, eggplant and carrot and cook for 15 minutes."
+    },
+    {
+     "pt": "Abra a massa bem fina, corte em quadrados e junte ao caldo aos poucos. Cozinhe por 15 minutos, mexendo de vez em quando.",
+     "en": "Roll the dough very thin, cut into squares and add to the broth gradually. Cook for 15 minutes, stirring now and then."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Abra a massa bem fina para cozinhar rápido no caldo.",
+     "en": "Roll the dough very thin so it cooks quickly in the broth."
+    },
+    {
+     "pt": "O limão seco furado solta a acidez sem amargar.",
+     "en": "Piercing the dried lime releases its sourness without bitterness."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Margoog (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Margoog",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sa-masoub",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍌",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Masoub",
+    "en": "Masoub (banana bread mash)"
+   },
+   "description": {
+    "pt": "Pão picado e amassado com banana madura, mel e manteiga, servido com creme por cima.",
+    "en": "Chopped flatbread mashed with ripe banana, honey and butter, served with cream on top."
+   },
+   "culturalContext": {
+    "pt": "O masoub é um café da manhã popular na região de Hejaz, no oeste da Arábia Saudita, e no Iêmen. Lanchonetes especializadas servem o prato com creme (qishta), mel e queijo.",
+    "en": "Masoub is a popular breakfast in the Hejaz region of western Saudi Arabia and in Yemen. Specialist snack shops serve it with cream (qishta), honey and cheese."
+   },
+   "ingredients": [
+    {
+     "id": "massa-de-paratha",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "banana",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "bem maduras",
+      "en": "very ripe"
+     }
+    },
+    {
+     "id": "mel",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 100,
+     "note": {
+      "pt": "batido levemente",
+      "en": "lightly whipped"
+     }
+    },
+    {
+     "id": "queijo-cheddar",
+     "unit": "G",
+     "qty": 30,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça os pães numa frigideira e pique em pedaços pequenos.",
+     "en": "Warm the breads in a pan and chop into small pieces."
+    },
+    {
+     "pt": "Amasse as bananas com metade do mel.",
+     "en": "Mash the bananas with half the honey."
+    },
+    {
+     "pt": "Misture o pão picado com a banana e a manteiga derretida, amassando até ficar homogêneo.",
+     "en": "Mix the chopped bread with the banana and melted butter, mashing until even."
+    },
+    {
+     "pt": "Sirva coberto com o creme, o restante do mel e, se quiser, queijo ralado.",
+     "en": "Serve topped with the cream, the rest of the honey and, if you like, grated cheese."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use bananas bem maduras: elas dão o doce do prato.",
+     "en": "Use very ripe bananas: they bring the sweetness."
+    },
+    {
+     "pt": "Sirva na hora, ainda quente.",
+     "en": "Serve right away, while still warm."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Masoub (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Masoub",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sa-harees",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 180,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Harees",
+    "en": "Harees (wheat and meat porridge)"
+   },
+   "description": {
+    "pt": "Mingau espesso de trigo e carne cozidos por horas até virar um creme, servido com manteiga e canela.",
+    "en": "Thick porridge of wheat and meat cooked for hours into a cream, served with butter and cinnamon."
+   },
+   "culturalContext": {
+    "pt": "O harees é um dos pratos mais antigos da Península Arábica, citado em textos árabes medievais. É servido no Ramadã, no Eid e em casamentos na Arábia Saudita e no Golfo.",
+    "en": "Harees is one of the oldest dishes of the Arabian Peninsula, mentioned in medieval Arabic texts. It is served during Ramadan, at Eid and at weddings in Saudi Arabia and the Gulf."
+   },
+   "ingredients": [
+    {
+     "id": "trigo-partido-grosso",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "ou cordeiro",
+      "en": "or lamb"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    },
+    {
+     "id": "cardamomo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 50,
+     "note": {
+      "pt": "ou ghee",
+      "en": "or ghee"
+     }
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Deixe o trigo de molho por 4 horas e escorra.",
+     "en": "Soak the wheat for 4 hours and drain."
+    },
+    {
+     "pt": "Cozinhe o frango ou cordeiro na água com o cardamomo e a canela em pau por 1 hora. Retire a carne, desfie e descarte os ossos.",
+     "en": "Simmer the chicken or lamb in the water with the cardamom and cinnamon stick for 1 hour. Remove the meat, shred and discard the bones."
+    },
+    {
+     "pt": "Junte o trigo ao caldo e cozinhe em fogo baixo por 1 hora e 30 minutos, mexendo de vez em quando.",
+     "en": "Add the wheat to the broth and cook over low heat for 1 hour 30 minutes, stirring now and then."
+    },
+    {
+     "pt": "Volte a carne e cozinhe por mais 30 minutos, batendo com uma colher de pau até virar um creme liso.",
+     "en": "Return the meat and cook 30 more minutes, beating with a wooden spoon until smooth and creamy."
+    },
+    {
+     "pt": "Sirva com manteiga derretida e canela por cima.",
+     "en": "Serve with melted butter and cinnamon on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata ou amasse vigorosamente no fim: a textura deve ser lisa e elástica.",
+     "en": "Beat or mash vigorously at the end: the texture should be smooth and elastic."
+    },
+    {
+     "pt": "Mexa com frequência no fim para não grudar.",
+     "en": "Stir often near the end so it doesn't stick."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Harees (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Harees",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sa-luqaimat",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍩",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Luqaimat",
+    "en": "Luqaimat (sweet fried dumplings)"
+   },
+   "description": {
+    "pt": "Bolinhas fritas crocantes por fora e macias por dentro, com cardamomo e açafrão, regadas com xarope de tâmara.",
+    "en": "Fried balls, crisp outside and soft inside, with cardamom and saffron, drizzled with date syrup."
+   },
+   "culturalContext": {
+    "pt": "Luqaimat quer dizer pequenas mordidas. É um doce muito servido no Ramadã na Arábia Saudita e no Golfo, regado com xarope de tâmara (dibs) e polvilhado com gergelim.",
+    "en": "Luqaimat means little bites. It is a sweet often served during Ramadan in Saudi Arabia and the Gulf, drizzled with date syrup (dibs) and sprinkled with sesame."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "morna",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "mel",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "ou xarope de tâmara",
+      "en": "or date syrup"
+     }
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o amido, o fermento, o açúcar, o cardamomo e o açafrão. Junte a água morna e bata até ficar uma massa mole e lisa.",
+     "en": "Mix the flour, cornstarch, yeast, sugar, cardamom and saffron. Add the warm water and beat into a soft, smooth batter."
+    },
+    {
+     "pt": "Deixe crescer por 1 hora, até borbulhar.",
+     "en": "Let rise for 1 hour, until bubbly."
+    },
+    {
+     "pt": "Com a mão ou uma colher, solte bolinhas de massa no óleo a 170 °C e frite, girando, até dourarem.",
+     "en": "Using your hand or a spoon, drop balls of batter into oil at 170 °C and fry, turning, until golden."
+    },
+    {
+     "pt": "Escorra e regue com o xarope de tâmara ou mel e polvilhe gergelim.",
+     "en": "Drain and drizzle with date syrup or honey and sprinkle with sesame."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A massa deve ficar mole e cheia de bolhas.",
+     "en": "The batter should be soft and full of bubbles."
+    },
+    {
+     "pt": "Gire as bolinhas no óleo para dourarem por igual.",
+     "en": "Turn the balls in the oil so they brown evenly."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Luqaimat (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Luqaimat",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sa-mandi",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 90,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Mandi",
+    "en": "Mandi (spiced chicken and rice)"
+   },
+   "description": {
+    "pt": "Frango temperado com especiarias, assado sobre arroz basmati que absorve o caldo, com aroma defumado.",
+    "en": "Spiced chicken roasted over basmati rice that absorbs its juices, with a smoky aroma."
+   },
+   "culturalContext": {
+    "pt": "O mandi vem do Hadramaute, no Iêmen, e é hoje um dos pratos mais populares da Arábia Saudita. Tradicionalmente é cozido num buraco no chão (tannour); em casa, um pedaço de carvão em brasa dá o aroma defumado.",
+    "en": "Mandi comes from Hadramawt in Yemen and is now one of Saudi Arabia's most popular dishes. It is traditionally cooked in a pit in the ground (tannour); at home a piece of hot charcoal gives the smoky aroma."
+   },
+   "ingredients": [
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 12
+    },
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1500
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "limao-persa-seco",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "amendoas-laminadas",
+     "unit": "G",
+     "qty": 30,
+     "optional": true
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 30,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o cominho, o coentro, o cardamomo, a cúrcuma, a pimenta-do-reino, a canela e o sal. Esfregue metade no frango com o óleo e deixe por 1 hora.",
+     "en": "Mix the cumin, coriander, cardamom, turmeric, black pepper, cinnamon and salt. Rub half into the chicken with the oil and leave for 1 hour."
+    },
+    {
+     "pt": "Cozinhe o frango na água com a cebola, o limão seco e o cravo por 30 minutos. Retire o frango e guarde o caldo.",
+     "en": "Simmer the chicken in the water with the onion, dried lime and cloves for 30 minutes. Remove the chicken and keep the broth."
+    },
+    {
+     "pt": "Junte ao caldo o arroz lavado e o restante das especiarias e cozinhe até o líquido baixar.",
+     "en": "Add the rinsed rice and the rest of the spices to the broth and cook until the liquid drops."
+    },
+    {
+     "pt": "Arrume o frango sobre o arroz, tampe e cozinhe em fogo mínimo por 20 minutos. Doure o frango no forno quente por 10 minutos.",
+     "en": "Place the chicken on the rice, cover and cook on the lowest heat for 20 minutes. Brown the chicken in a hot oven for 10 minutes."
+    },
+    {
+     "pt": "Sirva o frango sobre o arroz, com amêndoas, passas e molho de tomate picante.",
+     "en": "Serve the chicken on the rice with almonds, raisins and spicy tomato sauce."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Para o defumado, coloque um carvão em brasa numa tigelinha sobre o arroz, regue com óleo e tampe por 5 minutos.",
+     "en": "For smokiness, place a hot coal in a small bowl on the rice, drizzle with oil and cover for 5 minutes."
+    },
+    {
+     "pt": "Lave bem o arroz para os grãos ficarem soltos.",
+     "en": "Rinse the rice well so the grains stay separate."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Mandi (food) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Mandi%20%28food%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Hadramaute",
+    "en": "Hadramawt"
+   }
+  },
+  {
+   "id": "sa-areeka",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍯",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Areeka",
+    "en": "Areeka (Saudi date bread mash)"
+   },
+   "description": {
+    "pt": "Pão integral cozido e amassado com tâmaras e manteiga clarificada, regado com mel.",
+    "en": "Wholemeal flatbread mashed with dates and clarified butter, drizzled with honey."
+   },
+   "culturalContext": {
+    "pt": "A areeka é um prato tradicional do sul da Arábia Saudita, da região de Asir, servido no café da manhã, no inverno e para mulheres após o parto. É comida com as mãos, de uma travessa comum.",
+    "en": "Areeka is a traditional dish of southern Saudi Arabia, from the Asir region, served at breakfast, in winter and for women after childbirth. It is eaten by hand from a shared platter."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "integral",
+      "en": "wholemeal"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 180
+    },
+    {
+     "id": "tamara",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "sem caroço",
+      "en": "pitted"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60,
+     "note": {
+      "pt": "ou ghee",
+      "en": "or ghee"
+     }
+    },
+    {
+     "id": "mel",
+     "unit": "G",
+     "qty": 80
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o sal e a água até formar uma massa macia. Divida em discos e cozinhe numa frigideira seca até dourar dos dois lados.",
+     "en": "Mix the flour, salt and water into a soft dough. Divide into discs and cook in a dry pan until browned on both sides."
+    },
+    {
+     "pt": "Pique o pão ainda quente e amasse com as tâmaras sem caroço até virar uma massa homogênea.",
+     "en": "Chop the hot bread and mash with the pitted dates into an even mass."
+    },
+    {
+     "pt": "Modele um monte numa travessa e faça uma cavidade no centro.",
+     "en": "Shape a mound on a platter and make a well in the centre."
+    },
+    {
+     "pt": "Encha a cavidade com a manteiga derretida e o mel e sirva quente.",
+     "en": "Fill the well with the melted butter and honey and serve hot."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Amasse o pão ainda quente com as tâmaras.",
+     "en": "Mash the bread with the dates while still hot."
+    },
+    {
+     "pt": "Faça uma cavidade no centro para a manteiga e o mel.",
+     "en": "Make a well in the centre for the butter and honey."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Saudi Arabian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Saudi%20Arabian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sa-qahwa",
+   "category": "bebidas",
+   "servings": 6,
+   "prepMinutes": 5,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "☕",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Qahwa (café árabe)",
+    "en": "Qahwa (Arabic coffee)"
+   },
+   "description": {
+    "pt": "Café de torra clara fervido com cardamomo e açafrão, servido em xicrinhas com tâmaras.",
+    "en": "Light-roast coffee boiled with cardamom and saffron, served in small cups with dates."
+   },
+   "culturalContext": {
+    "pt": "O café árabe é símbolo de hospitalidade na Arábia Saudita e no Golfo, servido aos convidados em pequenas xícaras sem alça, sempre com tâmaras. Em 2015 entrou na lista de Patrimônio Imaterial da UNESCO.",
+    "en": "Arabic coffee is a symbol of hospitality in Saudi Arabia and the Gulf, served to guests in small handleless cups, always with dates. In 2015 it was added to UNESCO's Intangible Heritage list."
+   },
+   "ingredients": [
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "cafe-moido",
+     "unit": "G",
+     "qty": 30,
+     "note": {
+      "pt": "de torra clara",
+      "en": "light roast"
+     }
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "moído",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "tamara",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "para servir",
+      "en": "for serving"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva a água, junte o café e cozinhe em fogo baixo por 10 minutos.",
+     "en": "Boil the water, add the coffee and simmer for 10 minutes."
+    },
+    {
+     "pt": "Desligue e espere 2 minutos para o pó assentar.",
+     "en": "Turn off the heat and wait 2 minutes for the grounds to settle."
+    },
+    {
+     "pt": "Coloque o cardamomo moído, o açafrão e o cravo na garrafa térmica (dallah) e despeje o café por cima.",
+     "en": "Put the ground cardamom, saffron and cloves in the flask (dallah) and pour the coffee over."
+    },
+    {
+     "pt": "Deixe em infusão por 5 minutos e sirva em xicrinhas, com tâmaras.",
+     "en": "Steep for 5 minutes and serve in small cups, with dates."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use café de torra bem clara: ele fica dourado, não preto.",
+     "en": "Use very light-roast coffee: it turns golden, not black."
+    },
+    {
+     "pt": "Deixe o pó assentar antes de servir.",
+     "en": "Let the grounds settle before serving."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Arabic coffee (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Arabic%20coffee",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sa-hininy",
+   "category": "sobremesas",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌴",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Hininy",
+    "en": "Hininy (Saudi date and bread sweet)"
+   },
+   "description": {
+    "pt": "Doce de pão integral esfarelado com tâmaras, manteiga clarificada e cardamomo.",
+    "en": "Sweet of crumbled wholemeal bread with dates, clarified butter and cardamom."
+   },
+   "culturalContext": {
+    "pt": "O hininy é um doce de inverno da região de Najd, na Arábia Saudita, feito com tâmaras, um dos alimentos mais importantes da península. É servido com café árabe.",
+    "en": "Hininy is a winter sweet from the Najd region of Saudi Arabia, made with dates, one of the peninsula's most important foods. It is served with Arabic coffee."
+   },
+   "ingredients": [
+    {
+     "id": "pao-de-forma-inteiro",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "fatias integrais",
+      "en": "wholemeal slices"
+     }
+    },
+    {
+     "id": "tamara",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "sem caroço",
+      "en": "pitted"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60,
+     "note": {
+      "pt": "ou ghee",
+      "en": "or ghee"
+     }
+    },
+    {
+     "id": "cardamomo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "moídos",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Esfarele o pão em migalhas finas.",
+     "en": "Crumble the bread into fine crumbs."
+    },
+    {
+     "pt": "Aqueça as tâmaras sem caroço com a manteiga até amolecer e amasse.",
+     "en": "Heat the pitted dates with the butter until soft and mash."
+    },
+    {
+     "pt": "Junte o pão, o cardamomo e o açafrão e misture até formar uma massa.",
+     "en": "Add the bread, cardamom and saffron and mix into a dough."
+    },
+    {
+     "pt": "Pressione num prato.",
+     "en": "Press onto a plate."
+    },
+    {
+     "pt": "Sirva morno, com café.",
+     "en": "Serve warm, with coffee."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use tâmaras macias.",
+     "en": "Use soft dates."
+    },
+    {
+     "pt": "Sirva morno.",
+     "en": "Serve warm."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Saudi Arabian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Saudi%20Arabian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sa-ruz-bukhari",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 90,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Ruz bukhari",
+    "en": "Ruz bukhari (Saudi Bukhari rice)"
+   },
+   "description": {
+    "pt": "Arroz cozido no caldo de frango com tomate, cenoura ralada, especiarias e passas, servido com o frango.",
+    "en": "Rice cooked in chicken broth with tomato, grated carrot, spices and raisins, served with the chicken."
+   },
+   "culturalContext": {
+    "pt": "O ruz bukhari é popular no Hejaz, região de Jidá e Meca. O nome lembra Bukhara, no Uzbequistão, e o prato é aparentado ao plov da Ásia Central.",
+    "en": "Ruz bukhari is popular in the Hejaz, the region of Jeddah and Mecca. The name recalls Bukhara in Uzbekistan, and the dish is related to Central Asian plov."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "cardamomo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "limao-persa-seco",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "raladas",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "amendoas-laminadas",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a cebola no óleo, junte o frango e as especiarias e doure.",
+     "en": "Brown the onion in the oil, add the chicken and spices and brown."
+    },
+    {
+     "pt": "Adicione o tomate, a cenoura ralada e a água e cozinhe por 40 minutos. Retire o frango.",
+     "en": "Add the tomato, grated carrot and water and cook for 40 minutes. Remove the chicken."
+    },
+    {
+     "pt": "Junte o arroz lavado ao caldo e cozinhe tampado em fogo baixo por 25 minutos.",
+     "en": "Add the rinsed rice to the broth and cook covered over low heat for 25 minutes."
+    },
+    {
+     "pt": "Doure o frango no forno a 220 °C por 15 minutos.",
+     "en": "Brown the chicken in the oven at 220 °C for 15 minutes."
+    },
+    {
+     "pt": "Sirva o arroz com as passas, as amêndoas e o frango por cima.",
+     "en": "Serve the rice with the raisins, almonds and chicken on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A cenoura ralada dá cor e doçura ao arroz.",
+     "en": "The grated carrot gives colour and sweetness to the rice."
+    },
+    {
+     "pt": "Doure o frango no forno antes de servir.",
+     "en": "Brown the chicken in the oven before serving."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bukhari rice (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bukhari%20rice",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Hejaz",
+    "en": "Hejaz"
+   }
+  },
+  {
+   "id": "sa-sambosa",
+   "category": "comidas-de-rua",
+   "servings": 20,
+   "prepMinutes": 30,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Sambosa",
+    "en": "Sambosa (Saudi meat triangles)"
+   },
+   "description": {
+    "pt": "Triângulos fritos de massa fina recheados com carne moída temperada, cebola e salsinha.",
+    "en": "Fried triangles of thin pastry filled with spiced minced meat, onion and parsley."
+   },
+   "culturalContext": {
+    "pt": "A sambosa é o salgado mais presente na mesa do iftar, a quebra do jejum do Ramadã, na Arábia Saudita. É parente da samosa indiana e do sambusak árabe.",
+    "en": "Sambosa is the most present savoury on the iftar table, the breaking of the Ramadan fast, in Saudi Arabia. It is related to the Indian samosa and Arab sambusak."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "cardamomo",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "moídos",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "massa-filo",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "ou massa de rolinho primavera",
+      "en": "or spring roll wrappers"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola, junte a carne e as especiarias e cozinhe até secar. Junte a salsinha e esfrie.",
+     "en": "Sauté the onion, add the meat and spices and cook until dry. Add the parsley and cool."
+    },
+    {
+     "pt": "Corte a massa filo em faixas.",
+     "en": "Cut the filo into strips."
+    },
+    {
+     "pt": "Coloque recheio numa ponta e dobre em triângulos até o fim da faixa.",
+     "en": "Put filling at one end and fold into triangles to the end of the strip."
+    },
+    {
+     "pt": "Feche com a pasta de farinha e água.",
+     "en": "Seal with the flour and water paste."
+    },
+    {
+     "pt": "Frite em óleo a 175 °C até dourar.",
+     "en": "Fry in oil at 175 °C until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o recheio esfriar antes de montar.",
+     "en": "Let the filling cool before assembling."
+    },
+    {
+     "pt": "Feche bem com a pasta de farinha e água.",
+     "en": "Seal well with the flour and water paste."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Samosa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Samosa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sa-balaleet",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍜",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Balaleet",
+    "en": "Balaleet (Gulf sweet vermicelli with omelette)"
+   },
+   "description": {
+    "pt": "Aletria doce com açafrão, cardamomo e água de rosas, coberta com uma omelete fina.",
+    "en": "Sweet vermicelli with saffron, cardamom and rose water, topped with a thin omelette."
+   },
+   "culturalContext": {
+    "pt": "O balaleet é um café da manhã doce e salgado dos países do Golfo, incluindo a Arábia Saudita, servido em festas como o Eid.",
+    "en": "Balaleet is a sweet-savoury breakfast of the Gulf countries, including Saudi Arabia, served at celebrations such as Eid."
+   },
+   "ingredients": [
+    {
+     "id": "aletria",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "cardamomo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "moídos",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "agua-de-rosas",
+     "unit": "ML",
+     "qty": 10
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "curcuma",
+     "unit": "PINCH",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Toste a aletria na manteiga até dourar.",
+     "en": "Toast the vermicelli in the butter until golden."
+    },
+    {
+     "pt": "Junte a água, o açúcar, o cardamomo, o açafrão e a água de rosas e cozinhe até secar.",
+     "en": "Add the water, sugar, cardamom, saffron and rose water and cook until dry."
+    },
+    {
+     "pt": "Bata os ovos com uma pitada de sal e de cúrcuma.",
+     "en": "Beat the eggs with a pinch of salt and turmeric."
+    },
+    {
+     "pt": "Frite uma omelete fina.",
+     "en": "Fry a thin omelette."
+    },
+    {
+     "pt": "Sirva a aletria coberta com a omelete.",
+     "en": "Serve the vermicelli topped with the omelette."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste a aletria na manteiga antes de cozinhar.",
+     "en": "Toast the vermicelli in butter before cooking."
+    },
+    {
+     "pt": "A omelete fina contrasta com o doce.",
+     "en": "The thin omelette contrasts with the sweetness."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Balaleet (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Balaleet",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sa-tharid",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 90,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Tharid",
+    "en": "Tharid (Arabian bread and meat stew)"
+   },
+   "description": {
+    "pt": "Pão árabe em pedaços embebido num ensopado de carne e legumes com especiarias e limão seco.",
+    "en": "Torn flatbread soaked in a spiced meat and vegetable stew with dried lime."
+   },
+   "culturalContext": {
+    "pt": "O tharid é um dos pratos mais antigos da península Arábica, citado em tradições do início do Islã. É muito comum no Ramadã na Arábia Saudita.",
+    "en": "Tharid is one of the oldest dishes of the Arabian Peninsula, mentioned in traditions from early Islam. It is very common during Ramadan in Saudi Arabia."
+   },
+   "ingredients": [
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "com osso",
+      "en": "bone-in"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "cardamomo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "limao-persa-seco",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "abobrinha",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "pao-sirio",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a carne com a cebola e as especiarias.",
+     "en": "Brown the meat with the onion and spices."
+    },
+    {
+     "pt": "Junte o tomate, o extrato, o limão seco e a água e cozinhe por 1 hora.",
+     "en": "Add the tomato, paste, dried lime and water and cook for 1 hour."
+    },
+    {
+     "pt": "Adicione a abobrinha, a batata, a cenoura e a abóbora e cozinhe por 25 minutos.",
+     "en": "Add the zucchini, potato, carrot and squash and cook for 25 minutes."
+    },
+    {
+     "pt": "Rasgue o pão no fundo de uma travessa.",
+     "en": "Tear the bread into the bottom of a platter."
+    },
+    {
+     "pt": "Regue com o caldo e cubra com a carne e os legumes.",
+     "en": "Ladle over the broth and top with the meat and vegetables."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Monte na hora de servir para o pão não desmanchar.",
+     "en": "Assemble when serving so the bread doesn't fall apart."
+    },
+    {
+     "pt": "Use pão de véspera.",
+     "en": "Use day-old bread."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Tharid (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Tharid",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sa-gursan",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫓",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Gursan",
+    "en": "Gursan (Najdi bread and meat stew)"
+   },
+   "description": {
+    "pt": "Pão muito fino rasgado e cozido num ensopado de carne e legumes até virar uma mistura espessa.",
+    "en": "Very thin bread torn and cooked in a meat and vegetable stew until it becomes thick."
+   },
+   "culturalContext": {
+    "pt": "O gursan é um prato de Najd, no centro da Arábia Saudita, feito com um pão fino de trigo integral. Era comida de beduínos e de dias frios.",
+    "en": "Gursan is a dish from Najd in central Saudi Arabia, made with a thin wholewheat bread. It was Bedouin food and food for cold days."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "integral",
+      "en": "wholemeal"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500,
+     "note": {
+      "pt": "180 ml na massa e o resto no ensopado",
+      "en": "180 ml in the dough and the rest in the stew"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "abobrinha",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "berinjela",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça uma massa com a farinha, a água e o sal e asse discos bem finos numa chapa seca.",
+     "en": "Make a dough with the flour, water and salt and bake very thin discs on a dry griddle."
+    },
+    {
+     "pt": "Doure a carne com a cebola, junte o tomate, as especiarias e a água e cozinhe por 45 minutos.",
+     "en": "Brown the meat with the onion, add the tomato, spices and water and cook for 45 minutes."
+    },
+    {
+     "pt": "Junte a abobrinha, a berinjela e a pimenta verde e cozinhe por 15 minutos.",
+     "en": "Add the zucchini, eggplant and green chilli and cook for 15 minutes."
+    },
+    {
+     "pt": "Rasgue o pão em pedaços e junte à panela.",
+     "en": "Tear the bread into pieces and add to the pot."
+    },
+    {
+     "pt": "Cozinhe por 5 minutos, mexendo, até o pão absorver o caldo, e sirva.",
+     "en": "Cook for 5 minutes, stirring, until the bread absorbs the broth, and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Abra o pão bem fino.",
+     "en": "Roll the bread very thin."
+    },
+    {
+     "pt": "Mexa até o pão absorver o caldo.",
+     "en": "Stir until the bread absorbs the broth."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Saudi Arabian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Saudi%20Arabian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sa-muhammar",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Muhammar",
+    "en": "Muhammar (Saudi sweet rice)"
+   },
+   "description": {
+    "pt": "Arroz doce-salgado cozido com açúcar ou melado de tâmara, cardamomo e açafrão, servido com peixe.",
+    "en": "Sweet-savoury rice cooked with sugar or date syrup, cardamom and saffron, served with fish."
+   },
+   "culturalContext": {
+    "pt": "O muhammar é tradicional na costa leste da Arábia Saudita e no Bahrein, onde é servido com peixe grelhado ou frito. O arroz fica marrom-dourado e adocicado.",
+    "en": "Muhammar is traditional on Saudi Arabia's east coast and in Bahrain, where it is served with grilled or fried fish. The rice turns golden brown and sweetish."
+   },
+   "ingredients": [
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "tamara",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "batidas com água em pasta",
+      "en": "blended with water into a paste"
+     }
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "agua-de-rosas",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 600,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o arroz em água com sal por 8 minutos e escorra.",
+     "en": "Boil the rice in salted water for 8 minutes and drain."
+    },
+    {
+     "pt": "Derreta a manteiga, junte o açúcar e o melado de tâmaras e deixe caramelizar levemente.",
+     "en": "Melt the butter, add the sugar and date syrup and let caramelise lightly."
+    },
+    {
+     "pt": "Junte o cardamomo, o açafrão dissolvido em água de rosas e o arroz e misture.",
+     "en": "Add the cardamom, saffron dissolved in rosewater and the rice and mix."
+    },
+    {
+     "pt": "Tampe e cozinhe em fogo baixíssimo por 20 minutos.",
+     "en": "Cover and cook over very low heat for 20 minutes."
+    },
+    {
+     "pt": "Sirva com peixe grelhado.",
+     "en": "Serve with grilled fish."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Caramelize levemente o açúcar para dar cor.",
+     "en": "Caramelise the sugar lightly for colour."
+    },
+    {
+     "pt": "Sirva com peixe grelhado.",
+     "en": "Serve with grilled fish."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Muhammar (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Muhammar",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sa-mugalgal",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍖",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Mugalgal",
+    "en": "Mugalgal (Saudi lamb sauté)"
+   },
+   "description": {
+    "pt": "Cubinhos de cordeiro salteados em fogo alto com cebola, tomate, pimenta e especiarias, servidos com pão.",
+    "en": "Small cubes of lamb sautéed over high heat with onion, tomato, chilli and spices, served with bread."
+   },
+   "culturalContext": {
+    "pt": "O mugalgal é um prato de carne salteada da Arábia Saudita, feito no Eid al-Adha com a carne fresca do sacrifício e servido no café da manhã do dia de festa.",
+    "en": "Mugalgal is a sautéed meat dish from Saudi Arabia, made at Eid al-Adha with fresh meat from the sacrifice and served at the holiday breakfast."
+   },
+   "ingredients": [
+    {
+     "id": "pernil-de-cordeiro",
+     "unit": "G",
+     "qty": 700,
+     "note": {
+      "pt": "em cubinhos",
+      "en": "diced"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-dedo-de-moca",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pao-sirio",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o óleo e doure a carne em cubinhos em fogo alto.",
+     "en": "Heat the oil and brown the diced meat over high heat."
+    },
+    {
+     "pt": "Junte a cebola e refogue.",
+     "en": "Add the onion and sauté."
+    },
+    {
+     "pt": "Adicione o tomate, a pimenta, o alho, o cominho, o cardamomo e a pimenta-do-reino.",
+     "en": "Add the tomato, chilli, garlic, cumin, cardamom and black pepper."
+    },
+    {
+     "pt": "Cozinhe por 15 minutos, até a carne ficar macia e o molho secar.",
+     "en": "Cook for 15 minutes, until the meat is tender and the sauce dries."
+    },
+    {
+     "pt": "Sirva com pão e coentro.",
+     "en": "Serve with bread and coriander."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Fogo alto para a carne dourar sem soltar água.",
+     "en": "High heat so the meat browns without releasing water."
+    },
+    {
+     "pt": "Corte a carne em cubos pequenos.",
+     "en": "Cut the meat into small cubes."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Saudi Arabian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Saudi%20Arabian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sa-shurbah",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Shurbah",
+    "en": "Shurbah (Saudi Ramadan soup)"
+   },
+   "description": {
+    "pt": "Sopa encorpada de trigo partido ou aveia com carne de cordeiro, tomate, cardamomo e coentro, típica do Ramadã.",
+    "en": "Hearty soup of cracked wheat or oats with lamb, tomato, cardamom and coriander, typical of Ramadan."
+   },
+   "culturalContext": {
+    "pt": "A shurbah, sopa, é servida na Arábia Saudita e no Golfo no início do jantar do Ramadã, logo depois das tâmaras. A versão mais comum leva trigo partido ou aveia.",
+    "en": "Shurbah, soup, is served in Saudi Arabia and the Gulf at the start of the Ramadan evening meal, right after the dates. The most common version uses cracked wheat or oats."
+   },
+   "ingredients": [
+    {
+     "id": "pernil-de-cordeiro",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "em cubinhos",
+      "en": "diced"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1800
+    },
+    {
+     "id": "trigo-partido-grosso",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "ou aveia em flocos",
+      "en": "or rolled oats"
+     }
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a carne em cubinhos no óleo com a cebola.",
+     "en": "Brown the diced meat in the oil with the onion."
+    },
+    {
+     "pt": "Junte o tomate, a pasta de tomate, o cardamomo, a canela e a pimenta.",
+     "en": "Add the tomato, tomato paste, cardamom, cinnamon and pepper."
+    },
+    {
+     "pt": "Adicione a água e cozinhe por 30 minutos.",
+     "en": "Add the water and simmer for 30 minutes."
+    },
+    {
+     "pt": "Junte o trigo partido lavado e cozinhe por 30 minutos, mexendo de vez em quando, até engrossar.",
+     "en": "Add the rinsed cracked wheat and cook for 30 minutes, stirring now and then, until thick."
+    },
+    {
+     "pt": "Sirva com coentro e limão.",
+     "en": "Serve with coriander and lemon."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa no fim para o trigo não grudar.",
+     "en": "Stir at the end so the wheat doesn't stick."
+    },
+    {
+     "pt": "Sirva com limão.",
+     "en": "Serve with lemon."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Saudi Arabian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Saudi%20Arabian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Hejaz",
+    "en": "Hejaz"
+   }
+  },
+  {
+   "id": "sa-saudi-champagne",
+   "category": "bebidas",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍏",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Saudi champagne",
+    "en": "Saudi champagne (alcohol-free apple punch)"
+   },
+   "description": {
+    "pt": "Bebida sem álcool de suco de maçã com água com gás, fatias de frutas e hortelã, servida em jarra com gelo.",
+    "en": "Alcohol-free drink of apple juice with sparkling water, sliced fruit and mint, served in a jug with ice."
+   },
+   "culturalContext": {
+    "pt": "O Saudi champagne é um ponche sem álcool servido em casamentos e festas na Arábia Saudita e no Golfo, onde o álcool é proibido. O nome é uma brincadeira com o champanhe.",
+    "en": "Saudi champagne is an alcohol-free punch served at weddings and parties in Saudi Arabia and the Gulf, where alcohol is banned. The name is a play on champagne."
+   },
+   "ingredients": [
+    {
+     "id": "maca",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em fatias",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "laranja",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em fatias",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em fatias",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000,
+     "note": {
+      "pt": "1 l de suco de maçã e 1 l de água com gás",
+      "en": "1 l apple juice and 1 l sparkling water"
+     }
+    },
+    {
+     "id": "gelo",
+     "unit": "G",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Coloque as fatias de maçã, laranja e limão numa jarra.",
+     "en": "Put the apple, orange and lemon slices in a jug."
+    },
+    {
+     "pt": "Junte as folhas de hortelã e amasse levemente.",
+     "en": "Add the mint leaves and press lightly."
+    },
+    {
+     "pt": "Adicione o suco de maçã e leve à geladeira por 1 hora.",
+     "en": "Add the apple juice and refrigerate for 1 hour."
+    },
+    {
+     "pt": "Junte a água com gás e o gelo na hora de servir.",
+     "en": "Add the sparkling water and ice when serving."
+    },
+    {
+     "pt": "Sirva em taças.",
+     "en": "Serve in glasses."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte a água com gás só na hora de servir.",
+     "en": "Add the sparkling water only when serving."
+    },
+    {
+     "pt": "Use maçã verde e laranja em fatias finas.",
+     "en": "Use green apple and thinly sliced orange."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Saudi champagne (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Saudi%20champagne",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sa-tamees",
+   "category": "paes-e-salgados",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫓",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Tamees",
+    "en": "Tamees (Saudi sesame flatbread)"
+   },
+   "description": {
+    "pt": "Pão chato grande e macio com sementes de gergelim e nigela, assado em forno muito quente, comido no café da manhã.",
+    "en": "Large, soft flatbread with sesame and nigella seeds, baked in a very hot oven, eaten at breakfast."
+   },
+   "culturalContext": {
+    "pt": "O tamees é muito comido na Arábia Saudita, de origem afegã, trazido por imigrantes do Afeganistão. É vendido quente em padarias pela manhã, com feijão (ful), queijo ou mel.",
+    "en": "Tamees is widely eaten in Saudi Arabia, of Afghan origin, brought by immigrants from Afghanistan. It's sold hot at bakeries in the morning, with beans (ful), cheese or honey."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 320
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "com nigela",
+      "en": "with nigella"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, o fermento, o açúcar, o sal, o óleo e a água morna e sove por 10 minutos.",
+     "en": "Make the dough with the flour, yeast, sugar, salt, oil and warm water and knead for 10 minutes."
+    },
+    {
+     "pt": "Deixe crescer por 1 hora.",
+     "en": "Let rise for 1 hour."
+    },
+    {
+     "pt": "Divida em 3 partes e abra em discos ovais grandes e finos.",
+     "en": "Divide into 3 and roll into large thin ovals."
+    },
+    {
+     "pt": "Marque com os dedos, pincele água e polvilhe gergelim e nigela.",
+     "en": "Dimple with your fingers, brush with water and sprinkle with sesame and nigella."
+    },
+    {
+     "pt": "Asse a 250 °C sobre pedra ou assadeira quente por 8 a 10 minutos.",
+     "en": "Bake at 250 °C on a hot stone or tray for 8 to 10 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Forno no máximo para estufar.",
+     "en": "Oven at maximum so it puffs."
+    },
+    {
+     "pt": "Marque a massa com os dedos antes de assar.",
+     "en": "Dimple the dough with your fingers before baking."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Saudi Arabian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Saudi%20Arabian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sa-haneeth",
+   "category": "pratos-principais",
+   "servings": 8,
+   "prepMinutes": 20,
+   "cookMinutes": 240,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍖",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Haneeth",
+    "en": "Haneeth (Saudi slow-roast lamb)"
+   },
+   "description": {
+    "pt": "Cordeiro temperado com especiarias e assado lentamente, embrulhado e selado, até desmanchar, servido sobre arroz.",
+    "en": "Lamb rubbed with spices and slow-roasted, wrapped and sealed, until falling apart, served over rice."
+   },
+   "culturalContext": {
+    "pt": "O haneeth é um assado lento de cordeiro de origem iemenita, muito comido no sul e no Hejaz da Arábia Saudita. Era cozido em fornos de barro selados.",
+    "en": "Haneeth is a slow-roast lamb dish of Yemeni origin, widely eaten in southern Saudi Arabia and the Hejaz. It was cooked in sealed clay ovens."
+   },
+   "ingredients": [
+    {
+     "id": "pernil-de-cordeiro",
+     "unit": "G",
+     "qty": 2000
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Esfregue o cordeiro com o sal, o cominho, o cardamomo, a cúrcuma, a pimenta-preta, o alho e o limão. Marine por 4 horas.",
+     "en": "Rub the lamb with the salt, cumin, cardamom, turmeric, black pepper, garlic and lemon. Marinate for 4 hours."
+    },
+    {
+     "pt": "Embrulhe em papel-manteiga e papel-alumínio, bem selado.",
+     "en": "Wrap in baking paper and foil, tightly sealed."
+    },
+    {
+     "pt": "Asse a 160 °C por 3 horas e 30 minutos.",
+     "en": "Roast at 160 °C for 3 hours 30 minutes."
+    },
+    {
+     "pt": "Abra e asse a 220 °C por 20 minutos para dourar.",
+     "en": "Open and roast at 220 °C for 20 minutes to brown."
+    },
+    {
+     "pt": "Sirva sobre arroz cozido no caldo do assado, com molho de tomate apimentado.",
+     "en": "Serve over rice cooked in the roasting juices, with spicy tomato sauce."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Sele bem o embrulho.",
+     "en": "Seal the parcel well."
+    },
+    {
+     "pt": "Descubra no fim para dourar.",
+     "en": "Uncover at the end to brown."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haneeth (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haneeth",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Hejaz",
+    "en": "Hejaz"
+   }
+  },
+  {
+   "id": "sa-sobia-hijazi",
+   "category": "bebidas",
+   "servings": 8,
+   "prepMinutes": 15,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 20,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥤",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Sobia hijazi",
+    "en": "Sobia hijazi (Saudi Ramadan drink)"
+   },
+   "description": {
+    "pt": "Bebida fria levemente fermentada de pão ou cevada de molho, açúcar, cardamomo e canela, do Ramadã em Meca e Jeddah.",
+    "en": "Cold, lightly fermented drink of soaked bread or barley, sugar, cardamom and cinnamon, from Ramadan in Mecca and Jeddah."
+   },
+   "culturalContext": {
+    "pt": "A sobia é a bebida do Ramadã no Hejaz, vendida em Jeddah e Meca em garrafas coloridas. A versão saudita é feita com pão ou cevada de molho, diferente da egípcia, de coco.",
+    "en": "Sobia is the Ramadan drink of the Hejaz, sold in Jeddah and Mecca in colourful bottles. The Saudi version is made with soaked bread or barley, unlike Egypt's coconut one."
+   },
+   "ingredients": [
+    {
+     "id": "pao-amanhecido",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "ou cevada",
+      "en": "or barley"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 2,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Deixe o pão ou a cevada de molho na água por 6 horas.",
+     "en": "Soak the bread or barley in the water for 6 hours."
+    },
+    {
+     "pt": "Bata e coe.",
+     "en": "Blend and strain."
+    },
+    {
+     "pt": "Junte o açúcar, o cardamomo, a canela e o fermento e deixe fermentar coberto por 6 horas.",
+     "en": "Add the sugar, cardamom, cinnamon and yeast and ferment covered for 6 hours."
+    },
+    {
+     "pt": "Coe de novo.",
+     "en": "Strain again."
+    },
+    {
+     "pt": "Sirva bem gelada, com corante de fruta se quiser.",
+     "en": "Serve very cold, with fruit colouring if you like."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe fermentar só algumas horas.",
+     "en": "Ferment for only a few hours."
+    },
+    {
+     "pt": "Sirva bem gelada.",
+     "en": "Serve very cold."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sobia (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sobia",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Hejaz",
+    "en": "Hejaz"
+   }
+  }
+ ]
+}

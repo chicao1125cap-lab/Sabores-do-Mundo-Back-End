@@ -1,0 +1,21 @@
+# segredos: NUNCA vão para o GitHub
+.env
+.env.*
+!.env.exemplo
+*.pem
+*.key
+*.p12
+# Java
+target/
+*.class
+*.log
+# SQL gerado pelo gerar_sql_desenvolvimento.py
+*-catalogo-desenvolvimento.sql
+# Python
+__pycache__/
+# editores e sistema
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

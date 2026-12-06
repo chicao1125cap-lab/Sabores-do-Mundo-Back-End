@@ -1,0 +1,3216 @@
+{
+ "country": "SV",
+ "recipes": [
+  {
+   "id": "sv-pupusas",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 60,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫓",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Pupusas revueltas",
+    "en": "Pupusas revueltas"
+   },
+   "description": {
+    "pt": "Discos grossos de massa de milho recheados com queijo e feijão, assados na chapa e servidos com curtido.",
+    "en": "Thick corn dough discs filled with cheese and beans, cooked on the griddle and served with curtido."
+   },
+   "culturalContext": {
+    "pt": "A pupusa é o prato nacional de El Salvador, de origem indígena pipil. É uma tortilha grossa de milho recheada, assada na chapa (comal). Os recheios mais comuns são queijo, feijão e chicharrón; a revuelta mistura os três. Acompanha o curtido, uma conserva de repolho, e molho de tomate. O país tem um Dia Nacional da Pupusa, em novembro.",
+    "en": "The pupusa is El Salvador's national dish, of Indigenous Pipil origin. It is a thick stuffed corn tortilla cooked on the griddle (comal). The most common fillings are cheese, beans and chicharrón; the revuelta mixes all three. It comes with curtido, a cabbage pickle, and tomato sauce. The country has a National Pupusa Day, in November."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-milho-nixtamalizada",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "morna",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "queijo-mussarela",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "feijao-preto",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "cozido e amassado",
+      "en": "cooked and mashed"
+     }
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "fatiado fino",
+      "en": "thinly sliced"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "ralada",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em fatias finas",
+      "en": "thinly sliced"
+     }
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "para o molho",
+      "en": "for the sauce"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 15
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Para o curtido, escalde o repolho por 1 minuto, escorra e misture com a cenoura, a cebola, o vinagre, o orégano e sal. Leve à geladeira.",
+     "en": "For the curtido, blanch the cabbage for 1 minute, drain and mix with the carrot, onion, vinegar, oregano and salt. Refrigerate."
+    },
+    {
+     "pt": "Misture a farinha, o sal e a água até formar uma massa macia que não grude. Divida em 8 bolas.",
+     "en": "Mix the flour, salt and water into a soft dough that doesn't stick. Divide into 8 balls."
+    },
+    {
+     "pt": "Misture o queijo com o feijão amassado.",
+     "en": "Mix the cheese with the mashed beans."
+    },
+    {
+     "pt": "Abra cada bola na palma da mão, faça uma cavidade, recheie, feche e achate até cerca de 1 cm.",
+     "en": "Flatten each ball in your palm, make a hollow, fill, close and flatten to about 1 cm."
+    },
+    {
+     "pt": "Asse numa chapa untada em fogo médio por 4 a 5 minutos de cada lado. Sirva com o curtido e o tomate batido e cozido como molho.",
+     "en": "Cook on a greased griddle over medium heat for 4 to 5 minutes per side. Serve with the curtido and the tomatoes blended and cooked into a sauce."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Molhe as mãos em água com óleo ao modelar: a massa não racha.",
+     "en": "Wet your hands with water and oil while shaping: the dough won't crack."
+    },
+    {
+     "pt": "Faça o curtido um dia antes.",
+     "en": "Make the curtido a day ahead."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/sv-pupusas.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Pupusa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Pupusa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "sv-curtido",
+   "category": "acompanhamentos",
+   "servings": 8,
+   "prepMinutes": 15,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥬",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Curtido",
+    "en": "Curtido"
+   },
+   "description": {
+    "pt": "Conserva fresca de repolho, cenoura e cebola no vinagre com orégano, servida com pupusas.",
+    "en": "Fresh pickle of cabbage, carrot and onion in vinegar with oregano, served with pupusas."
+   },
+   "culturalContext": {
+    "pt": "O curtido é o acompanhamento obrigatório das pupusas em El Salvador: uma conserva levemente fermentada de repolho, cenoura e cebola com vinagre, orégano e pimenta. Fica pronto em poucas horas, mas melhora depois de um ou dois dias na geladeira.",
+    "en": "Curtido is the essential side for pupusas in El Salvador: a lightly fermented pickle of cabbage, carrot and onion with vinegar, oregano and chili. It's ready in a few hours but improves after a day or two in the fridge."
+   },
+   "ingredients": [
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "fatiado fino",
+      "en": "thinly sliced"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "ralada",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em fatias finas",
+      "en": "thinly sliced"
+     }
+    },
+    {
+     "id": "pimenta-dedo-de-moca",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Escalde o repolho fatiado em água fervente por 1 minuto e escorra bem.",
+     "en": "Blanch the sliced cabbage in boiling water for 1 minute and drain well."
+    },
+    {
+     "pt": "Misture com a cenoura ralada, a cebola em fatias finas e a pimenta picada.",
+     "en": "Mix with the grated carrot, thinly sliced onion and chopped chili."
+    },
+    {
+     "pt": "Junte o vinagre, a água, o orégano, o açúcar e o sal.",
+     "en": "Add the vinegar, water, oregano, sugar and salt."
+    },
+    {
+     "pt": "Coloque num pote, aperte bem e cubra.",
+     "en": "Pack into a jar, press down and cover."
+    },
+    {
+     "pt": "Deixe na geladeira por pelo menos 2 horas antes de servir com pupusas.",
+     "en": "Refrigerate for at least 2 hours before serving with pupusas."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Escalde o repolho rapidamente para ficar mais macio.",
+     "en": "Blanch the cabbage briefly to soften it."
+    },
+    {
+     "pt": "Prepare no dia anterior para um sabor mais apurado.",
+     "en": "Make it the day before for a deeper flavor."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Curtido (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Curtido",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-quesadilla-salvadorena",
+   "category": "sobremesas",
+   "servings": 10,
+   "prepMinutes": 15,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Quesadilla salvadoreña",
+    "en": "Quesadilla salvadoreña"
+   },
+   "description": {
+    "pt": "Bolo doce de farinha de arroz com queijo e creme, coberto com gergelim.",
+    "en": "Sweet rice flour cake with cheese and cream, topped with sesame seeds."
+   },
+   "culturalContext": {
+    "pt": "Em El Salvador, a quesadilla não tem nada a ver com a mexicana: é um bolo doce de farinha de arroz feito com queijo duro ralado e creme de leite azedo (crema), e coberto com gergelim. É comida no café da manhã ou no lanche da tarde, com café.",
+    "en": "In El Salvador, quesadilla has nothing to do with the Mexican one: it is a sweet rice flour cake made with grated hard cheese and sour cream (crema), topped with sesame seeds. It is eaten at breakfast or as an afternoon snack, with coffee."
+   },
+   "ingredients": [
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "queijo-meia-cura",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "ralado, ou outro queijo duro",
+      "en": "grated, or another hard cheese"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "farinha-de-arroz",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a manteiga com o açúcar até clarear e junte os ovos um a um.",
+     "en": "Beat the butter with the sugar until pale and add the eggs one at a time."
+    },
+    {
+     "pt": "Acrescente o creme azedo, o queijo ralado e o leite.",
+     "en": "Add the sour cream, grated cheese and milk."
+    },
+    {
+     "pt": "Junte a farinha de arroz peneirada com o fermento e misture até ficar homogêneo.",
+     "en": "Add the rice flour sifted with the baking powder and mix until smooth."
+    },
+    {
+     "pt": "Despeje numa forma untada e polvilhe o gergelim.",
+     "en": "Pour into a greased pan and sprinkle with the sesame seeds."
+    },
+    {
+     "pt": "Asse a 180 °C por 35 a 40 minutos, até dourar.",
+     "en": "Bake at 180 °C for 35 to 40 minutes, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use um queijo firme e salgado: ele contrasta com o doce.",
+     "en": "Use a firm, salty cheese: it contrasts with the sweetness."
+    },
+    {
+     "pt": "O gergelim por cima é indispensável.",
+     "en": "The sesame on top is essential."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Quesadilla salvadoreña (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Quesadilla%20salvadore%C3%B1a",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-yuca-frita-con-chicharron",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 90,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥩",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Yuca frita con chicharrón",
+    "en": "Yuca frita con chicharrón"
+   },
+   "description": {
+    "pt": "Mandioca frita com torresmo de porco, curtido e molho de tomate.",
+    "en": "Fried cassava with crispy pork, curtido and tomato sauce."
+   },
+   "culturalContext": {
+    "pt": "A mandioca frita com chicharrón é uma comida de rua muito popular em El Salvador e em Honduras, vendida em mercados e feiras. A mandioca cozida é frita até ficar crocante e servida com pedaços de porco frito, curtido e um molho de tomate ralo.",
+    "en": "Fried cassava with chicharrón is a very popular street food in El Salvador and Honduras, sold at markets and fairs. The boiled cassava is fried until crispy and served with pieces of fried pork, curtido and a thin tomato sauce."
+   },
+   "ingredients": [
+    {
+     "id": "barriga-suina-com-pele",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 12
+    },
+    {
+     "id": "mandioca",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte a barriga em cubos, cozinhe com a água e o sal até a água secar e deixe dourar na própria gordura por 20 minutos.",
+     "en": "Cut the pork belly into cubes, cook with the water and salt until the water evaporates and let brown in its own fat for 20 minutes."
+    },
+    {
+     "pt": "Cozinhe a mandioca em água salgada até ficar macia, escorra e seque.",
+     "en": "Boil the cassava in salted water until tender, drain and dry."
+    },
+    {
+     "pt": "Frite a mandioca no óleo quente até dourar.",
+     "en": "Fry the cassava in hot oil until golden."
+    },
+    {
+     "pt": "Bata o tomate, a cebola e o pimentão, cozinhe por 10 minutos com sal para fazer o molho.",
+     "en": "Blend the tomato, onion and bell pepper and cook for 10 minutes with salt to make the sauce."
+    },
+    {
+     "pt": "Sirva a mandioca com o chicharrón, o molho de tomate e curtido.",
+     "en": "Serve the cassava with the chicharrón, tomato sauce and curtido."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe a mandioca antes de fritar: ela fica macia por dentro.",
+     "en": "Boil the cassava before frying: it stays soft inside."
+    },
+    {
+     "pt": "Seque bem a carne antes de fritar para estalar.",
+     "en": "Dry the meat well before frying so it crackles."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Yuca frita (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Yuca%20frita",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-panes-con-pollo",
+   "category": "comidas-de-rua",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥖",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Panes con pollo",
+    "en": "Panes con pollo (Salvadoran chicken sandwiches)"
+   },
+   "description": {
+    "pt": "Sanduíches de frango cozido num molho de tomate com sementes e especiarias, com salada e picles.",
+    "en": "Sandwiches of chicken stewed in a tomato sauce with seeds and spices, with salad and pickles."
+   },
+   "culturalContext": {
+    "pt": "Os panes con pollo, também chamados de panes con chumpe quando feitos com peru, são servidos em El Salvador no Natal e em festas. O molho leva sementes de abóbora e gergelim tostadas, um tipo de recado salvadorenho.",
+    "en": "Panes con pollo, also called panes con chumpe when made with turkey, are served in El Salvador at Christmas and celebrations. The sauce uses toasted pumpkin and sesame seeds, a kind of Salvadoran recado."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "semente-de-abobora",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "pimenta-guajillo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pao-de-sanduiche",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "alface",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "rabanete",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "agriao",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o frango em água com sal e metade da cebola por 30 minutos. Guarde o caldo.",
+     "en": "Simmer the chicken in salted water with half the onion for 30 minutes. Keep the broth."
+    },
+    {
+     "pt": "Toste as sementes de abóbora, o gergelim, as pimentas secas, os cravos e a pimenta-da-jamaica numa frigideira seca.",
+     "en": "Toast the pumpkin seeds, sesame, dried chillies, cloves and allspice in a dry pan."
+    },
+    {
+     "pt": "Asse o tomate, o pimentão e o restante da cebola, e bata com as sementes tostadas, o louro e 500 ml do caldo.",
+     "en": "Roast the tomato, pepper and the rest of the onion, and blend with the toasted seeds, the bay leaf and 500 ml of the broth."
+    },
+    {
+     "pt": "Cozinhe o molho com o frango por 20 minutos, até engrossar. Acerte o sal.",
+     "en": "Cook the sauce with the chicken for 20 minutes, until thick. Adjust the salt."
+    },
+    {
+     "pt": "Abra os pães, molhe no molho e recheie com o frango, alface, pepino, rabanete e agrião.",
+     "en": "Split the rolls, dip in the sauce and fill with the chicken, lettuce, cucumber, radish and watercress."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste as sementes e as especiarias numa frigideira seca: é isso que dá profundidade ao molho.",
+     "en": "Toast the seeds and spices in a dry pan: that's what gives the sauce depth."
+    },
+    {
+     "pt": "Molhe o pão no molho antes de rechear.",
+     "en": "Dip the bread in the sauce before filling."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pan con chumpe (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pan%20con%20chumpe",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-empanadas-de-platano",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 30,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍌",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Empanadas de plátano",
+    "en": "Empanadas de plátano (plantain turnovers)"
+   },
+   "description": {
+    "pt": "Bolinhos de banana-da-terra madura recheados com creme de leite e canela, fritos e açucarados.",
+    "en": "Ripe plantain dough filled with milk custard and cinnamon, fried and sugared."
+   },
+   "culturalContext": {
+    "pt": "As empanadas de plátano são um doce de rua de El Salvador e da Guatemala, vendidas em feiras e nas noites de festa. A massa é feita só de banana-da-terra amassada, sem farinha de trigo.",
+    "en": "Empanadas de plátano are a street sweet from El Salvador and Guatemala, sold at fairs and on festival nights. The dough is made only from mashed plantain, with no wheat flour."
+   },
+   "ingredients": [
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "maduras",
+      "en": "ripe"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 110,
+     "note": {
+      "pt": "60 g para o creme e 50 g para polvilhar",
+      "en": "60 g for the custard and 50 g for dusting"
+     }
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe as bananas com casca em água até amolecerem. Descasque e amasse com uma pitada de sal.",
+     "en": "Boil the plantains in their skins until soft. Peel and mash with a pinch of salt."
+    },
+    {
+     "pt": "Misture o leite, o açúcar, o amido, a canela e a baunilha e cozinhe, mexendo, até virar um creme espesso. Deixe esfriar.",
+     "en": "Mix the milk, sugar, cornstarch, cinnamon and vanilla and cook, stirring, into a thick custard. Let cool."
+    },
+    {
+     "pt": "Faça bolinhas com a massa de banana, achate na mão, coloque uma colher de creme e feche em meia-lua.",
+     "en": "Roll the plantain dough into balls, flatten in your hand, add a spoonful of custard and fold into half-moons."
+    },
+    {
+     "pt": "Frite em óleo quente até dourarem.",
+     "en": "Fry in hot oil until golden."
+    },
+    {
+     "pt": "Escorra e passe no açúcar.",
+     "en": "Drain and roll in sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o creme até ficar bem espesso, para não vazar na fritura.",
+     "en": "Cook the custard until very thick so it doesn't leak while frying."
+    },
+    {
+     "pt": "Molhe as mãos para modelar a massa de banana.",
+     "en": "Wet your hands to shape the plantain dough."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Empanada (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Empanada",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-riguas",
+   "category": "comidas-de-rua",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Riguas",
+    "en": "Riguas (Salvadoran fresh corn cakes)"
+   },
+   "description": {
+    "pt": "Bolinhos de milho verde ralado com queijo, assados na chapa sobre folha de bananeira.",
+    "en": "Cakes of grated fresh corn with cheese, griddled on banana leaves."
+   },
+   "culturalContext": {
+    "pt": "As riguas são feitas em El Salvador na época da colheita do milho, com o milho ainda verde. São assadas na chapa sobre folhas de bananeira e comidas com creme e queijo.",
+    "en": "Riguas are made in El Salvador at corn harvest time, with corn that is still green. They are griddled on banana leaves and eaten with cream and cheese."
+   },
+   "ingredients": [
+    {
+     "id": "espiga-de-milho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "verdes e frescas",
+      "en": "fresh sweetcorn"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "fuba",
+     "unit": "G",
+     "qty": 30,
+     "note": {
+      "pt": "se precisar",
+      "en": "if needed"
+     },
+     "optional": true
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "para servir",
+      "en": "for serving"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte os grãos das espigas e bata no processador até virar uma massa grossa.",
+     "en": "Cut the kernels off the cobs and process into a coarse paste."
+    },
+    {
+     "pt": "Misture com o açúcar, o sal, a manteiga derretida e o queijo esfarelado.",
+     "en": "Mix with the sugar, salt, melted butter and crumbled cheese."
+    },
+    {
+     "pt": "Coloque porções de massa sobre pedaços de folha de bananeira ou papel-manteiga e achate.",
+     "en": "Place portions of the mixture on pieces of banana leaf or baking paper and flatten."
+    },
+    {
+     "pt": "Asse numa chapa ou frigideira em fogo médio por 8 a 10 minutos de cada lado, até dourar.",
+     "en": "Cook on a griddle or pan over medium heat for 8 to 10 minutes per side, until golden."
+    },
+    {
+     "pt": "Sirva quentes com creme azedo.",
+     "en": "Serve hot with sour cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use milho verde fresco e leitoso.",
+     "en": "Use fresh, milky sweetcorn."
+    },
+    {
+     "pt": "Se a massa ficar mole, junte um pouco de fubá.",
+     "en": "If the mixture is too soft, add a little cornmeal."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Salvadoran cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Salvadoran%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-pollo-encebollado",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 45,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Pollo encebollado",
+    "en": "Pollo encebollado (chicken with onions)"
+   },
+   "description": {
+    "pt": "Frango ensopado com muita cebola, mostarda, molho inglês e vinagre, servido com arroz.",
+    "en": "Chicken stewed with lots of onion, mustard, Worcestershire sauce and vinegar, served with rice."
+   },
+   "culturalContext": {
+    "pt": "O pollo encebollado é comida de casa em El Salvador e em outros países da América Central. A cebola cozida devagar vira o próprio molho.",
+    "en": "Pollo encebollado is home food in El Salvador and other Central American countries. The slowly cooked onion becomes the sauce itself."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "molho-ingles",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o frango com a mostarda, o molho inglês, o alho, sal e pimenta e deixe por 1 hora.",
+     "en": "Season the chicken with the mustard, Worcestershire sauce, garlic, salt and pepper and leave for 1 hour."
+    },
+    {
+     "pt": "Doure o frango no óleo e reserve.",
+     "en": "Brown the chicken in the oil and set aside."
+    },
+    {
+     "pt": "Na mesma panela, cozinhe a cebola fatiada em fogo baixo por 10 minutos.",
+     "en": "In the same pot, cook the sliced onion over low heat for 10 minutes."
+    },
+    {
+     "pt": "Volte o frango, junte o vinagre, o louro e a água, tampe e cozinhe por 30 minutos.",
+     "en": "Return the chicken, add the vinegar, bay leaf and water, cover and cook for 30 minutes."
+    },
+    {
+     "pt": "Sirva com arroz e tortilhas.",
+     "en": "Serve with rice and tortillas."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use bastante cebola: ela desmancha e engrossa o molho.",
+     "en": "Use plenty of onion: it breaks down and thickens the sauce."
+    },
+    {
+     "pt": "Marine o frango por pelo menos 1 hora.",
+     "en": "Marinate the chicken for at least 1 hour."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Salvadoran cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Salvadoran%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-torrejas",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍞",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Torrejas salvadoreñas",
+    "en": "Salvadoran torrejas"
+   },
+   "description": {
+    "pt": "Fatias de pão empanadas em ovo, fritas e servidas numa calda de rapadura com canela e cravo.",
+    "en": "Bread slices dipped in egg, fried and served in a panela syrup with cinnamon and cloves."
+   },
+   "culturalContext": {
+    "pt": "As torrejas são o doce da Semana Santa em El Salvador, herança das torrijas espanholas. A calda leva rapadura (dulce de atado), canela e cravo.",
+    "en": "Torrejas are the Holy Week sweet in El Salvador, a legacy of Spanish torrijas. The syrup uses panela (dulce de atado), cinnamon and cloves."
+   },
+   "ingredients": [
+    {
+     "id": "rapadura",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "pao-amanhecido",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "em fatias grossas",
+      "en": "in thick slices"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 200
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva a rapadura com a água, a canela e o cravo até virar calda.",
+     "en": "Boil the panela with the water, cinnamon and cloves into a syrup."
+    },
+    {
+     "pt": "Molhe as fatias de pão rapidamente no leite.",
+     "en": "Dip the bread slices quickly in the milk."
+    },
+    {
+     "pt": "Passe nos ovos batidos e frite no óleo até dourarem.",
+     "en": "Dip in the beaten eggs and fry in the oil until golden."
+    },
+    {
+     "pt": "Coloque as torrejas na calda quente e deixe absorver por pelo menos 1 hora.",
+     "en": "Put the torrejas in the hot syrup and let them soak for at least 1 hour."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use pão firme, de véspera.",
+     "en": "Use firm, day-old bread."
+    },
+    {
+     "pt": "Deixe as torrejas na calda por algumas horas antes de servir.",
+     "en": "Leave the torrejas in the syrup for a few hours before serving."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Torrija (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Torrija",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-nuegados",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 25,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍯",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Nuégados",
+    "en": "Nuégados (cassava fritters in syrup)"
+   },
+   "description": {
+    "pt": "Bolinhos fritos de mandioca e queijo, servidos com calda de rapadura e chilate.",
+    "en": "Fried cassava and cheese fritters, served with panela syrup and chilate."
+   },
+   "culturalContext": {
+    "pt": "Os nuégados são um doce da Semana Santa e das festas patronais de El Salvador, servidos com chilate, uma bebida quente de milho sem açúcar, que equilibra o doce da calda.",
+    "en": "Nuégados are a Holy Week and patron saint festival sweet in El Salvador, served with chilate, an unsweetened hot corn drink that balances the sweetness of the syrup."
+   },
+   "ingredients": [
+    {
+     "id": "mandioca",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "rapadura",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a mandioca até ficar macia, tire os fios e amasse.",
+     "en": "Boil the cassava until tender, remove the fibres and mash."
+    },
+    {
+     "pt": "Misture com o queijo ralado, o ovo e uma pitada de sal até formar uma massa.",
+     "en": "Mix with the grated cheese, egg and a pinch of salt into a dough."
+    },
+    {
+     "pt": "Faça bolinhas achatadas e frite no óleo até dourarem.",
+     "en": "Shape flattened balls and fry in the oil until golden."
+    },
+    {
+     "pt": "Ferva a rapadura com a água e a canela até virar calda.",
+     "en": "Boil the panela with the water and cinnamon into a syrup."
+    },
+    {
+     "pt": "Sirva os nuégados regados com a calda.",
+     "en": "Serve the nuégados drizzled with the syrup."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esprema bem a mandioca cozida antes de amassar.",
+     "en": "Squeeze the cooked cassava well before mashing."
+    },
+    {
+     "pt": "Frite em óleo médio para cozinhar por dentro.",
+     "en": "Fry in medium-hot oil so the inside cooks."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Nuégado (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Nu%C3%A9gado",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-casamiento",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Casamiento",
+    "en": "Casamiento (Salvadoran rice and beans)"
+   },
+   "description": {
+    "pt": "Arroz e feijão vermelho fritos juntos com cebola e pimentão até ficarem levemente crocantes.",
+    "en": "Rice and red beans fried together with onion and pepper until lightly crisp."
+   },
+   "culturalContext": {
+    "pt": "Casamiento quer dizer casamento: a união do arroz e do feijão. Em El Salvador, é feito com sobras do dia anterior e servido no café da manhã com ovos, creme e banana frita.",
+    "en": "Casamiento means marriage: the union of rice and beans. In El Salvador it is made with the previous day's leftovers and served at breakfast with eggs, cream and fried plantain."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "feijao-vermelho",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "cozido",
+      "en": "cooked"
+     }
+    },
+    {
+     "id": "arroz-cozido",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "do dia anterior",
+      "en": "day-old"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola e o pimentão no óleo até amaciar.",
+     "en": "Sauté the onion and pepper in the oil until soft."
+    },
+    {
+     "pt": "Junte o feijão escorrido e amasse um pouco.",
+     "en": "Add the drained beans and mash a little."
+    },
+    {
+     "pt": "Adicione o arroz e misture bem.",
+     "en": "Add the rice and mix well."
+    },
+    {
+     "pt": "Frite em fogo médio, sem mexer muito, por 8 minutos, até formar crosta.",
+     "en": "Fry over medium heat, without stirring much, for 8 minutes, until a crust forms."
+    },
+    {
+     "pt": "Sirva com ovos, creme e banana frita.",
+     "en": "Serve with eggs, cream and fried plantain."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use arroz e feijão do dia anterior.",
+     "en": "Use day-old rice and beans."
+    },
+    {
+     "pt": "Deixe formar uma crosta no fundo antes de mexer.",
+     "en": "Let a crust form on the bottom before stirring."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Casamiento (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Casamiento",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-semita",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 25,
+   "cookMinutes": 35,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍍",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Semita",
+    "en": "Semita (Salvadoran pineapple bar)"
+   },
+   "description": {
+    "pt": "Bolo-torta de massa simples recheado com doce de abacaxi caseiro, coberto e assado.",
+    "en": "Simple pastry bar filled with homemade pineapple jam, covered and baked."
+   },
+   "culturalContext": {
+    "pt": "A semita é um doce de padaria de El Salvador, vendido com café. Há a semita alta, mais fofa, e a pacha, mais fina; o recheio clássico é de abacaxi ou de rapadura.",
+    "en": "Semita is a bakery sweet of El Salvador, sold with coffee. There is semita alta, fluffier, and semita pacha, thinner; the classic filling is pineapple or panela."
+   },
+   "ingredients": [
+    {
+     "id": "abacaxi",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 230,
+     "note": {
+      "pt": "150 g no doce e 80 g na massa",
+      "en": "150 g in the jam and 80 g in the dough"
+     }
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "1 na massa e 1 para pincelar",
+      "en": "1 in the dough and 1 for brushing"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 100
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o abacaxi picado com o açúcar e a canela até secar e virar doce. Esfrie.",
+     "en": "Cook the chopped pineapple with the sugar and cinnamon until dry and jammy. Cool."
+    },
+    {
+     "pt": "Misture a farinha, o açúcar, o fermento e o sal, junte a manteiga e esfarele, depois o ovo e o leite até formar uma massa.",
+     "en": "Mix the flour, sugar, baking powder and salt, rub in the butter, then add the egg and milk to form a dough."
+    },
+    {
+     "pt": "Forre uma forma de 20 x 30 cm com metade da massa e espalhe o doce.",
+     "en": "Line a 20 x 30 cm tin with half the dough and spread the jam."
+    },
+    {
+     "pt": "Cubra com a outra metade e pincele ovo.",
+     "en": "Cover with the other half and brush with egg."
+    },
+    {
+     "pt": "Asse a 180 °C por 30 a 35 minutos. Esfrie e corte.",
+     "en": "Bake at 180 °C for 30 to 35 minutes. Cool and cut."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o abacaxi até secar bem para não encharcar a massa.",
+     "en": "Cook the pineapple until quite dry so it doesn't soak the pastry."
+    },
+    {
+     "pt": "Espere esfriar para cortar.",
+     "en": "Wait until it cools to cut."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Salvadoran cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Salvadoran%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-salpicon",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥗",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Salpicón salvadoreño",
+    "en": "Salpicón salvadoreño (Salvadoran minced beef salad)"
+   },
+   "description": {
+    "pt": "Carne bovina cozida e picada bem fino com rabanete, cebola, hortelã e limão, servida fria.",
+    "en": "Boiled beef chopped very fine with radish, onion, mint and lime, served cold."
+   },
+   "culturalContext": {
+    "pt": "O salpicón salvadoreño é um prato fresco de carne picada, servido com arroz, feijão e tortillas. A hortelã e o rabanete dão o frescor característico.",
+    "en": "Salvadoran salpicón is a fresh dish of minced beef, served with rice, beans and tortillas. Mint and radish give its characteristic freshness."
+   },
+   "ingredients": [
+    {
+     "id": "alcatra",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "rabanete",
+     "unit": "UNIT",
+     "qty": 8
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "tortilla-de-milho",
+     "unit": "UNIT",
+     "qty": 8,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne na água com sal até ficar macia. Esfrie.",
+     "en": "Boil the beef in salted water until tender. Cool."
+    },
+    {
+     "pt": "Pique a carne bem fino.",
+     "en": "Chop the beef very finely."
+    },
+    {
+     "pt": "Misture com o rabanete, a cebola e a hortelã picados.",
+     "en": "Mix with the chopped radish, onion and mint."
+    },
+    {
+     "pt": "Tempere com o suco de limão e o sal.",
+     "en": "Dress with the lime juice and salt."
+    },
+    {
+     "pt": "Sirva frio com arroz, feijão e tortillas.",
+     "en": "Serve cold with rice, beans and tortillas."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pique a carne bem miúda, quase moída.",
+     "en": "Chop the beef very finely, almost minced."
+    },
+    {
+     "pt": "Tempere com limão na hora de servir.",
+     "en": "Dress with lime just before serving."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Salpicón (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Salpic%C3%B3n",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-huevos-picados",
+   "category": "cafe-da-manha",
+   "servings": 2,
+   "prepMinutes": 10,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍳",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Huevos picados",
+    "en": "Huevos picados (Salvadoran scrambled eggs)"
+   },
+   "description": {
+    "pt": "Ovos mexidos com tomate, cebola e pimentão, servidos com feijão frito, creme, queijo e banana-da-terra.",
+    "en": "Eggs scrambled with tomato, onion and bell pepper, served with refried beans, cream, cheese and plantain."
+   },
+   "culturalContext": {
+    "pt": "Os huevos picados são o centro do desayuno típico salvadoreño, o café da manhã completo com feijão, creme, queijo, banana-da-terra frita e tortillas.",
+    "en": "Huevos picados are the centrepiece of the typical Salvadoran breakfast, complete with beans, cream, cheese, fried plantain and tortillas."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "madura",
+      "en": "ripe"
+     }
+    },
+    {
+     "id": "feijao-vermelho",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "frito e amassado",
+      "en": "refried"
+     }
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola, o tomate e o pimentão picados no óleo.",
+     "en": "Sauté the chopped onion, tomato and pepper in the oil."
+    },
+    {
+     "pt": "Junte os ovos batidos com sal.",
+     "en": "Add the eggs beaten with salt."
+    },
+    {
+     "pt": "Mexa em fogo baixo até firmar, mantendo cremoso.",
+     "en": "Stir over low heat until set, keeping them creamy."
+    },
+    {
+     "pt": "Frite a banana-da-terra em fatias.",
+     "en": "Fry the sliced plantain."
+    },
+    {
+     "pt": "Sirva com feijão, creme, queijo, banana e tortillas.",
+     "en": "Serve with beans, cream, cheese, plantain and tortillas."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Refogue os legumes antes dos ovos.",
+     "en": "Sauté the vegetables before the eggs."
+    },
+    {
+     "pt": "Mantenha os ovos cremosos.",
+     "en": "Keep the eggs creamy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Salvadoran cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Salvadoran%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-mango-con-alguashte",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 5,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥭",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Mango verde con alguashte",
+    "en": "Mango verde con alguashte (green mango with pumpkin seed powder)"
+   },
+   "description": {
+    "pt": "Manga verde em fatias com sal, limão e alguashte, o pó de semente de abóbora torrada.",
+    "en": "Sliced green mango with salt, lime and alguashte, toasted pumpkin seed powder."
+   },
+   "culturalContext": {
+    "pt": "A manga verde com alguashte é vendida em saquinhos por ambulantes em El Salvador. O alguashte, semente de abóbora torrada e moída, é um tempero de origem indígena.",
+    "en": "Green mango with alguashte is sold in little bags by street vendors in El Salvador. Alguashte, toasted ground pumpkin seeds, is a seasoning of Indigenous origin."
+   },
+   "ingredients": [
+    {
+     "id": "semente-de-abobora",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "manga",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "verdes",
+      "en": "green"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "PINCH",
+     "qty": 1,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Torre as sementes de abóbora numa frigideira seca até estalarem.",
+     "en": "Toast the pumpkin seeds in a dry pan until they pop."
+    },
+    {
+     "pt": "Moa com o sal até virar um pó grosso.",
+     "en": "Grind with the salt into a coarse powder."
+    },
+    {
+     "pt": "Descasque a manga e corte em tiras.",
+     "en": "Peel the mango and cut into strips."
+    },
+    {
+     "pt": "Regue com o suco de limão.",
+     "en": "Drizzle with the lime juice."
+    },
+    {
+     "pt": "Polvilhe o alguashte e um pouco de pimenta e sirva.",
+     "en": "Sprinkle with the alguashte and a little chilli and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use manga bem verde e firme.",
+     "en": "Use very green, firm mango."
+    },
+    {
+     "pt": "Torre as sementes até estalarem.",
+     "en": "Toast the seeds until they pop."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Salvadoran cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Salvadoran%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-pan-con-chumpe",
+   "category": "pratos-principais",
+   "servings": 8,
+   "prepMinutes": 30,
+   "cookMinutes": 150,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🦃",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Pan con chumpe",
+    "en": "Pan con chumpe (Salvadoran turkey sandwich)"
+   },
+   "description": {
+    "pt": "Sanduíche de peru assado num molho de tomate, sementes torradas e especiarias, com alface, rabanete e pepino.",
+    "en": "Sandwich of roast turkey in a sauce of tomato, toasted seeds and spices, with lettuce, radish and cucumber."
+   },
+   "culturalContext": {
+    "pt": "O pan con chumpe é o prato do Natal e das festas em El Salvador. Chumpe é o nome local do peru, cozido num molho chamado recaudo.",
+    "en": "Pan con chumpe is the Christmas and festive dish of El Salvador. Chumpe is the local name for turkey, cooked in a sauce called recaudo."
+   },
+   "ingredients": [
+    {
+     "id": "peru-coxa",
+     "unit": "G",
+     "qty": 1500
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "semente-de-abobora",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "pimenta-seca-inteira",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 5
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "baguete",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alface",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "rabanete",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Asse o peru temperado com sal, alho e mostarda a 180 °C por 2 horas.",
+     "en": "Roast the turkey seasoned with salt, garlic and mustard at 180 °C for 2 hours."
+    },
+    {
+     "pt": "Torre as sementes de abóbora, o gergelim, a pimenta seca, o louro e o cravo.",
+     "en": "Toast the pumpkin seeds, sesame, dried chilli, bay leaf and cloves."
+    },
+    {
+     "pt": "Bata com o tomate, a cebola, o alho e um pouco de caldo do peru e cozinhe por 15 minutos.",
+     "en": "Blend with the tomato, onion, garlic and some turkey juices and cook for 15 minutes."
+    },
+    {
+     "pt": "Desfie o peru e junte ao molho.",
+     "en": "Shred the turkey and add to the sauce."
+    },
+    {
+     "pt": "Recheie o pão com o peru, o molho, alface, rabanete e pepino.",
+     "en": "Fill the bread with the turkey, sauce, lettuce, radish and cucumber."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Torre as sementes e especiarias para dar sabor ao molho.",
+     "en": "Toast the seeds and spices to flavour the sauce."
+    },
+    {
+     "pt": "Use o molho para molhar o pão.",
+     "en": "Use the sauce to moisten the bread."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Panes con pollo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Panes%20con%20pollo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-sopa-de-gallina-india",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 90,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sopa de gallina india",
+    "en": "Sopa de gallina india (Salvadoran hen soup)"
+   },
+   "description": {
+    "pt": "Sopa de galinha caipira com mandioca, chuchu, milho, batata e hortelã, servida com arroz e tortillas.",
+    "en": "Free-range hen soup with cassava, chayote, corn, potato and mint, served with rice and tortillas."
+   },
+   "culturalContext": {
+    "pt": "A sopa de gallina india, de galinha criada solta, é um prato de domingo em El Salvador, servido com arroz, tortillas e limão.",
+    "en": "Sopa de gallina india, made with free-range hen, is a Sunday dish in El Salvador, served with rice, tortillas and lime."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1500,
+     "note": {
+      "pt": "de preferência galinha caipira",
+      "en": "ideally free-range hen"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3000
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "mandioca",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "espiga-de-milho",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "chuchu",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "tortilla-de-milho",
+     "unit": "UNIT",
+     "qty": 8,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a galinha em pedaços no óleo.",
+     "en": "Brown the hen pieces in the oil."
+    },
+    {
+     "pt": "Junte a água, a cebola, o alho, o tomate e o pimentão e cozinhe por 1 hora.",
+     "en": "Add the water, onion, garlic, tomato and pepper and simmer for 1 hour."
+    },
+    {
+     "pt": "Adicione a mandioca e o milho e cozinhe por 15 minutos.",
+     "en": "Add the cassava and corn and cook for 15 minutes."
+    },
+    {
+     "pt": "Junte a batata e o chuchu e cozinhe por mais 15 minutos.",
+     "en": "Add the potato and chayote and cook 15 more minutes."
+    },
+    {
+     "pt": "Finalize com hortelã e sirva com arroz e tortillas.",
+     "en": "Finish with mint and serve with rice and tortillas."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Doure a galinha antes para dar cor ao caldo.",
+     "en": "Brown the hen first to colour the broth."
+    },
+    {
+     "pt": "Junte os legumes por tempo de cozimento.",
+     "en": "Add the vegetables in order of cooking time."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Salvadoran cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Salvadoran%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-pastelitos-de-carne",
+   "category": "comidas-de-rua",
+   "servings": 12,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Pastelitos de carne",
+    "en": "Pastelitos de carne (Salvadoran corn turnovers)"
+   },
+   "description": {
+    "pt": "Pastéis fritos de massa de milho tingida com urucum, recheados com carne moída e legumes, servidos com curtido.",
+    "en": "Fried turnovers of annatto-coloured corn dough filled with minced meat and vegetables, served with curtido."
+   },
+   "culturalContext": {
+    "pt": "Os pastelitos são vendidos à tarde em El Salvador, junto com pupusas e outros antojitos. A massa de milho com urucum fica alaranjada e crocante.",
+    "en": "Pastelitos are sold in the afternoon in El Salvador, along with pupusas and other antojitos. The annatto corn dough turns orange and crisp."
+   },
+   "ingredients": [
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-milho-nixtamalizada",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "morna",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "pasta-de-urucum",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a carne com a cebola, o tomate, a batata e a cenoura em cubinhos até cozinhar e secar.",
+     "en": "Sauté the meat with the onion, tomato and diced potato and carrot until cooked and dry."
+    },
+    {
+     "pt": "Misture a farinha de milho com a água morna, o urucum e o sal até formar uma massa.",
+     "en": "Mix the corn flour with the warm water, annatto and salt into a dough."
+    },
+    {
+     "pt": "Abra discos finos sobre plástico, recheie e feche em meia-lua.",
+     "en": "Roll thin discs on plastic, fill and fold into half-moons."
+    },
+    {
+     "pt": "Frite em óleo a 175 °C até dourar.",
+     "en": "Fry in oil at 175 °C until golden."
+    },
+    {
+     "pt": "Sirva com curtido e molho de tomate.",
+     "en": "Serve with curtido and tomato sauce."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Abra a massa sobre plástico para fechar sem rachar.",
+     "en": "Roll the dough on plastic so it closes without cracking."
+    },
+    {
+     "pt": "Sirva com curtido e molho de tomate.",
+     "en": "Serve with curtido and tomato sauce."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Salvadoran cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Salvadoran%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-tamales-de-elote",
+   "category": "cafe-da-manha",
+   "servings": 12,
+   "prepMinutes": 30,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Tamales de elote",
+    "en": "Tamales de elote (Salvadoran sweet corn tamales)"
+   },
+   "description": {
+    "pt": "Tamales doces de milho verde batido com manteiga, açúcar e sal, cozidos na palha, servidos com creme.",
+    "en": "Sweet tamales of fresh corn blended with butter, sugar and salt, cooked in husks, served with cream."
+   },
+   "culturalContext": {
+    "pt": "Os tamales de elote são feitos em El Salvador na época da colheita do milho e comidos no café da manhã ou no fim da tarde com creme e café.",
+    "en": "Tamales de elote are made in El Salvador at corn harvest time and eaten at breakfast or in the late afternoon with cream and coffee."
+   },
+   "ingredients": [
+    {
+     "id": "espiga-de-milho",
+     "unit": "UNIT",
+     "qty": 8,
+     "note": {
+      "pt": "com as palhas",
+      "en": "with husks"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Debulhe o milho e guarde as palhas mais macias.",
+     "en": "Shuck the corn and keep the softest husks."
+    },
+    {
+     "pt": "Bata o milho com o leite, a manteiga derretida, o açúcar e o sal até ficar uma pasta grossa.",
+     "en": "Blend the corn with the milk, melted butter, sugar and salt into a thick paste."
+    },
+    {
+     "pt": "Coloque porções da massa nas palhas e dobre, fechando.",
+     "en": "Put portions of the paste in the husks and fold to close."
+    },
+    {
+     "pt": "Arrume em pé numa panela com um pouco de água e cozinhe tampado por 1 hora.",
+     "en": "Stand upright in a pot with a little water and cook covered for 1 hour."
+    },
+    {
+     "pt": "Sirva com creme azedo.",
+     "en": "Serve with sour cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Guarde as palhas ao debulhar o milho.",
+     "en": "Keep the husks when shucking the corn."
+    },
+    {
+     "pt": "Não encha demais as palhas.",
+     "en": "Don't overfill the husks."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Tamale (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Tamale",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-chilate",
+   "category": "bebidas",
+   "servings": 6,
+   "prepMinutes": 5,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 20,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Chilate",
+    "en": "Chilate (Salvadoran toasted corn drink)"
+   },
+   "description": {
+    "pt": "Bebida quente e espessa de milho tostado com gengibre e pimenta-da-jamaica, servida com doces.",
+    "en": "Thick hot drink of toasted corn with ginger and allspice, served with sweets."
+   },
+   "culturalContext": {
+    "pt": "O chilate é uma bebida indígena de El Salvador, sem açúcar, servida quente com nuégados, banana cozida em calda ou camote. É tradicional na Quaresma.",
+    "en": "Chilate is an Indigenous drink of El Salvador, unsweetened, served hot with nuégados, plantain in syrup or sweet potato. It's traditional in Lent."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-milho-nixtamalizada",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500,
+     "note": {
+      "pt": "300 ml fria e 1200 ml para cozinhar",
+      "en": "300 ml cold and 1200 ml to cook"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 3
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Toste a farinha de milho numa frigideira seca até dourar.",
+     "en": "Toast the corn flour in a dry pan until golden."
+    },
+    {
+     "pt": "Dissolva na água fria.",
+     "en": "Dissolve in the cold water."
+    },
+    {
+     "pt": "Junte a água restante, o gengibre e a pimenta-da-jamaica.",
+     "en": "Add the remaining water, the ginger and the allspice."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo, mexendo, por 15 minutos, até engrossar.",
+     "en": "Cook over low heat, stirring, for 15 minutes, until thick."
+    },
+    {
+     "pt": "Coe e sirva quente com doces.",
+     "en": "Strain and serve hot with sweets."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste o milho até ficar dourado.",
+     "en": "Toast the corn until golden."
+    },
+    {
+     "pt": "Sirva sem açúcar, com doces ao lado.",
+     "en": "Serve unsweetened, with sweets on the side."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chilate (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Chilate",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-tamales-pisques",
+   "category": "pratos-principais",
+   "servings": 12,
+   "prepMinutes": 40,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫔",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Tamales pisques",
+    "en": "Tamales pisques (Salvadoran bean tamales)"
+   },
+   "description": {
+    "pt": "Tamales salvadorenhos de massa de milho recheados com feijão refrito, cozidos em folha.",
+    "en": "Salvadoran corn masa tamales filled with refried beans, cooked in leaves."
+   },
+   "culturalContext": {
+    "pt": "Os tamales pisques são os tamales mais simples de El Salvador, recheados com feijão. São comidos no café da manhã ou à noite com creme e café.",
+    "en": "Tamales pisques are El Salvador's simplest tamales, filled with beans. They're eaten at breakfast or in the evening with cream and coffee."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-milho-nixtamalizada",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "caldo-de-legumes",
+     "unit": "ML",
+     "qty": 700
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "feijao-preto",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "refrito",
+      "en": "refried"
+     }
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a farinha de milho com o caldo, o óleo e o sal até ficar uma massa macia.",
+     "en": "Beat the corn flour with the stock, oil and salt into a soft dough."
+    },
+    {
+     "pt": "Espalhe porções de massa sobre folhas ou papel.",
+     "en": "Spread portions of dough on leaves or paper."
+    },
+    {
+     "pt": "Coloque uma faixa de feijão refrito no centro.",
+     "en": "Put a strip of refried beans in the centre."
+    },
+    {
+     "pt": "Enrole fechando as pontas.",
+     "en": "Roll up, closing the ends."
+    },
+    {
+     "pt": "Cozinhe no vapor por 1 hora e sirva com creme.",
+     "en": "Steam for 1 hour and serve with cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Feijão bem espesso para não escorrer.",
+     "en": "Use very thick beans so they don't run."
+    },
+    {
+     "pt": "Sem folha de bananeira, use papel-manteiga e alumínio.",
+     "en": "Without banana leaves, use baking paper and foil."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Tamale (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Tamale",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-horchata",
+   "category": "bebidas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥛",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Horchata salvadoreña",
+    "en": "Horchata salvadoreña (Salvadoran horchata)"
+   },
+   "description": {
+    "pt": "Bebida gelada de sementes de morro, arroz, cacau, canela e gergelim tostados e moídos, com leite e açúcar.",
+    "en": "Iced drink of toasted and ground morro seeds, rice, cocoa, cinnamon and sesame, with milk and sugar."
+   },
+   "culturalContext": {
+    "pt": "A horchata de El Salvador é diferente da mexicana: leva sementes de morro, fruto de uma árvore local, além de arroz, cacau e especiarias tostados. É vendida em pó nos mercados.",
+    "en": "El Salvador's horchata differs from Mexico's: it uses morro seeds, from a local tree fruit, plus toasted rice, cocoa and spices. It's sold as powder at markets."
+   },
+   "ingredients": [
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "amendoim-torrado",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cacau-em-po",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "gelo",
+     "unit": "G",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Toste o arroz, o gergelim, o amendoim e a canela numa frigideira seca.",
+     "en": "Toast the rice, sesame, peanuts and cinnamon in a dry pan."
+    },
+    {
+     "pt": "Moa tudo com o cacau até virar pó.",
+     "en": "Grind everything with the cocoa into powder."
+    },
+    {
+     "pt": "Deixe de molho na água por 2 horas.",
+     "en": "Soak in the water for 2 hours."
+    },
+    {
+     "pt": "Bata, coe e junte o leite e o açúcar.",
+     "en": "Blend, strain and add the milk and sugar."
+    },
+    {
+     "pt": "Sirva com gelo.",
+     "en": "Serve over ice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste os ingredientes secos separadamente.",
+     "en": "Toast the dry ingredients separately."
+    },
+    {
+     "pt": "Sem sementes de morro, use mais gergelim e amendoim.",
+     "en": "Without morro seeds, use more sesame and peanuts."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Horchata (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Horchata",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-sopa-de-frijoles",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 90,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sopa de frijoles",
+    "en": "Sopa de frijoles (Salvadoran bean soup)"
+   },
+   "description": {
+    "pt": "Sopa de feijão-vermelho com costelinha de porco, ovos escalfados no caldo, cebola e coentro.",
+    "en": "Red bean soup with pork ribs, eggs poached in the broth, onion and coriander."
+   },
+   "culturalContext": {
+    "pt": "A sopa de frijoles é comida de casa em El Salvador, servida com tortilhas, queijo e creme. Os ovos são quebrados no caldo quente no fim.",
+    "en": "Sopa de frijoles is home food in El Salvador, served with tortillas, cheese and cream. The eggs are cracked into the hot broth at the end."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-vermelho",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "costela-suina-fresca",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "tortilla-de-milho",
+     "unit": "UNIT",
+     "qty": 12
+    },
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 100
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o feijão com a costelinha, a cebola e o alho por 1 hora e 15 minutos.",
+     "en": "Simmer the beans with the ribs, onion and garlic for 1 hour 15 minutes."
+    },
+    {
+     "pt": "Junte o pimentão, o tomate, o coentro e o sal e cozinhe por 10 minutos.",
+     "en": "Add the pepper, tomato, coriander and salt and cook for 10 minutes."
+    },
+    {
+     "pt": "Quebre os ovos no caldo quente.",
+     "en": "Crack the eggs into the hot broth."
+    },
+    {
+     "pt": "Cozinhe por 4 minutos, sem mexer, até as claras firmarem.",
+     "en": "Cook for 4 minutes, without stirring, until the whites set."
+    },
+    {
+     "pt": "Sirva com tortilhas, queijo e creme.",
+     "en": "Serve with tortillas, cheese and cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Quebre os ovos direto no caldo, sem mexer.",
+     "en": "Crack the eggs straight into the broth, without stirring."
+    },
+    {
+     "pt": "Sirva com tortilhas e creme.",
+     "en": "Serve with tortillas and cream."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Salvadoran cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Salvadoran%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-sopa-de-res",
+   "category": "sopas",
+   "servings": 8,
+   "prepMinutes": 20,
+   "cookMinutes": 150,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sopa de res",
+    "en": "Sopa de res (Salvadoran beef soup)"
+   },
+   "description": {
+    "pt": "Sopa de costela bovina com milho em espiga, mandioca, chuchu, repolho, cenoura e banana-da-terra, servida com tortilhas.",
+    "en": "Beef rib soup with corn on the cob, cassava, chayote, cabbage, carrot and plantain, served with tortillas."
+   },
+   "culturalContext": {
+    "pt": "A sopa de res é um almoço de fim de semana em El Salvador, com caldo farto e legumes grandes. É servida com arroz, tortilhas e limão.",
+    "en": "Sopa de res is a weekend lunch in El Salvador, with plenty of broth and large vegetables. It's served with rice, tortillas and lime."
+   },
+   "ingredients": [
+    {
+     "id": "costela-bovina",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "espiga-de-milho",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "mandioca",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "chuchu",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "repolho",
+     "unit": "UNIT",
+     "qty": 0.25
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "tortilla-de-milho",
+     "unit": "UNIT",
+     "qty": 8
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a costela com a cebola, o alho, o tomate e o sal por 1 hora e 30 minutos.",
+     "en": "Cook the rib with the onion, garlic, tomato and salt for 1 hour 30 minutes."
+    },
+    {
+     "pt": "Junte o milho em pedaços, a mandioca e a cenoura e cozinhe por 25 minutos.",
+     "en": "Add the corn pieces, cassava and carrot and cook for 25 minutes."
+    },
+    {
+     "pt": "Adicione o chuchu, a banana-da-terra e o repolho e cozinhe por 15 minutos.",
+     "en": "Add the chayote, plantain and cabbage and cook for 15 minutes."
+    },
+    {
+     "pt": "Junte o coentro.",
+     "en": "Add the coriander."
+    },
+    {
+     "pt": "Sirva com arroz, tortilhas e limão.",
+     "en": "Serve with rice, tortillas and lime."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte os legumes grandes.",
+     "en": "Cut the vegetables large."
+    },
+    {
+     "pt": "Coloque cada legume na hora certa.",
+     "en": "Add each vegetable at the right time."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Salvadoran cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Salvadoran%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sv-chilaquilas",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 25,
+   "cookMinutes": 25,
+   "difficulty": "MEDIUM",
+   "popularity": 20,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Chilaquilas",
+    "en": "Chilaquilas (Salvadoran egg-battered tortillas)"
+   },
+   "description": {
+    "pt": "Pares de tortilhas recheadas com queijo, passadas em ovo batido, fritas e servidas num molho de tomate com cebola e repolho curtido.",
+    "en": "Pairs of tortillas filled with cheese, dipped in beaten egg, fried and served in a tomato sauce with onion and pickled cabbage."
+   },
+   "culturalContext": {
+    "pt": "As chilaquilas salvadorenhas são diferentes dos chilaquiles mexicanos: são sanduíches de tortilha com queijo empanados em ovo. São comida de Quaresma e de casa.",
+    "en": "Salvadoran chilaquilas differ from Mexican chilaquiles: they're cheese tortilla sandwiches coated in egg. They're Lenten and home food."
+   },
+   "ingredients": [
+    {
+     "id": "tortilla-de-milho",
+     "unit": "UNIT",
+     "qty": 8
+    },
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "dente",
+      "en": "clove"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "em curtido",
+      "en": "as curtido"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Coloque queijo entre duas tortilhas e aperte.",
+     "en": "Put cheese between two tortillas and press."
+    },
+    {
+     "pt": "Bata as claras em neve e junte as gemas e um pouco de farinha.",
+     "en": "Whip the egg whites and fold in the yolks and a little flour."
+    },
+    {
+     "pt": "Passe as tortilhas recheadas no ovo e frite até dourar dos dois lados.",
+     "en": "Dip the filled tortillas in the egg and fry until golden on both sides."
+    },
+    {
+     "pt": "Cozinhe o tomate com a cebola, o pimentão, o alho e o sal num molho ralo.",
+     "en": "Cook the tomato with the onion, pepper, garlic and salt into a thin sauce."
+    },
+    {
+     "pt": "Sirva as chilaquilas no molho com curtido.",
+     "en": "Serve the chilaquilas in the sauce with curtido."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata as claras em neve para a capa ficar fofa.",
+     "en": "Whip the whites so the coating is fluffy."
+    },
+    {
+     "pt": "Prenda o queijo bem entre as tortilhas.",
+     "en": "Press the cheese well between the tortillas."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Salvadoran cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Salvadoran%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

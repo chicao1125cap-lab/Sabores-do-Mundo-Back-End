@@ -1,0 +1,3025 @@
+{
+ "country": "NZ",
+ "recipes": [
+  {
+   "id": "nz-pavlova",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 25,
+   "cookMinutes": 90,
+   "difficulty": "MEDIUM",
+   "popularity": 55,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍓",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Pavlova",
+    "en": "Pavlova"
+   },
+   "description": {
+    "pt": "Merengue crocante por fora e macio por dentro, coberto com chantili e frutas frescas.",
+    "en": "Meringue crisp outside and soft inside, topped with whipped cream and fresh fruit."
+   },
+   "culturalContext": {
+    "pt": "A pavlova recebeu o nome da bailarina russa Anna Pavlova, que visitou a Austrália e a Nova Zelândia nos anos 1920. Os dois países disputam a criação do doce, e a questão nunca foi resolvida. É sobremesa clássica de Natal no verão do hemisfério sul, coberta com kiwi, morango e maracujá.",
+    "en": "Pavlova was named after Russian ballerina Anna Pavlova, who toured Australia and New Zealand in the 1920s. The two countries dispute who created the dessert, and the question has never been settled. It is a classic summer Christmas dessert in the Southern Hemisphere, topped with kiwi, strawberry and passion fruit."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "só as claras, em temperatura ambiente",
+      "en": "whites only, at room temperature"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 220
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 3
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "bem gelado",
+      "en": "very cold"
+     }
+    },
+    {
+     "id": "kiwi",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em fatias",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "morango",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "em metades",
+      "en": "halved"
+     }
+    },
+    {
+     "id": "maracuja",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "só a polpa",
+      "en": "pulp only"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o forno a 120 °C. Bata as claras até formar picos moles.",
+     "en": "Heat the oven to 120 °C. Whip the whites to soft peaks."
+    },
+    {
+     "pt": "Junte o açúcar aos poucos, batendo até ficar brilhante e firme. Incorpore o amido, o vinagre e a baunilha.",
+     "en": "Add the sugar gradually, whipping until glossy and stiff. Fold in the cornstarch, vinegar and vanilla."
+    },
+    {
+     "pt": "Espalhe num disco de 22 cm sobre papel-manteiga, com as bordas um pouco mais altas.",
+     "en": "Spread into a 22 cm disc on parchment, with the edges a little higher."
+    },
+    {
+     "pt": "Asse por 1h15 a 1h30 e deixe esfriar no forno desligado com a porta entreaberta.",
+     "en": "Bake for 1 hour 15 minutes to 1 hour 30 minutes and let cool in the switched-off oven with the door ajar."
+    },
+    {
+     "pt": "Bata o creme em chantili, espalhe sobre o merengue e cubra com as frutas e a polpa de maracujá.",
+     "en": "Whip the cream, spread over the meringue and top with the fruit and passion fruit pulp."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a pavlova esfriar dentro do forno desligado com a porta entreaberta: evita rachaduras grandes.",
+     "en": "Let the pavlova cool in the switched-off oven with the door ajar: it avoids big cracks."
+    },
+    {
+     "pt": "Monte a cobertura só na hora de servir.",
+     "en": "Add the topping only at serving time."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pavlova (cake) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Pavlova_(cake)",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-hokey-pokey",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 5,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍯",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Hokey pokey",
+    "en": "Hokey pokey"
+   },
+   "description": {
+    "pt": "Caramelo aerado e crocante de açúcar e melado, que cresce ao juntar bicarbonato.",
+    "en": "Crunchy, airy toffee of sugar and golden syrup that puffs up with baking soda."
+   },
+   "culturalContext": {
+    "pt": "Na Nova Zelândia, hokey pokey é o nome do caramelo aerado tipo favo de mel e também do sorvete de baunilha com pedacinhos dele, um dos sabores mais populares do país. O bicarbonato reage no caramelo quente e enche a massa de bolhas, que endurece crocante.",
+    "en": "In New Zealand, hokey pokey is the name of honeycomb toffee and also of vanilla ice cream with little pieces of it, one of the country's most popular flavors. The baking soda reacts in the hot caramel and fills it with bubbles, and it sets crunchy."
+   },
+   "ingredients": [
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "melado-de-cana",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "bicarbonato",
+     "unit": "G",
+     "qty": 6
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Forre uma assadeira pequena com papel-manteiga untado.",
+     "en": "Line a small tray with greased parchment paper."
+    },
+    {
+     "pt": "Aqueça o açúcar com o melado em fogo baixo, mexendo até dissolver.",
+     "en": "Heat the sugar with the golden syrup over low heat, stirring until dissolved."
+    },
+    {
+     "pt": "Ferva sem mexer por 4 a 5 minutos, até ficar âmbar-dourado.",
+     "en": "Boil without stirring for 4 to 5 minutes, until golden amber."
+    },
+    {
+     "pt": "Desligue, junte o bicarbonato e mexa rapidamente: a mistura vai crescer.",
+     "en": "Turn off the heat, add the baking soda and stir quickly: the mixture will puff up."
+    },
+    {
+     "pt": "Despeje na assadeira, sem espalhar, deixe esfriar e quebre em pedaços. Sirva assim ou sobre sorvete de creme.",
+     "en": "Pour onto the tray without spreading, let cool and break into pieces. Serve as is or over vanilla ice cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Tenha a assadeira forrada antes de começar: o ponto é rápido.",
+     "en": "Line the tray before you start: the timing is quick."
+    },
+    {
+     "pt": "Cuidado: o caramelo fica muito quente.",
+     "en": "Careful: the caramel gets very hot."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Hokey pokey (ice cream) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Hokey%20pokey%20%28ice%20cream%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-afghan-biscuits",
+   "category": "sobremesas",
+   "servings": 20,
+   "prepMinutes": 20,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍪",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Afghan biscuits",
+    "en": "Afghan biscuits"
+   },
+   "description": {
+    "pt": "Biscoitos de chocolate com flocos de milho, cobertos com glacê de chocolate e meia noz.",
+    "en": "Chocolate cookies with cornflakes, topped with chocolate icing and half a walnut."
+   },
+   "culturalContext": {
+    "pt": "Os Afghan biscuits são um clássico das receitas caseiras da Nova Zelândia e aparecem no livro Edmonds Cookery Book, o mais vendido do país. A massa amanteigada de chocolate leva flocos de milho, que dão crocância, e cada biscoito é coberto com glacê de chocolate e meia noz. A origem do nome é desconhecida.",
+    "en": "Afghan biscuits are a classic of New Zealand home baking and appear in the Edmonds Cookery Book, the country's best-selling book. The buttery chocolate dough has cornflakes, which add crunch, and each biscuit is topped with chocolate icing and half a walnut. The origin of the name is unknown."
+   },
+   "ingredients": [
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 180
+    },
+    {
+     "id": "cacau-em-po",
+     "unit": "G",
+     "qty": 40,
+     "note": {
+      "pt": "25 g na massa, 15 g no glacê",
+      "en": "25 g in the dough, 15 g in the icing"
+     }
+    },
+    {
+     "id": "flocos-de-milho",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 25,
+     "note": {
+      "pt": "quente",
+      "en": "hot"
+     }
+    },
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 50,
+     "note": {
+      "pt": "em metades",
+      "en": "halves"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a manteiga com o açúcar até clarear.",
+     "en": "Beat the butter with the sugar until pale."
+    },
+    {
+     "pt": "Junte a farinha e o cacau peneirados e, por fim, os flocos de milho.",
+     "en": "Add the sifted flour and cocoa and, finally, the cornflakes."
+    },
+    {
+     "pt": "Faça bolinhas, achate levemente na assadeira e asse a 180 °C por 15 minutos.",
+     "en": "Roll into balls, flatten slightly on the tray and bake at 180 °C for 15 minutes."
+    },
+    {
+     "pt": "Para o glacê, misture o açúcar de confeiteiro, o cacau e a água quente até ficar liso.",
+     "en": "For the icing, mix the powdered sugar, cocoa and hot water until smooth."
+    },
+    {
+     "pt": "Cubra os biscoitos frios com o glacê e coloque meia noz em cada um.",
+     "en": "Ice the cold biscuits and place half a walnut on each."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte os flocos de milho por último, para não quebrarem demais.",
+     "en": "Add the cornflakes last so they don't break too much."
+    },
+    {
+     "pt": "Cubra só quando os biscoitos estiverem frios.",
+     "en": "Ice only when the biscuits are cold."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Afghan biscuit (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Afghan%20biscuit",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-boil-up",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 150,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥬",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Boil-up",
+    "en": "Boil-up"
+   },
+   "description": {
+    "pt": "Cozido maori de ossos de porco com batata, batata-doce, agrião e bolinhos de massa.",
+    "en": "Māori stew of pork bones with potatoes, kūmara, watercress and dumplings."
+   },
+   "culturalContext": {
+    "pt": "O boil-up é um prato tradicional maori, feito com ossos ou costela de porco cozidos longamente com batata, kūmara (batata-doce), agrião ou puha, uma verdura nativa, e doughboys, bolinhos de massa cozidos no caldo. É uma refeição farta, preparada para reunir a família.",
+    "en": "Boil-up is a traditional Māori dish, made with pork bones or ribs slowly boiled with potatoes, kūmara (sweet potato), watercress or puha, a native green, and doughboys, dumplings cooked in the broth. It is a hearty meal, made to bring the family together."
+   },
+   "ingredients": [
+    {
+     "id": "costela-suina-fresca",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3000
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in chunks"
+     }
+    },
+    {
+     "id": "batata-doce",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in chunks"
+     }
+    },
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in chunks"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "para os doughboys",
+      "en": "for the doughboys"
+     }
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 170,
+     "note": {
+      "pt": "para os doughboys",
+      "en": "for the doughboys"
+     }
+    },
+    {
+     "id": "agriao",
+     "unit": "G",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a costelinha na água com o sal por 1h30, retirando a espuma.",
+     "en": "Boil the pork ribs in the salted water for 1 hour 30 minutes, skimming the foam."
+    },
+    {
+     "pt": "Junte a batata, a batata-doce e a abóbora em pedaços e cozinhe por 20 minutos.",
+     "en": "Add the potatoes, kūmara and squash in chunks and cook for 20 minutes."
+    },
+    {
+     "pt": "Para os doughboys, misture a farinha, o fermento, o sal e a água até formar uma massa macia e faça bolinhas.",
+     "en": "For the doughboys, mix the flour, baking powder, salt and water into a soft dough and shape into balls."
+    },
+    {
+     "pt": "Coloque os doughboys sobre o cozido, tampe e cozinhe por 15 minutos sem abrir.",
+     "en": "Place the doughboys on top of the stew, cover and cook for 15 minutes without opening."
+    },
+    {
+     "pt": "Junte o agrião, cozinhe por 3 minutos e sirva com o caldo.",
+     "en": "Add the watercress, cook for 3 minutes and serve with the broth."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte o agrião só no fim, para não desmanchar.",
+     "en": "Add the watercress only at the end so it doesn't fall apart."
+    },
+    {
+     "pt": "Os doughboys cozinham tampados, sem abrir a panela.",
+     "en": "The doughboys cook covered, without opening the pot."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Boil-up (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Boil-up",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-mussel-fritters",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 25,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🦪",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Mussel fritters",
+    "en": "Mussel fritters"
+   },
+   "description": {
+    "pt": "Bolinhos de mexilhão picado com cebola e salsinha, fritos na frigideira.",
+    "en": "Fritters of chopped mussels with onion and parsley, pan-fried."
+   },
+   "culturalContext": {
+    "pt": "A Nova Zelândia é grande produtora do mexilhão de lábios verdes, uma espécie nativa do país. Os bolinhos de mexilhão (mussel fritters) são um petisco comum em festas, churrascos e feiras de frutos do mar, feitos com uma massa simples e servidos com limão.",
+    "en": "New Zealand is a major producer of the green-lipped mussel, a species native to the country. Mussel fritters are a common snack at parties, barbecues and seafood festivals, made with a simple batter and served with lemon."
+   },
+   "ingredients": [
+    {
+     "id": "mexilhao",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "cozido e sem concha",
+      "en": "cooked and shelled"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada fina",
+      "en": "finely chopped"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em gomos",
+      "en": "in wedges"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Pique o mexilhão cozido grosseiramente.",
+     "en": "Roughly chop the cooked mussels."
+    },
+    {
+     "pt": "Bata os ovos com o leite e junte a farinha peneirada com o fermento até formar uma massa grossa.",
+     "en": "Whisk the eggs with the milk and add the flour sifted with the baking powder into a thick batter."
+    },
+    {
+     "pt": "Misture o mexilhão, a cebola picada fina, a salsinha, o sal e a pimenta.",
+     "en": "Mix in the mussels, finely chopped onion, parsley, salt and pepper."
+    },
+    {
+     "pt": "Frite colheradas da massa em óleo médio por 2 a 3 minutos de cada lado, até dourar.",
+     "en": "Fry spoonfuls of batter in medium-hot oil for 2 to 3 minutes per side, until golden."
+    },
+    {
+     "pt": "Escorra e sirva com limão.",
+     "en": "Drain and serve with lemon."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pique o mexilhão grosseiramente: os pedaços dão textura.",
+     "en": "Chop the mussels roughly: the pieces add texture."
+    },
+    {
+     "pt": "Frite em fogo médio para cozinhar a massa por dentro.",
+     "en": "Fry over medium heat so the batter cooks inside."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Perna canaliculus (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Perna%20canaliculus",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-pikelets",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥞",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Pikelets",
+    "en": "Pikelets"
+   },
+   "description": {
+    "pt": "Panquequinhas grossas e macias servidas com manteiga e geleia no chá da tarde.",
+    "en": "Thick, soft little pancakes served with butter and jam at afternoon tea."
+   },
+   "culturalContext": {
+    "pt": "Os pikelets, nome que veio do País de Gales, são preparados em casa na Nova Zelândia e na Austrália para o chá da tarde e para lancheiras. São menores e mais grossos que as panquecas americanas.",
+    "en": "Pikelets, a name that came from Wales, are made at home in New Zealand and Australia for afternoon tea and lunchboxes. They are smaller and thicker than American pancakes."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 180
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "geleia-de-morango",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "para servir",
+      "en": "for serving"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o fermento e o açúcar.",
+     "en": "Mix the flour, baking powder and sugar."
+    },
+    {
+     "pt": "Junte o ovo e o leite e bata só até ficar liso.",
+     "en": "Add the egg and milk and whisk just until smooth."
+    },
+    {
+     "pt": "Aqueça uma frigideira untada com manteiga em fogo médio e coloque colheradas de massa.",
+     "en": "Heat a buttered pan over medium heat and drop in spoonfuls of batter."
+    },
+    {
+     "pt": "Quando formarem bolhas, vire e doure por mais 1 minuto. Sirva com manteiga e geleia.",
+     "en": "When bubbles form, flip and cook 1 more minute. Serve with butter and jam."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Vire quando aparecerem bolhas na superfície.",
+     "en": "Flip when bubbles appear on the surface."
+    },
+    {
+     "pt": "Cubra os prontos com um pano para continuarem macios.",
+     "en": "Cover the finished ones with a cloth so they stay soft."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pikelet (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pikelet",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-ginger-crunch",
+   "category": "sobremesas",
+   "servings": 16,
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍪",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Ginger crunch",
+    "en": "Ginger crunch"
+   },
+   "description": {
+    "pt": "Base crocante amanteigada coberta por uma camada grossa de cobertura de gengibre.",
+    "en": "Crisp buttery base topped with a thick layer of ginger icing."
+   },
+   "culturalContext": {
+    "pt": "O ginger crunch é um dos doces de bandeja mais tradicionais da Nova Zelândia, presente em cafés e nos livros de receitas clássicos do país. Corta-se em quadrados.",
+    "en": "Ginger crunch is one of New Zealand's most traditional tray bakes, found in cafés and in the country's classic cookbooks. It is cut into squares."
+   },
+   "ingredients": [
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "125 g para a base e 75 g para a cobertura",
+      "en": "125 g for the base and 75 g for the icing"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "gengibre-em-po",
+     "unit": "G",
+     "qty": 12,
+     "note": {
+      "pt": "5 g para a base e 7 g para a cobertura",
+      "en": "5 g for the base and 7 g for the icing"
+     }
+    },
+    {
+     "id": "xarope-dourado",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a manteiga com o açúcar, junte a farinha, o fermento e o gengibre e misture até formar uma farofa úmida.",
+     "en": "Beat the butter with the sugar, add the flour, baking powder and ginger and mix into a moist crumb."
+    },
+    {
+     "pt": "Pressione no fundo de uma forma de 20 x 30 cm forrada e asse a 180 °C por 20 a 25 minutos, até dourar.",
+     "en": "Press into the bottom of a lined 20 x 30 cm pan and bake at 180 °C for 20 to 25 minutes, until golden."
+    },
+    {
+     "pt": "Derreta a manteiga da cobertura com o xarope dourado. Junte o açúcar de confeiteiro e o gengibre e mexa até ficar liso.",
+     "en": "Melt the icing butter with the golden syrup. Add the icing sugar and ginger and stir until smooth."
+    },
+    {
+     "pt": "Espalhe a cobertura sobre a base ainda quente, deixe esfriar um pouco e corte em quadrados.",
+     "en": "Spread the icing over the still-hot base, let cool a little and cut into squares."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cubra a base ainda quente, para a cobertura espalhar com facilidade.",
+     "en": "Ice the base while still hot so the topping spreads easily."
+    },
+    {
+     "pt": "Corte antes de a cobertura endurecer de vez.",
+     "en": "Cut before the icing fully hardens."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ginger crunch (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ginger%20crunch",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-roast-lamb",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍖",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Roast lamb",
+    "en": "New Zealand roast lamb"
+   },
+   "description": {
+    "pt": "Pernil de cordeiro assado com alecrim e alho, servido com legumes assados e molho de hortelã.",
+    "en": "Leg of lamb roasted with rosemary and garlic, served with roast vegetables and mint sauce."
+   },
+   "culturalContext": {
+    "pt": "O cordeiro assado é o almoço de domingo clássico da Nova Zelândia, país de grande criação de ovelhas. Vai à mesa com batata, kumara (batata-doce), abóbora assadas e molho de hortelã.",
+    "en": "Roast lamb is the classic Sunday lunch of New Zealand, a country of large-scale sheep farming. It comes with roast potato, kumara (sweet potato) and pumpkin and mint sauce."
+   },
+   "ingredients": [
+    {
+     "id": "pernil-de-cordeiro",
+     "unit": "G",
+     "qty": 2000
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "alecrim",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "batata-doce",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 30,
+     "note": {
+      "pt": "quente",
+      "en": "hot"
+     }
+    },
+    {
+     "id": "vinagre-de-vinho-tinto",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça furos no pernil e coloque lascas de alho e raminhos de alecrim. Tempere com azeite, sal e pimenta.",
+     "en": "Make cuts in the leg and insert slivers of garlic and sprigs of rosemary. Season with olive oil, salt and pepper."
+    },
+    {
+     "pt": "Asse a 180 °C por cerca de 1 hora e 40 minutos para ao ponto.",
+     "en": "Roast at 180 °C for about 1 hour 40 minutes for medium."
+    },
+    {
+     "pt": "Na última hora, junte as batatas, a batata-doce e a abóbora em pedaços à assadeira.",
+     "en": "In the last hour, add the potatoes, sweet potato and pumpkin in pieces to the tray."
+    },
+    {
+     "pt": "Para o molho, misture a hortelã picada com o açúcar, a água quente e o vinagre.",
+     "en": "For the sauce, mix the chopped mint with the sugar, hot water and vinegar."
+    },
+    {
+     "pt": "Deixe a carne descansar, fatie e sirva com os legumes e o molho.",
+     "en": "Rest the meat, carve and serve with the vegetables and sauce."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o cordeiro descansar 15 minutos antes de fatiar.",
+     "en": "Rest the lamb for 15 minutes before carving."
+    },
+    {
+     "pt": "Use um termômetro: 60 °C no centro para ao ponto.",
+     "en": "Use a thermometer: 60 °C in the centre for medium."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Roast lamb (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Roast%20lamb",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-mince-and-cheese-pie",
+   "category": "paes-e-salgados",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 40,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥧",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Mince and cheese pie",
+    "en": "Mince and cheese pie"
+   },
+   "description": {
+    "pt": "Tortinha de massa folhada recheada com carne moída ao molho e coberta de queijo cheddar.",
+    "en": "Puff pastry pie filled with minced beef in gravy and topped with cheddar."
+   },
+   "culturalContext": {
+    "pt": "A tortinha de carne com queijo é o salgado de padaria mais popular da Nova Zelândia, comida na mão a qualquer hora. Há até um concurso nacional anual de tortas.",
+    "en": "The mince and cheese pie is New Zealand's most popular bakery snack, eaten by hand at any hour. There is even an annual national pie competition."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "molho-ingles",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "massa-folhada",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "queijo-cheddar",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "fatiado ou ralado",
+      "en": "sliced or grated"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola, junte a carne e doure. Polvilhe a farinha e mexa.",
+     "en": "Sauté the onion, add the beef and brown. Sprinkle in the flour and stir."
+    },
+    {
+     "pt": "Adicione o caldo, o molho inglês e o extrato e cozinhe por 15 minutos, até engrossar. Tempere e deixe esfriar.",
+     "en": "Add the stock, Worcestershire sauce and tomato paste and cook for 15 minutes, until thick. Season and let cool."
+    },
+    {
+     "pt": "Forre 6 forminhas individuais com massa folhada.",
+     "en": "Line 6 individual pie tins with puff pastry."
+    },
+    {
+     "pt": "Coloque o recheio, cubra com o queijo e feche com uma tampa de massa. Pincele com ovo.",
+     "en": "Add the filling, top with the cheese and close with a pastry lid. Brush with egg."
+    },
+    {
+     "pt": "Asse a 200 °C por 25 minutos, até dourar.",
+     "en": "Bake at 200 °C for 25 minutes, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o recheio esfriar antes de montar para a massa não amolecer.",
+     "en": "Let the filling cool before assembling so the pastry doesn't go soggy."
+    },
+    {
+     "pt": "Coloque o queijo por cima do recheio, antes da tampa.",
+     "en": "Put the cheese on the filling before the lid."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Meat pie (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Meat%20pie",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-rewena-paraoa",
+   "category": "paes-e-salgados",
+   "servings": 10,
+   "prepMinutes": 30,
+   "cookMinutes": 45,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍞",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Rēwena parāoa",
+    "en": "Rēwena parāoa (Māori potato bread)"
+   },
+   "description": {
+    "pt": "Pão maori de fermento natural feito de batata, levemente azedo, com casca crocante.",
+    "en": "Māori sourdough bread made from potato, slightly sour, with a crisp crust."
+   },
+   "culturalContext": {
+    "pt": "O rēwena é um pão tradicional maori, fermentado com um iniciador (bug) de batata cozida, farinha e açúcar. A batata chegou à Nova Zelândia com os europeus e o pão ficou ligado às famílias e aos marae, os espaços comunitários maori.",
+    "en": "Rēwena is a traditional Māori bread, leavened with a starter (bug) of cooked potato, flour and sugar. Potatoes came to New Zealand with Europeans, and the bread became tied to families and marae, Māori community spaces."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "bicarbonato",
+     "unit": "G",
+     "qty": 5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Iniciador: cozinhe a batata, amasse com a água do cozimento, 1 xícara de farinha e o açúcar. Deixe num pote coberto em local morno por 2 a 3 dias, até borbulhar.",
+     "en": "Starter: boil the potato, mash with the cooking water, 1 cup of flour and the sugar. Keep in a covered jar somewhere warm for 2 to 3 days, until bubbling."
+    },
+    {
+     "pt": "Misture o iniciador com a farinha restante, o sal, o bicarbonato e água morna até formar uma massa. Sove por 10 minutos.",
+     "en": "Mix the starter with the remaining flour, salt, baking soda and warm water into a dough. Knead for 10 minutes."
+    },
+    {
+     "pt": "Coloque numa forma untada e deixe crescer coberta por 1 a 2 horas.",
+     "en": "Place in a greased tin and let rise covered for 1 to 2 hours."
+    },
+    {
+     "pt": "Asse a 200 °C por 40 a 45 minutos, até a casca ficar dourada e soar oca ao bater.",
+     "en": "Bake at 200 °C for 40 to 45 minutes, until the crust is golden and sounds hollow when tapped."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "O iniciador de batata leva de 2 a 3 dias para borbulhar.",
+     "en": "The potato starter takes 2 to 3 days to bubble."
+    },
+    {
+     "pt": "Guarde parte do iniciador e alimente para a próxima fornada.",
+     "en": "Keep part of the starter and feed it for the next bake."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Rewena bread (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Rewena%20bread",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-cheese-rolls",
+   "category": "paes-e-salgados",
+   "servings": 12,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Cheese rolls",
+    "en": "Cheese rolls (Southland sushi)"
+   },
+   "description": {
+    "pt": "Fatias de pão de forma enroladas com um creme de queijo, leite evaporado e cebola, tostadas na manteiga.",
+    "en": "Slices of sandwich bread rolled around a cheese, evaporated milk and onion spread, toasted with butter."
+   },
+   "culturalContext": {
+    "pt": "Os cheese rolls são uma especialidade de Southland, no sul da Nova Zelândia, onde são chamados de sushi de Southland. São vendidos em cafés e em eventos beneficentes.",
+    "en": "Cheese rolls are a speciality of Southland in southern New Zealand, where they are nicknamed Southland sushi. They are sold in cafés and at fundraising events."
+   },
+   "ingredients": [
+    {
+     "id": "leite-evaporado",
+     "unit": "ML",
+     "qty": 375
+    },
+    {
+     "id": "queijo-cheddar",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "em pó ou pasta",
+      "en": "powder or paste"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 0.5,
+     "note": {
+      "pt": "ralada",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "pao-de-forma-inteiro",
+     "unit": "UNIT",
+     "qty": 12,
+     "note": {
+      "pt": "fatias",
+      "en": "slices"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 50
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o leite evaporado, junte o queijo ralado, a mostarda e a cebola e mexa até derreter e engrossar.",
+     "en": "Heat the evaporated milk, add the grated cheese, mustard and onion and stir until melted and thick."
+    },
+    {
+     "pt": "Tire a casca do pão e passe o rolo para afinar.",
+     "en": "Trim the crusts and roll the bread thin with a rolling pin."
+    },
+    {
+     "pt": "Espalhe o recheio frio sobre cada fatia e enrole.",
+     "en": "Spread the cold filling over each slice and roll up."
+    },
+    {
+     "pt": "Pincele manteiga por fora e asse a 200 °C ou grelhe por 10 a 15 minutos, até dourar.",
+     "en": "Brush butter on the outside and bake at 200 °C or grill for 10 to 15 minutes, until golden."
+    },
+    {
+     "pt": "Sirva quente.",
+     "en": "Serve hot."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use pão de forma fresco para enrolar sem rachar.",
+     "en": "Use fresh sandwich bread so it rolls without cracking."
+    },
+    {
+     "pt": "O recheio pode ser feito na véspera.",
+     "en": "The filling can be made the day before."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cheese roll (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cheese%20roll",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Southland",
+    "en": "Southland"
+   }
+  },
+  {
+   "id": "nz-louise-cake",
+   "category": "sobremesas",
+   "servings": 16,
+   "prepMinutes": 25,
+   "cookMinutes": 35,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍰",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Louise cake",
+    "en": "Louise cake"
+   },
+   "description": {
+    "pt": "Bolo-barra de base amanteigada, camada de geleia de framboesa e cobertura de suspiro com coco.",
+    "en": "Slice with a buttery base, a raspberry jam layer and a coconut meringue topping."
+   },
+   "culturalContext": {
+    "pt": "O Louise cake é um clássico das receitas caseiras e dos cafés da Nova Zelândia, presente em livros de receitas de família há gerações. A origem do nome é incerta.",
+    "en": "Louise cake is a classic of New Zealand home baking and cafés, found in family recipe books for generations. The origin of the name is uncertain."
+   },
+   "ingredients": [
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "separados",
+      "en": "separated"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 180
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "geleia-de-framboesa",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 100
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a manteiga com metade do açúcar e as gemas e junte a farinha e o fermento. Pressione numa forma de 20 x 30 cm.",
+     "en": "Beat the butter with half the sugar and the yolks and add the flour and baking powder. Press into a 20 x 30 cm tin."
+    },
+    {
+     "pt": "Asse a 180 °C por 12 minutos e espalhe a geleia.",
+     "en": "Bake at 180 °C for 12 minutes and spread with the jam."
+    },
+    {
+     "pt": "Bata as claras em neve firme e junte o restante do açúcar aos poucos até brilhar.",
+     "en": "Whip the whites to stiff peaks and add the remaining sugar gradually until glossy."
+    },
+    {
+     "pt": "Misture o coco delicadamente e espalhe sobre a geleia.",
+     "en": "Gently fold in the coconut and spread over the jam."
+    },
+    {
+     "pt": "Asse a 160 °C por 20 minutos, até dourar levemente. Deixe esfriar e corte.",
+     "en": "Bake at 160 °C for 20 minutes, until lightly golden. Let cool and cut."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata as claras até picos firmes antes do açúcar.",
+     "en": "Whip the whites to stiff peaks before adding the sugar."
+    },
+    {
+     "pt": "Asse o suspiro em forno moderado para dourar sem queimar o coco.",
+     "en": "Bake the meringue in a moderate oven so it browns without burning the coconut."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Louise cake (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Louise%20cake",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-bacon-and-egg-pie",
+   "category": "paes-e-salgados",
+   "servings": 8,
+   "prepMinutes": 20,
+   "cookMinutes": 45,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥧",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bacon and egg pie",
+    "en": "Bacon and egg pie"
+   },
+   "description": {
+    "pt": "Torta de massa folhada com bacon e ovos inteiros, levemente temperada com cebola e ervilha.",
+    "en": "Puff pastry pie with bacon and whole eggs, lightly seasoned with onion and peas."
+   },
+   "culturalContext": {
+    "pt": "A bacon and egg pie é um clássico de piqueniques e almoços de domingo na Nova Zelândia. Os ovos vão inteiros, e as gemas aparecem quando a torta é cortada.",
+    "en": "Bacon and egg pie is a classic of picnics and Sunday lunches in New Zealand. The eggs go in whole, and the yolks show when the pie is cut."
+   },
+   "ingredients": [
+    {
+     "id": "massa-folhada",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "ervilha",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 9,
+     "note": {
+      "pt": "8 inteiros e 1 para pincelar",
+      "en": "8 whole and 1 for brushing"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Forre uma forma de 23 cm com metade da massa folhada.",
+     "en": "Line a 23 cm tin with half the puff pastry."
+    },
+    {
+     "pt": "Espalhe o bacon picado, a cebola e a ervilha.",
+     "en": "Scatter the chopped bacon, onion and peas."
+    },
+    {
+     "pt": "Quebre os ovos por cima, mantendo as gemas inteiras, e tempere com sal e pimenta.",
+     "en": "Crack the eggs on top, keeping the yolks whole, and season with salt and pepper."
+    },
+    {
+     "pt": "Cubra com o restante da massa, aperte as bordas, faça furos e pincele ovo batido.",
+     "en": "Cover with the rest of the pastry, press the edges, cut vents and brush with beaten egg."
+    },
+    {
+     "pt": "Asse a 200 °C por 40 a 45 minutos, até dourar bem. Deixe descansar 15 minutos antes de cortar.",
+     "en": "Bake at 200 °C for 40 to 45 minutes, until well browned. Rest 15 minutes before cutting."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Fure as gemas levemente para não estourarem no forno.",
+     "en": "Gently pierce the yolks so they don't burst in the oven."
+    },
+    {
+     "pt": "Serve fria ou quente.",
+     "en": "Serve cold or warm."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bacon and egg pie (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bacon%20and%20egg%20pie",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-hangi",
+   "category": "pratos-principais",
+   "servings": 8,
+   "prepMinutes": 30,
+   "cookMinutes": 180,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍠",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Hāngī (adaptado ao forno)",
+    "en": "Hāngī (oven-adapted)"
+   },
+   "description": {
+    "pt": "Carnes, kūmara (batata-doce), abóbora e repolho cozidos devagar no vapor, inspirados no forno de terra maori.",
+    "en": "Meats, kūmara (sweet potato), pumpkin and cabbage slowly steamed, inspired by the Māori earth oven."
+   },
+   "culturalContext": {
+    "pt": "O hāngī é o método maori de cozinhar em um buraco na terra, com pedras aquecidas, para grandes reuniões no marae. Esta versão de forno é só uma aproximação do sabor defumado e úmido.",
+    "en": "Hāngī is the Māori method of cooking in a pit in the ground with heated stones, for large gatherings at the marae. This oven version is only an approximation of the smoky, moist flavour."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "paleta-suina",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 5,
+     "note": {
+      "pt": "defumada",
+      "en": "smoked"
+     }
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "folhas",
+      "en": "leaves"
+     }
+    },
+    {
+     "id": "batata-doce",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "kūmara",
+      "en": "kūmara"
+     }
+    },
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o frango e a carne de porco com sal, pimenta e páprica.",
+     "en": "Season the chicken and pork with salt, pepper and paprika."
+    },
+    {
+     "pt": "Forre uma assadeira funda com folhas de repolho e arrume as carnes, a batata-doce, a abóbora e a batata.",
+     "en": "Line a deep tray with cabbage leaves and arrange the meats, sweet potato, pumpkin and potato."
+    },
+    {
+     "pt": "Regue com a água e cubra com mais folhas de repolho.",
+     "en": "Pour over the water and cover with more cabbage leaves."
+    },
+    {
+     "pt": "Feche com papel-alumínio duplo e asse a 160 °C por 3 horas.",
+     "en": "Seal with a double layer of foil and bake at 160 °C for 3 hours."
+    },
+    {
+     "pt": "Sirva tudo junto, com o recheio de pão se quiser.",
+     "en": "Serve everything together, with bread stuffing if you like."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Embrulhe bem para manter o vapor.",
+     "en": "Wrap tightly to keep the steam in."
+    },
+    {
+     "pt": "Uma pitada de fumaça líquida ou páprica defumada lembra o sabor da terra.",
+     "en": "A pinch of smoked paprika recalls the earthy flavour."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Hāngī (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=H%C4%81ng%C4%AB",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-kumara-salad",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍠",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Salada de kūmara",
+    "en": "Kūmara salad (NZ sweet potato salad)"
+   },
+   "description": {
+    "pt": "Batata-doce assada com rúcula ou espinafre, feta, sementes de abóbora e molho de mel e mostarda.",
+    "en": "Roasted sweet potato with rocket or spinach, feta, pumpkin seeds and a honey mustard dressing."
+   },
+   "culturalContext": {
+    "pt": "A kūmara, batata-doce trazida pelos polinésios, é cultivada na Nova Zelândia há séculos, sobretudo em Northland, e aparece em churrascos e almoços de verão.",
+    "en": "Kūmara, sweet potato brought by the Polynesians, has been grown in New Zealand for centuries, especially in Northland, and appears at barbecues and summer lunches."
+   },
+   "ingredients": [
+    {
+     "id": "batata-doce",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 70,
+     "note": {
+      "pt": "30 ml para assar e 40 ml no molho",
+      "en": "30 ml for roasting and 40 ml in the dressing"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "semente-de-abobora",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "mel",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "espinafre",
+     "unit": "G",
+     "qty": 80,
+     "note": {
+      "pt": "baby, ou rúcula",
+      "en": "baby, or rocket"
+     }
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "queijo-feta",
+     "unit": "G",
+     "qty": 100
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte a batata-doce em cubos, misture com azeite e sal e asse a 200 °C por 30 minutos.",
+     "en": "Cube the sweet potato, toss with olive oil and salt and roast at 200 °C for 30 minutes."
+    },
+    {
+     "pt": "Toste as sementes de abóbora.",
+     "en": "Toast the pumpkin seeds."
+    },
+    {
+     "pt": "Bata o azeite, o mel, a mostarda e o suco de limão.",
+     "en": "Whisk the olive oil, honey, mustard and lemon juice."
+    },
+    {
+     "pt": "Misture a batata-doce morna com o espinafre, a cebola roxa e o feta.",
+     "en": "Mix the warm sweet potato with the spinach, red onion and feta."
+    },
+    {
+     "pt": "Regue com o molho e polvilhe as sementes.",
+     "en": "Dress and sprinkle with the seeds."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Asse até as bordas caramelizarem.",
+     "en": "Roast until the edges caramelise."
+    },
+    {
+     "pt": "Junte as folhas só na hora de servir.",
+     "en": "Add the leaves just before serving."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sweet potato (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sweet%20potato",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-pork-and-watercress",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 150,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥬",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Pork and watercress",
+    "en": "Pork and watercress (Māori boil-up)"
+   },
+   "description": {
+    "pt": "Ossos e carne de porco cozidos com agrião, batata, kūmara e bolinhos de massa, versão do boil-up maori.",
+    "en": "Pork bones and meat simmered with watercress, potato, kūmara and dumplings, a version of the Māori boil-up."
+   },
+   "culturalContext": {
+    "pt": "O pork and puha é um prato maori tradicional, feito com puha, uma planta silvestre. O agrião é a substituição mais comum quando o puha não é encontrado.",
+    "en": "Pork and puha is a traditional Māori dish made with puha, a wild plant. Watercress is the most common substitute when puha can't be found."
+   },
+   "ingredients": [
+    {
+     "id": "costela-suina-fresca",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3000
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "batata-doce",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "agriao",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "ou puha",
+      "en": "or puha"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a costela de porco na água por 1 hora e 30 minutos, tirando a espuma.",
+     "en": "Simmer the pork ribs in the water for 1 hour 30 minutes, skimming."
+    },
+    {
+     "pt": "Junte a batata e a batata-doce em pedaços e cozinhe por 20 minutos.",
+     "en": "Add the potato and sweet potato pieces and cook for 20 minutes."
+    },
+    {
+     "pt": "Misture a farinha, o fermento, o sal e a água para os doughboys e solte colheradas sobre o caldo.",
+     "en": "Mix the flour, baking powder, salt and water for the doughboys and drop spoonfuls onto the broth."
+    },
+    {
+     "pt": "Tampe e cozinhe por 15 minutos.",
+     "en": "Cover and cook for 15 minutes."
+    },
+    {
+     "pt": "Junte o agrião nos últimos 3 minutos e sirva.",
+     "en": "Add the watercress in the last 3 minutes and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe a carne até soltar do osso.",
+     "en": "Cook the meat until it falls off the bone."
+    },
+    {
+     "pt": "Os bolinhos (doughboys) vão por cima no fim.",
+     "en": "The dumplings (doughboys) go on top at the end."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Boil-up (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Boil-up",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-cheese-scones",
+   "category": "paes-e-salgados",
+   "servings": 10,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Cheese scones",
+    "en": "Cheese scones (NZ)"
+   },
+   "description": {
+    "pt": "Scones salgados de queijo cheddar, fofos e dourados, servidos quentes com manteiga.",
+    "en": "Savoury cheddar scones, fluffy and golden, served warm with butter."
+   },
+   "culturalContext": {
+    "pt": "Os cheese scones são um clássico da confeitaria caseira da Nova Zelândia, servidos no chá da manhã e em cafés.",
+    "en": "Cheese scones are a classic of New Zealand home baking, served at morning tea and in cafés."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "queijo-cheddar",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 220
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o fermento, o sal, a pimenta e a maior parte do queijo.",
+     "en": "Mix the flour, baking powder, salt, pepper and most of the cheese."
+    },
+    {
+     "pt": "Junte a manteiga gelada e esfarele.",
+     "en": "Add the cold butter and rub in."
+    },
+    {
+     "pt": "Adicione o leite e misture rapidamente até formar uma massa macia.",
+     "en": "Add the milk and mix quickly into a soft dough."
+    },
+    {
+     "pt": "Achate com 3 cm, corte em quadrados e cubra com o restante do queijo.",
+     "en": "Flatten to 3 cm, cut into squares and top with the rest of the cheese."
+    },
+    {
+     "pt": "Asse a 220 °C por 12 a 15 minutos e sirva quente com manteiga.",
+     "en": "Bake at 220 °C for 12 to 15 minutes and serve warm with butter."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não sove: mexa só até unir.",
+     "en": "Don't knead: mix just until combined."
+    },
+    {
+     "pt": "Corte com faca enfarinhada sem torcer, para crescerem retos.",
+     "en": "Cut with a floured knife without twisting so they rise straight."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Scone (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Scone",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-paraoa-parai",
+   "category": "paes-e-salgados",
+   "servings": 8,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫓",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Parāoa parai (fry bread)",
+    "en": "Parāoa parai (Māori fry bread)"
+   },
+   "description": {
+    "pt": "Pão frito maori fofo e dourado, servido com manteiga e geleia ou melado, ou com o boil-up.",
+    "en": "Fluffy, golden Māori fried bread, served with butter and jam or golden syrup, or with boil-up."
+   },
+   "culturalContext": {
+    "pt": "O parāoa parai, pão frito, é servido em encontros no marae e em festas maoris. É comido doce, com geleia e melado, ou com pratos como o boil-up.",
+    "en": "Parāoa parai, fried bread, is served at gatherings on the marae and at Māori celebrations. It is eaten sweet, with jam and golden syrup, or with dishes like boil-up."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "xarope-dourado",
+     "unit": "ML",
+     "qty": 60,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o fermento, o açúcar e o sal.",
+     "en": "Mix the flour, baking powder, sugar and salt."
+    },
+    {
+     "pt": "Junte o leite e a água e misture até formar uma massa macia.",
+     "en": "Add the milk and water and mix into a soft dough."
+    },
+    {
+     "pt": "Abra com 2 cm e corte em quadrados.",
+     "en": "Roll out 2 cm thick and cut into squares."
+    },
+    {
+     "pt": "Frite em óleo a 170 °C até estufar e dourar dos dois lados.",
+     "en": "Fry in oil at 170 °C until puffed and golden on both sides."
+    },
+    {
+     "pt": "Sirva quente com manteiga e geleia ou melado.",
+     "en": "Serve hot with butter and jam or golden syrup."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não sove demais para ficar fofo.",
+     "en": "Don't over-knead so it stays fluffy."
+    },
+    {
+     "pt": "Frite em óleo médio para cozinhar por dentro.",
+     "en": "Fry in medium-hot oil so it cooks through."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Fry bread (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Fry%20bread",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-colonial-goose",
+   "category": "pratos-principais",
+   "servings": 8,
+   "prepMinutes": 30,
+   "cookMinutes": 150,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍖",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Colonial goose",
+    "en": "Colonial goose (New Zealand stuffed lamb)"
+   },
+   "description": {
+    "pt": "Pernil de cordeiro desossado recheado com pão, damasco seco, mel, cebola e ervas, enrolado e assado.",
+    "en": "Boned leg of lamb stuffed with bread, dried apricot, honey, onion and herbs, rolled and roasted."
+   },
+   "culturalContext": {
+    "pt": "O colonial goose surgiu entre os colonos da Nova Zelândia e da Austrália no século 19: sem ganso disponível, o cordeiro recheado e amarrado fazia as vezes da ave festiva.",
+    "en": "Colonial goose arose among 19th-century settlers in New Zealand and Australia: with no goose available, stuffed, trussed lamb stood in for the festive bird."
+   },
+   "ingredients": [
+    {
+     "id": "pao-amanhecido",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "damasco-fresco",
+     "unit": "G",
+     "qty": 120,
+     "note": {
+      "pt": "ou damasco seco",
+      "en": "or dried apricot"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "mel",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "tomilho",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pernil-de-cordeiro",
+     "unit": "G",
+     "qty": 2000,
+     "note": {
+      "pt": "desossado",
+      "en": "boned"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o pão esfarelado, os damascos picados, a cebola refogada na manteiga, o mel, o tomilho, a salsinha, o ovo, o sal e a pimenta.",
+     "en": "Mix the crumbled bread, chopped apricots, onion sautéed in butter, honey, thyme, parsley, egg, salt and pepper."
+    },
+    {
+     "pt": "Abra o pernil desossado e espalhe o recheio.",
+     "en": "Open out the boned leg and spread the stuffing."
+    },
+    {
+     "pt": "Enrole e amarre com barbante.",
+     "en": "Roll up and tie with string."
+    },
+    {
+     "pt": "Asse a 180 °C por 2 horas a 2 horas e 30 minutos, regando com o suco.",
+     "en": "Roast at 180 °C for 2 to 2½ hours, basting with the juices."
+    },
+    {
+     "pt": "Descanse e sirva com legumes assados e molho do assado.",
+     "en": "Rest and serve with roast vegetables and pan gravy."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Amarre bem para manter o formato.",
+     "en": "Tie it well so it holds its shape."
+    },
+    {
+     "pt": "Descanse 15 minutos antes de fatiar.",
+     "en": "Rest 15 minutes before slicing."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Colonial goose (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Colonial%20goose",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-lolly-cake",
+   "category": "sobremesas",
+   "servings": 16,
+   "prepMinutes": 20,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍬",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Lolly cake",
+    "en": "Lolly cake (New Zealand)"
+   },
+   "description": {
+    "pt": "Rolo sem forno de biscoito moído, leite condensado, manteiga e balas de goma, coberto com coco ralado.",
+    "en": "No-bake log of crushed biscuits, condensed milk, butter and soft lollies, rolled in desiccated coconut."
+   },
+   "culturalContext": {
+    "pt": "O lolly cake é um doce sem forno muito típico da Nova Zelândia, vendido em cafés e padarias. Leva balas de goma macias coloridas, que aparecem como bolinhas no corte.",
+    "en": "Lolly cake is a very typical New Zealand no-bake sweet, sold in cafés and bakeries. It uses soft coloured lollies, which appear as dots in each slice."
+   },
+   "ingredients": [
+    {
+     "id": "biscoito-maisena",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "leite-condensado",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "marshmallow",
+     "unit": "G",
+     "qty": 180,
+     "note": {
+      "pt": "ou balas de goma coloridas",
+      "en": "or coloured soft lollies"
+     }
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 50
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Triture os biscoitos.",
+     "en": "Crush the biscuits."
+    },
+    {
+     "pt": "Derreta a manteiga com o leite condensado.",
+     "en": "Melt the butter with the condensed milk."
+    },
+    {
+     "pt": "Misture com os biscoitos e os marshmallows ou balas de goma picadas.",
+     "en": "Mix with the biscuits and the chopped marshmallows or soft lollies."
+    },
+    {
+     "pt": "Modele um rolo e passe no coco ralado.",
+     "en": "Shape a log and roll in desiccated coconut."
+    },
+    {
+     "pt": "Embrulhe em filme e gele por 3 horas antes de fatiar.",
+     "en": "Wrap in cling film and chill for 3 hours before slicing."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Derreta a manteiga com o leite condensado sem ferver.",
+     "en": "Melt the butter with the condensed milk without boiling."
+    },
+    {
+     "pt": "Gele bem antes de fatiar.",
+     "en": "Chill well before slicing."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Lolly cake (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Lolly%20cake",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-ambrosia",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍓",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Ambrosia",
+    "en": "Ambrosia (New Zealand)"
+   },
+   "description": {
+    "pt": "Sobremesa fria de chantili com iogurte, marshmallows, frutas vermelhas e chocolate, servida em festas.",
+    "en": "Cold dessert of whipped cream with yoghurt, marshmallows, berries and chocolate, served at parties."
+   },
+   "culturalContext": {
+    "pt": "A ambrosia neozelandesa é uma sobremesa de festas e do Natal, feita na véspera para os marshmallows amolecerem. É diferente da ambrosia brasileira e da americana.",
+    "en": "New Zealand ambrosia is a party and Christmas dessert, made the day before so the marshmallows soften. It's different from Brazilian and American ambrosia."
+   },
+   "ingredients": [
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "marshmallow",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "frutas-vermelhas",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "chocolate-amargo",
+     "unit": "G",
+     "qty": 60
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata o creme até virar chantili.",
+     "en": "Whip the cream."
+    },
+    {
+     "pt": "Misture com o iogurte.",
+     "en": "Mix with the yoghurt."
+    },
+    {
+     "pt": "Junte os marshmallows, as frutas vermelhas e o chocolate picado.",
+     "en": "Add the marshmallows, berries and chopped chocolate."
+    },
+    {
+     "pt": "Leve à geladeira por pelo menos 4 horas.",
+     "en": "Refrigerate for at least 4 hours."
+    },
+    {
+     "pt": "Sirva gelado em taças.",
+     "en": "Serve cold in glasses."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Faça na véspera para os sabores se misturarem.",
+     "en": "Make it the day before so the flavours mingle."
+    },
+    {
+     "pt": "Use frutas firmes.",
+     "en": "Use firm fruit."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — New Zealand cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=New%20Zealand%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-neenish-tarts",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 40,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥧",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Neenish tarts",
+    "en": "Neenish tarts (New Zealand)"
+   },
+   "description": {
+    "pt": "Tortinhas de massa amanteigada recheadas com creme de manteiga e cobertas com glacê metade branco e metade de chocolate.",
+    "en": "Buttery pastry tartlets filled with buttercream and topped with half-white, half-chocolate icing."
+   },
+   "culturalContext": {
+    "pt": "As neenish tarts são vendidas em padarias da Nova Zelândia e da Austrália. A origem do nome é desconhecida e disputada entre os dois países.",
+    "en": "Neenish tarts are sold in bakeries in New Zealand and Australia. The origin of the name is unknown and disputed between the two countries."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 220,
+     "note": {
+      "pt": "100 g na massa e 120 g no recheio",
+      "en": "100 g in the pastry and 120 g in the filling"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "100 g no recheio e 200 g no glacê",
+      "en": "100 g in the filling and 200 g in the icing"
+     }
+    },
+    {
+     "id": "leite-condensado",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cacau-em-po",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, a manteiga, o açúcar e o ovo, forre forminhas e asse a 180 °C por 12 a 15 minutos. Esfrie.",
+     "en": "Make the pastry with the flour, butter, sugar and egg, line tins and bake at 180 °C for 12 to 15 minutes. Cool."
+    },
+    {
+     "pt": "Bata a manteiga com o açúcar de confeiteiro, o leite condensado e o limão.",
+     "en": "Beat the butter with the icing sugar, condensed milk and lemon."
+    },
+    {
+     "pt": "Recheie as tortinhas e alise.",
+     "en": "Fill the tartlets and smooth."
+    },
+    {
+     "pt": "Faça um glacê de açúcar de confeiteiro com água e divida em dois; junte cacau a uma parte.",
+     "en": "Make an icing of icing sugar and water and divide in two; add cocoa to one part."
+    },
+    {
+     "pt": "Cubra metade de cada tortinha com glacê branco e a outra metade com o de chocolate.",
+     "en": "Cover half of each tartlet with white icing and the other half with chocolate."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Faça a linha do glacê com uma faca ou papel.",
+     "en": "Make the icing line with a knife or paper."
+    },
+    {
+     "pt": "Esfrie bem a massa antes de rechear.",
+     "en": "Cool the pastry well before filling."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Neenish tart (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Neenish%20tart",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-mince-on-toast",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍞",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Mince on toast",
+    "en": "Mince on toast (New Zealand)"
+   },
+   "description": {
+    "pt": "Carne moída cozida com cebola, cenoura, ervilha e molho escuro, servida sobre torradas com manteiga.",
+    "en": "Minced beef cooked with onion, carrot, peas and dark gravy, served on buttered toast."
+   },
+   "culturalContext": {
+    "pt": "O mince on toast é um café da manhã e lanche reconfortante da Nova Zelândia, servido em cafés e casas. É herança da cozinha britânica dos colonos.",
+    "en": "Mince on toast is a comforting New Zealand breakfast and snack, served in cafés and homes. It's a legacy of the settlers' British cooking."
+   },
+   "ingredients": [
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "molho-ingles",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "ervilha",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "pao-de-forma-inteiro",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "fatias grossas",
+      "en": "thick slices"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a carne com a cebola.",
+     "en": "Brown the meat with the onion."
+    },
+    {
+     "pt": "Junte a cenoura ralada, o extrato, o molho inglês e o caldo.",
+     "en": "Add the grated carrot, paste, Worcestershire sauce and stock."
+    },
+    {
+     "pt": "Cozinhe por 20 minutos, até o molho engrossar. Junte a ervilha.",
+     "en": "Cook for 20 minutes, until the sauce thickens. Add the peas."
+    },
+    {
+     "pt": "Toste o pão e passe manteiga.",
+     "en": "Toast the bread and butter it."
+    },
+    {
+     "pt": "Sirva a carne sobre a torrada com salsinha.",
+     "en": "Serve the mince on the toast with parsley."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o molho encorpado para não amolecer a torrada.",
+     "en": "Keep the sauce thick so the toast doesn't go soggy."
+    },
+    {
+     "pt": "Sirva logo depois de montar.",
+     "en": "Serve right after assembling."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — New Zealand cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=New%20Zealand%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-date-loaf",
+   "category": "sobremesas",
+   "servings": 10,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍞",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Date loaf",
+    "en": "Date loaf (New Zealand)"
+   },
+   "description": {
+    "pt": "Bolo de forma úmido de tâmaras amolecidas em água fervente com bicarbonato, açúcar mascavo e nozes, servido com manteiga.",
+    "en": "Moist loaf cake of dates softened in boiling water with baking soda, brown sugar and walnuts, served with butter."
+   },
+   "culturalContext": {
+    "pt": "O date loaf é um bolo de forma clássico dos livros de receitas da Nova Zelândia, servido fatiado com manteiga na hora do chá.",
+    "en": "Date loaf is a classic loaf cake from New Zealand cookbooks, served sliced with butter at teatime."
+   },
+   "ingredients": [
+    {
+     "id": "tamara",
+     "unit": "UNIT",
+     "qty": 20,
+     "note": {
+      "pt": "sem caroço",
+      "en": "pitted"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 250,
+     "note": {
+      "pt": "fervente",
+      "en": "boiling"
+     }
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "metade bicarbonato",
+      "en": "half baking soda"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 70,
+     "note": {
+      "pt": "50 g na massa e 20 g para servir",
+      "en": "50 g in the batter and 20 g to serve"
+     }
+    },
+    {
+     "id": "acucar-mascavo",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 60
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cubra as tâmaras picadas com a água fervente, o bicarbonato e a manteiga e deixe esfriar.",
+     "en": "Cover the chopped dates with the boiling water, baking soda and butter and let cool."
+    },
+    {
+     "pt": "Junte o açúcar mascavo e o ovo.",
+     "en": "Add the brown sugar and egg."
+    },
+    {
+     "pt": "Adicione a farinha, o fermento e as nozes.",
+     "en": "Add the flour, baking powder and walnuts."
+    },
+    {
+     "pt": "Despeje numa forma de pão untada.",
+     "en": "Pour into a greased loaf tin."
+    },
+    {
+     "pt": "Asse a 170 °C por 55 a 60 minutos.",
+     "en": "Bake at 170 °C for 55 to 60 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe as tâmaras de molho na água quente.",
+     "en": "Soak the dates in the hot water."
+    },
+    {
+     "pt": "Sirva fatiado com manteiga.",
+     "en": "Serve sliced with butter."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — New Zealand cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=New%20Zealand%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "nz-raspberry-coconut-slice",
+   "category": "sobremesas",
+   "servings": 16,
+   "prepMinutes": 20,
+   "cookMinutes": 35,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥥",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Raspberry and coconut slice",
+    "en": "Raspberry and coconut slice (New Zealand)"
+   },
+   "description": {
+    "pt": "Doce de assadeira com base amanteigada, camada de geleia de framboesa e cobertura de coco com ovo.",
+    "en": "Tray bake with a buttery base, a layer of raspberry jam and a coconut and egg topping."
+   },
+   "culturalContext": {
+    "pt": "O raspberry and coconut slice é um dos slices, doces de assadeira, mais comuns nas padarias e cafés da Nova Zelândia e da Austrália.",
+    "en": "Raspberry and coconut slice is one of the most common slices, tray bakes, in New Zealand and Australian bakeries and cafés."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 125
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "75 g na base e 125 g na cobertura",
+      "en": "75 g in the base and 125 g in the topping"
+     }
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "geleia-de-framboesa",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a base com a farinha, a manteiga, o açúcar e o fermento, aperte numa forma e asse a 180 °C por 12 minutos.",
+     "en": "Make the base with the flour, butter, sugar and baking powder, press into a tin and bake at 180 °C for 12 minutes."
+    },
+    {
+     "pt": "Espalhe a geleia de framboesa sobre a base.",
+     "en": "Spread the raspberry jam over the base."
+    },
+    {
+     "pt": "Misture o coco, o açúcar e os ovos batidos.",
+     "en": "Mix the coconut, sugar and beaten eggs."
+    },
+    {
+     "pt": "Espalhe sobre a geleia.",
+     "en": "Spread over the jam."
+    },
+    {
+     "pt": "Asse a 180 °C por 20 a 25 minutos, esfrie e corte em quadrados.",
+     "en": "Bake at 180 °C for 20 to 25 minutes, cool and cut into squares."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pré-asse a base antes da geleia.",
+     "en": "Pre-bake the base before the jam."
+    },
+    {
+     "pt": "Esfrie antes de cortar.",
+     "en": "Cool before cutting."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — New Zealand cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=New%20Zealand%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

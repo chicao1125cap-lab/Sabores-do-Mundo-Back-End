@@ -1,0 +1,3608 @@
+{
+ "country": "DE",
+ "recipes": [
+  {
+   "id": "de-kasespatzle",
+   "category": "massas",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 25,
+   "difficulty": "MEDIUM",
+   "popularity": 65,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Käsespätzle (spätzle com queijo)",
+    "en": "Käsespätzle (cheese spätzle)"
+   },
+   "description": {
+    "pt": "Massinhas macias de ovos e farinha, camadas com queijo derretido e cebola frita.",
+    "en": "Soft egg and flour noodles layered with melted cheese and fried onion."
+   },
+   "culturalContext": {
+    "pt": "O spätzle é associado à Suábia e à Alsácia e também é comum no sul da Alemanha, na Áustria e na Suíça. O nome é um diminutivo de Spatz, pardal, em alusão ao formato (alguns linguistas, porém, derivam a palavra de um termo para amontoado). Um livro de receitas de 1783, o Göppinger Kochbuch, traz uma receita que alguns consideram a mais antiga conhecida. A versão com queijo, tradicionalmente com emmental e cebola frita, costuma ser servida com salada verde na região da Suábia.",
+    "en": "Spätzle is associated with Swabia and Alsace and is also common in southern Germany, Austria and Switzerland. The name is a diminutive of Spatz, sparrow, alluding to the shape (some linguists, however, derive the word from a term for a lump). A 1783 cookbook, the Göppinger Kochbuch, has a recipe some consider the oldest known. The cheese version, traditionally with Emmental and fried onion, is usually served with green salad in Swabia."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6,
+     "note": {
+      "pt": "mais um pouco para a água do cozimento",
+      "en": "plus a little for the cooking water"
+     }
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "queijo-emmental",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em fatias finas",
+      "en": "thinly sliced"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "PINCH",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, os ovos, a água, o sal e a noz-moscada e bata com uma colher de pau por uns 5 minutos, até a massa ficar lisa e formar bolhas. Deixe descansar por 15 minutos.",
+     "en": "Mix the flour, eggs, water, salt and nutmeg and beat with a wooden spoon for about 5 minutes, until the batter is smooth and bubbly. Let rest for 15 minutes."
+    },
+    {
+     "pt": "Doure as cebolas na manteiga em fogo médio por 15 minutos, até caramelizarem.",
+     "en": "Brown the onions in the butter over medium heat for 15 minutes, until caramelized."
+    },
+    {
+     "pt": "Ferva bastante água com sal. Passe a massa por um espremedor de batatas sobre a panela, em porções.",
+     "en": "Bring plenty of salted water to a boil. Push the batter through a potato ricer over the pot, in batches."
+    },
+    {
+     "pt": "Quando os spätzle subirem à superfície, retire com uma escumadeira e escorra.",
+     "en": "When the spätzle rise to the surface, lift them out with a slotted spoon and drain."
+    },
+    {
+     "pt": "Numa travessa quente, monte camadas de spätzle e queijo ralado, terminando com queijo. Leve ao forno a 180 °C por uns 5 minutos para derreter, se quiser.",
+     "en": "In a warm dish, layer spätzle and grated cheese, ending with cheese. Put in the oven at 180 °C for about 5 minutes to melt, if you like."
+    },
+    {
+     "pt": "Cubra com a cebola caramelizada, pimenta e sirva imediatamente.",
+     "en": "Top with the caramelized onion and pepper and serve immediately."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A massa deve ser mais líquida que a de pão e cair da colher: se ficar dura, junte um pouco de água.",
+     "en": "The batter should be runnier than bread dough and drop from the spoon: if it gets stiff, add a little water."
+    },
+    {
+     "pt": "Sem espremedor, passe a massa por uma peneira grande ou um ralador de furos largos sobre a água fervente.",
+     "en": "Without a spätzle press, push the batter through a large colander or a coarse grater over the boiling water."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/de-kasespatzle.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Spätzle (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Sp%C3%A4tzle",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Suábia",
+    "en": "Swabia"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "de-brezel",
+   "category": "paes-e-salgados",
+   "servings": 8,
+   "prepMinutes": 40,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 55,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥨",
+   "dietaryTags": [
+    "VEGAN"
+   ],
+   "name": {
+    "pt": "Brezel",
+    "en": "Pretzel (Brezel)"
+   },
+   "description": {
+    "pt": "Pão em forma de laço, com casca marrom brilhante e sal grosso, macio por dentro.",
+    "en": "Knot-shaped bread with a shiny brown crust and coarse salt, soft inside."
+   },
+   "culturalContext": {
+    "pt": "A Brezel é um pão típico do sul da Alemanha, especialmente da Baviera e da Suábia. A casca marrom e brilhante vem de um banho alcalino antes de assar. O formato de laço é símbolo das padarias alemãs há séculos e aparece em placas de corporações de padeiros.",
+    "en": "The Brezel is a typical bread of southern Germany, especially Bavaria and Swabia. The shiny brown crust comes from an alkaline bath before baking. The knot shape has been a symbol of German bakeries for centuries and appears on bakers' guild signs."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1800,
+     "note": {
+      "pt": "300 ml morna na massa e 1,5 litro para o banho",
+      "en": "300 ml warm in the dough and 1.5 liters for the bath"
+     }
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30,
+     "note": {
+      "pt": "amolecida",
+      "en": "softened"
+     }
+    },
+    {
+     "id": "bicarbonato",
+     "unit": "G",
+     "qty": 80,
+     "note": {
+      "pt": "para o banho",
+      "en": "for the bath"
+     }
+    },
+    {
+     "id": "sal-grosso",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "para polvilhar",
+      "en": "for sprinkling"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, 300 ml de água morna, o fermento, o açúcar, o sal e a manteiga e sove por 10 minutos. Deixe crescer por 1 hora.",
+     "en": "Mix the flour, 300 ml of warm water, yeast, sugar, salt and butter and knead for 10 minutes. Let rise for 1 hour."
+    },
+    {
+     "pt": "Divida em 8 partes e enrole cordões de 50 cm, mais grossos no meio. Faça um U, cruze as pontas duas vezes e prenda-as na parte grossa.",
+     "en": "Divide into 8 pieces and roll 50 cm ropes, thicker in the middle. Make a U, cross the ends twice and press them onto the thick part."
+    },
+    {
+     "pt": "Aqueça o forno a 220 °C. Ferva 1,5 litro de água com o bicarbonato.",
+     "en": "Heat the oven to 220 °C. Boil 1.5 liters of water with the baking soda."
+    },
+    {
+     "pt": "Mergulhe cada brezel por 30 segundos, escorra e coloque na assadeira. Faça um corte na parte grossa e polvilhe sal grosso.",
+     "en": "Dip each pretzel for 30 seconds, drain and place on the baking sheet. Cut the thick part and sprinkle with coarse salt."
+    },
+    {
+     "pt": "Asse por 14 a 16 minutos, até ficarem marrom-escuras.",
+     "en": "Bake for 14 to 16 minutes, until dark brown."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "As padarias usam soda cáustica; o banho de bicarbonato é a versão caseira segura.",
+     "en": "Bakeries use lye; the baking soda bath is the safe home version."
+    },
+    {
+     "pt": "Faça um corte na parte grossa antes de assar: ela abre e fica bonita.",
+     "en": "Make a cut on the thick part before baking: it opens up nicely."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/de-brezel.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Pretzel (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Pretzel",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Baviera e Suábia",
+    "en": "Bavaria and Swabia"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "de-sauerbraten",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 180,
+   "difficulty": "HARD",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥩",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sauerbraten",
+    "en": "Sauerbraten"
+   },
+   "description": {
+    "pt": "Carne marinada por dias em vinho e vinagre, assada lentamente e servida com molho agridoce.",
+    "en": "Beef marinated for days in wine and vinegar, slowly braised and served with a sweet-and-sour gravy."
+   },
+   "culturalContext": {
+    "pt": "O Sauerbraten é considerado um dos pratos nacionais da Alemanha e tem versões regionais: na Renânia, o molho leva passas e é engrossado com biscoito de gengibre. A marinada ácida, que dura de três a sete dias, amacia cortes firmes de carne. É servido com repolho roxo, bolinhos de batata (Klöße) ou purê de maçã.",
+    "en": "Sauerbraten is considered one of Germany's national dishes and has regional versions: in the Rhineland, the gravy has raisins and is thickened with gingerbread. The acidic marinade, which lasts three to seven days, tenderizes firm cuts of beef. It is served with red cabbage, potato dumplings (Klöße) or applesauce."
+   },
+   "ingredients": [
+    {
+     "id": "lagarto-bovino",
+     "unit": "G",
+     "qty": 1500
+    },
+    {
+     "id": "vinagre-de-vinho-tinto",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "vinho-tinto-seco",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in chunks"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em rodelas",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "bagas-de-zimbro",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "amassadas",
+      "en": "crushed"
+     }
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 3,
+     "note": {
+      "pt": "em grãos",
+      "en": "whole"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "acucar-mascavo",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "biscoito-de-gengibre",
+     "unit": "G",
+     "qty": 50,
+     "note": {
+      "pt": "esfarelado, opcional",
+      "en": "crumbled, optional"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva o vinagre, o vinho, a água, as especiarias, a cebola e a cenoura. Espere esfriar, cubra a carne com essa marinada e leve à geladeira por 3 a 5 dias.",
+     "en": "Boil the vinegar, wine, water, spices, onion and carrot. Let cool, cover the beef with this marinade and refrigerate for 3 to 5 days."
+    },
+    {
+     "pt": "Retire a carne, seque bem e reserve a marinada coada e os legumes.",
+     "en": "Remove the beef, dry it well and set aside the strained marinade and the vegetables."
+    },
+    {
+     "pt": "Doure a carne no óleo por todos os lados, junte os legumes e 500 ml da marinada.",
+     "en": "Brown the beef in the oil on all sides, add the vegetables and 500 ml of the marinade."
+    },
+    {
+     "pt": "Tampe e cozinhe em fogo baixo por 2h30 a 3h, até ficar macia.",
+     "en": "Cover and cook over low heat for 2 hours 30 minutes to 3 hours, until tender."
+    },
+    {
+     "pt": "Retire a carne, coe o líquido, junte o açúcar mascavo, as passas e o biscoito esfarelado e cozinhe até engrossar. Fatie e sirva com o molho.",
+     "en": "Remove the beef, strain the liquid, add the brown sugar, raisins and crumbled gingerbread and cook until thick. Slice and serve with the gravy."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe marinar na geladeira por pelo menos 3 dias, virando a carne todo dia.",
+     "en": "Marinate in the fridge for at least 3 days, turning the meat every day."
+    },
+    {
+     "pt": "Seque bem a carne antes de dourar, senão ela cozinha em vez de corar.",
+     "en": "Dry the meat well before browning, or it will steam instead of searing."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sauerbraten (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sauerbraten",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Renânia",
+    "en": "Rhineland"
+   }
+  },
+  {
+   "id": "de-kartoffelpuffer",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Kartoffelpuffer",
+    "en": "Kartoffelpuffer"
+   },
+   "description": {
+    "pt": "Panquecas fritas de batata ralada com cebola, servidas com purê de maçã.",
+    "en": "Fried pancakes of grated potato and onion, served with applesauce."
+   },
+   "culturalContext": {
+    "pt": "As panquecas de batata são comuns em toda a Alemanha e recebem nomes diferentes conforme a região, como Reibekuchen na Renânia. Vendidas quentes nos mercados de Natal, costumam vir com purê de maçã ou, na versão salgada, com creme azedo e salmão defumado.",
+    "en": "Potato pancakes are common all over Germany and go by different names depending on the region, such as Reibekuchen in the Rhineland. Sold hot at Christmas markets, they usually come with applesauce or, in the savory version, with sour cream and smoked salmon."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "maca",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "para o purê",
+      "en": "for the applesauce"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 30
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Descasque e cozinhe as maçãs com o açúcar e um pouco de água por 10 minutos, amassando até virar purê.",
+     "en": "Peel and cook the apples with the sugar and a little water for 10 minutes, mashing into a purée."
+    },
+    {
+     "pt": "Rale a batata e a cebola no ralo grosso e esprema num pano para tirar o líquido.",
+     "en": "Coarsely grate the potato and onion and squeeze them in a cloth to remove the liquid."
+    },
+    {
+     "pt": "Misture com os ovos, a farinha, o sal e a noz-moscada.",
+     "en": "Mix with the eggs, flour, salt and nutmeg."
+    },
+    {
+     "pt": "Aqueça o óleo e frite colheradas da massa, achatando, por 3 a 4 minutos de cada lado, até dourar.",
+     "en": "Heat the oil and fry spoonfuls of the mixture, flattening them, for 3 to 4 minutes per side, until golden."
+    },
+    {
+     "pt": "Escorra em papel e sirva com o purê de maçã.",
+     "en": "Drain on paper and serve with the applesauce."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esprema bem a batata ralada num pano: quanto mais seca, mais crocante.",
+     "en": "Squeeze the grated potato well in a cloth: the drier it is, the crispier."
+    },
+    {
+     "pt": "Frite em óleo bem quente e em pouca quantidade de cada vez.",
+     "en": "Fry in very hot oil and a little at a time."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Potato pancake (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Potato%20pancake",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "de-rote-grutze",
+   "category": "sobremesas",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍒",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Rote Grütze",
+    "en": "Rote Grütze"
+   },
+   "description": {
+    "pt": "Sobremesa de frutas vermelhas cozidas e engrossadas, servida fria com creme.",
+    "en": "Dessert of cooked, thickened red berries, served cold with cream."
+   },
+   "culturalContext": {
+    "pt": "A Rote Grütze é típica do norte da Alemanha e da Dinamarca, onde se chama rødgrød. Antigamente era engrossada com grãos (Grütze quer dizer grãos moídos); hoje se usa amido. É servida gelada, com creme de leite, molho de baunilha ou sorvete.",
+    "en": "Rote Grütze is typical of northern Germany and Denmark, where it is called rødgrød. It used to be thickened with grain (Grütze means groats); today starch is used. It is served chilled, with cream, vanilla sauce or ice cream."
+   },
+   "ingredients": [
+    {
+     "id": "frutas-vermelhas",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 200,
+     "note": {
+      "pt": "para servir",
+      "en": "to serve"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Leve ao fogo as frutas vermelhas com o açúcar e 200 ml de água e cozinhe por 5 minutos.",
+     "en": "Heat the berries with the sugar and 200 ml of water and cook for 5 minutes."
+    },
+    {
+     "pt": "Dissolva o amido no restante da água fria.",
+     "en": "Dissolve the cornstarch in the rest of the cold water."
+    },
+    {
+     "pt": "Junte à panela mexendo e cozinhe por 2 minutos, até engrossar.",
+     "en": "Add it to the pan while stirring and cook for 2 minutes, until thick."
+    },
+    {
+     "pt": "Despeje em taças e leve à geladeira por pelo menos 2 horas.",
+     "en": "Pour into glasses and refrigerate for at least 2 hours."
+    },
+    {
+     "pt": "Sirva com o creme de leite gelado por cima.",
+     "en": "Serve topped with the cold cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Guarde algumas frutas inteiras para juntar no fim: a textura fica mais bonita.",
+     "en": "Keep a few berries whole to add at the end: the texture looks nicer."
+    },
+    {
+     "pt": "Ela engrossa mais ao esfriar.",
+     "en": "It thickens more as it cools."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Rote Grütze (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Rote%20Gr%C3%BCtze",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "de-currywurst",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌭",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Currywurst",
+    "en": "Currywurst"
+   },
+   "description": {
+    "pt": "Linguiça grelhada em rodelas, coberta com molho de tomate e curry e polvilhada com mais curry.",
+    "en": "Grilled sausage cut in slices, covered in tomato-curry sauce and dusted with more curry powder."
+   },
+   "culturalContext": {
+    "pt": "A currywurst é associada a Herta Heuwer, que em 1949 começou a vender em Berlim uma linguiça com molho de tomate, curry e outras especiarias. Virou o lanche de rua mais famoso da cidade, servida com batatas fritas ou pão.",
+    "en": "Currywurst is linked to Herta Heuwer, who in 1949 began selling a sausage with a sauce of tomato, curry powder and other spices in Berlin. It became the city's most famous street food, served with fries or bread."
+   },
+   "ingredients": [
+    {
+     "id": "salsicha-de-porco",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "tipo bratwurst",
+      "en": "bratwurst type"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "curry-em-po",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "ketchup",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "paprica-picante",
+     "unit": "PINCH",
+     "qty": 1,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola picada no óleo até ficar macia. Junte 2 colheres de curry e a páprica e mexa por 30 segundos.",
+     "en": "Sauté the chopped onion in the oil until soft. Add 2 spoonfuls of curry powder and the paprika and stir for 30 seconds."
+    },
+    {
+     "pt": "Adicione o ketchup, o extrato de tomate, o vinagre, o açúcar e a água. Cozinhe por 10 minutos e bata até ficar liso.",
+     "en": "Add the ketchup, tomato paste, vinegar, sugar and water. Cook for 10 minutes and blend until smooth."
+    },
+    {
+     "pt": "Grelhe ou frite as linguiças até dourarem por inteiro.",
+     "en": "Grill or fry the sausages until browned all over."
+    },
+    {
+     "pt": "Corte em rodelas, cubra com o molho quente e polvilhe o curry restante. Sirva com batatas fritas ou pão.",
+     "en": "Slice, cover with the hot sauce and sprinkle with the remaining curry powder. Serve with fries or bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Grelhe a linguiça antes de cortar, para ela não ressecar.",
+     "en": "Grill the sausage before cutting so it doesn't dry out."
+    },
+    {
+     "pt": "Ajuste o picante com páprica picante no molho.",
+     "en": "Adjust the heat with hot paprika in the sauce."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Currywurst (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Currywurst",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Berlim",
+    "en": "Berlin"
+   }
+  },
+  {
+   "id": "de-rinderrouladen",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 105,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥩",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Rinderrouladen",
+    "en": "Rinderrouladen"
+   },
+   "description": {
+    "pt": "Bifes finos enrolados com mostarda, bacon, cebola e pepino em conserva, cozidos num molho escuro.",
+    "en": "Thin beef slices rolled up with mustard, bacon, onion and pickles, braised in a dark gravy."
+   },
+   "culturalContext": {
+    "pt": "Os rolinhos de carne são um prato de domingo e de festa em toda a Alemanha. Costumam ir à mesa com repolho roxo e bolinhos de batata (Klöße) ou batatas cozidas.",
+    "en": "Beef roulades are a Sunday and holiday dish all over Germany. They usually come with red cabbage and potato dumplings (Klöße) or boiled potatoes."
+   },
+   "ingredients": [
+    {
+     "id": "fraldinha-fatiada",
+     "unit": "G",
+     "qty": 700,
+     "note": {
+      "pt": "4 bifes grandes e finos",
+      "en": "4 large thin slices"
+     }
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "4 fatias",
+      "en": "4 rashers"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pepino-em-conserva",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "vinho-tinto-seco",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Abra os bifes, tempere com sal e pimenta e espalhe uma camada fina de mostarda.",
+     "en": "Lay out the slices, season with salt and pepper and spread a thin layer of mustard."
+    },
+    {
+     "pt": "Cubra cada bife com 1 fatia de bacon, cebola em tiras e meio pepino em conserva. Enrole e prenda.",
+     "en": "Top each slice with 1 rasher of bacon, onion strips and half a pickle. Roll up and secure."
+    },
+    {
+     "pt": "Doure os rolinhos no óleo por todos os lados. Retire e refogue a cenoura e o restante da cebola na mesma panela.",
+     "en": "Brown the rolls in the oil on all sides. Remove and sauté the carrot and the rest of the onion in the same pot."
+    },
+    {
+     "pt": "Junte o vinho, o caldo e o louro, volte os rolinhos e cozinhe com tampa em fogo baixo por 1 hora e 30 minutos.",
+     "en": "Add the wine, stock and bay leaf, return the rolls and cook covered over low heat for 1 hour 30 minutes."
+    },
+    {
+     "pt": "Retire os rolinhos, bata e coe o molho, engrosse com a farinha dissolvida em água e sirva por cima.",
+     "en": "Remove the rolls, blend and strain the gravy, thicken with the flour mixed in water and pour over."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Prenda os rolinhos com palitos ou barbante, para o recheio não sair.",
+     "en": "Secure the rolls with toothpicks or string so the filling stays in."
+    },
+    {
+     "pt": "O molho fica mais encorpado se você bater os legumes cozidos antes de coar.",
+     "en": "The gravy gets richer if you blend the cooked vegetables before straining."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Rouladen (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Rouladen",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "de-schwaebischer-kartoffelsalat",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Salada de batata suábia",
+    "en": "Swabian potato salad"
+   },
+   "description": {
+    "pt": "Salada de batata morna temperada com caldo quente, vinagre e cebola, sem maionese.",
+    "en": "Warm potato salad dressed with hot stock, vinegar and onion, no mayonnaise."
+   },
+   "culturalContext": {
+    "pt": "No sul da Alemanha, a salada de batata se faz com caldo e vinagre, enquanto no norte é comum a versão com maionese. A versão suábia acompanha salsichas, schnitzel e o almoço de domingo.",
+    "en": "In southern Germany potato salad is made with stock and vinegar, while the mayonnaise version is common in the north. The Swabian version goes with sausages, schnitzel and Sunday lunch."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "de polpa firme",
+      "en": "waxy"
+     }
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe as batatas com casca até ficarem macias. Descasque ainda mornas e corte em rodelas finas.",
+     "en": "Boil the potatoes in their skins until tender. Peel while warm and cut into thin slices."
+    },
+    {
+     "pt": "Ferva o caldo com a cebola bem picada por 2 minutos.",
+     "en": "Boil the stock with the finely chopped onion for 2 minutes."
+    },
+    {
+     "pt": "Despeje o caldo quente sobre as batatas, junte o vinagre, a mostarda, sal e pimenta, e misture com cuidado.",
+     "en": "Pour the hot stock over the potatoes, add the vinegar, mustard, salt and pepper, and toss gently."
+    },
+    {
+     "pt": "Adicione o óleo, misture de novo e deixe descansar. Finalize com cebolinha.",
+     "en": "Add the oil, toss again and let rest. Finish with chives."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Despeje o caldo ainda quente: a batata absorve melhor e fica cremosa.",
+     "en": "Pour the stock in while hot: the potato absorbs it better and turns creamy."
+    },
+    {
+     "pt": "Deixe descansar pelo menos 30 minutos antes de servir.",
+     "en": "Let it rest for at least 30 minutes before serving."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Potato salad (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Potato%20salad",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Suábia",
+    "en": "Swabia"
+   }
+  },
+  {
+   "id": "de-koenigsberger-klopse",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 25,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Königsberger Klopse",
+    "en": "Königsberger Klopse (meatballs in caper sauce)"
+   },
+   "description": {
+    "pt": "Almôndegas cozidas num caldo e servidas num molho branco cremoso com alcaparras e limão.",
+    "en": "Meatballs poached in broth and served in a creamy white sauce with capers and lemon."
+   },
+   "culturalContext": {
+    "pt": "As almôndegas levam o nome de Königsberg, cidade da antiga Prússia Oriental, hoje Kaliningrado, na Rússia. São um clássico da cozinha caseira alemã, servido com batatas cozidas e beterraba.",
+    "en": "The meatballs are named after Königsberg, a city in former East Prussia, now Kaliningrad in Russia. They are a classic of German home cooking, served with boiled potatoes and beetroot."
+   },
+   "ingredients": [
+    {
+     "id": "pao-amanhecido",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "carne-suina-moida",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "espadilha-em-conserva",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "ou anchovas",
+      "en": "or anchovies"
+     }
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "alcaparras",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 0.5,
+     "note": {
+      "pt": "o suco",
+      "en": "juice"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Molhe o pão no leite e esprema. Misture com a carne, a cebola ralada, o ovo, as anchovas picadas, sal e pimenta. Faça 12 almôndegas.",
+     "en": "Soak the bread in the milk and squeeze. Mix with the meat, grated onion, egg, chopped anchovies, salt and pepper. Shape 12 meatballs."
+    },
+    {
+     "pt": "Ferva o caldo com o louro e cozinhe as almôndegas em fogo baixo por 15 minutos. Retire e coe o caldo.",
+     "en": "Boil the stock with the bay leaf and poach the meatballs over low heat for 15 minutes. Remove and strain the stock."
+    },
+    {
+     "pt": "Derreta a manteiga, junte a farinha e mexa por 1 minuto. Adicione 500 ml do caldo aos poucos e cozinhe até engrossar.",
+     "en": "Melt the butter, add the flour and stir for 1 minute. Add 500 ml of the stock gradually and cook until thick."
+    },
+    {
+     "pt": "Junte o creme de leite, as alcaparras, o suco de limão e sal.",
+     "en": "Add the cream, capers, lemon juice and salt."
+    },
+    {
+     "pt": "Volte as almôndegas ao molho por 5 minutos e sirva com batatas cozidas.",
+     "en": "Return the meatballs to the sauce for 5 minutes and serve with boiled potatoes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe as almôndegas em caldo só fervilhando, para ficarem macias.",
+     "en": "Poach the meatballs in barely simmering broth so they stay tender."
+    },
+    {
+     "pt": "Junte as alcaparras no fim, para não perderem a acidez.",
+     "en": "Add the capers at the end so they keep their sharpness."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Königsberger Klopse (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=K%C3%B6nigsberger%20Klopse",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Prússia Oriental",
+    "en": "East Prussia"
+   }
+  },
+  {
+   "id": "de-schwarzwaelder-kirschtorte",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 60,
+   "cookMinutes": 35,
+   "difficulty": "HARD",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍒",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Schwarzwälder Kirschtorte",
+    "en": "Schwarzwälder Kirschtorte (Black Forest cake)"
+   },
+   "description": {
+    "pt": "Bolo de chocolate em camadas com cerejas, kirsch e creme batido, coberto de raspas de chocolate.",
+    "en": "Layered chocolate cake with cherries, kirsch and whipped cream, topped with chocolate shavings."
+   },
+   "culturalContext": {
+    "pt": "A torta Floresta Negra é associada à região da Floresta Negra, no sudoeste da Alemanha, famosa pelo kirsch, a aguardente de cereja. A primeira receita registrada é dos anos 1930. Pela lei alemã, a torta precisa levar kirsch.",
+    "en": "Black Forest cake is linked to the Black Forest region of southwestern Germany, famous for kirsch, cherry brandy. The first recorded recipe dates from the 1930s. Under German law, the cake must contain kirsch."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "cacau-em-po",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 70,
+     "note": {
+      "pt": "50 g para o bolo e 20 g para as cerejas",
+      "en": "50 g for the cake and 20 g for the cherries"
+     }
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "cerejas-em-calda",
+     "unit": "G",
+     "qty": 700
+    },
+    {
+     "id": "aguardente",
+     "unit": "ML",
+     "qty": 60,
+     "note": {
+      "pt": "kirsch",
+      "en": "kirsch"
+     }
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 800,
+     "note": {
+      "pt": "bem gelado",
+      "en": "well chilled"
+     }
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "chocolate-amargo",
+     "unit": "G",
+     "qty": 80,
+     "note": {
+      "pt": "em raspas",
+      "en": "shaved"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata os ovos com o açúcar até triplicar o volume. Incorpore a farinha peneirada com o cacau, o amido e o fermento, e por fim a manteiga derretida.",
+     "en": "Whisk the eggs with the sugar until tripled. Fold in the flour sifted with the cocoa, cornstarch and baking powder, then the melted butter."
+    },
+    {
+     "pt": "Asse numa forma de 24 cm a 180 °C por 30 a 35 minutos. Deixe esfriar e corte em 3 discos.",
+     "en": "Bake in a 24 cm pan at 180 °C for 30 to 35 minutes. Let cool and cut into 3 layers."
+    },
+    {
+     "pt": "Escorra as cerejas e engrosse 250 ml da calda com o amido no fogo. Junte as cerejas.",
+     "en": "Drain the cherries and thicken 250 ml of the syrup with cornstarch on the stove. Add the cherries."
+    },
+    {
+     "pt": "Regue os discos com a calda restante misturada ao kirsch. Bata o creme com o açúcar de confeiteiro.",
+     "en": "Moisten the layers with the remaining syrup mixed with the kirsch. Whip the cream with the icing sugar."
+    },
+    {
+     "pt": "Monte: disco, creme, cerejas, disco, creme, disco. Cubra com creme, decore com raspas de chocolate e cerejas e leve à geladeira por 4 horas.",
+     "en": "Assemble: layer, cream, cherries, layer, cream, layer. Cover with cream, decorate with chocolate shavings and cherries and chill for 4 hours."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte o bolo frio, de preferência no dia seguinte.",
+     "en": "Cut the cake cold, ideally the next day."
+    },
+    {
+     "pt": "Bata o creme bem gelado e não passe do ponto.",
+     "en": "Whip the cream very cold and don't overwhip."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Black Forest gateau (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Black%20Forest%20gateau",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Floresta Negra",
+    "en": "Black Forest"
+   }
+  },
+  {
+   "id": "de-maultaschen",
+   "category": "massas",
+   "servings": 6,
+   "prepMinutes": 60,
+   "cookMinutes": 20,
+   "difficulty": "HARD",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Maultaschen",
+    "en": "Maultaschen (Swabian filled pasta)"
+   },
+   "description": {
+    "pt": "Grandes pastéis de massa recheados com carne, espinafre e pão, servidos no caldo ou dourados na manteiga.",
+    "en": "Large pasta parcels filled with meat, spinach and bread, served in broth or browned in butter."
+   },
+   "culturalContext": {
+    "pt": "Os Maultaschen são uma especialidade da Suábia, no sudoeste da Alemanha, com indicação geográfica protegida na União Europeia. Uma lenda conta que monges escondiam a carne dentro da massa nos dias de jejum, daí o apelido 'enganadores de Deus'.",
+    "en": "Maultaschen are a speciality of Swabia in southwestern Germany, with protected geographical status in the EU. A legend says monks hid meat inside the dough on fasting days, hence the nickname 'God-cheaters'."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "4 para a massa e 1 para o recheio",
+      "en": "4 for the dough and 1 for the filling"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "pao-amanhecido",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "carne-suina-moida",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "espinafre",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, os ovos, o sal e a água até formar uma massa lisa. Descanse por 30 minutos.",
+     "en": "Mix the flour, eggs, salt and water into a smooth dough. Rest for 30 minutes."
+    },
+    {
+     "pt": "Molhe o pão no leite e esprema. Misture com a carne, o espinafre picado, a cebola refogada, a salsinha, a noz-moscada, o ovo, sal e pimenta.",
+     "en": "Soak the bread in the milk and squeeze. Mix with the meat, chopped spinach, sautéed onion, parsley, nutmeg, egg, salt and pepper."
+    },
+    {
+     "pt": "Abra a massa em tiras largas, espalhe o recheio, enrole e corte em pedaços de 8 cm, apertando as pontas.",
+     "en": "Roll the dough into wide strips, spread the filling, roll up and cut into 8 cm pieces, pressing the ends."
+    },
+    {
+     "pt": "Cozinhe no caldo fervilhando por 15 minutos.",
+     "en": "Cook in the simmering broth for 15 minutes."
+    },
+    {
+     "pt": "Sirva no caldo com cebolinha, ou fatiados e dourados na manteiga com ovos.",
+     "en": "Serve in the broth with chives, or sliced and browned in butter with eggs."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Abra a massa bem fina.",
+     "en": "Roll the dough very thin."
+    },
+    {
+     "pt": "Cozinhe em caldo só fervilhando para não abrirem.",
+     "en": "Cook in barely simmering broth so they don't burst."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Maultasche (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Maultasche",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "de-flammkuchen",
+   "category": "paes-e-salgados",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 12,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍕",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Flammkuchen",
+    "en": "Flammkuchen (tarte flambée)"
+   },
+   "description": {
+    "pt": "Massa finíssima coberta com creme azedo, cebola e bacon, assada em forno muito quente.",
+    "en": "Paper-thin dough topped with sour cream, onion and bacon, baked in a very hot oven."
+   },
+   "culturalContext": {
+    "pt": "O Flammkuchen, ou tarte flambée em francês, vem da Alsácia e do Palatinado, na fronteira entre França e Alemanha. Era assado na borda do forno a lenha para testar a temperatura antes do pão.",
+    "en": "Flammkuchen, or tarte flambée in French, comes from Alsace and the Palatinate on the French-German border. It was baked at the edge of the wood-fired oven to test the heat before the bread."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 140
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "ou crème fraîche",
+      "en": "or crème fraîche"
+     }
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o sal, a água e o óleo até formar uma massa lisa. Descanse por 20 minutos.",
+     "en": "Mix the flour, salt, water and oil into a smooth dough. Rest for 20 minutes."
+    },
+    {
+     "pt": "Abra a massa bem fina numa assadeira.",
+     "en": "Roll the dough very thin on a tray."
+    },
+    {
+     "pt": "Espalhe o creme azedo temperado com noz-moscada, sal e pimenta.",
+     "en": "Spread the sour cream seasoned with nutmeg, salt and pepper."
+    },
+    {
+     "pt": "Distribua a cebola em fatias finas e o bacon em tiras.",
+     "en": "Scatter the thinly sliced onion and bacon strips."
+    },
+    {
+     "pt": "Asse a 260 °C por 10 a 12 minutos, até as bordas tostarem.",
+     "en": "Bake at 260 °C for 10 to 12 minutes, until the edges char."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Abra a massa o mais fina possível.",
+     "en": "Roll the dough as thin as possible."
+    },
+    {
+     "pt": "Use o forno no máximo, de preferência com pedra.",
+     "en": "Use the oven at maximum, ideally with a stone."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Tarte flambée (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Tarte%20flamb%C3%A9e",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Alsácia e Palatinado",
+    "en": "Alsace and Palatinate"
+   }
+  },
+  {
+   "id": "de-dampfnudeln",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 40,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥯",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Dampfnudeln",
+    "en": "Dampfnudeln (steamed yeast dumplings)"
+   },
+   "description": {
+    "pt": "Pãezinhos fermentados cozidos tampados em leite, manteiga e açúcar até formarem casquinha caramelizada.",
+    "en": "Yeast buns cooked covered in milk, butter and sugar until a caramelised crust forms."
+   },
+   "culturalContext": {
+    "pt": "As Dampfnudeln são um prato do sul da Alemanha, comidas como refeição ou sobremesa. O segredo é não abrir a tampa: o vapor faz os pães crescerem e o fundo carameliza.",
+    "en": "Dampfnudeln are a southern German dish, eaten as a meal or dessert. The secret is not to lift the lid: the steam makes the buns rise and the bottom caramelises."
+   },
+   "ingredients": [
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 350,
+     "note": {
+      "pt": "200 ml morno para a massa e 150 ml para a panela",
+      "en": "200 ml warm for the dough and 150 ml for the pan"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 70,
+     "note": {
+      "pt": "30 g para a massa e 40 g para a panela",
+      "en": "30 g for the dough and 40 g for the pan"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "50 g para a massa e 50 g para a panela",
+      "en": "50 g for the dough and 50 g for the pan"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "frutas-vermelhas",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "em compota",
+      "en": "as compote"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Dissolva o fermento no leite morno com o açúcar. Junte a farinha, o ovo, a manteiga e o sal e sove. Deixe crescer por 1 hora.",
+     "en": "Dissolve the yeast in the warm milk with the sugar. Add the flour, egg, butter and salt and knead. Let rise for 1 hour."
+    },
+    {
+     "pt": "Divida em 8 bolas e deixe crescer por 20 minutos.",
+     "en": "Divide into 8 balls and let rise for 20 minutes."
+    },
+    {
+     "pt": "Numa panela larga com tampa, aqueça o leite, a manteiga e o açúcar.",
+     "en": "In a wide lidded pan, heat the milk, butter and sugar."
+    },
+    {
+     "pt": "Coloque as bolas, tampe e cozinhe em fogo baixo por 25 a 30 minutos, até o líquido secar e o fundo caramelizar.",
+     "en": "Add the balls, cover and cook over low heat for 25 to 30 minutes, until the liquid is gone and the bottom caramelises."
+    },
+    {
+     "pt": "Sirva com molho de baunilha ou compota.",
+     "en": "Serve with vanilla sauce or compote."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não abra a tampa durante o cozimento.",
+     "en": "Don't lift the lid while cooking."
+    },
+    {
+     "pt": "Ouça o chiado: é o sinal de que o fundo está caramelizando.",
+     "en": "Listen for the sizzle: it means the bottom is caramelising."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Dampfnudel (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Dampfnudel",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "de-bienenstich",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 40,
+   "cookMinutes": 30,
+   "difficulty": "HARD",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐝",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Bienenstich",
+    "en": "Bienenstich (bee sting cake)"
+   },
+   "description": {
+    "pt": "Bolo de massa fermentada coberto com amêndoas caramelizadas no mel e recheado com creme de baunilha.",
+    "en": "Yeast cake topped with honey-caramelised almonds and filled with vanilla cream."
+   },
+   "culturalContext": {
+    "pt": "Bienenstich quer dizer picada de abelha. É um clássico das confeitarias alemãs, e uma das histórias sobre o nome envolve uma abelha atraída pelo mel da cobertura, mas não há origem confirmada.",
+    "en": "Bienenstich means bee sting. It is a classic of German pastry shops, and one story about the name involves a bee drawn to the honey topping, but there is no confirmed origin."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 650,
+     "note": {
+      "pt": "150 ml na massa e 500 ml no creme",
+      "en": "150 ml in the dough and 500 ml in the custard"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 230,
+     "note": {
+      "pt": "50 g na massa, 80 g na cobertura e 100 g no creme",
+      "en": "50 g in the dough, 80 g in the topping and 100 g in the custard"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "1 na massa e 3 gemas no creme",
+      "en": "1 in the dough and 3 yolks in the custard"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 130,
+     "note": {
+      "pt": "50 g na massa e 80 g na cobertura",
+      "en": "50 g in the dough and 80 g in the topping"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "mel",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 250,
+     "note": {
+      "pt": "50 ml na cobertura e 200 ml batidos no creme",
+      "en": "50 ml in the topping and 200 ml whipped into the custard"
+     }
+    },
+    {
+     "id": "amendoas-laminadas",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, o fermento, o leite morno, o açúcar, o ovo, a manteiga e o sal. Deixe crescer por 1 hora e abra numa forma de 26 cm.",
+     "en": "Make the dough with the flour, yeast, warm milk, sugar, egg, butter and salt. Let rise for 1 hour and press into a 26 cm tin."
+    },
+    {
+     "pt": "Aqueça a manteiga, o açúcar, o mel e o creme, junte as amêndoas e espalhe sobre a massa. Deixe crescer por 20 minutos.",
+     "en": "Heat the butter, sugar, honey and cream, add the almonds and spread over the dough. Let rise for 20 minutes."
+    },
+    {
+     "pt": "Asse a 180 °C por 25 a 30 minutos e deixe esfriar.",
+     "en": "Bake at 180 °C for 25 to 30 minutes and let cool."
+    },
+    {
+     "pt": "Cozinhe o leite com o açúcar, as gemas, o amido e a baunilha até engrossar, esfrie e junte o creme batido.",
+     "en": "Cook the milk with the sugar, yolks, starch and vanilla until thick, cool and fold in the whipped cream."
+    },
+    {
+     "pt": "Corte o bolo ao meio na horizontal, recheie com o creme e leve à geladeira por 2 horas.",
+     "en": "Halve the cake horizontally, fill with the cream and chill for 2 hours."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o bolo esfriar por completo antes de rechear.",
+     "en": "Let the cake cool completely before filling."
+    },
+    {
+     "pt": "Corte a camada de amêndoas antes de montar para facilitar o corte final.",
+     "en": "Cut the almond layer before assembling to make the final cutting easier."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bienenstich (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bienenstich",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "de-himmel-und-erde",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍎",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Himmel und Erde",
+    "en": "Himmel und Erde (heaven and earth)"
+   },
+   "description": {
+    "pt": "Purê de batata com maçã cozida, servido com morcela frita e cebola dourada.",
+    "en": "Mashed potato with stewed apple, served with fried black pudding and golden onions."
+   },
+   "culturalContext": {
+    "pt": "Himmel und Erde quer dizer céu e terra: as maçãs vêm das árvores, e as batatas, da terra. O prato é típico da Renânia e de outras regiões do oeste da Alemanha.",
+    "en": "Himmel und Erde means heaven and earth: the apples come from the trees, the potatoes from the earth. The dish is typical of the Rhineland and other regions of western Germany."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "maca",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "morcela",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe as batatas descascadas em água com sal.",
+     "en": "Boil the peeled potatoes in salted water."
+    },
+    {
+     "pt": "Cozinhe as maçãs em pedaços com um pouco de água e o açúcar até amaciar.",
+     "en": "Cook the apple pieces with a little water and the sugar until soft."
+    },
+    {
+     "pt": "Amasse as batatas com as maçãs e a manteiga e tempere com sal, pimenta e noz-moscada.",
+     "en": "Mash the potatoes with the apples and butter and season with salt, pepper and nutmeg."
+    },
+    {
+     "pt": "Doure a cebola em rodelas e frite as fatias de morcela.",
+     "en": "Brown the onion rings and fry the black pudding slices."
+    },
+    {
+     "pt": "Sirva o purê com a morcela e a cebola por cima.",
+     "en": "Serve the mash with the black pudding and onion on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Equilibre o doce da maçã com sal e pimenta no purê.",
+     "en": "Balance the sweetness of the apple with salt and pepper in the mash."
+    },
+    {
+     "pt": "Frite a morcela em fogo médio para não estourar.",
+     "en": "Fry the black pudding over medium heat so it doesn't burst."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Himmel und Erde (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Himmel%20und%20Erde",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Renânia",
+    "en": "Rhineland"
+   }
+  },
+  {
+   "id": "de-senfeier",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥚",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Senfeier",
+    "en": "Senfeier (eggs in mustard sauce)"
+   },
+   "description": {
+    "pt": "Ovos cozidos num molho cremoso de mostarda, servidos com batata cozida.",
+    "en": "Boiled eggs in a creamy mustard sauce, served with boiled potatoes."
+   },
+   "culturalContext": {
+    "pt": "Os Senfeier, ovos na mostarda, são comida caseira alemã, rápida e barata, muito associada às refeições de infância e às cantinas.",
+    "en": "Senfeier, mustard eggs, are German home cooking, quick and cheap, closely associated with childhood meals and canteens."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 8
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 35
+    },
+    {
+     "id": "caldo-de-legumes",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe os ovos por 9 minutos, esfrie e descasque.",
+     "en": "Boil the eggs for 9 minutes, cool and peel."
+    },
+    {
+     "pt": "Faça um roux com a manteiga e a farinha.",
+     "en": "Make a roux with the butter and flour."
+    },
+    {
+     "pt": "Junte o caldo e o leite aos poucos, mexendo até engrossar.",
+     "en": "Add the stock and milk gradually, stirring until thick."
+    },
+    {
+     "pt": "Adicione a mostarda, o açúcar e o sal e junte os ovos cortados ao meio.",
+     "en": "Add the mustard, sugar and salt and add the halved eggs."
+    },
+    {
+     "pt": "Sirva com batata cozida e salsinha.",
+     "en": "Serve with boiled potatoes and parsley."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use mostarda média alemã ou uma mistura de Dijon com mostarda comum.",
+     "en": "Use medium-hot German mustard or a mix of Dijon and regular mustard."
+    },
+    {
+     "pt": "Não deixe os ovos passarem do ponto: 9 minutos bastam.",
+     "en": "Don't overcook the eggs: 9 minutes is enough."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — German cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=German%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "de-zwiebelkuchen",
+   "category": "paes-e-salgados",
+   "servings": 8,
+   "prepMinutes": 40,
+   "cookMinutes": 45,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧅",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Zwiebelkuchen",
+    "en": "Zwiebelkuchen (German onion tart)"
+   },
+   "description": {
+    "pt": "Torta salgada de massa fermentada coberta com cebola refogada, bacon, creme azedo e ovos.",
+    "en": "Savoury tart of yeast dough topped with sautéed onion, bacon, sour cream and eggs."
+   },
+   "culturalContext": {
+    "pt": "O Zwiebelkuchen, bolo de cebola, é servido no outono nas regiões vinícolas do sudoeste da Alemanha, acompanhado do Federweißer, vinho novo ainda em fermentação.",
+    "en": "Zwiebelkuchen, onion cake, is served in autumn in the wine regions of southwestern Germany, with Federweißer, new wine still fermenting."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 5,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "alcaravia",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça uma massa com a farinha, o fermento, o leite morno, o óleo e o sal e deixe crescer por 1 hora.",
+     "en": "Make a dough with the flour, yeast, warm milk, oil and salt and let rise for 1 hour."
+    },
+    {
+     "pt": "Refogue a cebola fatiada e o bacon na manteiga por 20 minutos, até amaciar.",
+     "en": "Sauté the sliced onion and bacon in the butter for 20 minutes, until soft."
+    },
+    {
+     "pt": "Bata os ovos com o creme azedo, a alcaravia, o sal e a pimenta e misture à cebola.",
+     "en": "Beat the eggs with the sour cream, caraway, salt and pepper and mix into the onion."
+    },
+    {
+     "pt": "Abra a massa numa forma e espalhe o recheio.",
+     "en": "Press the dough into a tin and spread the filling."
+    },
+    {
+     "pt": "Asse a 200 °C por 35 a 40 minutos.",
+     "en": "Bake at 200 °C for 35 to 40 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Refogue a cebola devagar, sem dourar demais.",
+     "en": "Cook the onion slowly, without browning too much."
+    },
+    {
+     "pt": "Sirva morno.",
+     "en": "Serve warm."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Zwiebelkuchen (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Zwiebelkuchen",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "de-kartoffelsuppe",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 35,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kartoffelsuppe",
+    "en": "Kartoffelsuppe (German potato soup)"
+   },
+   "description": {
+    "pt": "Sopa cremosa de batata com cenoura, alho-poró, salsão e manjerona, servida com salsichas fatiadas.",
+    "en": "Creamy potato soup with carrot, leek, celery and marjoram, served with sliced sausages."
+   },
+   "culturalContext": {
+    "pt": "A Kartoffelsuppe é uma das sopas mais comuns da Alemanha, servida em casa e em cantinas no inverno, muitas vezes com Wiener ou Bockwurst fatiadas.",
+    "en": "Kartoffelsuppe is one of Germany's most common soups, served at home and in canteens in winter, often with sliced Wiener or Bockwurst."
+   },
+   "ingredients": [
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho-poro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "salsao",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "talo",
+      "en": "stalk"
+     }
+    },
+    {
+     "id": "caldo-de-legumes",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "manjerona-seca",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "salsicha-viena",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue o bacon com a cebola na manteiga.",
+     "en": "Sauté the bacon with the onion in the butter."
+    },
+    {
+     "pt": "Junte a batata, a cenoura, o alho-poró e o salsão em cubos e o caldo.",
+     "en": "Add the cubed potato, carrot, leek and celery and the stock."
+    },
+    {
+     "pt": "Cozinhe por 25 minutos, até a batata ficar macia.",
+     "en": "Cook for 25 minutes, until the potato is tender."
+    },
+    {
+     "pt": "Amasse parte da sopa e junte a manjerona, a noz-moscada e o creme.",
+     "en": "Mash part of the soup and add the marjoram, nutmeg and cream."
+    },
+    {
+     "pt": "Junte as salsichas fatiadas, aqueça e sirva com salsinha.",
+     "en": "Add the sliced sausages, heat through and serve with parsley."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Amasse parte da batata para engrossar, deixando pedaços.",
+     "en": "Mash part of the potato to thicken, leaving chunks."
+    },
+    {
+     "pt": "A manjerona é o tempero típico.",
+     "en": "Marjoram is the typical seasoning."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Potato soup (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Potato%20soup",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "de-zwetschgenkuchen",
+   "category": "sobremesas",
+   "servings": 16,
+   "prepMinutes": 40,
+   "cookMinutes": 35,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🟣",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Zwetschgenkuchen",
+    "en": "Zwetschgenkuchen (German plum sheet cake)"
+   },
+   "description": {
+    "pt": "Bolo de assadeira de massa fermentada coberto com ameixas frescas em fileiras e farofa de canela.",
+    "en": "Sheet cake of yeast dough topped with fresh plums in rows and cinnamon crumble."
+   },
+   "culturalContext": {
+    "pt": "O Zwetschgenkuchen, ou Pflaumenkuchen, é o bolo do fim do verão na Alemanha, época das ameixas zwetschgen. É servido no café da tarde com chantili.",
+    "en": "Zwetschgenkuchen, or Pflaumenkuchen, is the late-summer cake of Germany, when zwetschgen plums are in season. It is served at afternoon coffee with whipped cream."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 450,
+     "note": {
+      "pt": "350 g na massa e 100 g na farofa",
+      "en": "350 g in the dough and 100 g in the crumble"
+     }
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 130,
+     "note": {
+      "pt": "50 g na massa e 80 g na farofa",
+      "en": "50 g in the dough and 80 g in the crumble"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "50 g na massa e 100 g na farofa",
+      "en": "50 g in the dough and 100 g in the crumble"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "ameixa-fresca",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 3
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, o fermento, o leite morno, a manteiga, o açúcar, o ovo e o sal. Deixe crescer por 1 hora.",
+     "en": "Make the dough with the flour, yeast, warm milk, butter, sugar, egg and salt. Let rise for 1 hour."
+    },
+    {
+     "pt": "Abra numa assadeira untada.",
+     "en": "Press into a greased tray."
+    },
+    {
+     "pt": "Arrume as ameixas cortadas ao meio em fileiras, bem juntas.",
+     "en": "Arrange the halved plums in tight rows."
+    },
+    {
+     "pt": "Esfarele a farinha, o açúcar, a manteiga e a canela e espalhe por cima.",
+     "en": "Rub the flour, sugar, butter and cinnamon into crumbs and scatter on top."
+    },
+    {
+     "pt": "Deixe crescer por 15 minutos e asse a 190 °C por 30 a 35 minutos.",
+     "en": "Let rise for 15 minutes and bake at 190 °C for 30 to 35 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Arrume as ameixas bem juntas, em pé.",
+     "en": "Arrange the plums tightly, standing up."
+    },
+    {
+     "pt": "Sem ameixas frescas, use ameixas em calda escorridas.",
+     "en": "Without fresh plums, use drained canned plums."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Zwetschgenkuchen (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Zwetschgenkuchen",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "de-semmelknoedel",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍞",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Semmelknödel mit Pilzsoße",
+    "en": "Semmelknödel mit Pilzsoße (bread dumplings with mushroom sauce)"
+   },
+   "description": {
+    "pt": "Bolinhos de pão amanhecido com leite, ovo, cebola e salsinha, servidos com molho cremoso de cogumelos.",
+    "en": "Dumplings of stale bread with milk, egg, onion and parsley, served with a creamy mushroom sauce."
+   },
+   "culturalContext": {
+    "pt": "Os Semmelknödel são bolinhos da Baviera e da Áustria, feitos para aproveitar pãezinhos (Semmeln) do dia anterior. Acompanham assados ou são servidos com molho de cogumelos.",
+    "en": "Semmelknödel are dumplings from Bavaria and Austria, made to use up yesterday's bread rolls (Semmeln). They accompany roasts or are served with mushroom sauce."
+   },
+   "ingredients": [
+    {
+     "id": "pao-amanhecido",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "champignon",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "caldo-de-legumes",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte o pão em cubinhos e regue com o leite morno. Deixe por 15 minutos.",
+     "en": "Dice the bread and pour over the warm milk. Leave for 15 minutes."
+    },
+    {
+     "pt": "Junte a cebola refogada, os ovos, a salsinha, o sal e a noz-moscada e amasse.",
+     "en": "Add the sautéed onion, eggs, parsley, salt and nutmeg and knead."
+    },
+    {
+     "pt": "Modele bolinhos com as mãos molhadas e cozinhe em água salgada fervendo baixo por 20 minutos.",
+     "en": "Shape dumplings with wet hands and cook in gently boiling salted water for 20 minutes."
+    },
+    {
+     "pt": "Refogue os cogumelos na manteiga com a cebola, junte a farinha, o caldo e o creme.",
+     "en": "Sauté the mushrooms in butter with onion, add the flour, stock and cream."
+    },
+    {
+     "pt": "Sirva os bolinhos com o molho e salsinha.",
+     "en": "Serve the dumplings with the sauce and parsley."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o pão absorver bem o leite antes de modelar.",
+     "en": "Let the bread absorb the milk well before shaping."
+    },
+    {
+     "pt": "Cozinhe em água fervendo baixo para não desmancharem.",
+     "en": "Cook in gently boiling water so they don't fall apart."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Knödel (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kn%C3%B6del",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Baviera",
+    "en": "Bavaria"
+   }
+  },
+  {
+   "id": "de-gruene-sosse",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 25,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌿",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Frankfurter Grüne Soße",
+    "en": "Frankfurter Grüne Soße (Frankfurt green sauce)"
+   },
+   "description": {
+    "pt": "Molho frio de sete ervas batidas com creme azedo, iogurte e ovo cozido, servido com batata e ovos.",
+    "en": "Cold sauce of seven herbs blended with sour cream, yoghurt and boiled egg, served with potatoes and eggs."
+   },
+   "culturalContext": {
+    "pt": "A Grüne Soße é o prato símbolo de Frankfurt, feito com sete ervas vendidas juntas em maços nos mercados. É tradição comê-la na Quinta-Feira Santa.",
+    "en": "Grüne Soße is Frankfurt's emblematic dish, made with seven herbs sold together in bundles at markets. It's traditional to eat it on Maundy Thursday."
+   },
+   "ingredients": [
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "agriao",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "estragao",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 10,
+     "note": {
+      "pt": "cozidos: 2 no molho e 8 para servir",
+      "en": "hard-boiled: 2 in the sauce and 8 to serve"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 1000
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Lave e pique grosseiramente as ervas.",
+     "en": "Wash and roughly chop the herbs."
+    },
+    {
+     "pt": "Bata as ervas com o creme azedo, o iogurte, a mostarda, o óleo e as gemas cozidas.",
+     "en": "Blend the herbs with the sour cream, yoghurt, mustard, oil and the boiled yolks."
+    },
+    {
+     "pt": "Junte as claras cozidas picadas, o sal, a pimenta e o suco de limão.",
+     "en": "Add the chopped boiled whites, salt, pepper and lemon juice."
+    },
+    {
+     "pt": "Leve à geladeira por 1 hora.",
+     "en": "Refrigerate for 1 hour."
+    },
+    {
+     "pt": "Sirva com batatas cozidas e ovos cozidos cortados ao meio.",
+     "en": "Serve with boiled potatoes and halved boiled eggs."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use pelo menos cinco ervas diferentes.",
+     "en": "Use at least five different herbs."
+    },
+    {
+     "pt": "Bata as ervas sem esquentar o molho.",
+     "en": "Blend the herbs without warming the sauce."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Green sauce (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Green%20sauce",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Frankfurt",
+    "en": "Frankfurt"
+   }
+  },
+  {
+   "id": "de-kaesekuchen",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 30,
+   "cookMinutes": 70,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍰",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Käsekuchen",
+    "en": "Käsekuchen (German quark cheesecake)"
+   },
+   "description": {
+    "pt": "Torta alemã de queijo quark com base de massa amanteigada, recheio leve de ovos, limão e baunilha.",
+    "en": "German cheesecake of quark on a buttery pastry base, with a light filling of eggs, lemon and vanilla."
+   },
+   "culturalContext": {
+    "pt": "O Käsekuchen é um dos bolos mais comuns nos cafés e padarias da Alemanha. É feito com quark, um queijo fresco ácido, e fica mais leve que o cheesecake americano.",
+    "en": "Käsekuchen is one of the most common cakes in German cafés and bakeries. It's made with quark, a tangy fresh cheese, and is lighter than American cheesecake."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 230,
+     "note": {
+      "pt": "70 g na massa e 160 g no recheio",
+      "en": "70 g in the pastry and 160 g in the filling"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "1 na massa e 4 separados no recheio",
+      "en": "1 in the pastry and 4 separated in the filling"
+     }
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "twarog-ou-ricota",
+     "unit": "G",
+     "qty": 750,
+     "note": {
+      "pt": "ou quark",
+      "en": "or quark"
+     }
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, a manteiga, o açúcar, o ovo e o fermento e forre o fundo e as laterais de uma forma.",
+     "en": "Make the pastry with the flour, butter, sugar, egg and baking powder and line the base and sides of a tin."
+    },
+    {
+     "pt": "Bata o queijo com o açúcar, as gemas, o amido, o creme, as raspas de limão e a baunilha.",
+     "en": "Beat the cheese with the sugar, yolks, starch, cream, lemon zest and vanilla."
+    },
+    {
+     "pt": "Bata as claras em neve e incorpore ao creme.",
+     "en": "Whip the whites and fold into the cream."
+    },
+    {
+     "pt": "Despeje na forma e asse a 170 °C por 60 a 70 minutos.",
+     "en": "Pour into the tin and bake at 170 °C for 60 to 70 minutes."
+    },
+    {
+     "pt": "Deixe esfriar no forno desligado com a porta entreaberta.",
+     "en": "Cool in the switched-off oven with the door ajar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe esfriar no forno com a porta entreaberta para não rachar.",
+     "en": "Cool in the oven with the door ajar so it doesn't crack."
+    },
+    {
+     "pt": "Sem quark, use ricota bem escorrida com iogurte.",
+     "en": "Without quark, use well-drained ricotta with yoghurt."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cheesecake (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cheesecake",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "de-huehnerfrikassee",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 50,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Hühnerfrikassee",
+    "en": "Hühnerfrikassee (German chicken fricassee)"
+   },
+   "description": {
+    "pt": "Frango cozido desfiado num molho branco cremoso com cogumelos, ervilha, aspargo ou cenoura e limão, servido com arroz.",
+    "en": "Shredded poached chicken in a creamy white sauce with mushrooms, peas, asparagus or carrot and lemon, served with rice."
+   },
+   "culturalContext": {
+    "pt": "O Hühnerfrikassee é comida de casa e de cantina na Alemanha desde o século 19, servido com arroz. O nome vem do francês fricassée.",
+    "en": "Hühnerfrikassee has been German home and canteen food since the 19th century, served with rice. The name comes from French fricassée."
+   },
+   "ingredients": [
+    {
+     "id": "peito-de-frango",
+     "unit": "G",
+     "qty": 700
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "champignon",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "ervilha",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o frango com a cebola, a cenoura, o louro e o sal por 35 minutos. Desfie e reserve o caldo.",
+     "en": "Simmer the chicken with the onion, carrot, bay leaf and salt for 35 minutes. Shred and keep the broth."
+    },
+    {
+     "pt": "Faça um roux com a manteiga e a farinha e junte o caldo aos poucos, mexendo.",
+     "en": "Make a roux with the butter and flour and add the broth gradually, stirring."
+    },
+    {
+     "pt": "Junte os cogumelos fatiados, a ervilha e a cenoura em cubos e cozinhe por 10 minutos.",
+     "en": "Add the sliced mushrooms, peas and diced carrot and cook for 10 minutes."
+    },
+    {
+     "pt": "Adicione o creme, o frango, o suco de limão e a noz-moscada.",
+     "en": "Add the cream, chicken, lemon juice and nutmeg."
+    },
+    {
+     "pt": "Sirva com arroz e salsinha.",
+     "en": "Serve with rice and parsley."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use o caldo do cozimento no molho.",
+     "en": "Use the poaching broth for the sauce."
+    },
+    {
+     "pt": "Um pouco de limão equilibra o creme.",
+     "en": "A little lemon balances the cream."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Fricassee (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Fricassee",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "de-bratkartoffeln",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bratkartoffeln",
+    "en": "Bratkartoffeln (German fried potatoes)"
+   },
+   "description": {
+    "pt": "Batatas cozidas fatiadas e douradas na frigideira com bacon e cebola, temperadas com alcaravia.",
+    "en": "Sliced boiled potatoes browned in a pan with bacon and onion, seasoned with caraway."
+   },
+   "culturalContext": {
+    "pt": "As Bratkartoffeln são o acompanhamento mais comum das cozinhas alemãs, servidas com ovo frito, salsicha ou peixe. Em casa, são feitas com as batatas cozidas da véspera.",
+    "en": "Bratkartoffeln are the most common side in German kitchens, served with fried egg, sausage or fish. At home they're made with the previous day's boiled potatoes."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alcaravia",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe as batatas com casca, esfrie, descasque e fatie.",
+     "en": "Boil the potatoes in their skins, cool, peel and slice."
+    },
+    {
+     "pt": "Frite o bacon em cubos e reserve.",
+     "en": "Fry the diced bacon and set aside."
+    },
+    {
+     "pt": "Doure as batatas na manteiga com óleo em fogo médio, virando poucas vezes.",
+     "en": "Brown the potatoes in butter and oil over medium heat, turning a few times."
+    },
+    {
+     "pt": "Junte a cebola, o bacon e a alcaravia e doure.",
+     "en": "Add the onion, bacon and caraway and brown."
+    },
+    {
+     "pt": "Tempere com sal e pimenta e sirva com salsinha.",
+     "en": "Season with salt and pepper and serve with parsley."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use batatas cozidas e frias.",
+     "en": "Use cold boiled potatoes."
+    },
+    {
+     "pt": "Não mexa demais para dourar.",
+     "en": "Don't stir too much so they brown."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bratkartoffeln (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bratkartoffeln",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "de-linseneintopf",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 50,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Linseneintopf",
+    "en": "Linseneintopf (German lentil stew)"
+   },
+   "description": {
+    "pt": "Ensopado alemão de lentilha com batata, cenoura, alho-poró, bacon e salsichas, finalizado com vinagre.",
+    "en": "German lentil stew with potato, carrot, leek, bacon and sausages, finished with vinegar."
+   },
+   "culturalContext": {
+    "pt": "O Linseneintopf é comida de casa e de cantina na Alemanha, especialmente na Suábia, onde vira Linsen mit Spätzle. Um pouco de vinagre no prato é o costume.",
+    "en": "Linseneintopf is home and canteen food in Germany, especially in Swabia, where it becomes Linsen mit Spätzle. A dash of vinegar at the table is the custom."
+   },
+   "ingredients": [
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "lentilha",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "salsao",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "talo",
+      "en": "stalk"
+     }
+    },
+    {
+     "id": "alho-poro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "caldo-de-legumes",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "salsicha-viena",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 20
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue o bacon com a cebola.",
+     "en": "Sauté the bacon with the onion."
+    },
+    {
+     "pt": "Junte a lentilha, a cenoura, o salsão, o alho-poró, o louro e o caldo.",
+     "en": "Add the lentils, carrot, celery, leek, bay leaf and stock."
+    },
+    {
+     "pt": "Cozinhe por 30 minutos.",
+     "en": "Simmer for 30 minutes."
+    },
+    {
+     "pt": "Adicione a batata em cubos e cozinhe por 15 minutos. Aqueça as salsichas no ensopado.",
+     "en": "Add the cubed potato and cook for 15 minutes. Heat the sausages in the stew."
+    },
+    {
+     "pt": "Tempere com sal, pimenta e vinagre e sirva.",
+     "en": "Season with salt, pepper and vinegar and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte o vinagre na hora de servir.",
+     "en": "Add the vinegar at serving time."
+    },
+    {
+     "pt": "Fica melhor no dia seguinte.",
+     "en": "It's better the next day."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Lentil soup (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Lentil%20soup",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "de-quarkkeulchen",
+   "category": "sobremesas",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥞",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Quarkkeulchen",
+    "en": "Quarkkeulchen (Saxon quark potato cakes)"
+   },
+   "description": {
+    "pt": "Bolinhos achatados da Saxônia de batata cozida e quark com passas e limão, fritos na manteiga e servidos com purê de maçã.",
+    "en": "Flattened Saxon cakes of boiled potato and quark with raisins and lemon, fried in butter and served with apple sauce."
+   },
+   "culturalContext": {
+    "pt": "Os Quarkkeulchen são um doce caseiro da Saxônia e da Turíngia, feitos com batata cozida da véspera e quark. São servidos com açúcar e canela ou purê de maçã.",
+    "en": "Quarkkeulchen are a home sweet of Saxony and Thuringia, made with the previous day's boiled potatoes and quark. They're served with cinnamon sugar or apple sauce."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "cozida",
+      "en": "boiled"
+     }
+    },
+    {
+     "id": "twarog-ou-ricota",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "ou quark",
+      "en": "or quark"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 70,
+     "note": {
+      "pt": "40 g na massa e 30 g para cobrir",
+      "en": "40 g in the dough and 30 g for coating"
+     }
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "raspas",
+      "en": "zest"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "maca",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "em purê",
+      "en": "as apple sauce"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Amasse a batata cozida e misture com o quark, o ovo, a farinha, o açúcar, as raspas de limão e o sal.",
+     "en": "Mash the boiled potato and mix with the quark, egg, flour, sugar, lemon zest and salt."
+    },
+    {
+     "pt": "Junte as passas.",
+     "en": "Add the raisins."
+    },
+    {
+     "pt": "Modele bolinhos achatados.",
+     "en": "Shape flattened cakes."
+    },
+    {
+     "pt": "Frite na manteiga em fogo médio, 3 minutos de cada lado.",
+     "en": "Fry in butter over medium heat, 3 minutes per side."
+    },
+    {
+     "pt": "Polvilhe açúcar com canela e sirva com purê de maçã.",
+     "en": "Dust with cinnamon sugar and serve with apple sauce."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use batata cozida fria.",
+     "en": "Use cold boiled potatoes."
+    },
+    {
+     "pt": "Frite em fogo médio para não queimar por fora.",
+     "en": "Fry over medium heat so they don't burn outside."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Quarkkeulchen (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Quarkkeulchen",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Saxônia",
+    "en": "Saxony"
+   }
+  }
+ ]
+}

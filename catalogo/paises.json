@@ -1,0 +1,2306 @@
+[
+ {
+  "code": "AD",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Andorra",
+   "en": "Andorra"
+  }
+ },
+ {
+  "code": "AE",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Emirados Árabes Unidos",
+   "en": "United Arab Emirates"
+  }
+ },
+ {
+  "code": "AF",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Afeganistão",
+   "en": "Afghanistan"
+  }
+ },
+ {
+  "code": "AG",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Antígua e Barbuda",
+   "en": "Antigua & Barbuda"
+  }
+ },
+ {
+  "code": "AI",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Anguila",
+   "en": "Anguilla"
+  }
+ },
+ {
+  "code": "AL",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Albânia",
+   "en": "Albania"
+  }
+ },
+ {
+  "code": "AM",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Armênia",
+   "en": "Armenia"
+  }
+ },
+ {
+  "code": "AO",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Angola",
+   "en": "Angola"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de dendê, quiabo e mandioca; a muamba de galinha com funge é tida como prato nacional.",
+   "en": "A cuisine of palm oil, okra and cassava; chicken muamba with funge is considered the national dish."
+  }
+ },
+ {
+  "code": "AQ",
+  "continent": "ANTARCTICA",
+  "name": {
+   "pt": "Antártida",
+   "en": "Antarctica"
+  }
+ },
+ {
+  "code": "AR",
+  "continent": "SOUTH_AMERICA",
+  "name": {
+   "pt": "Argentina",
+   "en": "Argentina"
+  },
+  "cuisineSummary": {
+   "pt": "Muito ligada à carne bovina e ao churrasco (asado), com forte influência italiana e espanhola trazida pela imigração, presente em massas, empanadas e doces de doce de leite.",
+   "en": "Closely tied to beef and barbecue (asado), with strong Italian and Spanish influence brought by immigration, seen in pasta, empanadas and dulce de leche sweets."
+  }
+ },
+ {
+  "code": "AS",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Samoa Americana",
+   "en": "American Samoa"
+  }
+ },
+ {
+  "code": "AT",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Áustria",
+   "en": "Austria"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de influência do antigo império e de Viena; o Wiener Schnitzel, que pela lei austríaca só pode ser de vitela, é um dos pratos nacionais.",
+   "en": "A cuisine shaped by the former empire and by Vienna; Wiener Schnitzel, which under Austrian law can only be made with veal, is one of the national dishes."
+  }
+ },
+ {
+  "code": "AU",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Austrália",
+   "en": "Australia"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de imigração e churrasco, com doces que viraram emblema, como o lamington.",
+   "en": "A cuisine of immigration and barbecue, with sweets that became emblems, such as the lamington."
+  }
+ },
+ {
+  "code": "AW",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Aruba",
+   "en": "Aruba"
+  }
+ },
+ {
+  "code": "AX",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Ilhas Aland",
+   "en": "Åland Islands"
+  }
+ },
+ {
+  "code": "AZ",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Azerbaijão",
+   "en": "Azerbaijan"
+  }
+ },
+ {
+  "code": "BA",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Bósnia e Herzegovina",
+   "en": "Bosnia & Herzegovina"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha dos Bálcãs com herança otomana: grelhados como os ćevapi, pães e tortas de massa fina.",
+   "en": "A Balkan cuisine with Ottoman heritage: grilled meats such as ćevapi, breads and thin-pastry pies."
+  }
+ },
+ {
+  "code": "BB",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Barbados",
+   "en": "Barbados"
+  }
+ },
+ {
+  "code": "BD",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Bangladesh",
+   "en": "Bangladesh"
+  }
+ },
+ {
+  "code": "BE",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Bélgica",
+   "en": "Belgium"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de mexilhões, batatas fritas, waffles e chocolate, com influência francesa e flamenga.",
+   "en": "A cuisine of mussels, fries, waffles and chocolate, with French and Flemish influence."
+  }
+ },
+ {
+  "code": "BF",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Burquina Faso",
+   "en": "Burkina Faso"
+  }
+ },
+ {
+  "code": "BG",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Bulgária",
+   "en": "Bulgaria"
+  }
+ },
+ {
+  "code": "BH",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Barein",
+   "en": "Bahrain"
+  }
+ },
+ {
+  "code": "BI",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Burundi",
+   "en": "Burundi"
+  }
+ },
+ {
+  "code": "BJ",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Benin",
+   "en": "Benin"
+  }
+ },
+ {
+  "code": "BL",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "São Bartolomeu",
+   "en": "St. Barthélemy"
+  }
+ },
+ {
+  "code": "BM",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Bermudas",
+   "en": "Bermuda"
+  }
+ },
+ {
+  "code": "BN",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Brunei",
+   "en": "Brunei"
+  }
+ },
+ {
+  "code": "BO",
+  "continent": "SOUTH_AMERICA",
+  "name": {
+   "pt": "Bolívia",
+   "en": "Bolivia"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha andina de batatas, milho e pimentas; as salteñas são o lanche da manhã mais famoso do país.",
+   "en": "An Andean cuisine of potatoes, corn and chilies; salteñas are the country's most famous mid-morning snack."
+  }
+ },
+ {
+  "code": "BQ",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Países Baixos Caribenhos",
+   "en": "Caribbean Netherlands"
+  }
+ },
+ {
+  "code": "BR",
+  "continent": "SOUTH_AMERICA",
+  "name": {
+   "pt": "Brasil",
+   "en": "Brazil"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha formada pelo encontro de tradições indígenas, africanas e europeias, com forte uso de mandioca, feijão e grande diversidade regional.",
+   "en": "A cuisine born from the meeting of Indigenous, African and European traditions, with heavy use of cassava and beans and great regional diversity."
+  }
+ },
+ {
+  "code": "BS",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Bahamas",
+   "en": "Bahamas"
+  }
+ },
+ {
+  "code": "BT",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Butão",
+   "en": "Bhutan"
+  }
+ },
+ {
+  "code": "BV",
+  "continent": "ANTARCTICA",
+  "name": {
+   "pt": "Ilha Bouvet",
+   "en": "Bouvet Island"
+  }
+ },
+ {
+  "code": "BW",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Botsuana",
+   "en": "Botswana"
+  }
+ },
+ {
+  "code": "BY",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Bielorrússia",
+   "en": "Belarus"
+  }
+ },
+ {
+  "code": "BZ",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Belize",
+   "en": "Belize"
+  }
+ },
+ {
+  "code": "CA",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Canadá",
+   "en": "Canada"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de imigração e de influência francesa e britânica; a poutine, do Quebec, virou ícone nacional.",
+   "en": "A cuisine of immigration and of French and British influence; poutine, from Quebec, became a national icon."
+  }
+ },
+ {
+  "code": "CC",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Ilhas Cocos (Keeling)",
+   "en": "Cocos (Keeling) Islands"
+  }
+ },
+ {
+  "code": "CD",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Congo - Kinshasa",
+   "en": "Congo - Kinshasa"
+  }
+ },
+ {
+  "code": "CF",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "República Centro-Africana",
+   "en": "Central African Republic"
+  }
+ },
+ {
+  "code": "CG",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "República do Congo",
+   "en": "Congo - Brazzaville"
+  }
+ },
+ {
+  "code": "CH",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Suíça",
+   "en": "Switzerland"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de montanha marcada por queijos e batatas; o fondue e o rösti dividem a cena com o chocolate.",
+   "en": "A mountain cuisine marked by cheese and potatoes; fondue and rösti share the stage with chocolate."
+  }
+ },
+ {
+  "code": "CI",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Costa do Marfim",
+   "en": "Côte d’Ivoire"
+  }
+ },
+ {
+  "code": "CK",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Ilhas Cook",
+   "en": "Cook Islands"
+  }
+ },
+ {
+  "code": "CL",
+  "continent": "SOUTH_AMERICA",
+  "name": {
+   "pt": "Chile",
+   "en": "Chile"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha com forte tradição de molhos e condimentos de ají, como o pebre, que acompanha pão e carnes.",
+   "en": "A cuisine with a strong tradition of ají sauces and condiments, such as pebre, served with bread and meats."
+  }
+ },
+ {
+  "code": "CM",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Camarões",
+   "en": "Cameroon"
+  }
+ },
+ {
+  "code": "CN",
+  "continent": "ASIA",
+  "name": {
+   "pt": "China",
+   "en": "China"
+  },
+  "cuisineSummary": {
+   "pt": "Reúne tradições regionais muito distintas, como as de Sichuan, Cantão e Shandong, com técnicas como saltear no wok e cozinhar no vapor, e o uso amplo de molho de soja.",
+   "en": "It brings together very different regional traditions, such as Sichuan, Cantonese and Shandong, with techniques like wok stir-frying and steaming, and wide use of soy sauce."
+  }
+ },
+ {
+  "code": "CO",
+  "continent": "SOUTH_AMERICA",
+  "name": {
+   "pt": "Colômbia",
+   "en": "Colombia"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de sopas substanciosas e de milho: o ajiaco de Bogotá e a arepa são pratos emblemáticos, e a arepa foi escolhida como símbolo cultural do país num concurso de 2006.",
+   "en": "A cuisine of hearty soups and corn: Bogotá's ajiaco and the arepa are emblematic dishes, and the arepa was chosen as the country's cultural symbol in a 2006 contest."
+  }
+ },
+ {
+  "code": "CR",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Costa Rica",
+   "en": "Costa Rica"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha simples e caseira de arroz e feijão; o gallo pinto abre o dia de boa parte dos costarriquenhos.",
+   "en": "A simple home-style cuisine of rice and beans; gallo pinto starts the day for many Costa Ricans."
+  }
+ },
+ {
+  "code": "CU",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Cuba",
+   "en": "Cuba"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha caribenha em que arroz e feijão preto formam a base de muitas refeições; o moros y cristianos junta os dois na mesma panela.",
+   "en": "A Caribbean cuisine in which rice and black beans are the base of many meals; moros y cristianos puts both in the same pot."
+  }
+ },
+ {
+  "code": "CV",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Cabo Verde",
+   "en": "Cape Verde"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de ilhas atlânticas baseada em milho, feijão e peixe; a cachupa, cozida lentamente, é o prato nacional.",
+   "en": "An Atlantic island cuisine based on corn, beans and fish; cachupa, cooked slowly, is the national dish."
+  }
+ },
+ {
+  "code": "CW",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Curaçao",
+   "en": "Curaçao"
+  }
+ },
+ {
+  "code": "CX",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Ilha Christmas",
+   "en": "Christmas Island"
+  }
+ },
+ {
+  "code": "CY",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Chipre",
+   "en": "Cyprus"
+  }
+ },
+ {
+  "code": "CZ",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Tchéquia",
+   "en": "Czechia"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha centro-europeia de molhos encorpados, carnes assadas e bolinhos de pão (knedlíky).",
+   "en": "A Central European cuisine of rich sauces, roast meats and bread dumplings (knedlíky)."
+  }
+ },
+ {
+  "code": "DE",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Alemanha",
+   "en": "Germany"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de grande variedade regional; no sul, a Suábia (Baden-Württemberg) é terra do spätzle, massa artesanal de ovos e farinha.",
+   "en": "A cuisine of great regional variety; in the south, Swabia (Baden-Württemberg) is the home of spätzle, a handmade egg and flour noodle."
+  }
+ },
+ {
+  "code": "DJ",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Djibuti",
+   "en": "Djibouti"
+  }
+ },
+ {
+  "code": "DK",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Dinamarca",
+   "en": "Denmark"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha nórdica de pães de centeio, peixes e doces de Natal, como as æbleskiver.",
+   "en": "A Nordic cuisine of rye breads, fish and Christmas sweets such as æbleskiver."
+  }
+ },
+ {
+  "code": "DM",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Dominica",
+   "en": "Dominica"
+  }
+ },
+ {
+  "code": "DO",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "República Dominicana",
+   "en": "Dominican Republic"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha caribenha de banana-da-terra, arroz e feijão; o mangú é o café da manhã típico.",
+   "en": "A Caribbean cuisine of plantain, rice and beans; mangú is the typical breakfast."
+  }
+ },
+ {
+  "code": "DZ",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Argélia",
+   "en": "Algeria"
+  }
+ },
+ {
+  "code": "EC",
+  "continent": "SOUTH_AMERICA",
+  "name": {
+   "pt": "Equador",
+   "en": "Ecuador"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha que vai do litoral (ceviches, encebollado) aos Andes (batatas, milho e queijo fresco).",
+   "en": "A cuisine that goes from the coast (ceviches, encebollado) to the Andes (potatoes, corn and fresh cheese)."
+  }
+ },
+ {
+  "code": "EE",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Estônia",
+   "en": "Estonia"
+  }
+ },
+ {
+  "code": "EG",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Egito",
+   "en": "Egypt"
+  },
+  "cuisineSummary": {
+   "pt": "Baseada em grãos e leguminosas, como lentilha, fava e grão-de-bico, com pratos populares vendidos na rua, como o koshari e o ful medames.",
+   "en": "Based on grains and pulses such as lentils, fava beans and chickpeas, with popular street dishes such as koshari and ful medames."
+  }
+ },
+ {
+  "code": "EH",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Saara Ocidental",
+   "en": "Western Sahara"
+  }
+ },
+ {
+  "code": "ER",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Eritreia",
+   "en": "Eritrea"
+  }
+ },
+ {
+  "code": "ES",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Espanha",
+   "en": "Spain"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha mediterrânea de azeite, alho, embutidos e frutos do mar, com tradição de compartilhar pequenas porções, as tapas.",
+   "en": "A Mediterranean cuisine of olive oil, garlic, cured meats and seafood, with a tradition of sharing small plates, the tapas."
+  }
+ },
+ {
+  "code": "ET",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Etiópia",
+   "en": "Ethiopia"
+  },
+  "cuisineSummary": {
+   "pt": "Gira em torno da injera, pão fermentado de teff, servida com ensopados (wats) temperados com berbere; tem muitos pratos veganos por causa dos jejuns religiosos.",
+   "en": "It revolves around injera, a fermented teff flatbread, served with stews (wats) spiced with berbere; it has many vegan dishes because of religious fasting."
+  }
+ },
+ {
+  "code": "FI",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Finlândia",
+   "en": "Finland"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de lagos e florestas: peixes, frutas silvestres, centeio e sopas cremosas.",
+   "en": "A cuisine of lakes and forests: fish, wild berries, rye and creamy soups."
+  }
+ },
+ {
+  "code": "FJ",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Fiji",
+   "en": "Fiji"
+  }
+ },
+ {
+  "code": "FK",
+  "continent": "SOUTH_AMERICA",
+  "name": {
+   "pt": "Ilhas Malvinas",
+   "en": "Falkland Islands"
+  }
+ },
+ {
+  "code": "FM",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Micronésia",
+   "en": "Micronesia"
+  }
+ },
+ {
+  "code": "FO",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Ilhas Faroé",
+   "en": "Faroe Islands"
+  }
+ },
+ {
+  "code": "FR",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "França",
+   "en": "France"
+  },
+  "cuisineSummary": {
+   "pt": "Referência na técnica culinária ocidental. A refeição gastronômica dos franceses foi reconhecida pela UNESCO em 2010; a cozinha provençal se destaca pelos legumes, ervas e azeite.",
+   "en": "A reference for Western cooking technique. The French gastronomic meal was recognized by UNESCO in 2010; Provençal cooking stands out for its vegetables, herbs and olive oil."
+  }
+ },
+ {
+  "code": "GA",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Gabão",
+   "en": "Gabon"
+  }
+ },
+ {
+  "code": "GB",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Reino Unido",
+   "en": "United Kingdom"
+  },
+  "cuisineSummary": {
+   "pt": "O chá da tarde, com scones, geleia e creme, está entre as imagens mais conhecidas da mesa britânica.",
+   "en": "Afternoon tea, with scones, jam and cream, is among the best-known images of the British table."
+  }
+ },
+ {
+  "code": "GD",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Granada",
+   "en": "Grenada"
+  }
+ },
+ {
+  "code": "GE",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Geórgia",
+   "en": "Georgia"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de queijos, nozes, ervas e especiarias, entre a Europa e a Ásia; o khachapuri e os khinkali são orgulho nacional.",
+   "en": "A cuisine of cheeses, walnuts, herbs and spices, between Europe and Asia; khachapuri and khinkali are a national pride."
+  }
+ },
+ {
+  "code": "GF",
+  "continent": "SOUTH_AMERICA",
+  "name": {
+   "pt": "Guiana Francesa",
+   "en": "French Guiana"
+  }
+ },
+ {
+  "code": "GG",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Guernsey",
+   "en": "Guernsey"
+  }
+ },
+ {
+  "code": "GH",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Gana",
+   "en": "Ghana"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de banana-da-terra, inhame, milho e ensopados picantes, como o jollof e o kelewele.",
+   "en": "A cuisine of plantain, yam, corn and spicy stews, such as jollof and kelewele."
+  }
+ },
+ {
+  "code": "GI",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Gibraltar",
+   "en": "Gibraltar"
+  }
+ },
+ {
+  "code": "GL",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Groenlândia",
+   "en": "Greenland"
+  }
+ },
+ {
+  "code": "GM",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Gâmbia",
+   "en": "Gambia"
+  }
+ },
+ {
+  "code": "GN",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Guiné",
+   "en": "Guinea"
+  }
+ },
+ {
+  "code": "GP",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Guadalupe",
+   "en": "Guadeloupe"
+  }
+ },
+ {
+  "code": "GQ",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Guiné Equatorial",
+   "en": "Equatorial Guinea"
+  }
+ },
+ {
+  "code": "GR",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Grécia",
+   "en": "Greece"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha mediterrânea de azeite, ervas, queijos e massa filo, em que tortas salgadas (pitas) e cremes frios de iogurte, como o tzatziki, são clássicos.",
+   "en": "A Mediterranean cuisine of olive oil, herbs, cheeses and phyllo, in which savory pies (pitas) and cold yogurt dips such as tzatziki are classics."
+  }
+ },
+ {
+  "code": "GS",
+  "continent": "SOUTH_AMERICA",
+  "name": {
+   "pt": "Ilhas Geórgia do Sul e Sandwich do Sul",
+   "en": "South Georgia & South Sandwich Islands"
+  }
+ },
+ {
+  "code": "GT",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Guatemala",
+   "en": "Guatemala"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de herança maia e espanhola, com molhos de sementes e pimentas tostadas, como o pepián.",
+   "en": "A cuisine of Mayan and Spanish heritage, with sauces of toasted seeds and chilies, such as pepián."
+  }
+ },
+ {
+  "code": "GU",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Guam",
+   "en": "Guam"
+  }
+ },
+ {
+  "code": "GW",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Guiné-Bissau",
+   "en": "Guinea-Bissau"
+  }
+ },
+ {
+  "code": "GY",
+  "continent": "SOUTH_AMERICA",
+  "name": {
+   "pt": "Guiana",
+   "en": "Guyana"
+  }
+ },
+ {
+  "code": "HK",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Hong Kong, RAE da China",
+   "en": "Hong Kong SAR China"
+  }
+ },
+ {
+  "code": "HM",
+  "continent": "ANTARCTICA",
+  "name": {
+   "pt": "Ilhas Heard e McDonald",
+   "en": "Heard & McDonald Islands"
+  }
+ },
+ {
+  "code": "HN",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Honduras",
+   "en": "Honduras"
+  }
+ },
+ {
+  "code": "HR",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Croácia",
+   "en": "Croatia"
+  }
+ },
+ {
+  "code": "HT",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Haiti",
+   "en": "Haiti"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha crioula de temperos marinados (o epis) e pimenta; o griot e a soup joumou marcam festas e a independência.",
+   "en": "A Creole cuisine of marinade seasonings (epis) and chili; griot and soup joumou mark celebrations and independence."
+  }
+ },
+ {
+  "code": "HU",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Hungria",
+   "en": "Hungary"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha em que a páprica é a assinatura: o gulyás, ensopado de pastores de gado, é um dos pratos nacionais.",
+   "en": "A cuisine where paprika is the signature: gulyás, a cattle herders' stew, is one of the national dishes."
+  }
+ },
+ {
+  "code": "ID",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Indonésia",
+   "en": "Indonesia"
+  },
+  "cuisineSummary": {
+   "pt": "Arquipélago de cozinhas regionais muito diversas, em que arroz, sambal e kecap manis são onipresentes; em 2018 nasi goreng, soto, sate, rendang e gado-gado foram reconhecidos como pratos nacionais.",
+   "en": "An archipelago of very diverse regional cuisines in which rice, sambal and kecap manis are everywhere; in 2018 nasi goreng, soto, sate, rendang and gado-gado were named national dishes."
+  }
+ },
+ {
+  "code": "IE",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Irlanda",
+   "en": "Ireland"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha rural de batata, cordeiro, laticínios e pães sem fermento biológico.",
+   "en": "A rural cuisine of potatoes, lamb, dairy and breads without yeast."
+  }
+ },
+ {
+  "code": "IL",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Israel",
+   "en": "Israel"
+  }
+ },
+ {
+  "code": "IM",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Ilha de Man",
+   "en": "Isle of Man"
+  }
+ },
+ {
+  "code": "IN",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Índia",
+   "en": "India"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de enorme diversidade regional, marcada pelas especiarias, pelas leguminosas (dal), pelo arroz e por pães como o chapati. Grande parte da população segue dieta vegetariana.",
+   "en": "A cuisine of huge regional diversity, marked by spices, pulses (dal), rice and breads such as chapati. A large part of the population follows a vegetarian diet."
+  }
+ },
+ {
+  "code": "IO",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Território Britânico do Oceano Índico",
+   "en": "British Indian Ocean Territory"
+  }
+ },
+ {
+  "code": "IQ",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Iraque",
+   "en": "Iraq"
+  }
+ },
+ {
+  "code": "IR",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Irã",
+   "en": "Iran"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha persa de ensopados de ervas (khoresh), arroz perfumado com crosta (tahdig), limão seco e açafrão.",
+   "en": "A Persian cuisine of herb stews (khoresh), fragrant rice with a crust (tahdig), dried lime and saffron."
+  }
+ },
+ {
+  "code": "IS",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Islândia",
+   "en": "Iceland"
+  }
+ },
+ {
+  "code": "IT",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Itália",
+   "en": "Italy"
+  },
+  "cuisineSummary": {
+   "pt": "Culinária essencialmente regional, que valoriza ingredientes de qualidade e preparos simples: massas, risotos, azeite, queijos e embutidos variam de região para região.",
+   "en": "An essentially regional cuisine that values quality ingredients and simple preparations: pasta, risottos, olive oil, cheeses and cured meats change from region to region."
+  }
+ },
+ {
+  "code": "JE",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Jersey",
+   "en": "Jersey"
+  }
+ },
+ {
+  "code": "JM",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Jamaica",
+   "en": "Jamaica"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de temperos fortes, pimenta scotch bonnet e pimenta-da-jamaica; o jerk e o ackee com bacalhau são emblemas da ilha.",
+   "en": "A cuisine of bold seasonings, scotch bonnet pepper and allspice; jerk and ackee with saltfish are emblems of the island."
+  }
+ },
+ {
+  "code": "JO",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Jordânia",
+   "en": "Jordan"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha levantina e beduína; o mansaf, cordeiro com molho de iogurte seco, é o prato nacional.",
+   "en": "A Levantine and Bedouin cuisine; mansaf, lamb with a dried yogurt sauce, is the national dish."
+  }
+ },
+ {
+  "code": "JP",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Japão",
+   "en": "Japan"
+  },
+  "cuisineSummary": {
+   "pt": "Valoriza a sazonalidade, o arroz, os caldos como o dashi e ingredientes fermentados como missô e shoyu. O washoku foi reconhecido pela UNESCO em 2013.",
+   "en": "It values seasonality, rice, broths such as dashi and fermented ingredients such as miso and soy sauce. Washoku was recognized by UNESCO in 2013."
+  }
+ },
+ {
+  "code": "KE",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Quênia",
+   "en": "Kenya"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha do leste africano de ugali, verduras e carne grelhada (nyama choma).",
+   "en": "An East African cuisine of ugali, greens and grilled meat (nyama choma)."
+  }
+ },
+ {
+  "code": "KG",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Quirguistão",
+   "en": "Kyrgyzstan"
+  }
+ },
+ {
+  "code": "KH",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Camboja",
+   "en": "Cambodia"
+  }
+ },
+ {
+  "code": "KI",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Quiribati",
+   "en": "Kiribati"
+  }
+ },
+ {
+  "code": "KM",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Comores",
+   "en": "Comoros"
+  }
+ },
+ {
+  "code": "KN",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "São Cristóvão e Névis",
+   "en": "St. Kitts & Nevis"
+  }
+ },
+ {
+  "code": "KP",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Coreia do Norte",
+   "en": "North Korea"
+  }
+ },
+ {
+  "code": "KR",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Coreia do Sul",
+   "en": "South Korea"
+  },
+  "cuisineSummary": {
+   "pt": "Tem como base o arroz, os vegetais fermentados como o kimchi e os acompanhamentos chamados banchan. Pastas fermentadas como gochujang e doenjang dão sabor aos pratos.",
+   "en": "Based on rice, fermented vegetables such as kimchi and side dishes called banchan. Fermented pastes such as gochujang and doenjang flavor the dishes."
+  }
+ },
+ {
+  "code": "KW",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Kuwait",
+   "en": "Kuwait"
+  }
+ },
+ {
+  "code": "KY",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Ilhas Cayman",
+   "en": "Cayman Islands"
+  }
+ },
+ {
+  "code": "KZ",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Cazaquistão",
+   "en": "Kazakhstan"
+  }
+ },
+ {
+  "code": "LA",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Laos",
+   "en": "Laos"
+  }
+ },
+ {
+  "code": "LB",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Líbano",
+   "en": "Lebanon"
+  },
+  "cuisineSummary": {
+   "pt": "Parte da tradição levantina, conhecida pelos mezze (pequenos pratos para compartilhar), ervas frescas, azeite, limão, grão-de-bico e trigo.",
+   "en": "Part of the Levantine tradition, known for mezze (small plates to share), fresh herbs, olive oil, lemon, chickpeas and wheat."
+  }
+ },
+ {
+  "code": "LC",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Santa Lúcia",
+   "en": "St. Lucia"
+  }
+ },
+ {
+  "code": "LI",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Liechtenstein",
+   "en": "Liechtenstein"
+  }
+ },
+ {
+  "code": "LK",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Sri Lanka",
+   "en": "Sri Lanka"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de coco, curries de arroz e acompanhamentos picantes chamados sambol.",
+   "en": "A cuisine of coconut, rice and curries and spicy relishes called sambol."
+  }
+ },
+ {
+  "code": "LR",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Libéria",
+   "en": "Liberia"
+  }
+ },
+ {
+  "code": "LS",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Lesoto",
+   "en": "Lesotho"
+  }
+ },
+ {
+  "code": "LT",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Lituânia",
+   "en": "Lithuania"
+  }
+ },
+ {
+  "code": "LU",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Luxemburgo",
+   "en": "Luxembourg"
+  }
+ },
+ {
+  "code": "LV",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Letônia",
+   "en": "Latvia"
+  }
+ },
+ {
+  "code": "LY",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Líbia",
+   "en": "Libya"
+  }
+ },
+ {
+  "code": "MA",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Marrocos",
+   "en": "Morocco"
+  },
+  "cuisineSummary": {
+   "pt": "Mistura influências berberes, árabes, andaluzas e mediterrâneas, com especiarias como cominho, canela e açafrão e preparos lentos como o tajine e o cuscuz.",
+   "en": "It blends Berber, Arab, Andalusian and Mediterranean influences, with spices such as cumin, cinnamon and saffron and slow dishes such as tagine and couscous."
+  }
+ },
+ {
+  "code": "MC",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Mônaco",
+   "en": "Monaco"
+  }
+ },
+ {
+  "code": "MD",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Moldávia",
+   "en": "Moldova"
+  }
+ },
+ {
+  "code": "ME",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Montenegro",
+   "en": "Montenegro"
+  }
+ },
+ {
+  "code": "MF",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "São Martinho",
+   "en": "St. Martin"
+  }
+ },
+ {
+  "code": "MG",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Madagascar",
+   "en": "Madagascar"
+  }
+ },
+ {
+  "code": "MH",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Ilhas Marshall",
+   "en": "Marshall Islands"
+  }
+ },
+ {
+  "code": "MK",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Macedônia do Norte",
+   "en": "North Macedonia"
+  }
+ },
+ {
+  "code": "ML",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Mali",
+   "en": "Mali"
+  }
+ },
+ {
+  "code": "MM",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Mianmar (Birmânia)",
+   "en": "Myanmar (Burma)"
+  }
+ },
+ {
+  "code": "MN",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Mongólia",
+   "en": "Mongolia"
+  }
+ },
+ {
+  "code": "MO",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Macau, RAE da China",
+   "en": "Macao SAR China"
+  }
+ },
+ {
+  "code": "MP",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Ilhas Marianas do Norte",
+   "en": "Northern Mariana Islands"
+  }
+ },
+ {
+  "code": "MQ",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Martinica",
+   "en": "Martinique"
+  }
+ },
+ {
+  "code": "MR",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Mauritânia",
+   "en": "Mauritania"
+  }
+ },
+ {
+  "code": "MS",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Montserrat",
+   "en": "Montserrat"
+  }
+ },
+ {
+  "code": "MT",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Malta",
+   "en": "Malta"
+  }
+ },
+ {
+  "code": "MU",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Maurício",
+   "en": "Mauritius"
+  }
+ },
+ {
+  "code": "MV",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Maldivas",
+   "en": "Maldives"
+  }
+ },
+ {
+  "code": "MW",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Malaui",
+   "en": "Malawi"
+  }
+ },
+ {
+  "code": "MX",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "México",
+   "en": "Mexico"
+  },
+  "cuisineSummary": {
+   "pt": "Baseada no milho, no feijão e nas pimentas, a cozinha tradicional mexicana é reconhecida pela UNESCO como Patrimônio Cultural Imaterial desde 2010.",
+   "en": "Built on corn, beans and chilies, traditional Mexican cuisine has been recognized by UNESCO as Intangible Cultural Heritage since 2010."
+  }
+ },
+ {
+  "code": "MY",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Malásia",
+   "en": "Malaysia"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha que mistura tradições malaias, chinesas e indianas; o nasi lemak é tido como prato nacional.",
+   "en": "A cuisine that blends Malay, Chinese and Indian traditions; nasi lemak is considered the national dish."
+  }
+ },
+ {
+  "code": "MZ",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Moçambique",
+   "en": "Mozambique"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha costeira de frutos do mar, coco e mandioca, com forte troca com Portugal: a pimenta piri-piri deu nome ao frango que correu o mundo.",
+   "en": "A coastal cuisine of seafood, coconut and cassava, with strong exchange with Portugal: the piri-piri chili gave its name to the chicken that traveled the world."
+  }
+ },
+ {
+  "code": "NA",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Namíbia",
+   "en": "Namibia"
+  }
+ },
+ {
+  "code": "NC",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Nova Caledônia",
+   "en": "New Caledonia"
+  }
+ },
+ {
+  "code": "NE",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Níger",
+   "en": "Niger"
+  }
+ },
+ {
+  "code": "NF",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Ilha Norfolk",
+   "en": "Norfolk Island"
+  }
+ },
+ {
+  "code": "NG",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Nigéria",
+   "en": "Nigeria"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha da África Ocidental baseada em arroz, inhame, mandioca e feijões, com molhos de tomate e pimenta e uso de óleo de palma.",
+   "en": "A West African cuisine based on rice, yam, cassava and beans, with tomato and chili sauces and the use of palm oil."
+  }
+ },
+ {
+  "code": "NI",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Nicarágua",
+   "en": "Nicaragua"
+  }
+ },
+ {
+  "code": "NL",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Países Baixos",
+   "en": "Netherlands"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha caseira de inverno, de purês com legumes (stamppot), queijos e doces de feira.",
+   "en": "A homely winter cuisine of mashed potatoes with vegetables (stamppot), cheeses and fair sweets."
+  }
+ },
+ {
+  "code": "NO",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Noruega",
+   "en": "Norway"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de peixes, cordeiro e conservação para o inverno; o fårikål é o prato nacional.",
+   "en": "A cuisine of fish, lamb and preserving for winter; fårikål is the national dish."
+  }
+ },
+ {
+  "code": "NP",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Nepal",
+   "en": "Nepal"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha do Himalaia, de dal bhat (lentilha com arroz) e momos, com influências tibetanas e indianas.",
+   "en": "A Himalayan cuisine of dal bhat (lentils with rice) and momos, with Tibetan and Indian influences."
+  }
+ },
+ {
+  "code": "NR",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Nauru",
+   "en": "Nauru"
+  }
+ },
+ {
+  "code": "NU",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Niue",
+   "en": "Niue"
+  }
+ },
+ {
+  "code": "NZ",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Nova Zelândia",
+   "en": "New Zealand"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de cordeiro, frutos do mar e tradições maori, como o hāngī, assado em forno de terra.",
+   "en": "A cuisine of lamb, seafood and Māori traditions such as hāngī, cooked in an earth oven."
+  }
+ },
+ {
+  "code": "OM",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Omã",
+   "en": "Oman"
+  }
+ },
+ {
+  "code": "PA",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Panamá",
+   "en": "Panama"
+  }
+ },
+ {
+  "code": "PE",
+  "continent": "SOUTH_AMERICA",
+  "name": {
+   "pt": "Peru",
+   "en": "Peru"
+  },
+  "cuisineSummary": {
+   "pt": "Reúne heranças andinas, espanholas, africanas, chinesas e japonesas, com destaque para batatas nativas, pimentas ají e frutos do mar.",
+   "en": "It brings together Andean, Spanish, African, Chinese and Japanese heritage, with native potatoes, ají chilies and seafood in the spotlight."
+  }
+ },
+ {
+  "code": "PF",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Polinésia Francesa",
+   "en": "French Polynesia"
+  }
+ },
+ {
+  "code": "PG",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Papua-Nova Guiné",
+   "en": "Papua New Guinea"
+  }
+ },
+ {
+  "code": "PH",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Filipinas",
+   "en": "Philippines"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha em que o vinagre é um velho aliado: adobo, paksiw e kinilaw usam vinagre, e o adobo é visto como o prato nacional não oficial.",
+   "en": "A cuisine in which vinegar is an old friend: adobo, paksiw and kinilaw use vinegar, and adobo is seen as the unofficial national dish."
+  }
+ },
+ {
+  "code": "PK",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Paquistão",
+   "en": "Pakistan"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de carnes, pães de forno tandoor e curries de panela karahi, próxima da cozinha do norte da Índia.",
+   "en": "A cuisine of meats, tandoor-baked breads and karahi curries, close to the cooking of northern India."
+  }
+ },
+ {
+  "code": "PL",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Polônia",
+   "en": "Poland"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de sopas, massas recheadas e pratos de inverno, em que os pierogi, o repolho fermentado, a beterraba e a batata aparecem nas mesas festivas, como a ceia de Natal (Wigilia).",
+   "en": "A cuisine of soups, filled dumplings and winter dishes, in which pierogi, sauerkraut, beets and potatoes appear on festive tables such as Christmas Eve supper (Wigilia)."
+  }
+ },
+ {
+  "code": "PM",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "São Pedro e Miquelão",
+   "en": "St. Pierre & Miquelon"
+  }
+ },
+ {
+  "code": "PN",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Ilhas Pitcairn",
+   "en": "Pitcairn Islands"
+  }
+ },
+ {
+  "code": "PR",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Porto Rico",
+   "en": "Puerto Rico"
+  }
+ },
+ {
+  "code": "PS",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Territórios palestinos",
+   "en": "Palestinian Territories"
+  }
+ },
+ {
+  "code": "PT",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Portugal",
+   "en": "Portugal"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha atlântica e mediterrânea, com bacalhau, azeite, pão, enchidos e uma longa tradição de doces conventuais à base de ovos e açúcar.",
+   "en": "An Atlantic and Mediterranean cuisine of salt cod, olive oil, bread, cured sausages and a long tradition of convent sweets made with eggs and sugar."
+  }
+ },
+ {
+  "code": "PW",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Palau",
+   "en": "Palau"
+  }
+ },
+ {
+  "code": "PY",
+  "continent": "SOUTH_AMERICA",
+  "name": {
+   "pt": "Paraguai",
+   "en": "Paraguay"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de herança guarani, de milho, mandioca e queijo; a sopa paraguaya é uma sopa que se come sólida.",
+   "en": "A cuisine of Guaraní heritage, of corn, cassava and cheese; sopa paraguaya is a soup that is eaten solid."
+  }
+ },
+ {
+  "code": "QA",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Catar",
+   "en": "Qatar"
+  }
+ },
+ {
+  "code": "RE",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Reunião",
+   "en": "Réunion"
+  }
+ },
+ {
+  "code": "RO",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Romênia",
+   "en": "Romania"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de polenta (mămăligă), creme azedo e carnes de porco, com influência otomana nos sarmale.",
+   "en": "A cuisine of polenta (mămăligă), sour cream and pork, with Ottoman influence in sarmale."
+  }
+ },
+ {
+  "code": "RS",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Sérvia",
+   "en": "Serbia"
+  }
+ },
+ {
+  "code": "RU",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Rússia",
+   "en": "Russia"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de inverno longo: sopas, massas recheadas como os pelmeni, panquecas blini e muito creme azedo (smetana) e endro.",
+   "en": "A long-winter cuisine: soups, filled dumplings such as pelmeni, blini pancakes and plenty of sour cream (smetana) and dill."
+  }
+ },
+ {
+  "code": "RW",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Ruanda",
+   "en": "Rwanda"
+  }
+ },
+ {
+  "code": "SA",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Arábia Saudita",
+   "en": "Saudi Arabia"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha beduína e do Golfo, de arroz com especiarias, carneiro, tâmaras e café com cardamomo.",
+   "en": "A Bedouin and Gulf cuisine of spiced rice, mutton, dates and coffee with cardamom."
+  }
+ },
+ {
+  "code": "SB",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Ilhas Salomão",
+   "en": "Solomon Islands"
+  }
+ },
+ {
+  "code": "SC",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Seicheles",
+   "en": "Seychelles"
+  }
+ },
+ {
+  "code": "SD",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Sudão",
+   "en": "Sudan"
+  }
+ },
+ {
+  "code": "SE",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Suécia",
+   "en": "Sweden"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de ingredientes simples e contrastes de doce e salgado; as almôndegas (köttbullar) servidas com geleia de lingonberry são seu prato mais conhecido no mundo.",
+   "en": "A cuisine of simple ingredients and sweet-and-savory contrasts; meatballs (köttbullar) served with lingonberry jam are its best-known dish worldwide."
+  }
+ },
+ {
+  "code": "SG",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Singapura",
+   "en": "Singapore"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de centros de comida de rua (hawker centres), onde tradições chinesas, malaias e indianas se encontram.",
+   "en": "A cuisine of street food centers (hawker centres), where Chinese, Malay and Indian traditions meet."
+  }
+ },
+ {
+  "code": "SH",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Santa Helena",
+   "en": "St. Helena"
+  }
+ },
+ {
+  "code": "SI",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Eslovênia",
+   "en": "Slovenia"
+  }
+ },
+ {
+  "code": "SJ",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Svalbard e Jan Mayen",
+   "en": "Svalbard & Jan Mayen"
+  }
+ },
+ {
+  "code": "SK",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Eslováquia",
+   "en": "Slovakia"
+  }
+ },
+ {
+  "code": "SL",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Serra Leoa",
+   "en": "Sierra Leone"
+  }
+ },
+ {
+  "code": "SM",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "San Marino",
+   "en": "San Marino"
+  }
+ },
+ {
+  "code": "SN",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Senegal",
+   "en": "Senegal"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de arroz, peixe e molhos de cebola e limão; o thieboudienne é o prato nacional.",
+   "en": "A cuisine of rice, fish and onion and lemon sauces; thieboudienne is the national dish."
+  }
+ },
+ {
+  "code": "SO",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Somália",
+   "en": "Somalia"
+  }
+ },
+ {
+  "code": "SR",
+  "continent": "SOUTH_AMERICA",
+  "name": {
+   "pt": "Suriname",
+   "en": "Suriname"
+  }
+ },
+ {
+  "code": "SS",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Sudão do Sul",
+   "en": "South Sudan"
+  }
+ },
+ {
+  "code": "ST",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "São Tomé e Príncipe",
+   "en": "São Tomé & Príncipe"
+  }
+ },
+ {
+  "code": "SV",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "El Salvador",
+   "en": "El Salvador"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de milho de raiz indígena; a pupusa é o prato nacional e tem até um dia comemorativo.",
+   "en": "A corn cuisine with Indigenous roots; the pupusa is the national dish and even has its own day."
+  }
+ },
+ {
+  "code": "SX",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Sint Maarten",
+   "en": "Sint Maarten"
+  }
+ },
+ {
+  "code": "SY",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Síria",
+   "en": "Syria"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha levantina de mezze, trigo, nozes e romã; Alepo é famosa pela sua gastronomia.",
+   "en": "A Levantine cuisine of mezze, wheat, walnuts and pomegranate; Aleppo is famous for its food."
+  }
+ },
+ {
+  "code": "SZ",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Essuatíni",
+   "en": "Eswatini"
+  }
+ },
+ {
+  "code": "TC",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Ilhas Turcas e Caicos",
+   "en": "Turks & Caicos Islands"
+  }
+ },
+ {
+  "code": "TD",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Chade",
+   "en": "Chad"
+  }
+ },
+ {
+  "code": "TF",
+  "continent": "ANTARCTICA",
+  "name": {
+   "pt": "Territórios Franceses do Sul",
+   "en": "French Southern Territories"
+  }
+ },
+ {
+  "code": "TG",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Togo",
+   "en": "Togo"
+  }
+ },
+ {
+  "code": "TH",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Tailândia",
+   "en": "Thailand"
+  },
+  "cuisineSummary": {
+   "pt": "Busca o equilíbrio entre doce, salgado, ácido e picante, com ervas frescas (capim-limão, galanga, manjericão), molho de peixe e arroz.",
+   "en": "It seeks a balance of sweet, salty, sour and spicy, with fresh herbs (lemongrass, galangal, basil), fish sauce and rice."
+  }
+ },
+ {
+  "code": "TJ",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Tadjiquistão",
+   "en": "Tajikistan"
+  }
+ },
+ {
+  "code": "TK",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Tokelau",
+   "en": "Tokelau"
+  }
+ },
+ {
+  "code": "TL",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Timor-Leste",
+   "en": "Timor-Leste"
+  }
+ },
+ {
+  "code": "TM",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Turcomenistão",
+   "en": "Turkmenistan"
+  }
+ },
+ {
+  "code": "TN",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Tunísia",
+   "en": "Tunisia"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha mediterrânea do Magrebe, marcada pelo azeite, pela harissa (pasta de pimenta), pelo cuscuz e por pratos com ovos e tomate.",
+   "en": "A Maghreb Mediterranean cuisine marked by olive oil, harissa (chili paste), couscous and dishes with eggs and tomato."
+  }
+ },
+ {
+  "code": "TO",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Tonga",
+   "en": "Tonga"
+  }
+ },
+ {
+  "code": "TR",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Turquia",
+   "en": "Türkiye"
+  },
+  "cuisineSummary": {
+   "pt": "Herdeira da cozinha otomana, une influências da Ásia Central, do Oriente Médio e do Mediterrâneo, com kebabs, mezes, iogurte, pães e um café da manhã muito valorizado.",
+   "en": "Heir to Ottoman cuisine, it combines influences from Central Asia, the Middle East and the Mediterranean, with kebabs, meze, yogurt, breads and a highly valued breakfast."
+  }
+ },
+ {
+  "code": "TT",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Trinidad e Tobago",
+   "en": "Trinidad & Tobago"
+  }
+ },
+ {
+  "code": "TV",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Tuvalu",
+   "en": "Tuvalu"
+  }
+ },
+ {
+  "code": "TW",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Taiwan",
+   "en": "Taiwan"
+  }
+ },
+ {
+  "code": "TZ",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Tanzânia",
+   "en": "Tanzania"
+  }
+ },
+ {
+  "code": "UA",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Ucrânia",
+   "en": "Ukraine"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha em que o borscht, sopa de beterraba, é o prato-símbolo: em 2022 a UNESCO incluiu a cultura de preparo do borscht ucraniano na lista de patrimônio imaterial que precisa de salvaguarda urgente.",
+   "en": "A cuisine whose emblematic dish is borscht, a beet soup: in 2022 UNESCO added the culture of Ukrainian borscht cooking to its list of intangible heritage in need of urgent safeguarding."
+  }
+ },
+ {
+  "code": "UG",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Uganda",
+   "en": "Uganda"
+  }
+ },
+ {
+  "code": "UM",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Ilhas Menores Distantes dos EUA",
+   "en": "U.S. Outlying Islands"
+  }
+ },
+ {
+  "code": "US",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Estados Unidos",
+   "en": "United States"
+  },
+  "cuisineSummary": {
+   "pt": "Formada por imigrantes de muitas origens e por tradições regionais, do churrasco do Sul à cozinha cajun da Luisiana, com um café da manhã farto.",
+   "en": "Shaped by immigrants from many origins and by regional traditions, from Southern barbecue to Louisiana Cajun cooking, with a hearty breakfast."
+  }
+ },
+ {
+  "code": "UY",
+  "continent": "SOUTH_AMERICA",
+  "name": {
+   "pt": "Uruguai",
+   "en": "Uruguay"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de churrasco e carnes, próxima da argentina; o chivito é o sanduíche nacional.",
+   "en": "A cuisine of barbecue and meats, close to Argentina's; the chivito is the national sandwich."
+  }
+ },
+ {
+  "code": "UZ",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Uzbequistão",
+   "en": "Uzbekistan"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha da Rota da Seda, de pães redondos, carneiro e plov, preparado em grandes caldeirões de ferro.",
+   "en": "A Silk Road cuisine of round breads, mutton and plov, cooked in large iron cauldrons."
+  }
+ },
+ {
+  "code": "VA",
+  "continent": "EUROPE",
+  "name": {
+   "pt": "Cidade do Vaticano",
+   "en": "Vatican City"
+  }
+ },
+ {
+  "code": "VC",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "São Vicente e Granadinas",
+   "en": "St. Vincent & Grenadines"
+  }
+ },
+ {
+  "code": "VE",
+  "continent": "SOUTH_AMERICA",
+  "name": {
+   "pt": "Venezuela",
+   "en": "Venezuela"
+  },
+  "cuisineSummary": {
+   "pt": "O milho é protagonista: a arepa, de origem pré-colombiana, é o prato mais emblemático do país e também é considerada símbolo pela vizinha Colômbia.",
+   "en": "Corn takes center stage: the arepa, of pre-Columbian origin, is the country's most emblematic dish and is also considered a symbol by neighboring Colombia."
+  }
+ },
+ {
+  "code": "VG",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Ilhas Virgens Britânicas",
+   "en": "British Virgin Islands"
+  }
+ },
+ {
+  "code": "VI",
+  "continent": "NORTH_AMERICA",
+  "name": {
+   "pt": "Ilhas Virgens Americanas",
+   "en": "U.S. Virgin Islands"
+  }
+ },
+ {
+  "code": "VN",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Vietnã",
+   "en": "Vietnam"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha de ervas frescas, arroz e caldos, que combina doce, salgado, ácido e picante; os rolinhos frescos gỏi cuốn têm nomes diferentes no sul, no norte e no centro do país.",
+   "en": "A cuisine of fresh herbs, rice and broths that combines sweet, salty, sour and spicy; the fresh rolls gỏi cuốn have different names in the south, north and center of the country."
+  }
+ },
+ {
+  "code": "VU",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Vanuatu",
+   "en": "Vanuatu"
+  }
+ },
+ {
+  "code": "WF",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Wallis e Futuna",
+   "en": "Wallis & Futuna"
+  }
+ },
+ {
+  "code": "WS",
+  "continent": "OCEANIA",
+  "name": {
+   "pt": "Samoa",
+   "en": "Samoa"
+  }
+ },
+ {
+  "code": "YE",
+  "continent": "ASIA",
+  "name": {
+   "pt": "Iêmen",
+   "en": "Yemen"
+  }
+ },
+ {
+  "code": "YT",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Mayotte",
+   "en": "Mayotte"
+  }
+ },
+ {
+  "code": "ZA",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "África do Sul",
+   "en": "South Africa"
+  },
+  "cuisineSummary": {
+   "pt": "Cozinha multicultural em que a influência holandesa e malaia do Cabo aparece em pratos como o bobotie, carne temperada com curry e coberta com creme de ovos.",
+   "en": "A multicultural cuisine in which Dutch and Cape Malay influence shows in dishes such as bobotie, curried minced meat topped with an egg custard."
+  }
+ },
+ {
+  "code": "ZM",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Zâmbia",
+   "en": "Zambia"
+  }
+ },
+ {
+  "code": "ZW",
+  "continent": "AFRICA",
+  "name": {
+   "pt": "Zimbábue",
+   "en": "Zimbabwe"
+  }
+ }
+]

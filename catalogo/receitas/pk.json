@@ -1,0 +1,3772 @@
+{
+ "country": "PK",
+ "recipes": [
+  {
+   "id": "pk-chicken-karahi",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 35,
+   "difficulty": "EASY",
+   "popularity": 55,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Chicken karahi",
+    "en": "Chicken karahi"
+   },
+   "description": {
+    "pt": "Frango cozido em fogo alto com tomate, gengibre, alho e pimenta verde na panela karahi.",
+    "en": "Chicken cooked over high heat with tomato, ginger, garlic and green chili in a karahi pan."
+   },
+   "culturalContext": {
+    "pt": "O karahi leva o nome da panela funda de ferro em que é cozido, parecida com um wok. É um dos pratos mais populares do Paquistão e do norte da Índia, feito em fogo alto, quase só com tomate, gengibre, alho e pimenta verde, sem cebola na versão clássica. É servido direto na panela, com naan ou roti.",
+    "en": "Karahi is named after the deep iron pan it is cooked in, similar to a wok. It is one of the most popular dishes in Pakistan and northern India, made over high heat almost only with tomato, ginger, garlic and green chili, without onion in the classic version. It is served in the pan, with naan or roti."
+   },
+   "ingredients": [
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "em pedaços pequenos",
+      "en": "in small pieces"
+     }
+    },
+    {
+     "id": "manteiga-de-garrafa",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 30,
+     "note": {
+      "pt": "metade ralado, metade em palitos",
+      "en": "half grated, half in matchsticks"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes, ralados",
+      "en": "cloves, grated"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "picados",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "abertas",
+      "en": "slit"
+     }
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "garam-masala",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça a manteiga clarificada na panela e doure o frango em fogo alto por 8 minutos.",
+     "en": "Heat the ghee in the pan and brown the chicken over high heat for 8 minutes."
+    },
+    {
+     "pt": "Junte o gengibre ralado e o alho e frite por 2 minutos.",
+     "en": "Add the grated ginger and garlic and fry for 2 minutes."
+    },
+    {
+     "pt": "Acrescente o tomate, a pimenta em pó, o cominho, o coentro em pó e o sal. Tampe por 10 minutos até o tomate desmanchar.",
+     "en": "Add the tomato, chili powder, cumin, ground coriander and salt. Cover for 10 minutes until the tomato breaks down."
+    },
+    {
+     "pt": "Destampe e cozinhe em fogo alto, mexendo, por 10 minutos, até o molho reduzir e o óleo se separar.",
+     "en": "Uncover and cook over high heat, stirring, for 10 minutes, until the sauce reduces and the oil separates."
+    },
+    {
+     "pt": "Junte a pimenta verde, o garam masala, o gengibre em palitos e o coentro. Sirva com naan.",
+     "en": "Add the green chilies, garam masala, ginger matchsticks and cilantro. Serve with naan."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe em fogo alto e mexa bastante: o molho deve reduzir e grudar no frango.",
+     "en": "Cook over high heat and stir a lot: the sauce should reduce and cling to the chicken."
+    },
+    {
+     "pt": "Finalize com gengibre em palitos e coentro fresco.",
+     "en": "Finish with ginger matchsticks and fresh cilantro."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Karahi (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Karahi",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pk-nihari",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 360,
+   "difficulty": "HARD",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Nihari",
+    "en": "Nihari"
+   },
+   "description": {
+    "pt": "Ensopado de carne cozido por horas num molho espesso de especiarias, finalizado com gengibre e limão.",
+    "en": "Beef stew cooked for hours in a thick spiced gravy, finished with ginger and lime."
+   },
+   "culturalContext": {
+    "pt": "O nihari surgiu na cozinha das cortes mogóis, em Délhi, e o nome vem de nahar, manhã em árabe, porque era comido de manhã cedo depois de cozinhar a noite toda. Com a partição de 1947, imigrantes o levaram a Karachi e Lahore, e hoje é considerado um dos pratos nacionais do Paquistão.",
+    "en": "Nihari arose in the kitchens of the Mughal courts, in Delhi, and its name comes from nahar, morning in Arabic, because it was eaten early in the morning after cooking all night. With the 1947 partition, immigrants took it to Karachi and Lahore, and today it is considered one of Pakistan's national dishes."
+   },
+   "ingredients": [
+    {
+     "id": "ossobuco-bovino",
+     "unit": "G",
+     "qty": 1500
+    },
+    {
+     "id": "manteiga-de-garrafa",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em fatias",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 40,
+     "note": {
+      "pt": "metade ralado, metade em palitos",
+      "en": "half grated, half in matchsticks"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes, ralados",
+      "en": "cloves, grated"
+     }
+    },
+    {
+     "id": "garam-masala",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "erva-doce",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em gomos",
+      "en": "in wedges"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a cebola em fatias na manteiga clarificada, retire metade e reserve para decorar.",
+     "en": "Brown the sliced onion in the ghee, remove half and set aside for garnish."
+    },
+    {
+     "pt": "Junte a carne, o gengibre e o alho ralados e doure.",
+     "en": "Add the beef, grated ginger and garlic and brown."
+    },
+    {
+     "pt": "Acrescente as especiarias, o sal e a água, tampe e cozinhe em fogo baixíssimo por 5 a 6 horas.",
+     "en": "Add the spices, salt and water, cover and cook over very low heat for 5 to 6 hours."
+    },
+    {
+     "pt": "Dissolva a farinha em água fria, junte ao ensopado e cozinhe por mais 20 minutos, mexendo, até engrossar.",
+     "en": "Dissolve the flour in cold water, add to the stew and cook for 20 more minutes, stirring, until thick."
+    },
+    {
+     "pt": "Sirva com a cebola frita, gengibre em palitos, pimenta verde, coentro, limão e naan.",
+     "en": "Serve with the fried onion, ginger matchsticks, green chili, cilantro, lime and naan."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe em fogo baixíssimo: quanto mais tempo, mais macia a carne.",
+     "en": "Cook over very low heat: the longer, the more tender the meat."
+    },
+    {
+     "pt": "Finalize na mesa com gengibre, pimenta, coentro e limão.",
+     "en": "Finish at the table with ginger, chili, cilantro and lime."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Nihari (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Nihari",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Karachi e Lahore",
+    "en": "Karachi and Lahore"
+   }
+  },
+  {
+   "id": "pk-seekh-kebab",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 25,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍢",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Seekh kebab",
+    "en": "Seekh kebab"
+   },
+   "description": {
+    "pt": "Espetos de carne moída temperada com especiarias, gengibre e ervas, grelhados na brasa.",
+    "en": "Skewers of spiced ground meat with ginger and herbs, grilled over coals."
+   },
+   "culturalContext": {
+    "pt": "O seekh kebab, kebab de espeto, é uma das comidas de rua mais populares do Paquistão e do norte da Índia, herança da cozinha mogol. A carne moída, bem temperada, é moldada em volta de espetos largos e grelhada no carvão. É servido com naan, cebola, limão e chutney de hortelã.",
+    "en": "Seekh kebab, skewer kebab, is one of the most popular street foods in Pakistan and northern India, a legacy of Mughal cuisine. The well-seasoned ground meat is shaped around wide skewers and grilled over charcoal. It is served with naan, onion, lime and mint chutney."
+   },
+   "ingredients": [
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "de cordeiro ou boi, com gordura",
+      "en": "lamb or beef, with fat"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes, ralados",
+      "en": "cloves, grated"
+     }
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "garam-masala",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "manteiga-de-garrafa",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em gomos",
+      "en": "in wedges"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Rale a cebola e esprema bem o líquido.",
+     "en": "Grate the onion and squeeze out the liquid well."
+    },
+    {
+     "pt": "Misture a carne com a cebola, o gengibre, o alho, a pimenta verde, o coentro, as especiarias e o sal e amasse por 5 minutos, até ficar pegajosa.",
+     "en": "Mix the meat with the onion, ginger, garlic, green chili, cilantro, spices and salt and knead for 5 minutes, until sticky."
+    },
+    {
+     "pt": "Leve à geladeira por 30 minutos.",
+     "en": "Refrigerate for 30 minutes."
+    },
+    {
+     "pt": "Com as mãos molhadas, molde a carne em volta de espetos largos, em cilindros finos.",
+     "en": "With wet hands, shape the meat around wide skewers into thin cylinders."
+    },
+    {
+     "pt": "Grelhe em fogo alto por 10 a 12 minutos, virando e pincelando com manteiga clarificada. Sirva com naan e limão.",
+     "en": "Grill over high heat for 10 to 12 minutes, turning and brushing with ghee. Serve with naan and lime."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esprema o líquido da cebola ralada: a carne gruda melhor no espeto.",
+     "en": "Squeeze the liquid from the grated onion: the meat holds better on the skewer."
+    },
+    {
+     "pt": "Molhe as mãos para moldar a carne em volta do espeto.",
+     "en": "Wet your hands to shape the meat around the skewer."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Seekh kebab (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Seekh%20kebab",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pk-lassi",
+   "category": "bebidas",
+   "servings": 2,
+   "prepMinutes": 5,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥛",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Lassi",
+    "en": "Lassi"
+   },
+   "description": {
+    "pt": "Bebida de iogurte batido, doce com cardamomo ou salgada com cominho.",
+    "en": "Blended yogurt drink, sweet with cardamom or salty with cumin."
+   },
+   "culturalContext": {
+    "pt": "O lassi é uma bebida tradicional do Punjab, região dividida entre o Paquistão e a Índia, onde é tomado em grandes copos para refrescar nos dias quentes. A versão doce leva açúcar e às vezes cardamomo ou água de rosas; a salgada, sal e cominho torrado. Costuma vir coberto com uma camada de nata.",
+    "en": "Lassi is a traditional drink of Punjab, a region divided between Pakistan and India, where it is drunk in tall glasses to cool off on hot days. The sweet version has sugar and sometimes cardamom or rose water; the salty one, salt and toasted cumin. It is often topped with a layer of cream."
+   },
+   "ingredients": [
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "natural integral",
+      "en": "plain whole-milk"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150,
+     "note": {
+      "pt": "gelada",
+      "en": "ice-cold"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "cardamomo",
+     "unit": "PINCH",
+     "qty": 1,
+     "note": {
+      "pt": "moído",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "gelo",
+     "unit": "G",
+     "qty": 200
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Coloque o iogurte, a água gelada, o açúcar e o cardamomo no liquidificador.",
+     "en": "Put the yogurt, ice water, sugar and cardamom in the blender."
+    },
+    {
+     "pt": "Bata por 1 minuto, até espumar.",
+     "en": "Blend for 1 minute, until frothy."
+    },
+    {
+     "pt": "Prove e ajuste o açúcar.",
+     "en": "Taste and adjust the sugar."
+    },
+    {
+     "pt": "Despeje em copos com gelo.",
+     "en": "Pour into glasses with ice."
+    },
+    {
+     "pt": "Sirva na hora, polvilhado com mais cardamomo.",
+     "en": "Serve right away, dusted with more cardamom."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use iogurte integral bem gelado.",
+     "en": "Use well-chilled whole-milk yogurt."
+    },
+    {
+     "pt": "Para a versão salgada, troque o açúcar e o cardamomo por sal e cominho torrado.",
+     "en": "For the salty version, swap the sugar and cardamom for salt and toasted cumin."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Lassi (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Lassi",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Punjab",
+    "en": "Punjab"
+   }
+  },
+  {
+   "id": "pk-chapli-kebab",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 25,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥙",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Chapli kebab",
+    "en": "Chapli kebab"
+   },
+   "description": {
+    "pt": "Hambúrgueres achatados de carne moída com tomate, cebola, ervas e especiarias, fritos na gordura.",
+    "en": "Flat minced beef patties with tomato, onion, herbs and spices, fried in fat."
+   },
+   "culturalContext": {
+    "pt": "O chapli kebab vem de Peshawar, na província de Khyber Pakhtunkhwa, e é ligado à culinária pashtun. O nome vem de chaprikh, achatado, e ele é frito em grandes frigideiras nas ruas da cidade.",
+    "en": "Chapli kebab comes from Peshawar, in Khyber Pakhtunkhwa province, and is tied to Pashtun cooking. The name comes from chaprikh, flat, and it is fried in large pans on the city's streets."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "com um pouco de gordura",
+      "en": "with some fat"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "fuba",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-calabresa",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Pique a cebola, o tomate, a pimenta verde e o coentro e esprema o excesso de líquido.",
+     "en": "Chop the onion, tomato, green chilli and coriander and squeeze out the excess liquid."
+    },
+    {
+     "pt": "Misture a carne com os legumes, o ovo, o fubá, o coentro em pó, o cominho, a pimenta calabresa e o sal. Sove por 2 minutos.",
+     "en": "Mix the meat with the vegetables, egg, cornmeal, ground coriander, cumin, chilli flakes and salt. Knead for 2 minutes."
+    },
+    {
+     "pt": "Modele discos grandes e finos, com 1 cm de espessura.",
+     "en": "Shape large, thin discs, 1 cm thick."
+    },
+    {
+     "pt": "Frite em bastante óleo em fogo médio-alto por 4 a 5 minutos de cada lado, até ficarem bem dourados.",
+     "en": "Fry in plenty of oil over medium-high heat for 4 to 5 minutes per side, until deep golden."
+    },
+    {
+     "pt": "Sirva com pão naan, cebola, limão e chutney de iogurte.",
+     "en": "Serve with naan, onion, lemon and yogurt chutney."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esprema o tomate e a cebola para tirar a água, ou o kebab se desfaz.",
+     "en": "Squeeze the water out of the tomato and onion, or the kebab falls apart."
+    },
+    {
+     "pt": "Pressione uma rodela de tomate em cima de cada um antes de fritar.",
+     "en": "Press a tomato slice on top of each one before frying."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chapli kebab (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Chapli%20kebab",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Khyber Pakhtunkhwa",
+    "en": "Khyber Pakhtunkhwa"
+   }
+  },
+  {
+   "id": "pk-aloo-gosht",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 90,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍛",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Aloo gosht",
+    "en": "Aloo gosht (lamb and potato curry)"
+   },
+   "description": {
+    "pt": "Curry de carne de cordeiro com batatas num molho de tomate, iogurte e especiarias.",
+    "en": "Lamb curry with potatoes in a sauce of tomato, yogurt and spices."
+   },
+   "culturalContext": {
+    "pt": "O aloo gosht, batata com carne, é um prato de família no Paquistão e no norte da Índia, feito em casa no almoço de domingo. É servido com chapati ou arroz.",
+    "en": "Aloo gosht, potato with meat, is a family dish in Pakistan and northern India, made at home for Sunday lunch. It is served with chapati or rice."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 700,
+     "note": {
+      "pt": "ou cabrito, com osso",
+      "en": "or goat, bone-in"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "garam-masala",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a cebola fatiada no óleo até ficar marrom. Junte o alho e o gengibre amassados.",
+     "en": "Brown the sliced onion in the oil until deep brown. Add the crushed garlic and ginger."
+    },
+    {
+     "pt": "Adicione a carne e doure por 5 minutos. Junte o tomate, a cúrcuma, a pimenta em pó, o coentro em pó e o sal e cozinhe até o óleo se separar.",
+     "en": "Add the meat and brown for 5 minutes. Add the tomato, turmeric, chilli powder, ground coriander and salt and cook until the oil separates."
+    },
+    {
+     "pt": "Junte o iogurte batido aos poucos, mexendo, e depois a água. Cozinhe tampado por 45 minutos.",
+     "en": "Stir in the whisked yogurt gradually, then the water. Cook covered for 45 minutes."
+    },
+    {
+     "pt": "Adicione as batatas em pedaços grandes e cozinhe por mais 25 minutos.",
+     "en": "Add the potatoes in large chunks and cook for 25 more minutes."
+    },
+    {
+     "pt": "Polvilhe o garam masala, finalize com coentro e sirva.",
+     "en": "Sprinkle with garam masala, finish with coriander and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Doure bem a cebola: o molho ganha cor e sabor.",
+     "en": "Brown the onion well: the sauce gains colour and flavour."
+    },
+    {
+     "pt": "Junte as batatas na metade do tempo, para não desmancharem.",
+     "en": "Add the potatoes halfway through so they don't fall apart."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Aloo gosht (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Aloo%20gosht",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pk-sheer-khurma",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥛",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Sheer khurma",
+    "en": "Sheer khurma (vermicelli milk pudding)"
+   },
+   "description": {
+    "pt": "Doce cremoso de aletria cozida no leite com tâmaras, cardamomo e castanhas.",
+    "en": "Creamy pudding of vermicelli cooked in milk with dates, cardamom and nuts."
+   },
+   "culturalContext": {
+    "pt": "O sheer khurma, leite com tâmaras em persa, é o doce do café da manhã do Eid al-Fitr no Paquistão, na Índia e no Afeganistão. As famílias servem o doce às visitas durante a festa.",
+    "en": "Sheer khurma, milk with dates in Persian, is the Eid al-Fitr breakfast sweet in Pakistan, India and Afghanistan. Families serve it to visitors during the festival."
+   },
+   "ingredients": [
+    {
+     "id": "castanha-de-caju",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "amendoas-laminadas",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40,
+     "note": {
+      "pt": "ou ghee",
+      "en": "or ghee"
+     }
+    },
+    {
+     "id": "aletria",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "tamara",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "sem caroço",
+      "en": "pitted"
+     }
+    },
+    {
+     "id": "pistache",
+     "unit": "G",
+     "qty": 20
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure as castanhas e as amêndoas na manteiga e reserve.",
+     "en": "Toast the cashews and almonds in the butter and set aside."
+    },
+    {
+     "pt": "Na mesma panela, doure a aletria quebrada por 2 minutos.",
+     "en": "In the same pan, toast the broken vermicelli for 2 minutes."
+    },
+    {
+     "pt": "Junte o leite e o cardamomo e cozinhe em fogo baixo por 15 minutos, mexendo.",
+     "en": "Add the milk and cardamom and cook over low heat for 15 minutes, stirring."
+    },
+    {
+     "pt": "Adicione o açúcar e as tâmaras picadas e cozinhe por mais 10 minutos, até engrossar.",
+     "en": "Add the sugar and chopped dates and cook 10 more minutes, until thick."
+    },
+    {
+     "pt": "Junte as castanhas e o pistache e sirva morno ou frio.",
+     "en": "Stir in the nuts and pistachios and serve warm or cold."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Doure a aletria na manteiga até ficar cor de mel, sem queimar.",
+     "en": "Brown the vermicelli in the butter until honey-coloured, without burning."
+    },
+    {
+     "pt": "O doce engrossa ao esfriar: junte mais leite se for servir no dia seguinte.",
+     "en": "It thickens as it cools: add more milk if serving the next day."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sheer khurma (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sheer%20khurma",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pk-haleem",
+   "category": "pratos-principais",
+   "servings": 8,
+   "prepMinutes": 30,
+   "cookMinutes": 240,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Haleem",
+    "en": "Haleem (wheat, lentil and meat stew)"
+   },
+   "description": {
+    "pt": "Cozido espesso de trigo, lentilhas e carne desfiada, cozido por horas com especiarias e servido com gengibre e limão.",
+    "en": "Thick stew of wheat, lentils and shredded meat, slow-cooked for hours with spices and served with ginger and lemon."
+   },
+   "culturalContext": {
+    "pt": "O haleem é servido no Paquistão e na Índia sobretudo no Ramadã e no Muharram, preparado em grandes caldeirões. Descende do harees árabe, levado ao subcontinente pela corte mogol.",
+    "en": "Haleem is served in Pakistan and India especially during Ramadan and Muharram, made in large cauldrons. It descends from Arab harees, brought to the subcontinent by the Mughal court."
+   },
+   "ingredients": [
+    {
+     "id": "trigo-partido-grosso",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "lentilha-vermelha",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "ervilha-seca-partida",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 40,
+     "note": {
+      "pt": "metade em tiras para servir",
+      "en": "half in strips for serving"
+     }
+    },
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "ou cordeiro",
+      "en": "or lamb"
+     }
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3000
+    },
+    {
+     "id": "garam-masala",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Deixe o trigo e as lentilhas de molho por 4 horas.",
+     "en": "Soak the wheat and lentils for 4 hours."
+    },
+    {
+     "pt": "Doure metade da cebola no óleo até ficar marrom e reserve para cobrir.",
+     "en": "Brown half the onion in the oil until deep brown and set aside for topping."
+    },
+    {
+     "pt": "Refogue a outra metade da cebola com o alho, o gengibre e a carne. Junte a cúrcuma, a pimenta, o coentro em pó e sal, cubra com água e cozinhe por 2 horas, até a carne desmanchar. Desfie.",
+     "en": "Sauté the other half of the onion with the garlic, ginger and meat. Add the turmeric, chilli, ground coriander and salt, cover with water and cook for 2 hours, until the meat falls apart. Shred."
+    },
+    {
+     "pt": "Cozinhe o trigo e as lentilhas em água por 1 hora e 30 minutos, até ficarem bem macios, e bata grosseiramente.",
+     "en": "Cook the wheat and lentils in water for 1 hour 30 minutes, until very soft, and blend coarsely."
+    },
+    {
+     "pt": "Junte a carne aos grãos com o garam masala e cozinhe por 30 minutos, batendo com uma colher de pau. Sirva com a cebola frita, gengibre em tiras, hortelã, coentro e limão.",
+     "en": "Add the meat to the grains with the garam masala and cook for 30 minutes, beating with a wooden spoon. Serve with the fried onion, ginger strips, mint, coriander and lemon."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata bem no fim até a carne e os grãos virarem um creme fibroso.",
+     "en": "Beat well at the end until the meat and grains become a fibrous cream."
+    },
+    {
+     "pt": "Monte as coberturas na hora de servir.",
+     "en": "Add the toppings just before serving."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haleem (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haleem",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pk-gajar-ka-halwa",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥕",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Gajar ka halwa",
+    "en": "Gajar ka halwa (carrot pudding)"
+   },
+   "description": {
+    "pt": "Doce de cenoura ralada cozida devagar no leite com açúcar, ghee, cardamomo e castanhas.",
+    "en": "Grated carrot slowly cooked in milk with sugar, ghee, cardamom and nuts."
+   },
+   "culturalContext": {
+    "pt": "O halwa de cenoura é o doce de inverno do Punjab, no Paquistão e na Índia, quando chegam as cenouras vermelhas da estação. É servido quente em casamentos e festas como o Diwali e o Eid.",
+    "en": "Carrot halwa is the winter sweet of Punjab, in Pakistan and India, when the season's red carrots arrive. It is served hot at weddings and festivals such as Diwali and Eid."
+   },
+   "ingredients": [
+    {
+     "id": "cenoura",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "ralada",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60,
+     "note": {
+      "pt": "ou ghee",
+      "en": "or ghee"
+     }
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 3,
+     "note": {
+      "pt": "moído",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "castanha-de-caju",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "amendoas-laminadas",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 30,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a cenoura ralada no leite em fogo médio, mexendo de vez em quando, por 40 minutos, até o leite quase secar.",
+     "en": "Cook the grated carrot in the milk over medium heat, stirring now and then, for 40 minutes, until the milk is almost gone."
+    },
+    {
+     "pt": "Junte o açúcar e cozinhe por 10 minutos, até secar de novo.",
+     "en": "Add the sugar and cook for 10 minutes, until dry again."
+    },
+    {
+     "pt": "Adicione o ghee e o cardamomo e frite por 5 minutos, mexendo.",
+     "en": "Add the ghee and cardamom and fry for 5 minutes, stirring."
+    },
+    {
+     "pt": "Junte as castanhas e as passas e sirva quente ou morno.",
+     "en": "Add the nuts and raisins and serve hot or warm."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe até o leite evaporar quase todo antes de juntar o açúcar.",
+     "en": "Cook until the milk has almost evaporated before adding the sugar."
+    },
+    {
+     "pt": "Mexa com frequência no fim para não grudar.",
+     "en": "Stir often at the end so it doesn't stick."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Gajar ka halwa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Gajar%20ka%20halwa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Punjab",
+    "en": "Punjab"
+   }
+  },
+  {
+   "id": "pk-aloo-paratha",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫓",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Aloo paratha",
+    "en": "Aloo paratha (potato-stuffed flatbread)"
+   },
+   "description": {
+    "pt": "Pão achatado recheado com purê de batata temperado, dourado na chapa com manteiga.",
+    "en": "Flatbread stuffed with spiced mashed potato, griddled with butter."
+   },
+   "culturalContext": {
+    "pt": "O aloo paratha é o café da manhã do Punjab, nos dois lados da fronteira entre Paquistão e Índia, servido com iogurte, picles e manteiga.",
+    "en": "Aloo paratha is the breakfast of Punjab, on both sides of the border between Pakistan and India, served with yogurt, pickles and butter."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "de preferência integral (atta)",
+      "en": "ideally wholemeal (atta)"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 180
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "cozida",
+      "en": "boiled"
+     }
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "garam-masala",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 200,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o sal e a água até formar uma massa macia. Descanse por 20 minutos.",
+     "en": "Mix the flour, salt and water into a soft dough. Rest for 20 minutes."
+    },
+    {
+     "pt": "Amasse as batatas cozidas com a pimenta verde, o coentro, o cominho, o garam masala e sal.",
+     "en": "Mash the boiled potatoes with the green chilli, coriander, cumin, garam masala and salt."
+    },
+    {
+     "pt": "Divida a massa em 4, abra cada bola em disco, coloque o recheio no centro, feche e abra de novo com cuidado até 18 cm.",
+     "en": "Divide the dough into 4, flatten each ball into a disc, place the filling in the centre, seal and gently roll out again to 18 cm."
+    },
+    {
+     "pt": "Doure numa chapa quente por 2 minutos de cada lado, pincelando manteiga.",
+     "en": "Cook on a hot griddle for 2 minutes per side, brushing with butter."
+    },
+    {
+     "pt": "Sirva com iogurte e picles.",
+     "en": "Serve with yogurt and pickles."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "O recheio deve estar frio e seco para não rasgar a massa.",
+     "en": "The filling should be cold and dry so it doesn't tear the dough."
+    },
+    {
+     "pt": "Abra com delicadeza, polvilhando farinha.",
+     "en": "Roll gently, dusting with flour."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Paratha (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Paratha",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Punjab",
+    "en": "Punjab"
+   }
+  },
+  {
+   "id": "pk-shami-kebab",
+   "category": "entradas",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥙",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Shami kebab",
+    "en": "Shami kebab (meat and lentil patties)"
+   },
+   "description": {
+    "pt": "Bolinhos de carne cozida com lentilha e especiarias, moídos, passados no ovo e fritos.",
+    "en": "Patties of beef cooked with lentils and spices, ground, dipped in egg and fried."
+   },
+   "culturalContext": {
+    "pt": "O shami kebab é muito popular no Paquistão e no norte da Índia, servido em festas, no Ramadã e no lanche da tarde. A carne e a lentilha são cozidas juntas e depois moídas, o que deixa o bolinho macio.",
+    "en": "Shami kebab is very popular in Pakistan and northern India, served at parties, during Ramadan and at teatime. The meat and lentils are cooked together and then ground, which makes the patty soft."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "lentilha",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "ou chana dal",
+      "en": "or chana dal"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cardamomo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "pimenta-seca-inteira",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 700
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada fina",
+      "en": "finely chopped"
+     }
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne com a lentilha, o alho, o gengibre, a canela, o cardamomo, o cominho, a pimenta seca e a água até secar, cerca de 50 minutos.",
+     "en": "Cook the beef with the lentils, garlic, ginger, cinnamon, cardamom, cumin, dried chilli and water until dry, about 50 minutes."
+    },
+    {
+     "pt": "Retire a canela e processe tudo até virar uma massa.",
+     "en": "Remove the cinnamon and process everything into a paste."
+    },
+    {
+     "pt": "Junte a cebola, a hortelã, o coentro, a pimenta verde e o sal.",
+     "en": "Add the onion, mint, coriander, green chilli and salt."
+    },
+    {
+     "pt": "Modele bolinhos achatados e passe no ovo batido.",
+     "en": "Shape flat patties and dip in beaten egg."
+    },
+    {
+     "pt": "Frite em pouco óleo até dourar dos dois lados e sirva com chutney e cebola.",
+     "en": "Shallow-fry until golden on both sides and serve with chutney and onion."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe até a panela secar por completo: umidade faz o kebab abrir.",
+     "en": "Cook until the pot is completely dry: moisture makes the kebab break."
+    },
+    {
+     "pt": "Os bolinhos crus congelam bem.",
+     "en": "The raw patties freeze well."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Shami kebab (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Shami%20kebab",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pk-zarda",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 35,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Zarda",
+    "en": "Zarda (sweet saffron rice)"
+   },
+   "description": {
+    "pt": "Arroz basmati doce e amarelo com açafrão, cardamomo, passas, castanhas e coco.",
+    "en": "Sweet yellow basmati rice with saffron, cardamom, raisins, nuts and coconut."
+   },
+   "culturalContext": {
+    "pt": "O zarda é um arroz doce de festa no Paquistão e no norte da Índia, servido em casamentos e no Eid. O nome vem do persa zard, amarelo, pela cor do açafrão.",
+    "en": "Zarda is a festive sweet rice in Pakistan and northern India, served at weddings and Eid. The name comes from Persian zard, yellow, for the saffron colour."
+   },
+   "ingredients": [
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "cardamomo",
+     "unit": "UNIT",
+     "qty": 5
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60,
+     "note": {
+      "pt": "ou ghee",
+      "en": "or ghee"
+     }
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1600
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "amendoas-laminadas",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "pistache",
+     "unit": "G",
+     "qty": 20
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Deixe o arroz de molho por 30 minutos. Cozinhe em água com o cardamomo até ficar quase pronto e escorra.",
+     "en": "Soak the rice for 30 minutes. Boil in water with the cardamom until almost done and drain."
+    },
+    {
+     "pt": "Aqueça a manteiga, junte o cravo, o açúcar e um pouco de água e mexa até dissolver.",
+     "en": "Heat the butter, add the cloves, sugar and a little water and stir until dissolved."
+    },
+    {
+     "pt": "Junte o arroz, o açafrão dissolvido em leite quente, as passas e as castanhas.",
+     "en": "Add the rice, the saffron dissolved in warm milk, the raisins and the nuts."
+    },
+    {
+     "pt": "Tampe e cozinhe em fogo mínimo por 15 minutos.",
+     "en": "Cover and cook over the lowest heat for 15 minutes."
+    },
+    {
+     "pt": "Sirva morno com coco ralado e pistache.",
+     "en": "Serve warm with grated coconut and pistachios."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o arroz só até 80% antes de juntar a calda.",
+     "en": "Cook the rice only to 80% before adding the syrup."
+    },
+    {
+     "pt": "O corante amarelo é opcional; o açafrão sozinho já dá cor.",
+     "en": "Yellow food colouring is optional; saffron alone gives colour."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Zarda (food) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Zarda%20%28food%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pk-bun-kebab",
+   "category": "comidas-de-rua",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍔",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bun kebab",
+    "en": "Bun kebab (Pakistani street burger)"
+   },
+   "description": {
+    "pt": "Sanduíche de rua com hambúrguer de lentilha e carne passado no ovo, chutney, cebola e pimenta.",
+    "en": "Street sandwich with a lentil and meat patty dipped in egg, chutney, onion and chilli."
+   },
+   "culturalContext": {
+    "pt": "O bun kebab é o hambúrguer de rua de Karachi e de Lahore, vendido em carrinhos. O hambúrguer de carne e lentilha (ou só de lentilha) é passado em ovo batido antes de fritar.",
+    "en": "Bun kebab is the street burger of Karachi and Lahore, sold from carts. The meat and lentil (or just lentil) patty is dipped in beaten egg before frying."
+   },
+   "ingredients": [
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "lentilha",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "ou chana dal",
+      "en": "or chana dal"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "garam-masala",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "pao-de-sanduiche",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne com a lentilha, o alho, o gengibre e as especiarias até secar. Processe.",
+     "en": "Cook the beef with the lentils, garlic, ginger and spices until dry. Process."
+    },
+    {
+     "pt": "Modele hambúrgueres.",
+     "en": "Shape patties."
+    },
+    {
+     "pt": "Passe no ovo batido e frite na chapa até dourar.",
+     "en": "Dip in beaten egg and fry on a griddle until golden."
+    },
+    {
+     "pt": "Bata a hortelã, o coentro, a pimenta verde e o iogurte para o chutney.",
+     "en": "Blend the mint, coriander, green chilli and yogurt for the chutney."
+    },
+    {
+     "pt": "Monte o pão com o hambúrguer, o chutney, a cebola e o tomate.",
+     "en": "Build the bun with the patty, chutney, onion and tomato."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe a carne e a lentilha até secar bem.",
+     "en": "Cook the meat and lentils until quite dry."
+    },
+    {
+     "pt": "O chutney de hortelã e iogurte é parte essencial.",
+     "en": "The mint and yogurt chutney is essential."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bun kebab (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bun%20kebab",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Karachi",
+    "en": "Karachi"
+   }
+  },
+  {
+   "id": "pk-chana-chaat",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥗",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Chana chaat",
+    "en": "Chana chaat (spicy chickpea salad)"
+   },
+   "description": {
+    "pt": "Salada picante de grão-de-bico com batata, cebola, tomate, chutney de tamarindo e chaat masala.",
+    "en": "Spicy chickpea salad with potato, onion, tomato, tamarind chutney and chaat masala."
+   },
+   "culturalContext": {
+    "pt": "O chana chaat é um lanche de rua muito comum no Paquistão e na Índia, e presença garantida no iftar do Ramadã no Paquistão.",
+    "en": "Chana chaat is a very common street snack in Pakistan and India, and a fixture of the Ramadan iftar in Pakistan."
+   },
+   "ingredients": [
+    {
+     "id": "grao-de-bico-cozido",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "cozida",
+      "en": "boiled"
+     }
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tamarindo",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 60,
+     "note": {
+      "pt": "quente",
+      "en": "hot"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o grão-de-bico, a batata cozida em cubos, a cebola, o tomate e a pimenta verde.",
+     "en": "Mix the chickpeas, cubed boiled potato, onion, tomato and green chilli."
+    },
+    {
+     "pt": "Dissolva o tamarindo em água quente com o açúcar para o chutney.",
+     "en": "Dissolve the tamarind in hot water with the sugar for the chutney."
+    },
+    {
+     "pt": "Tempere com o cominho, a pimenta em pó e o sal.",
+     "en": "Season with the cumin, chilli powder and salt."
+    },
+    {
+     "pt": "Junte o chutney de tamarindo e o suco de limão.",
+     "en": "Add the tamarind chutney and lime juice."
+    },
+    {
+     "pt": "Finalize com coentro e sirva.",
+     "en": "Finish with coriander and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Misture na hora de servir para manter o frescor.",
+     "en": "Mix just before serving to keep it fresh."
+    },
+    {
+     "pt": "Equilibre azedo, doce e picante.",
+     "en": "Balance sour, sweet and spicy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chaat (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Chaat",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pk-pakora",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧅",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Pakora",
+    "en": "Pakora (gram flour vegetable fritters)"
+   },
+   "description": {
+    "pt": "Bolinhos fritos de cebola, batata e espinafre numa massa de farinha de grão-de-bico com especiarias.",
+    "en": "Fried fritters of onion, potato and spinach in a spiced gram flour batter."
+   },
+   "culturalContext": {
+    "pt": "As pakoras são feitas em casas do Paquistão e da Índia em dias de chuva, com chá, e no iftar do Ramadã. Cada família tem seus legumes preferidos.",
+    "en": "Pakoras are made in homes in Pakistan and India on rainy days, with tea, and at the Ramadan iftar. Each family has its favourite vegetables."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "espinafre",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "farinha-de-grao-de-bico",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 750,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a cebola fatiada, a batata ralada e o espinafre picado.",
+     "en": "Mix the sliced onion, grated potato and chopped spinach."
+    },
+    {
+     "pt": "Junte a farinha de grão-de-bico, o cominho, a pimenta, a cúrcuma, o coentro em pó e o sal.",
+     "en": "Add the gram flour, cumin, chilli, turmeric, ground coriander and salt."
+    },
+    {
+     "pt": "Adicione água aos poucos até formar uma massa grossa.",
+     "en": "Add water gradually to form a thick batter."
+    },
+    {
+     "pt": "Frite colheradas em óleo a 170 °C até dourar.",
+     "en": "Fry spoonfuls in oil at 170 °C until golden."
+    },
+    {
+     "pt": "Escorra e sirva com chutney.",
+     "en": "Drain and serve with chutney."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A massa deve ser espessa, só para unir os legumes.",
+     "en": "The batter should be thick, just enough to bind the vegetables."
+    },
+    {
+     "pt": "Frite em óleo médio para cozinhar por dentro.",
+     "en": "Fry in medium-hot oil so they cook through."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pakora (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pakora",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pk-sajji",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 90,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Sajji",
+    "en": "Sajji (Balochi roast chicken)"
+   },
+   "description": {
+    "pt": "Frango inteiro marinado só com sal, limão e especiarias, assado lentamente perto do fogo, do Baluchistão.",
+    "en": "Whole chicken marinated with just salt, lemon and spices, slow-roasted near the fire, from Balochistan."
+   },
+   "culturalContext": {
+    "pt": "A sajji é um prato do Baluchistão, no oeste do Paquistão, tradicionalmente feito com cordeiro ou frango espetados ao redor da fogueira. Às vezes é recheada com arroz.",
+    "en": "Sajji is a dish from Balochistan in western Pakistan, traditionally made with lamb or chicken skewered around a fire. It is sometimes stuffed with rice."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1500,
+     "note": {
+      "pt": "um frango inteiro",
+      "en": "one whole chicken"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "garam-masala",
+     "unit": "G",
+     "qty": 5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça cortes no frango e esfregue o sal, o suco de limão, o gengibre, o alho, a pimenta e o garam masala.",
+     "en": "Score the chicken and rub with the salt, lemon juice, ginger, garlic, chilli and garam masala."
+    },
+    {
+     "pt": "Deixe marinar por 3 horas.",
+     "en": "Marinate for 3 hours."
+    },
+    {
+     "pt": "Asse numa grade a 180 °C por 1 hora e 15 minutos, virando.",
+     "en": "Roast on a rack at 180 °C for 1 hour 15 minutes, turning."
+    },
+    {
+     "pt": "Aumente para 220 °C nos últimos 15 minutos.",
+     "en": "Raise to 220 °C for the last 15 minutes."
+    },
+    {
+     "pt": "Sirva com arroz, pão e salada.",
+     "en": "Serve with rice, bread and salad."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Asse devagar para ficar macio por dentro e dourado por fora.",
+     "en": "Roast slowly so it's tender inside and golden outside."
+    },
+    {
+     "pt": "Marine por algumas horas.",
+     "en": "Marinate for a few hours."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sajji (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sajji",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Baluchistão",
+    "en": "Balochistan"
+   }
+  },
+  {
+   "id": "pk-daal-chawal",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 35,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍛",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Daal chawal",
+    "en": "Daal chawal (Pakistani lentils and rice)"
+   },
+   "description": {
+    "pt": "Lentilha amarela cozida com tadka de alho, cominho e pimenta, servida com arroz branco e salada.",
+    "en": "Yellow lentils cooked with a tadka of garlic, cumin and chilli, served with white rice and salad."
+   },
+   "culturalContext": {
+    "pt": "O daal chawal, lentilha com arroz, é a comida reconfortante mais comum do Paquistão, comida em casa várias vezes por semana, com picles e salada.",
+    "en": "Daal chawal, lentils and rice, is Pakistan's most common comfort food, eaten at home several times a week with pickles and salad."
+   },
+   "ingredients": [
+    {
+     "id": "lentilha-vermelha",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 900
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-seca-inteira",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a lentilha com a cúrcuma, a pimenta e o sal por 25 minutos, até desmanchar.",
+     "en": "Cook the lentils with the turmeric, chilli and salt for 25 minutes, until soft."
+    },
+    {
+     "pt": "Cozinhe o arroz.",
+     "en": "Cook the rice."
+    },
+    {
+     "pt": "Aqueça o óleo e frite o cominho, o alho e as pimentas secas até dourar.",
+     "en": "Heat the oil and fry the cumin, garlic and dried chillies until golden."
+    },
+    {
+     "pt": "Despeje o tadka sobre a lentilha.",
+     "en": "Pour the tadka over the lentils."
+    },
+    {
+     "pt": "Sirva com arroz, cebola e picles.",
+     "en": "Serve with rice, onion and pickles."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "O tadka, óleo temperado quente, vai por cima no fim.",
+     "en": "The tadka, hot spiced oil, goes on top at the end."
+    },
+    {
+     "pt": "Ajuste a consistência com água.",
+     "en": "Adjust the consistency with water."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Dal (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Dal",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pk-suji-ka-halwa",
+   "category": "sobremesas",
+   "servings": 4,
+   "prepMinutes": 5,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍮",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Suji ka halwa",
+    "en": "Suji ka halwa (semolina halwa)"
+   },
+   "description": {
+    "pt": "Doce de semolina tostada no ghee e cozida em calda de açúcar com cardamomo, castanhas e passas.",
+    "en": "Sweet of semolina toasted in ghee and cooked in sugar syrup with cardamom, nuts and raisins."
+   },
+   "culturalContext": {
+    "pt": "O suji ka halwa é servido com puri, pão frito, no café da manhã de domingo (halwa puri) no Paquistão e no norte da Índia, e em festas religiosas.",
+    "en": "Suji ka halwa is served with puri, fried bread, at the Sunday breakfast (halwa puri) in Pakistan and northern India, and at religious festivals."
+   },
+   "ingredients": [
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "cardamomo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "moídos",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "semolina",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "ou ghee",
+      "en": "or ghee"
+     }
+    },
+    {
+     "id": "amendoas-laminadas",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "pistache",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 30
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva a água com o açúcar e o cardamomo até dissolver.",
+     "en": "Boil the water with the sugar and cardamom until dissolved."
+    },
+    {
+     "pt": "Toste a semolina no ghee em fogo baixo, mexendo, por 10 minutos, até dourar.",
+     "en": "Toast the semolina in the ghee over low heat, stirring, for 10 minutes, until golden."
+    },
+    {
+     "pt": "Junte a calda quente aos poucos, mexendo sem parar (espirra).",
+     "en": "Add the hot syrup gradually, stirring constantly (it spatters)."
+    },
+    {
+     "pt": "Cozinhe até a mistura soltar do fundo da panela.",
+     "en": "Cook until the mixture pulls away from the pan."
+    },
+    {
+     "pt": "Junte as castanhas e as passas e sirva morno.",
+     "en": "Add the nuts and raisins and serve warm."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste a semolina devagar até ficar dourada e perfumada.",
+     "en": "Toast the semolina slowly until golden and fragrant."
+    },
+    {
+     "pt": "Junte a calda quente aos poucos, cuidado com os respingos.",
+     "en": "Add the hot syrup gradually; watch out for spatters."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Halva (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Halva",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pk-chicken-tikka",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Chicken tikka",
+    "en": "Chicken tikka (Pakistani grilled chicken)"
+   },
+   "description": {
+    "pt": "Pedaços de frango marinados em iogurte, limão, gengibre, alho e especiarias, grelhados no espeto até tostar.",
+    "en": "Chicken pieces marinated in yoghurt, lemon, ginger, garlic and spices, grilled on skewers until charred."
+   },
+   "culturalContext": {
+    "pt": "O chicken tikka é vendido nas ruas de Lahore e Karachi, grelhado em brasa em barracas de churrasco. Tikka quer dizer pedaços, em urdu e punjabi.",
+    "en": "Chicken tikka is sold on the streets of Lahore and Karachi, grilled over charcoal at barbecue stalls. Tikka means pieces, in Urdu and Punjabi."
+   },
+   "ingredients": [
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "garam-masala",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "desossada, em cubos",
+      "en": "boneless, cubed"
+     }
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 15
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o iogurte, o suco de limão, o gengibre, o alho, a pimenta, o cominho, o garam masala, a cúrcuma e o sal.",
+     "en": "Mix the yoghurt, lemon juice, ginger, garlic, chilli, cumin, garam masala, turmeric and salt."
+    },
+    {
+     "pt": "Marine o frango em cubos por 4 horas.",
+     "en": "Marinate the cubed chicken for 4 hours."
+    },
+    {
+     "pt": "Espete em espetinhos.",
+     "en": "Thread onto skewers."
+    },
+    {
+     "pt": "Grelhe em fogo alto ou asse a 240 °C por 15 a 20 minutos, virando, até tostar.",
+     "en": "Grill on high heat or roast at 240 °C for 15 to 20 minutes, turning, until charred."
+    },
+    {
+     "pt": "Sirva com cebola, limão e chutney de hortelã.",
+     "en": "Serve with onion, lemon and mint chutney."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine pelo menos 4 horas.",
+     "en": "Marinate for at least 4 hours."
+    },
+    {
+     "pt": "Grelhe em fogo alto para tostar as bordas.",
+     "en": "Grill on high heat to char the edges."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chicken tikka (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Chicken%20tikka",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pk-shahi-tukray",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍞",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Shahi tukray",
+    "en": "Shahi tukray (Pakistani royal bread pudding)"
+   },
+   "description": {
+    "pt": "Fatias de pão fritas na manteiga, embebidas em calda e cobertas com leite reduzido com cardamomo, açafrão e pistache.",
+    "en": "Bread slices fried in butter, dipped in syrup and topped with milk reduced with cardamom, saffron and pistachio."
+   },
+   "culturalContext": {
+    "pt": "O shahi tukray, pedaços reais, é um doce de origem mogol servido no Paquistão no Eid e em casamentos. O leite reduzido (rabri) é cozido até engrossar.",
+    "en": "Shahi tukray, royal pieces, is a sweet of Mughal origin served in Pakistan at Eid and weddings. The reduced milk (rabri) is simmered until thick."
+   },
+   "ingredients": [
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "80 g no leite e 120 g na calda",
+      "en": "80 g in the milk and 120 g in the syrup"
+     }
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "pao-de-forma-inteiro",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "fatias",
+      "en": "slices"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "pistache",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "amendoas-laminadas",
+     "unit": "G",
+     "qty": 20
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva o leite com o açúcar, o cardamomo e o açafrão em fogo baixo por 30 minutos, até reduzir à metade.",
+     "en": "Simmer the milk with the sugar, cardamom and saffron over low heat for 30 minutes, until reduced by half."
+    },
+    {
+     "pt": "Corte o pão em triângulos sem casca e frite na manteiga até dourar.",
+     "en": "Cut the bread into crustless triangles and fry in butter until golden."
+    },
+    {
+     "pt": "Ferva o açúcar com a água por 5 minutos para a calda.",
+     "en": "Boil the sugar with the water for 5 minutes for the syrup."
+    },
+    {
+     "pt": "Mergulhe o pão rapidamente na calda e arrume numa travessa.",
+     "en": "Dip the bread briefly in the syrup and arrange on a platter."
+    },
+    {
+     "pt": "Cubra com o leite reduzido, pistache e amêndoas e sirva frio ou morno.",
+     "en": "Top with the reduced milk, pistachio and almonds and serve cold or warm."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Reduza o leite em fogo baixo, mexendo.",
+     "en": "Reduce the milk over low heat, stirring."
+    },
+    {
+     "pt": "Monte pouco antes de servir.",
+     "en": "Assemble shortly before serving."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Shahi tukda (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Shahi%20tukda",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pk-sindhi-biryani",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 75,
+   "difficulty": "HARD",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Sindhi biryani",
+    "en": "Sindhi biryani (Pakistani spicy biryani)"
+   },
+   "description": {
+    "pt": "Biryani picante de camadas de arroz e frango ou carne cozidos com iogurte, tomate, batata, ameixa seca e especiarias.",
+    "en": "Spicy biryani of layered rice and chicken or meat cooked with yoghurt, tomato, potato, prunes and spices."
+   },
+   "culturalContext": {
+    "pt": "O Sindhi biryani é da província de Sindh e de Karachi, mais picante e com batata e ameixa seca (aloo bukhara). É servido em casamentos e vendido em restaurantes de biryani.",
+    "en": "Sindhi biryani is from Sindh province and Karachi, spicier and with potato and prunes (aloo bukhara). It's served at weddings and sold in biryani restaurants."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "garam-masala",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "frita em cubos",
+      "en": "fried, cubed"
+     }
+    },
+    {
+     "id": "ameixa-seca",
+     "unit": "UNIT",
+     "qty": 8
+    },
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 50
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a cebola e reserve metade. Junte o frango, o gengibre, o alho, o tomate, o iogurte, a pimenta, a cúrcuma, o garam masala e o sal e cozinhe por 25 minutos.",
+     "en": "Brown the onion and set half aside. Add the chicken, ginger, garlic, tomato, yoghurt, chilli, turmeric, garam masala and salt and cook for 25 minutes."
+    },
+    {
+     "pt": "Junte a batata frita e as ameixas secas.",
+     "en": "Add the fried potato and the prunes."
+    },
+    {
+     "pt": "Cozinhe o arroz com as especiarias inteiras até 70% e escorra.",
+     "en": "Cook the rice with the whole spices to 70% and drain."
+    },
+    {
+     "pt": "Monte camadas de arroz e frango, cubra com cebola frita, hortelã, coentro e açafrão no leite.",
+     "en": "Layer the rice and chicken, top with fried onion, mint, coriander and saffron milk."
+    },
+    {
+     "pt": "Tampe bem e cozinhe em fogo mínimo por 25 minutos (dum).",
+     "en": "Cover tightly and cook on the lowest heat for 25 minutes (dum)."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o arroz só até 70% antes de montar.",
+     "en": "Cook the rice only to 70% before layering."
+    },
+    {
+     "pt": "Lacre a panela para o dum (cozimento no vapor).",
+     "en": "Seal the pot for the dum (steam cooking)."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sindhi biryani (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sindhi%20biryani",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Sindh",
+    "en": "Sindh"
+   }
+  },
+  {
+   "id": "pk-kadhi-pakora",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 50,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Kadhi pakora",
+    "en": "Kadhi pakora (Pakistani yoghurt curry with fritters)"
+   },
+   "description": {
+    "pt": "Curry azedo e cremoso de iogurte engrossado com farinha de grão-de-bico, com bolinhos fritos de cebola (pakoras) e tadka.",
+    "en": "Sour, creamy yoghurt curry thickened with gram flour, with fried onion fritters (pakoras) and tadka."
+   },
+   "culturalContext": {
+    "pt": "A kadhi pakora é comida de casa no Paquistão e no norte da Índia, servida com arroz branco. O tadka, temperos fritos no óleo, é despejado por cima no fim.",
+    "en": "Kadhi pakora is home food in Pakistan and northern India, served with white rice. The tadka, spices fried in oil, is poured on at the end."
+   },
+   "ingredients": [
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "farinha-de-grao-de-bico",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "50 g no kadhi e 100 g nas pakoras",
+      "en": "50 g in the kadhi and 100 g in the pakoras"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 900
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-seca-inteira",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "folha-de-curry",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata o iogurte com a farinha de grão-de-bico, a água, a cúrcuma, a pimenta e o sal.",
+     "en": "Whisk the yoghurt with the gram flour, water, turmeric, chilli and salt."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo, mexendo, por 40 minutos, até engrossar.",
+     "en": "Cook over low heat, stirring, for 40 minutes, until thick."
+    },
+    {
+     "pt": "Misture a farinha de grão-de-bico com a cebola, a pimenta verde, o coentro e água e frite bolinhos.",
+     "en": "Mix gram flour with the onion, green chilli, coriander and water and fry fritters."
+    },
+    {
+     "pt": "Junte as pakoras ao kadhi.",
+     "en": "Add the pakoras to the kadhi."
+    },
+    {
+     "pt": "Frite o cominho, as pimentas secas e as folhas de curry no óleo e despeje por cima. Sirva com arroz.",
+     "en": "Fry the cumin, dried chillies and curry leaves in oil and pour on top. Serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa sempre no início para o iogurte não talhar.",
+     "en": "Stir constantly at first so the yoghurt doesn't split."
+    },
+    {
+     "pt": "Junte as pakoras só no fim.",
+     "en": "Add the pakoras only at the end."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kadhi (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kadhi",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pk-anday-wala-burger",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍔",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Anday wala burger",
+    "en": "Anday wala burger (Karachi egg burger)"
+   },
+   "description": {
+    "pt": "Hambúrguer de rua de Karachi com carne temperada envolta em ovo frito, cebola, repolho e chutney no pão.",
+    "en": "Karachi street burger with a spiced patty wrapped in fried egg, onion, cabbage and chutney in a bun."
+   },
+   "culturalContext": {
+    "pt": "O anday wala burger, hambúrguer com ovo, é vendido em carrinhos nas ruas de Karachi e Lahore. O hambúrguer é passado no ovo batido e frito na chapa.",
+    "en": "The anday wala burger, egg burger, is sold from carts on the streets of Karachi and Lahore. The patty is dipped in beaten egg and fried on the griddle."
+   },
+   "ingredients": [
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "garam-masala",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "pao-de-sanduiche",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "em chutney",
+      "en": "as chutney"
+     }
+    },
+    {
+     "id": "ketchup",
+     "unit": "G",
+     "qty": 40
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a carne com a cebola ralada, a pimenta, o garam masala, o gengibre, o alho e o sal e modele hambúrgueres finos.",
+     "en": "Mix the meat with the grated onion, chilli, garam masala, ginger, garlic and salt and shape thin patties."
+    },
+    {
+     "pt": "Frite os hambúrgueres na chapa com óleo.",
+     "en": "Fry the patties on the griddle with oil."
+    },
+    {
+     "pt": "Bata os ovos, despeje na chapa e coloque o hambúrguer por cima, dobrando o ovo em volta.",
+     "en": "Beat the eggs, pour onto the griddle and put the patty on top, folding the egg around it."
+    },
+    {
+     "pt": "Toste os pães.",
+     "en": "Toast the buns."
+    },
+    {
+     "pt": "Monte com o hambúrguer, cebola, repolho, chutney de hortelã e ketchup.",
+     "en": "Assemble with the patty, onion, cabbage, mint chutney and ketchup."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Passe o hambúrguer no ovo direto na chapa.",
+     "en": "Wrap the patty in egg right on the griddle."
+    },
+    {
+     "pt": "Use chutney de hortelã e ketchup.",
+     "en": "Use mint chutney and ketchup."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bun kebab (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bun%20kebab",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Karachi",
+    "en": "Karachi"
+   }
+  },
+  {
+   "id": "pk-lahori-chargha",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 50,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Lahori chargha",
+    "en": "Lahori chargha (Lahore steamed and fried chicken)"
+   },
+   "description": {
+    "pt": "Frango inteiro marinado em iogurte, limão e especiarias, cozido no vapor e depois frito até ficar crocante.",
+    "en": "Whole chicken marinated in yoghurt, lemon and spices, steamed and then fried until crisp."
+   },
+   "culturalContext": {
+    "pt": "O chargha é uma especialidade de Lahore, servido em restaurantes de frango com naan, salada e raita. O frango é cozido no vapor antes de fritar.",
+    "en": "Chargha is a speciality of Lahore, served at chicken restaurants with naan, salad and raita. The chicken is steamed before frying."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200,
+     "note": {
+      "pt": "inteiro e pequeno",
+      "en": "whole, small"
+     }
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "garam-masala",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 800,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça cortes fundos no frango.",
+     "en": "Make deep cuts in the chicken."
+    },
+    {
+     "pt": "Marine com o iogurte, o limão, o gengibre, o alho, a pimenta, o garam masala, o cominho e o sal por 6 horas.",
+     "en": "Marinate with the yoghurt, lemon, ginger, garlic, chilli, garam masala, cumin and salt for 6 hours."
+    },
+    {
+     "pt": "Cozinhe no vapor por 30 minutos.",
+     "en": "Steam for 30 minutes."
+    },
+    {
+     "pt": "Frite em óleo quente até dourar e ficar crocante.",
+     "en": "Fry in hot oil until golden and crisp."
+    },
+    {
+     "pt": "Sirva com limão, cebola, naan e raita.",
+     "en": "Serve with lemon, onion, naan and raita."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine de um dia para o outro.",
+     "en": "Marinate overnight."
+    },
+    {
+     "pt": "Faça cortes fundos na carne.",
+     "en": "Make deep cuts in the meat."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pakistani cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pakistani%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Lahore",
+    "en": "Lahore"
+   }
+  },
+  {
+   "id": "pk-kahwa",
+   "category": "bebidas",
+   "servings": 4,
+   "prepMinutes": 5,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍵",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Peshawari kahwa",
+    "en": "Peshawari kahwa (Pakistani green tea)"
+   },
+   "description": {
+    "pt": "Chá verde fervido com cardamomo, canela e açafrão, adoçado e servido com amêndoas picadas.",
+    "en": "Green tea boiled with cardamom, cinnamon and saffron, sweetened and served with chopped almonds."
+   },
+   "culturalContext": {
+    "pt": "O kahwa é o chá verde de Peshawar e da Caxemira, servido depois das refeições pesadas e para receber visitas. É tomado sem leite, em copinhos.",
+    "en": "Kahwa is the green tea of Peshawar and Kashmir, served after heavy meals and to welcome guests. It's drunk without milk, in small cups."
+   },
+   "ingredients": [
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 800
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cha-verde",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "amendoas-laminadas",
+     "unit": "G",
+     "qty": 20
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva a água com o cardamomo amassado e a canela por 5 minutos.",
+     "en": "Boil the water with the crushed cardamom and cinnamon for 5 minutes."
+    },
+    {
+     "pt": "Junte o chá verde e o açafrão e deixe por 2 minutos em fogo baixo.",
+     "en": "Add the green tea and saffron and leave for 2 minutes on low heat."
+    },
+    {
+     "pt": "Coe.",
+     "en": "Strain."
+    },
+    {
+     "pt": "Adoce com açúcar ou mel.",
+     "en": "Sweeten with sugar or honey."
+    },
+    {
+     "pt": "Sirva em copinhos com amêndoas picadas.",
+     "en": "Serve in small cups with chopped almonds."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não ferva o chá muito para não amargar.",
+     "en": "Don't boil the tea long or it turns bitter."
+    },
+    {
+     "pt": "Amêndoas picadas por cima.",
+     "en": "Chopped almonds on top."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kahwah (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kahwah",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Peshawar",
+    "en": "Peshawar"
+   }
+  },
+  {
+   "id": "pk-yakhni-pulao",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 90,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Yakhni pulao",
+    "en": "Yakhni pulao (Pakistani meat stock pilaf)"
+   },
+   "description": {
+    "pt": "Arroz basmati cozido num caldo aromático de carne (yakhni) com especiarias inteiras, cebola dourada e a carne macia.",
+    "en": "Basmati rice cooked in an aromatic meat stock (yakhni) with whole spices, golden onion and tender meat."
+   },
+   "culturalContext": {
+    "pt": "O yakhni pulao é o pulao clássico do Paquistão, servido em casamentos e no Eid. Diferente do biryani, o arroz cozinha direto no caldo, sem camadas.",
+    "en": "Yakhni pulao is Pakistan's classic pulao, served at weddings and Eid. Unlike biryani, the rice cooks directly in the stock, without layers."
+   },
+   "ingredients": [
+    {
+     "id": "pernil-de-cordeiro",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "em pedaços com osso",
+      "en": "bone-in pieces"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 5,
+     "note": {
+      "pt": "em grão",
+      "en": "seeds"
+     }
+    },
+    {
+     "id": "erva-doce",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne com a água, a cebola, o alho, o gengibre, o coentro em grão, a erva-doce e a canela por 1 hora. Coe o caldo.",
+     "en": "Simmer the meat with the water, onion, garlic, ginger, coriander seeds, fennel and cinnamon for 1 hour. Strain the stock."
+    },
+    {
+     "pt": "Doure a cebola fatiada no óleo e junte o cominho, o cardamomo, o cravo e o louro.",
+     "en": "Brown the sliced onion in oil and add the cumin, cardamom, cloves and bay leaf."
+    },
+    {
+     "pt": "Junte a carne, o iogurte e o tomate e refogue.",
+     "en": "Add the meat, yoghurt and tomato and sauté."
+    },
+    {
+     "pt": "Adicione o arroz demolhado e o caldo e cozinhe até secar.",
+     "en": "Add the soaked rice and stock and cook until dry."
+    },
+    {
+     "pt": "Tampe e cozinhe em fogo mínimo por 15 minutos.",
+     "en": "Cover and cook on the lowest heat for 15 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Faça o caldo com as especiarias num saquinho de pano.",
+     "en": "Make the stock with the spices in a cloth bag."
+    },
+    {
+     "pt": "Deixe o arroz absorver o caldo e descansar.",
+     "en": "Let the rice absorb the stock and rest."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pilaf (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pilaf",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

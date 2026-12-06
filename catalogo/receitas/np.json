@@ -1,0 +1,3420 @@
+{
+ "country": "NP",
+ "recipes": [
+  {
+   "id": "np-momo",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 60,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 60,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Momo",
+    "en": "Momo"
+   },
+   "description": {
+    "pt": "Trouxinhas de massa recheadas com carne temperada, cozidas no vapor e servidas com molho de tomate picante.",
+    "en": "Dough parcels filled with spiced meat, steamed and served with spicy tomato sauce."
+   },
+   "culturalContext": {
+    "pt": "Os momos chegaram ao Nepal a partir do Tibete, e a história mais citada é a de que comerciantes newar do vale de Katmandu trouxeram a receita de suas viagens. Hoje são a comida de rua mais popular do Nepal, cozidos no vapor, fritos ou em caldo, e acompanhados de achar, um molho picante de tomate.",
+    "en": "Momos reached Nepal from Tibet, and the most cited story is that Newar traders from the Kathmandu Valley brought the recipe back from their travels. Today they are Nepal's most popular street food, steamed, fried or in broth, and served with achar, a spicy tomato sauce."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada fina",
+      "en": "finely chopped"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes, ralados",
+      "en": "cloves, grated"
+     }
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "para o achar",
+      "en": "for the achar"
+     }
+    },
+    {
+     "id": "pimenta-dedo-de-moca",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "para o achar",
+      "en": "for the achar"
+     }
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "torrado, para o achar",
+      "en": "toasted, for the achar"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, a água e metade do sal e sove até ficar lisa. Descanse por 30 minutos.",
+     "en": "Mix the flour, water and half the salt and knead until smooth. Rest for 30 minutes."
+    },
+    {
+     "pt": "Misture a carne, a cebola, o gengibre, o alho, o coentro, a cebolinha, o óleo e o restante do sal.",
+     "en": "Mix the meat, onion, ginger, garlic, cilantro, scallions, oil and the rest of the salt."
+    },
+    {
+     "pt": "Abra discos finos de 8 cm, recheie e feche com pregas, em forma de bolsinha ou meia-lua.",
+     "en": "Roll thin 8 cm discs, fill and close with pleats, into a pouch or half-moon."
+    },
+    {
+     "pt": "Cozinhe no vapor por 12 a 15 minutos.",
+     "en": "Steam for 12 to 15 minutes."
+    },
+    {
+     "pt": "Para o achar, toste os tomates e a pimenta e bata com o gergelim e uma pitada de sal. Sirva com os momos.",
+     "en": "For the achar, char the tomatoes and chili and blend with the sesame and a pinch of salt. Serve with the momos."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Unte o cesto de vapor para os momos não grudarem.",
+     "en": "Grease the steamer basket so the momos don't stick."
+    },
+    {
+     "pt": "O achar fica melhor com tomates tostados na chama.",
+     "en": "The achar is better with tomatoes charred over the flame."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Momo (food) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Momo_(food)",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Vale de Katmandu",
+    "en": "Kathmandu Valley"
+   }
+  },
+  {
+   "id": "np-dal-bhat",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍛",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Dal bhat tarkari",
+    "en": "Dal bhat tarkari"
+   },
+   "description": {
+    "pt": "Arroz com caldo de lentilha temperado e curry de legumes, a refeição diária do Nepal.",
+    "en": "Rice with seasoned lentil soup and vegetable curry, Nepal's daily meal."
+   },
+   "culturalContext": {
+    "pt": "Dal bhat quer dizer lentilha e arroz, e é a refeição que a maioria dos nepaleses come duas vezes por dia. Vem com tarkari, um curry de legumes, e achar, conservas picantes. Entre os trilheiros do Himalaia ficou famoso o ditado dal bhat power, 24 hour, porque em muitas casas de chá o prato é servido à vontade.",
+    "en": "Dal bhat means lentils and rice, and it is the meal most Nepalis eat twice a day. It comes with tarkari, a vegetable curry, and achar, spicy pickles. Among Himalayan trekkers the saying dal bhat power, 24 hour became famous, because in many teahouses the dish is served with unlimited refills."
+   },
+   "ingredients": [
+    {
+     "id": "lentilha-vermelha",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 12
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes, fatiados",
+      "en": "cloves, sliced"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "manteiga-de-garrafa",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em cubos",
+      "en": "cubed"
+     }
+    },
+    {
+     "id": "couve-flor",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em floretes",
+      "en": "in florets"
+     }
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a lentilha com a cúrcuma, o sal e a água por 25 minutos, até desmanchar.",
+     "en": "Cook the lentils with the turmeric, salt and water for 25 minutes, until they break down."
+    },
+    {
+     "pt": "Frite o cominho, o alho e o gengibre em metade da manteiga clarificada e despeje sobre o dal.",
+     "en": "Fry the cumin, garlic and ginger in half the ghee and pour over the dal."
+    },
+    {
+     "pt": "Para o tarkari, refogue a cebola no resto da manteiga, junte a batata, a couve-flor, a cúrcuma, o cominho em pó e o sal e cozinhe tampado com um pouco de água por 15 minutos.",
+     "en": "For the tarkari, sauté the onion in the rest of the ghee, add the potatoes, cauliflower, turmeric, ground cumin and salt and cook covered with a little water for 15 minutes."
+    },
+    {
+     "pt": "Cozinhe o arroz.",
+     "en": "Cook the rice."
+    },
+    {
+     "pt": "Sirva o arroz com o dal, o tarkari e coentro picado.",
+     "en": "Serve the rice with the dal, tarkari and chopped cilantro."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Frite os temperos do dal à parte e junte no fim (tadka): o perfume é muito maior.",
+     "en": "Fry the dal spices separately and add them at the end (tadka): the aroma is much stronger."
+    },
+    {
+     "pt": "Sirva tudo junto e misture com as mãos, como os nepaleses.",
+     "en": "Serve everything together and mix with your hands, like Nepalis do."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Dal bhat (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Dal%20bhat",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "np-sel-roti",
+   "category": "paes-e-salgados",
+   "servings": 12,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍩",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sel roti",
+    "en": "Sel roti"
+   },
+   "description": {
+    "pt": "Rosquinhas fritas de farinha de arroz levemente doces, crocantes por fora e macias por dentro.",
+    "en": "Lightly sweet fried rice-flour rings, crispy outside and soft inside."
+   },
+   "culturalContext": {
+    "pt": "O sel roti é uma rosquinha de arroz tradicional do Nepal, feita principalmente nas festas de Tihar e Dashain e em casamentos. A massa mole, de arroz demolhado ou farinha de arroz, é despejada em círculo no óleo quente, com a mão ou com um bico. Come-se com chá, iogurte ou curry de batata.",
+    "en": "Sel roti is a traditional Nepali rice doughnut, made mainly for the Tihar and Dashain festivals and at weddings. The soft batter, of soaked rice or rice flour, is poured in a circle into hot oil, by hand or through a spout. It is eaten with tea, yogurt or potato curry."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-arroz",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 2,
+     "note": {
+      "pt": "moído",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "manteiga-de-garrafa",
+     "unit": "G",
+     "qty": 50,
+     "note": {
+      "pt": "derretida",
+      "en": "melted"
+     }
+    },
+    {
+     "id": "banana",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "madura, amassada",
+      "en": "ripe, mashed"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha de arroz, o açúcar, o cardamomo e a manteiga clarificada derretida.",
+     "en": "Mix the rice flour, sugar, cardamom and melted ghee."
+    },
+    {
+     "pt": "Junte a banana amassada e o leite aos poucos até formar uma massa grossa e lisa. Descanse por 1 hora.",
+     "en": "Add the mashed banana and gradually the milk until you have a thick, smooth batter. Rest for 1 hour."
+    },
+    {
+     "pt": "Aqueça o óleo a 170 °C.",
+     "en": "Heat the oil to 170 °C."
+    },
+    {
+     "pt": "Despeje a massa em círculos de 10 cm no óleo e frite até dourar, virando com um palito, cerca de 1 minuto de cada lado.",
+     "en": "Pour the batter in 10 cm circles into the oil and fry until golden, turning with a skewer, about 1 minute per side."
+    },
+    {
+     "pt": "Escorra em papel e sirva com chá.",
+     "en": "Drain on paper and serve with tea."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A massa deve ficar com consistência de massa de panqueca grossa.",
+     "en": "The batter should have the consistency of thick pancake batter."
+    },
+    {
+     "pt": "Use um saco de confeitar ou uma garrafa com bico para fazer os círculos.",
+     "en": "Use a piping bag or a squeeze bottle to make the circles."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sel roti (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sel%20roti",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "np-aloo-ko-achar",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Aloo ko achar",
+    "en": "Aloo ko achar"
+   },
+   "description": {
+    "pt": "Salada picante de batata com gergelim torrado, pimenta, cúrcuma e limão.",
+    "en": "Spicy potato salad with toasted sesame, chili, turmeric and lime."
+   },
+   "culturalContext": {
+    "pt": "O aloo ko achar é uma salada de batata temperada, servida fria ou em temperatura ambiente como acompanhamento no Nepal, especialmente em lanches, piqueniques e festas. O gergelim torrado e moído dá corpo ao tempero, e o óleo quente com cúrcuma, feno-grego e pimenta dá cor e perfume.",
+    "en": "Aloo ko achar is a seasoned potato salad, served cold or at room temperature as a side in Nepal, especially at snacks, picnics and festivals. Toasted ground sesame gives body to the dressing, and hot oil with turmeric, fenugreek and chili adds color and aroma."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 700
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30,
+     "note": {
+      "pt": "de preferência de mostarda",
+      "en": "ideally mustard oil"
+     }
+    },
+    {
+     "id": "feno-grego",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "abertas",
+      "en": "slit"
+     }
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a batata, descasque e corte em cubos. Corte o pepino em cubos.",
+     "en": "Boil the potatoes, peel and cube them. Cube the cucumber."
+    },
+    {
+     "pt": "Torre o gergelim e moa grosseiramente.",
+     "en": "Toast the sesame and coarsely grind it."
+    },
+    {
+     "pt": "Misture a batata, o pepino, o gergelim, a pimenta em pó, o sal e o suco de limão.",
+     "en": "Mix the potatoes, cucumber, sesame, chili powder, salt and lime juice."
+    },
+    {
+     "pt": "Aqueça o óleo, frite as sementes de feno-grego até escurecerem, desligue, junte a cúrcuma e a pimenta verde e despeje sobre a batata.",
+     "en": "Heat the oil, fry the fenugreek until dark, turn off the heat, add the turmeric and green chili and pour over the potatoes."
+    },
+    {
+     "pt": "Misture, finalize com coentro e sirva frio ou em temperatura ambiente.",
+     "en": "Mix, finish with cilantro and serve cold or at room temperature."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Torre o gergelim em fogo baixo até perfumar, sem queimar.",
+     "en": "Toast the sesame over low heat until fragrant, without burning."
+    },
+    {
+     "pt": "Fica mais saboroso depois de 1 hora.",
+     "en": "It's tastier after 1 hour."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Aloo ko achar (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Aloo%20ko%20achar",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "np-thukpa",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍜",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Thukpa",
+    "en": "Thukpa (Himalayan noodle soup)"
+   },
+   "description": {
+    "pt": "Sopa de macarrão com frango, legumes, gengibre e pimenta, do Himalaia.",
+    "en": "Noodle soup with chicken, vegetables, ginger and chilli from the Himalayas."
+   },
+   "culturalContext": {
+    "pt": "A thukpa é uma sopa de macarrão de origem tibetana, comum no Nepal, no Butão e no norte da Índia. Nas montanhas frias do Himalaia é refeição completa, quente e picante.",
+    "en": "Thukpa is a noodle soup of Tibetan origin, common in Nepal, Bhutan and northern India. In the cold Himalayan mountains it is a complete meal, hot and spicy."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "peito-de-frango",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "caldo-de-galinha",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "espinafre",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "shoyu",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "macarrao-de-trigo-com-ovo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola, o alho e o gengibre no óleo. Junte o tomate e a pimenta e cozinhe até amolecer.",
+     "en": "Sauté the onion, garlic and ginger in the oil. Add the tomato and chilli and cook until soft."
+    },
+    {
+     "pt": "Adicione o frango em tiras, a cúrcuma e o cominho e refogue por 3 minutos.",
+     "en": "Add the chicken strips, turmeric and cumin and sauté for 3 minutes."
+    },
+    {
+     "pt": "Junte a água ou o caldo, a cenoura e o repolho e cozinhe por 15 minutos.",
+     "en": "Add the water or stock, carrot and cabbage and cook for 15 minutes."
+    },
+    {
+     "pt": "Acrescente o espinafre e o shoyu e acerte o sal.",
+     "en": "Add the spinach and soy sauce and adjust the salt."
+    },
+    {
+     "pt": "Coloque o macarrão cozido nas tigelas, cubra com a sopa e finalize com coentro e cebolinha.",
+     "en": "Put the cooked noodles in bowls, ladle the soup over and finish with coriander and spring onions."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o macarrão à parte para o caldo não ficar grosso.",
+     "en": "Cook the noodles separately so the broth doesn't turn thick."
+    },
+    {
+     "pt": "Ajuste o picante com pimenta fresca ao servir.",
+     "en": "Adjust the heat with fresh chilli when serving."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Thukpa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Thukpa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "np-chatamari",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫓",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Chatamari",
+    "en": "Chatamari (Newari rice crêpe)"
+   },
+   "description": {
+    "pt": "Crepe fino de farinha de arroz coberto com carne moída temperada, ovo e cebola.",
+    "en": "Thin rice flour crêpe topped with spiced minced meat, egg and onion."
+   },
+   "culturalContext": {
+    "pt": "A chatamari é uma especialidade do povo newar, do Vale de Katmandu, servida em festas e vendida em restaurantes newari. É às vezes chamada de pizza nepalesa, por causa da cobertura.",
+    "en": "Chatamari is a speciality of the Newar people of the Kathmandu Valley, served at festivals and sold in Newari restaurants. It is sometimes called Nepali pizza because of its topping."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-arroz",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "ou de búfalo",
+      "en": "or buffalo"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha de arroz com a água e o sal até formar uma massa rala. Descanse por 30 minutos.",
+     "en": "Mix the rice flour with the water and salt into a thin batter. Rest for 30 minutes."
+    },
+    {
+     "pt": "Misture a carne com a cebola, o tomate, o alho, o gengibre, o cominho, a pimenta e o coentro.",
+     "en": "Mix the meat with the onion, tomato, garlic, ginger, cumin, chilli and coriander."
+    },
+    {
+     "pt": "Aqueça uma frigideira untada, despeje uma concha de massa e espalhe fino.",
+     "en": "Heat a greased pan, pour in a ladle of batter and spread thin."
+    },
+    {
+     "pt": "Distribua a cobertura de carne por cima, quebre um ovo no centro e tampe.",
+     "en": "Scatter the meat topping over it, crack an egg in the centre and cover."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo por 5 a 6 minutos, até a carne e o ovo cozinharem. Sirva em fatias.",
+     "en": "Cook over low heat for 5 to 6 minutes, until the meat and egg are cooked. Serve in wedges."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A massa deve ser rala como a de crepe.",
+     "en": "The batter should be as thin as crêpe batter."
+    },
+    {
+     "pt": "Tampe a frigideira para a cobertura cozinhar por cima.",
+     "en": "Cover the pan so the topping cooks from above."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chatamari (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Chatamari",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Vale de Katmandu",
+    "en": "Kathmandu Valley"
+   }
+  },
+  {
+   "id": "np-kwati",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Kwati",
+    "en": "Kwati (sprouted bean soup)"
+   },
+   "description": {
+    "pt": "Sopa de vários feijões germinados com especiarias, tradicional do festival Janai Purnima.",
+    "en": "Soup of several sprouted beans with spices, traditional for the Janai Purnima festival."
+   },
+   "culturalContext": {
+    "pt": "A kwati é uma sopa newar de feijões e grãos germinados, servida no festival de Janai Purnima, no fim das monções. Acredita-se que ajuda o corpo a se recuperar da estação de chuvas.",
+    "en": "Kwati is a Newari soup of sprouted beans and grains, served at the Janai Purnima festival at the end of the monsoon. It is believed to help the body recover from the rainy season."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-vermelho",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "grao-de-bico-seco",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "feijao-fradinho",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "lentilha",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "ervilha-seca-partida",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30,
+     "note": {
+      "pt": "ou ghee",
+      "en": "or ghee"
+     }
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1800
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Deixe os feijões e o grão-de-bico de molho por 1 dia, escorra e deixe germinar num pano úmido por 2 a 3 dias, lavando uma vez por dia.",
+     "en": "Soak the beans and chickpeas for 1 day, drain and let them sprout in a damp cloth for 2 to 3 days, rinsing once a day."
+    },
+    {
+     "pt": "Aqueça a manteiga e frite o cominho até estalar. Junte a cebola, o alho e o gengibre e refogue.",
+     "en": "Heat the butter and fry the cumin until it crackles. Add the onion, garlic and ginger and sauté."
+    },
+    {
+     "pt": "Adicione a cúrcuma, o tomate e a pimenta e cozinhe até amolecer.",
+     "en": "Add the turmeric, tomato and chilli and cook until soft."
+    },
+    {
+     "pt": "Junte os feijões germinados e a água e cozinhe por 50 minutos a 1 hora, até ficarem macios.",
+     "en": "Add the sprouted beans and the water and cook for 50 minutes to 1 hour, until tender."
+    },
+    {
+     "pt": "Acerte o sal e sirva com coentro.",
+     "en": "Adjust the salt and serve with coriander."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A germinação leva de 3 a 4 dias: comece com antecedência.",
+     "en": "Sprouting takes 3 to 4 days: start ahead."
+    },
+    {
+     "pt": "Cozinhe os feijões duros por mais tempo antes de juntar os macios.",
+     "en": "Cook the harder beans longer before adding the softer ones."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kwati (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kwati",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "np-sekuwa",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍢",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sekuwa",
+    "en": "Sekuwa (Nepali grilled meat)"
+   },
+   "description": {
+    "pt": "Espetinhos de carne marinados em especiarias, gengibre, alho e timur, grelhados na brasa.",
+    "en": "Meat skewers marinated in spices, ginger, garlic and timur, grilled over embers."
+   },
+   "culturalContext": {
+    "pt": "O sekuwa é o churrasco do Nepal, vendido em barracas e servido em festas, com origem nas comunidades das colinas do leste. O timur, uma pimenta parente da pimenta de Sichuan, dá um formigamento cítrico.",
+    "en": "Sekuwa is Nepal's barbecue, sold from stalls and served at celebrations, with roots in the communities of the eastern hills. Timur, a pepper related to Sichuan pepper, gives a citrusy tingle."
+   },
+   "ingredients": [
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "pimenta-de-sichuan",
+     "unit": "G",
+     "qty": 2,
+     "note": {
+      "pt": "ou timur",
+      "en": "or timur"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30,
+     "note": {
+      "pt": "de preferência de mostarda",
+      "en": "ideally mustard oil"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "carne-de-cabrito",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "desossada, ou frango",
+      "en": "boneless, or chicken"
+     }
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o alho, o gengibre, o cominho, o coentro em pó, a cúrcuma, a pimenta em pó, a pimenta de Sichuan moída, o óleo, o suco de limão e sal.",
+     "en": "Mix the garlic, ginger, cumin, ground coriander, turmeric, chilli powder, ground Sichuan pepper, oil, lemon juice and salt."
+    },
+    {
+     "pt": "Junte a carne em cubos e marine por pelo menos 4 horas.",
+     "en": "Add the cubed meat and marinate for at least 4 hours."
+    },
+    {
+     "pt": "Monte os espetos e grelhe na brasa por 12 a 15 minutos, virando.",
+     "en": "Thread onto skewers and grill over embers for 12 to 15 minutes, turning."
+    },
+    {
+     "pt": "Sirva com cebola roxa, coentro e limão.",
+     "en": "Serve with red onion, coriander and lemon."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine por várias horas para a carne pegar as especiarias.",
+     "en": "Marinate for several hours so the meat takes on the spices."
+    },
+    {
+     "pt": "Sirva com beaten rice (chiura) ou arroz e achar de tomate.",
+     "en": "Serve with beaten rice (chiura) or rice and tomato achar."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sekuwa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sekuwa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "np-bara",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥞",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Bara (wo)",
+    "en": "Bara (Newari lentil pancakes)"
+   },
+   "description": {
+    "pt": "Panquecas salgadas de lentilha moída com gengibre e cominho, às vezes com ovo por cima.",
+    "en": "Savoury pancakes of ground lentils with ginger and cumin, sometimes topped with egg."
+   },
+   "culturalContext": {
+    "pt": "O bara, chamado wo na língua newar, é um prato do Vale de Katmandu, servido em festas e oferendas religiosas. É feito com lentilha moída e frito em pouco óleo.",
+    "en": "Bara, called wo in the Newari language, is a dish of the Kathmandu Valley, served at festivals and religious offerings. It is made with ground lentils and fried in a little oil."
+   },
+   "ingredients": [
+    {
+     "id": "lentilha",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "de preferência lentilha preta (urad)",
+      "en": "ideally black lentils (urad)"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4,
+     "optional": true
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Deixe as lentilhas de molho por 6 horas e escorra.",
+     "en": "Soak the lentils for 6 hours and drain."
+    },
+    {
+     "pt": "Bata com o gengibre, o alho, um pouco de água e sal até virar uma massa grossa. Junte o cominho.",
+     "en": "Blend with the ginger, garlic, a little water and salt into a thick batter. Add the cumin."
+    },
+    {
+     "pt": "Aqueça um pouco de óleo, despeje porções de massa e espalhe em discos de 10 cm.",
+     "en": "Heat a little oil, pour in portions of batter and spread into 10 cm discs."
+    },
+    {
+     "pt": "Frite por 3 minutos de cada lado, até dourar. Se quiser, quebre um ovo por cima antes de virar.",
+     "en": "Fry for 3 minutes per side, until golden. If you like, crack an egg on top before flipping."
+    },
+    {
+     "pt": "Sirva com achar de tomate.",
+     "en": "Serve with tomato achar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A massa deve ficar grossa, como a de panqueca americana.",
+     "en": "The batter should be thick, like American pancake batter."
+    },
+    {
+     "pt": "Quebre um ovo por cima ainda na frigideira, se quiser.",
+     "en": "Crack an egg on top while still in the pan if you like."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bara (food) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bara%20%28food%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "np-saag",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥬",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Rayo ko saag",
+    "en": "Rayo ko saag (Nepali mustard greens)"
+   },
+   "description": {
+    "pt": "Folhas de mostarda salteadas com alho, pimenta seca e sementes de feno-grego, acompanhamento do dal bhat.",
+    "en": "Mustard greens stir-fried with garlic, dried chilli and fenugreek seeds, a side for dal bhat."
+   },
+   "culturalContext": {
+    "pt": "O saag, verduras salteadas, faz parte do dal bhat, a refeição diária do Nepal, ao lado do arroz, da lentilha e do achar. As folhas de mostarda (rayo) são as mais usadas.",
+    "en": "Saag, sautéed greens, is part of dal bhat, Nepal's daily meal, beside rice, lentils and achar. Mustard greens (rayo) are the most common."
+   },
+   "ingredients": [
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30,
+     "note": {
+      "pt": "de preferência de mostarda",
+      "en": "ideally mustard oil"
+     }
+    },
+    {
+     "id": "feno-grego",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-seca-inteira",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "couve-galega",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "ou folhas de mostarda",
+      "en": "or mustard greens"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o óleo e frite as sementes de feno-grego até escurecerem.",
+     "en": "Heat the oil and fry the fenugreek seeds until dark."
+    },
+    {
+     "pt": "Junte as pimentas secas e o alho fatiado e frite por 30 segundos.",
+     "en": "Add the dried chillies and sliced garlic and fry for 30 seconds."
+    },
+    {
+     "pt": "Adicione as folhas picadas e o sal e salteie em fogo alto por 3 a 5 minutos, até murcharem.",
+     "en": "Add the chopped greens and salt and stir-fry over high heat for 3 to 5 minutes, until wilted."
+    },
+    {
+     "pt": "Sirva com arroz e dal.",
+     "en": "Serve with rice and dal."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Frite o feno-grego até escurecer, sem queimar, para dar o aroma.",
+     "en": "Fry the fenugreek until dark, without burning, for aroma."
+    },
+    {
+     "pt": "Cozinhe rápido para as folhas continuarem verdes.",
+     "en": "Cook quickly so the leaves stay green."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Saag (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Saag",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "np-yomari",
+   "category": "sobremesas",
+   "servings": 10,
+   "prepMinutes": 40,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Yomari",
+    "en": "Yomari (Newar steamed sweet dumplings)"
+   },
+   "description": {
+    "pt": "Bolinhos de farinha de arroz cozidos no vapor, em forma de gota, recheados com rapadura e gergelim.",
+    "en": "Teardrop-shaped steamed rice flour dumplings filled with jaggery and sesame."
+   },
+   "culturalContext": {
+    "pt": "O yomari é um doce da comunidade newar do Vale de Katmandu, feito no Yomari Punhi, festival da colheita do arroz em dezembro. O formato pontudo é tradicional.",
+    "en": "Yomari is a sweet of the Newar community of the Kathmandu Valley, made for Yomari Punhi, the rice harvest festival in December. The pointed shape is traditional."
+   },
+   "ingredients": [
+    {
+     "id": "rapadura",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 280,
+     "note": {
+      "pt": "30 ml para a calda e 250 ml quente para a massa",
+      "en": "30 ml for the syrup and 250 ml hot for the dough"
+     }
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "farinha-de-arroz",
+     "unit": "G",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Derreta a rapadura com um pouco de água até virar uma calda grossa e junte o gergelim torrado. Deixe esfriar.",
+     "en": "Melt the jaggery with a little water into a thick syrup and stir in the toasted sesame. Let cool."
+    },
+    {
+     "pt": "Misture a farinha de arroz com a água quente e amasse até ficar lisa.",
+     "en": "Mix the rice flour with the hot water and knead until smooth."
+    },
+    {
+     "pt": "Faça uma bola, abra uma cavidade com o polegar e modele um cone de paredes finas.",
+     "en": "Make a ball, open a cavity with your thumb and shape a thin-walled cone."
+    },
+    {
+     "pt": "Recheie, feche a abertura e puxe a ponta em forma de gota.",
+     "en": "Fill, close the opening and pull the tip into a teardrop."
+    },
+    {
+     "pt": "Cozinhe no vapor por 12 a 15 minutos e sirva morno.",
+     "en": "Steam for 12 to 15 minutes and serve warm."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use água quente na massa para ela ficar maleável.",
+     "en": "Use hot water in the dough so it is pliable."
+    },
+    {
+     "pt": "Mantenha a massa coberta para não ressecar.",
+     "en": "Keep the dough covered so it doesn't dry out."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Yomari (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Yomari",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Vale de Katmandu",
+    "en": "Kathmandu Valley"
+   }
+  },
+  {
+   "id": "np-choila",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍢",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Choila",
+    "en": "Choila (Newar spiced grilled meat)"
+   },
+   "description": {
+    "pt": "Carne grelhada na brasa, cortada em cubos e temperada com mostarda, feno-grego, pimenta e alho.",
+    "en": "Meat grilled over coals, cubed and seasoned with mustard oil, fenugreek, chilli and garlic."
+   },
+   "culturalContext": {
+    "pt": "A choila é um prato newar do Vale de Katmandu, tradicionalmente de carne de búfalo grelhada na palha. É servida como petisco com beaten rice (chiura). Esta versão usa frango.",
+    "en": "Choila is a Newar dish from the Kathmandu Valley, traditionally buffalo meat grilled over straw. It is served as a snack with beaten rice (chiura). This version uses chicken."
+   },
+   "ingredients": [
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "desossada",
+      "en": "boneless"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40,
+     "note": {
+      "pt": "ou óleo de mostarda",
+      "en": "or mustard oil"
+     }
+    },
+    {
+     "id": "feno-grego",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-seca-inteira",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Grelhe o frango na brasa ou na chapa bem quente até cozinhar e ganhar marcas. Corte em cubos.",
+     "en": "Grill the chicken over coals or on a very hot griddle until cooked and charred. Cut into cubes."
+    },
+    {
+     "pt": "Misture o frango com o alho, o gengibre, a pimenta em pó, o cominho em pó, a cúrcuma, o sal e o suco de limão.",
+     "en": "Mix the chicken with the garlic, ginger, chilli powder, ground cumin, turmeric, salt and lime juice."
+    },
+    {
+     "pt": "Aqueça o óleo, frite o feno-grego e a pimenta seca até escurecer.",
+     "en": "Heat the oil, fry the fenugreek and dried chilli until dark."
+    },
+    {
+     "pt": "Despeje o óleo quente sobre o frango e misture.",
+     "en": "Pour the hot oil over the chicken and toss."
+    },
+    {
+     "pt": "Junte a cebolinha e o coentro e sirva.",
+     "en": "Add the spring onions and coriander and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Grelhe em fogo alto para defumar a carne.",
+     "en": "Grill over high heat to smoke the meat."
+    },
+    {
+     "pt": "O óleo de mostarda quente por cima é tradicional; o óleo vegetal funciona.",
+     "en": "Hot mustard oil poured over is traditional; vegetable oil works."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Choila (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Choila",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Vale de Katmandu",
+    "en": "Kathmandu Valley"
+   }
+  },
+  {
+   "id": "np-juju-dhau",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍶",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Juju dhau",
+    "en": "Juju dhau (Newar king of yogurts)"
+   },
+   "description": {
+    "pt": "Iogurte doce e cremoso feito com leite reduzido, fermentado em potes de barro.",
+    "en": "Sweet, creamy yogurt made with reduced milk, set in clay pots."
+   },
+   "culturalContext": {
+    "pt": "O juju dhau, rei dos iogurtes em newari, é a especialidade de Bhaktapur, no Vale de Katmandu. É fermentado em potes de barro que absorvem o excesso de água e servido em festas e casamentos.",
+    "en": "Juju dhau, king of yogurts in Newari, is the speciality of Bhaktapur in the Kathmandu Valley. It is set in clay pots that absorb excess water and served at festivals and weddings."
+   },
+   "ingredients": [
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 1500,
+     "note": {
+      "pt": "integral",
+      "en": "whole"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "cardamomo",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "moídos",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 50,
+     "note": {
+      "pt": "natural, com fermento vivo",
+      "en": "plain, live culture"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva o leite e cozinhe em fogo baixo por 25 minutos, mexendo, até reduzir um terço.",
+     "en": "Boil the milk and simmer for 25 minutes, stirring, until reduced by a third."
+    },
+    {
+     "pt": "Junte o açúcar e o cardamomo e deixe amornar a 43 °C.",
+     "en": "Add the sugar and cardamom and let cool to 43 °C."
+    },
+    {
+     "pt": "Misture o iogurte natural como fermento.",
+     "en": "Stir in the plain yogurt as a starter."
+    },
+    {
+     "pt": "Distribua em potes de barro ou de vidro, tampe e deixe em lugar morno por 8 horas.",
+     "en": "Divide into clay or glass pots, cover and leave somewhere warm for 8 hours."
+    },
+    {
+     "pt": "Leve à geladeira e sirva gelado.",
+     "en": "Chill and serve cold."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Reduza o leite para ficar encorpado.",
+     "en": "Reduce the milk so it's rich."
+    },
+    {
+     "pt": "Mantenha em lugar morno durante a fermentação.",
+     "en": "Keep it somewhere warm while it sets."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Juju dhau (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Juju%20dhau",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Bhaktapur",
+    "en": "Bhaktapur"
+   }
+  },
+  {
+   "id": "np-mula-ko-achar",
+   "category": "acompanhamentos",
+   "servings": 8,
+   "prepMinutes": 20,
+   "cookMinutes": 5,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥕",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Mula ko achar",
+    "en": "Mula ko achar (Nepali radish pickle)"
+   },
+   "description": {
+    "pt": "Picles de rabanete em palitos com sementes de mostarda, feno-grego, cúrcuma, pimenta e óleo, curtido ao sol.",
+    "en": "Radish stick pickle with mustard seeds, fenugreek, turmeric, chilli and oil, cured in the sun."
+   },
+   "culturalContext": {
+    "pt": "Os achar, picles, acompanham quase toda refeição de dal bhat no Nepal. O de rabanete é curtido ao sol por alguns dias até ficar azedo.",
+    "en": "Achar, pickles, accompany almost every dal bhat meal in Nepal. The radish one is cured in the sun for a few days until sour."
+   },
+   "ingredients": [
+    {
+     "id": "daikon",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "semente-de-mostarda",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 50,
+     "note": {
+      "pt": "ou óleo de mostarda",
+      "en": "or mustard oil"
+     }
+    },
+    {
+     "id": "feno-grego",
+     "unit": "G",
+     "qty": 3
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte o rabanete em palitos e seque ao sol ou ao ar por algumas horas.",
+     "en": "Cut the radish into sticks and dry in the sun or air for a few hours."
+    },
+    {
+     "pt": "Toste e moa as sementes de mostarda.",
+     "en": "Toast and grind the mustard seeds."
+    },
+    {
+     "pt": "Misture o rabanete com a mostarda, a cúrcuma, a pimenta, o sal e o suco de limão.",
+     "en": "Mix the radish with the mustard, turmeric, chilli, salt and lime juice."
+    },
+    {
+     "pt": "Aqueça o óleo, frite o feno-grego até escurecer e despeje sobre o rabanete.",
+     "en": "Heat the oil, fry the fenugreek until dark and pour over the radish."
+    },
+    {
+     "pt": "Guarde num pote de vidro e deixe curtir por 3 a 5 dias, agitando todo dia.",
+     "en": "Store in a glass jar and let cure for 3 to 5 days, shaking daily."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Seque bem o rabanete antes de temperar.",
+     "en": "Dry the radish well before seasoning."
+    },
+    {
+     "pt": "Deixe curtir 3 a 5 dias em lugar quente.",
+     "en": "Let it cure 3 to 5 days somewhere warm."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Achar (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Achar",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "np-laphing",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍜",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Laphing",
+    "en": "Laphing (Tibetan cold starch noodles)"
+   },
+   "description": {
+    "pt": "Tiras frias e gelatinosas de amido servidas com molho picante de alho, shoyu, vinagre e pimenta.",
+    "en": "Cold, jelly-like starch strips served with a spicy sauce of garlic, soy, vinegar and chilli."
+   },
+   "culturalContext": {
+    "pt": "O laphing é uma comida de rua de origem tibetana, muito popular em Katmandu, sobretudo nos bairros de Boudha e Jawalakhel, onde vive a comunidade tibetana.",
+    "en": "Laphing is a street food of Tibetan origin, very popular in Kathmandu, especially in Boudha and Jawalakhel, where the Tibetan community lives."
+   },
+   "ingredients": [
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "ou fécula de batata",
+      "en": "or potato starch"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "shoyu",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "vinagre-preto",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "pimenta-calabresa",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o amido com a água e a cúrcuma até ficar liso.",
+     "en": "Mix the starch with the water and turmeric until smooth."
+    },
+    {
+     "pt": "Espalhe uma camada fina num prato untado e cozinhe no vapor por 5 minutos, até ficar transparente. Repita.",
+     "en": "Spread a thin layer on a greased plate and steam for 5 minutes, until translucent. Repeat."
+    },
+    {
+     "pt": "Esfrie as folhas, unte com óleo e corte em tiras.",
+     "en": "Cool the sheets, oil them and cut into strips."
+    },
+    {
+     "pt": "Misture o alho, o shoyu, o vinagre, a pimenta, o óleo quente e o gergelim para o molho.",
+     "en": "Mix the garlic, soy sauce, vinegar, chilli, hot oil and sesame for the sauce."
+    },
+    {
+     "pt": "Sirva as tiras frias com o molho e cebolinha.",
+     "en": "Serve the cold strips with the sauce and spring onions."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a massa esfriar por completo para firmar.",
+     "en": "Let the sheets cool completely so they firm up."
+    },
+    {
+     "pt": "Ajuste a pimenta do molho ao gosto.",
+     "en": "Adjust the chilli in the sauce to taste."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Laping (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Laping",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "np-dhido",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 5,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Dhido",
+    "en": "Dhido (Nepali buckwheat porridge)"
+   },
+   "description": {
+    "pt": "Massa espessa de farinha de trigo-sarraceno cozida em água e mexida sem parar, servida com dal e gundruk.",
+    "en": "Thick dough of buckwheat flour cooked in water and stirred constantly, served with dal and gundruk."
+   },
+   "culturalContext": {
+    "pt": "O dhido é o alimento tradicional das montanhas do Nepal, feito de farinha de trigo-sarraceno, painço ou milho. Come-se com a mão, com dal, curry e picles.",
+    "en": "Dhido is the traditional staple of Nepal's mountains, made from buckwheat, millet or corn flour. It is eaten by hand, with dal, curry and pickles."
+   },
+   "ingredients": [
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 800
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-trigo-sarraceno",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "ou ghee",
+      "en": "or ghee"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva a água com o sal.",
+     "en": "Bring the water to a boil with the salt."
+    },
+    {
+     "pt": "Junte a farinha aos poucos, mexendo com força para não empelotar.",
+     "en": "Add the flour gradually, stirring hard so it doesn't go lumpy."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo por 10 minutos, mexendo e amassando, até ficar espessa e lisa.",
+     "en": "Cook over low heat for 10 minutes, stirring and pressing, until thick and smooth."
+    },
+    {
+     "pt": "Junte a manteiga.",
+     "en": "Add the butter."
+    },
+    {
+     "pt": "Sirva com dal, curry de legumes e picles.",
+     "en": "Serve with dal, vegetable curry and pickles."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa com força com uma colher de pau.",
+     "en": "Stir hard with a wooden spoon."
+    },
+    {
+     "pt": "Molhe os dedos para comer, como manda o costume.",
+     "en": "Wet your fingers to eat it, as custom dictates."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Dhindo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Dhindo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "np-kukhura-ko-masu",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 45,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kukhura ko masu",
+    "en": "Kukhura ko masu (Nepali chicken curry)"
+   },
+   "description": {
+    "pt": "Curry de frango nepalês com tomate, cebola, gengibre, alho e timur, a pimenta de Sichuan do Himalaia.",
+    "en": "Nepali chicken curry with tomato, onion, ginger, garlic and timur, the Himalayan Sichuan pepper."
+   },
+   "culturalContext": {
+    "pt": "O curry de frango (kukhura ko masu) é servido com dal bhat em ocasiões especiais e festas como o Dashain. O timur dá um formigamento parecido com a pimenta de Sichuan.",
+    "en": "Chicken curry (kukhura ko masu) is served with dal bhat on special occasions and festivals such as Dashain. Timur gives a tingle similar to Sichuan pepper."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-de-sichuan",
+     "unit": "G",
+     "qty": 2,
+     "note": {
+      "pt": "ou timur",
+      "en": "or timur"
+     }
+    },
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "garam-masala",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Frite a cebola no óleo até dourar bem.",
+     "en": "Fry the onion in the oil until well browned."
+    },
+    {
+     "pt": "Junte o alho, o gengibre, a cúrcuma, o cominho, o coentro em pó, a pimenta e a pimenta de Sichuan.",
+     "en": "Add the garlic, ginger, turmeric, cumin, ground coriander, chilli and Sichuan pepper."
+    },
+    {
+     "pt": "Adicione o frango e doure.",
+     "en": "Add the chicken and brown."
+    },
+    {
+     "pt": "Junte o tomate e a água e cozinhe tampado por 30 minutos.",
+     "en": "Add the tomato and water and cook covered for 30 minutes."
+    },
+    {
+     "pt": "Finalize com garam masala e coentro e sirva com arroz.",
+     "en": "Finish with garam masala and coriander and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Doure bem a cebola.",
+     "en": "Brown the onion well."
+    },
+    {
+     "pt": "Use timur ou pimenta de Sichuan para o toque nepalês.",
+     "en": "Use timur or Sichuan pepper for the Nepali touch."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Nepalese cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Nepalese%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "np-badam-sadeko",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 5,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥜",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Badam sadeko",
+    "en": "Badam sadeko (Nepali spiced peanut salad)"
+   },
+   "description": {
+    "pt": "Salada picante de amendoim torrado com cebola, pimenta, coentro, limão e óleo de mostarda.",
+    "en": "Spicy salad of roasted peanuts with onion, chilli, coriander, lime and mustard oil."
+   },
+   "culturalContext": {
+    "pt": "Sadeko quer dizer marinado em nepali. O badam sadeko é um petisco servido com bebidas no Nepal, especialmente na culinária newar.",
+    "en": "Sadeko means marinated in Nepali. Badam sadeko is a snack served with drinks in Nepal, especially in Newar cuisine."
+   },
+   "ingredients": [
+    {
+     "id": "amendoim-torrado",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "curcuma",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 15,
+     "note": {
+      "pt": "ou óleo de mostarda",
+      "en": "or mustard oil"
+     }
+    },
+    {
+     "id": "feno-grego",
+     "unit": "PINCH",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Toste o amendoim e tire a pele.",
+     "en": "Toast the peanuts and remove the skins."
+    },
+    {
+     "pt": "Misture com a cebola, o tomate, a pimenta verde e o coentro picados.",
+     "en": "Mix with the chopped onion, tomato, green chilli and coriander."
+    },
+    {
+     "pt": "Tempere com a pimenta em pó, a cúrcuma, o sal e o suco de limão.",
+     "en": "Season with the chilli powder, turmeric, salt and lime juice."
+    },
+    {
+     "pt": "Aqueça o óleo, frite o feno-grego e despeje por cima.",
+     "en": "Heat the oil, fry the fenugreek and pour over."
+    },
+    {
+     "pt": "Misture e sirva logo.",
+     "en": "Toss and serve at once."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Misture só na hora para o amendoim continuar crocante.",
+     "en": "Mix just before serving so the peanuts stay crunchy."
+    },
+    {
+     "pt": "Óleo de mostarda é tradicional; o vegetal funciona.",
+     "en": "Mustard oil is traditional; vegetable oil works."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sadeko (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sadeko",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "np-aloo-dum",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Aloo dum",
+    "en": "Aloo dum (Nepali spiced potatoes)"
+   },
+   "description": {
+    "pt": "Batatas pequenas cozidas e fritas num molho seco de especiarias, pimenta, gengibre e alho.",
+    "en": "Small potatoes boiled and fried in a dry sauce of spices, chilli, ginger and garlic."
+   },
+   "culturalContext": {
+    "pt": "O aloo dum é um lanche comum no Nepal, vendido nas ruas de Kathmandu e servido com beaten rice (chiura) ou pão. Na Índia há versões semelhantes, como o dum aloo.",
+    "en": "Aloo dum is a common snack in Nepal, sold on Kathmandu's streets and served with beaten rice (chiura) or bread. India has similar versions, such as dum aloo."
+   },
+   "ingredients": [
+    {
+     "id": "batata-bolinha",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "feno-grego",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe as batatas com casca, descasque e fure com um garfo.",
+     "en": "Boil the potatoes in their skins, peel and prick with a fork."
+    },
+    {
+     "pt": "Frite o feno-grego e o cominho no óleo até escurecerem.",
+     "en": "Fry the fenugreek and cumin in the oil until dark."
+    },
+    {
+     "pt": "Junte a cebola, o gengibre e o alho e refogue.",
+     "en": "Add the onion, ginger and garlic and sauté."
+    },
+    {
+     "pt": "Adicione a cúrcuma, a pimenta, o coentro em pó e as batatas e frite até dourar.",
+     "en": "Add the turmeric, chilli, ground coriander and potatoes and fry until golden."
+    },
+    {
+     "pt": "Junte um pouco de água e o sal, cozinhe até secar e sirva com coentro.",
+     "en": "Add a little water and the salt, cook until dry and serve with coriander."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Fure as batatas para pegarem o tempero.",
+     "en": "Prick the potatoes so they take up the flavour."
+    },
+    {
+     "pt": "Deixe o molho bem seco, grudado nas batatas.",
+     "en": "Keep the sauce very dry, clinging to the potatoes."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Dum aloo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Dum%20aloo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Kathmandu",
+    "en": "Kathmandu"
+   }
+  },
+  {
+   "id": "np-khasi-ko-masu",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍖",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Khasi ko masu",
+    "en": "Khasi ko masu (Nepali goat curry)"
+   },
+   "description": {
+    "pt": "Curry de cabrito com osso, cozido lentamente com cebola, tomate, gengibre, alho e especiarias inteiras.",
+    "en": "Bone-in goat curry slowly cooked with onion, tomato, ginger, garlic and whole spices."
+   },
+   "culturalContext": {
+    "pt": "O khasi ko masu, carne de cabrito, é o prato das grandes festas do Nepal, sobretudo do Dashain, quando cabritos são sacrificados e a carne é dividida entre as famílias.",
+    "en": "Khasi ko masu, goat meat, is the dish of Nepal's big festivals, especially Dashain, when goats are sacrificed and the meat shared among families."
+   },
+   "ingredients": [
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "carne-de-cabrito",
+     "unit": "G",
+     "qty": 1200,
+     "note": {
+      "pt": "com osso",
+      "en": "bone-in"
+     }
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 800
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "garam-masala",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 400
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Frite as especiarias inteiras (louro, canela, cardamomo, cravo) no óleo.",
+     "en": "Fry the whole spices (bay leaf, cinnamon, cardamom, cloves) in the oil."
+    },
+    {
+     "pt": "Junte a cebola e doure. Adicione o gengibre, o alho e a carne e doure bem.",
+     "en": "Add the onion and brown. Add the ginger, garlic and meat and brown well."
+    },
+    {
+     "pt": "Adicione a cúrcuma, o cominho, a pimenta e o tomate e cozinhe até soltar óleo.",
+     "en": "Add the turmeric, cumin, chilli and tomato and cook until the oil separates."
+    },
+    {
+     "pt": "Junte a água e o sal e cozinhe tampado por 1 hora e 30 minutos.",
+     "en": "Add the water and salt and cook covered for 1 hour 30 minutes."
+    },
+    {
+     "pt": "Finalize com garam masala e coentro e sirva com arroz.",
+     "en": "Finish with garam masala and coriander and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Doure bem a carne antes de cozinhar.",
+     "en": "Brown the meat well before stewing."
+    },
+    {
+     "pt": "Use panela de pressão para encurtar o tempo.",
+     "en": "Use a pressure cooker to cut the time."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Nepalese cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Nepalese%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "np-malpuwa",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥞",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Malpuwa",
+    "en": "Malpuwa (Nepali sweet pancakes)"
+   },
+   "description": {
+    "pt": "Panquequinhas doces de farinha, banana amassada, leite e erva-doce, fritas e servidas com calda.",
+    "en": "Small sweet pancakes of flour, mashed banana, milk and fennel, fried and served with syrup."
+   },
+   "culturalContext": {
+    "pt": "O malpuwa é um doce de festas no Nepal, como Holi e Shree Panchami, e oferecido nos templos. Há versões semelhantes na Índia e em Bangladesh, como o malpua.",
+    "en": "Malpuwa is a festival sweet in Nepal, for Holi and Shree Panchami, and offered at temples. There are similar versions in India and Bangladesh, such as malpua."
+   },
+   "ingredients": [
+    {
+     "id": "banana",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "50 g na massa e 150 g na calda",
+      "en": "50 g in the batter and 150 g in the syrup"
+     }
+    },
+    {
+     "id": "erva-doce",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 120
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Amasse a banana e misture com a farinha, o leite, o açúcar, a erva-doce e o cardamomo.",
+     "en": "Mash the banana and mix with the flour, milk, sugar, fennel and cardamom."
+    },
+    {
+     "pt": "Deixe descansar por 30 minutos.",
+     "en": "Rest for 30 minutes."
+    },
+    {
+     "pt": "Frite colheradas no óleo, 2 minutos de cada lado.",
+     "en": "Fry spoonfuls in oil, 2 minutes per side."
+    },
+    {
+     "pt": "Ferva o açúcar com a água por 5 minutos para a calda.",
+     "en": "Boil the sugar with the water for 5 minutes for the syrup."
+    },
+    {
+     "pt": "Mergulhe rapidamente na calda e sirva.",
+     "en": "Dip briefly in the syrup and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A banana deixa a massa macia.",
+     "en": "Banana keeps the batter soft."
+    },
+    {
+     "pt": "Frite em óleo médio para dourar sem queimar.",
+     "en": "Fry in medium-hot oil so they brown without burning."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Malpua (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Malpua",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "np-bhuteko-bhat",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Bhuteko bhat",
+    "en": "Bhuteko bhat (Nepali fried rice)"
+   },
+   "description": {
+    "pt": "Arroz frito nepalês com ovo, cebola, alho, pimenta verde, cúrcuma, cominho e coentro.",
+    "en": "Nepali fried rice with egg, onion, garlic, green chilli, turmeric, cumin and coriander."
+   },
+   "culturalContext": {
+    "pt": "O bhuteko bhat, arroz frito, é feito nas casas do Nepal com o arroz da véspera, no café da manhã. Leva temperos do sul da Ásia, como cúrcuma e cominho.",
+    "en": "Bhuteko bhat, fried rice, is made in Nepali homes with the previous day's rice, for breakfast. It uses South Asian spices such as turmeric and cumin."
+   },
+   "ingredients": [
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "arroz-cozido",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o óleo e frite o cominho.",
+     "en": "Heat the oil and fry the cumin."
+    },
+    {
+     "pt": "Junte a cebola, o alho e a pimenta verde e refogue.",
+     "en": "Add the onion, garlic and green chilli and sauté."
+    },
+    {
+     "pt": "Adicione a cúrcuma e os ovos batidos e mexa até firmar.",
+     "en": "Add the turmeric and beaten eggs and stir until set."
+    },
+    {
+     "pt": "Junte o arroz e o sal e salteie em fogo alto por 5 minutos.",
+     "en": "Add the rice and salt and stir-fry over high heat for 5 minutes."
+    },
+    {
+     "pt": "Finalize com coentro e sirva com achar.",
+     "en": "Finish with coriander and serve with achar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use arroz frio do dia anterior.",
+     "en": "Use cold day-old rice."
+    },
+    {
+     "pt": "Fogo alto para soltar os grãos.",
+     "en": "High heat to separate the grains."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Nepalese cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Nepalese%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "np-golbheda-ko-achar",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍅",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Golbheda ko achar",
+    "en": "Golbheda ko achar (Nepali tomato chutney)"
+   },
+   "description": {
+    "pt": "Molho de tomate tostado moído com alho, pimenta, gergelim torrado e coentro, servido com momo e dal bhat.",
+    "en": "Sauce of roasted tomato ground with garlic, chilli, toasted sesame and coriander, served with momo and dal bhat."
+   },
+   "culturalContext": {
+    "pt": "O golbheda ko achar, achar de tomate, acompanha quase toda refeição no Nepal, especialmente os momos. O gergelim torrado e moído dá corpo ao molho.",
+    "en": "Golbheda ko achar, tomato achar, accompanies almost every meal in Nepal, especially momos. Toasted ground sesame gives the sauce body."
+   },
+   "ingredients": [
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 5
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "feno-grego",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Toste os tomates e as pimentas numa frigideira seca ou na chama até a pele queimar.",
+     "en": "Char the tomatoes and chillies in a dry pan or over a flame until the skin blackens."
+    },
+    {
+     "pt": "Toste o gergelim e moa.",
+     "en": "Toast and grind the sesame."
+    },
+    {
+     "pt": "Bata os tomates sem a pele com o alho, a pimenta, o gergelim, o sal e o suco de limão.",
+     "en": "Blend the peeled tomatoes with the garlic, chilli, sesame, salt and lemon juice."
+    },
+    {
+     "pt": "Frite o feno-grego no óleo e despeje sobre o molho.",
+     "en": "Fry the fenugreek in the oil and pour over the sauce."
+    },
+    {
+     "pt": "Junte o coentro e sirva.",
+     "en": "Add the coriander and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste o tomate até a pele queimar.",
+     "en": "Char the tomatoes until the skin blackens."
+    },
+    {
+     "pt": "Moa o gergelim antes.",
+     "en": "Grind the sesame first."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Achar (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Achar",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "np-aloo-sadeko",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Aloo sadeko",
+    "en": "Aloo sadeko (Nepali spicy potato salad)"
+   },
+   "description": {
+    "pt": "Salada picante de batata cozida com gergelim torrado, pimenta, coentro, limão e óleo de mostarda com feno-grego.",
+    "en": "Spicy salad of boiled potato with toasted sesame, chilli, coriander, lemon and mustard oil with fenugreek."
+   },
+   "culturalContext": {
+    "pt": "O aloo sadeko é um petisco nepalês servido com bebidas, em festas e como acompanhamento. Sadeko quer dizer marinado, temperado com muita pimenta e limão.",
+    "en": "Aloo sadeko is a Nepali snack served with drinks, at parties and as a side. Sadeko means marinated, seasoned with lots of chilli and lemon."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20,
+     "note": {
+      "pt": "ou óleo de mostarda",
+      "en": "or mustard oil"
+     }
+    },
+    {
+     "id": "feno-grego",
+     "unit": "PINCH",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe as batatas, descasque e corte em cubos.",
+     "en": "Boil the potatoes, peel and cube."
+    },
+    {
+     "pt": "Misture com a cebola roxa, a pimenta verde, o coentro, o gergelim moído, a pimenta em pó, a cúrcuma e o sal.",
+     "en": "Mix with the red onion, green chilli, coriander, ground sesame, chilli powder, turmeric and salt."
+    },
+    {
+     "pt": "Junte o suco de limão.",
+     "en": "Add the lemon juice."
+    },
+    {
+     "pt": "Aqueça o óleo com o feno-grego até escurecer e despeje sobre a batata.",
+     "en": "Heat the oil with the fenugreek until dark and pour over the potatoes."
+    },
+    {
+     "pt": "Misture e sirva.",
+     "en": "Toss and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste e moa o gergelim.",
+     "en": "Toast and grind the sesame."
+    },
+    {
+     "pt": "O óleo quente com feno-grego vai por último.",
+     "en": "The hot oil with fenugreek goes in last."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Nepalese cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Nepalese%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "np-phapar-ko-roti",
+   "category": "paes-e-salgados",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 20,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫓",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Phapar ko roti",
+    "en": "Phapar ko roti (Nepali buckwheat flatbread)"
+   },
+   "description": {
+    "pt": "Pão chato de trigo-sarraceno feito na chapa, comum nas montanhas do Nepal, servido com achar e manteiga.",
+    "en": "Buckwheat flatbread cooked on a griddle, common in Nepal's mountains, served with achar and butter."
+   },
+   "culturalContext": {
+    "pt": "O phapar ko roti é comido nas regiões altas do Nepal, onde o trigo-sarraceno (phapar) cresce melhor que o arroz. É servido com achar, curry ou mel.",
+    "en": "Phapar ko roti is eaten in Nepal's highlands, where buckwheat (phapar) grows better than rice. It's served with achar, curry or honey."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo-sarraceno",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha de trigo-sarraceno com a água, o sal e a pimenta verde picada numa massa grossa.",
+     "en": "Mix the buckwheat flour with the water, salt and chopped green chilli into a thick batter."
+    },
+    {
+     "pt": "Deixe descansar por 15 minutos.",
+     "en": "Rest for 15 minutes."
+    },
+    {
+     "pt": "Espalhe porções numa chapa untada.",
+     "en": "Spread portions on an oiled griddle."
+    },
+    {
+     "pt": "Cozinhe por 4 minutos de cada lado.",
+     "en": "Cook for 4 minutes per side."
+    },
+    {
+     "pt": "Sirva quente com manteiga e achar.",
+     "en": "Serve hot with butter and achar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A massa é mole, quase uma panqueca grossa.",
+     "en": "The batter is soft, almost like a thick pancake."
+    },
+    {
+     "pt": "Fogo médio para cozinhar por dentro.",
+     "en": "Medium heat so it cooks inside."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Nepalese cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Nepalese%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "pratos-principais",
+  "order": 0,
+  "icon": "🍲",
+  "name": {
+   "pt": "Pratos principais",
+   "en": "Main dishes"
+  }
+ },
+ {
+  "id": "entradas",
+  "order": 1,
+  "icon": "🥗",
+  "name": {
+   "pt": "Entradas",
+   "en": "Starters"
+  }
+ },
+ {
+  "id": "sopas",
+  "order": 2,
+  "icon": "🍜",
+  "name": {
+   "pt": "Sopas",
+   "en": "Soups"
+  }
+ },
+ {
+  "id": "massas",
+  "order": 3,
+  "icon": "🍝",
+  "name": {
+   "pt": "Massas",
+   "en": "Pasta and dumplings"
+  }
+ },
+ {
+  "id": "acompanhamentos",
+  "order": 4,
+  "icon": "🥘",
+  "name": {
+   "pt": "Acompanhamentos",
+   "en": "Sides"
+  }
+ },
+ {
+  "id": "paes-e-salgados",
+  "order": 5,
+  "icon": "🥖",
+  "name": {
+   "pt": "Pães e salgados",
+   "en": "Breads and savory bakes"
+  }
+ },
+ {
+  "id": "sobremesas",
+  "order": 6,
+  "icon": "🍮",
+  "name": {
+   "pt": "Sobremesas",
+   "en": "Desserts"
+  }
+ },
+ {
+  "id": "cafe-da-manha",
+  "order": 7,
+  "icon": "☕",
+  "name": {
+   "pt": "Café da manhã",
+   "en": "Breakfast"
+  }
+ },
+ {
+  "id": "comidas-de-rua",
+  "order": 8,
+  "icon": "🥡",
+  "name": {
+   "pt": "Comidas de rua",
+   "en": "Street food"
+  }
+ },
+ {
+  "id": "bebidas",
+  "order": 9,
+  "icon": "🥤",
+  "name": {
+   "pt": "Bebidas",
+   "en": "Drinks"
+  }
+ }
+]

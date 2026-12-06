@@ -1,0 +1,5418 @@
+[
+ {
+  "id": "feijao-preto",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Feijão-preto seco",
+   "en": "Dried black beans"
+  }
+ },
+ {
+  "id": "carne-seca",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Carne-seca (charque)",
+   "en": "Dried salted beef (carne-seca)"
+  }
+ },
+ {
+  "id": "costelinha-suina-salgada",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Costelinha suína salgada",
+   "en": "Salted pork ribs"
+  }
+ },
+ {
+  "id": "linguica-calabresa",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Linguiça calabresa",
+   "en": "Smoked calabresa sausage"
+  }
+ },
+ {
+  "id": "paio",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Paio",
+   "en": "Paio sausage"
+  }
+ },
+ {
+  "id": "bacon",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Bacon",
+   "en": "Bacon"
+  }
+ },
+ {
+  "id": "cebola",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Cebola",
+   "en": "Onion"
+  }
+ },
+ {
+  "id": "cebola-roxa",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Cebola-roxa",
+   "en": "Red onion"
+  }
+ },
+ {
+  "id": "alho",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Alho",
+   "en": "Garlic"
+  }
+ },
+ {
+  "id": "folha-de-louro",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Folha de louro",
+   "en": "Bay leaf"
+  }
+ },
+ {
+  "id": "oleo-vegetal",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Óleo vegetal",
+   "en": "Vegetable oil"
+  }
+ },
+ {
+  "id": "azeite",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Azeite de oliva extravirgem",
+   "en": "Extra virgin olive oil"
+  }
+ },
+ {
+  "id": "sal",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Sal",
+   "en": "Salt"
+  }
+ },
+ {
+  "id": "agua",
+  "aisle": null,
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Água",
+   "en": "Water"
+  }
+ },
+ {
+  "id": "polvilho-azedo",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Polvilho azedo",
+   "en": "Sour cassava starch (polvilho azedo)"
+  }
+ },
+ {
+  "id": "polvilho-doce",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Polvilho doce",
+   "en": "Sweet cassava starch (polvilho doce)"
+  }
+ },
+ {
+  "id": "leite",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Leite integral",
+   "en": "Whole milk"
+  }
+ },
+ {
+  "id": "ovo",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "EGG"
+  ],
+  "name": {
+   "pt": "Ovo",
+   "en": "Egg"
+  }
+ },
+ {
+  "id": "queijo-meia-cura",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Queijo minas meia-cura ralado",
+   "en": "Grated semi-cured Minas cheese"
+  }
+ },
+ {
+  "id": "arroz-carnaroli",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Arroz carnaroli ou arbóreo",
+   "en": "Carnaroli or arborio rice"
+  }
+ },
+ {
+  "id": "acafrao-pistilos",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Açafrão em pistilos",
+   "en": "Saffron threads"
+  }
+ },
+ {
+  "id": "caldo-de-carne",
+  "aisle": "mercearia",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "CELERY"
+  ],
+  "name": {
+   "pt": "Caldo de carne caseiro",
+   "en": "Homemade beef stock"
+  }
+ },
+ {
+  "id": "manteiga",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Manteiga sem sal",
+   "en": "Unsalted butter"
+  }
+ },
+ {
+  "id": "vinho-branco-seco",
+  "aisle": "bebidas",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "SULFITE"
+  ],
+  "name": {
+   "pt": "Vinho branco seco",
+   "en": "Dry white wine"
+  }
+ },
+ {
+  "id": "parmigiano",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Parmigiano Reggiano ralado",
+   "en": "Grated Parmigiano Reggiano"
+  }
+ },
+ {
+  "id": "espaguete",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Espaguete de sêmola de trigo (sem ovos)",
+   "en": "Durum wheat spaghetti (egg-free)"
+  }
+ },
+ {
+  "id": "pimenta-calabresa",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pimenta calabresa seca (peperoncino)",
+   "en": "Dried chili flakes (peperoncino)"
+  }
+ },
+ {
+  "id": "salsinha",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Salsinha",
+   "en": "Parsley"
+  }
+ },
+ {
+  "id": "abacate",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Abacate maduro (tipo Hass)",
+   "en": "Ripe avocado (Hass type)"
+  }
+ },
+ {
+  "id": "limao-tahiti",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Limão-taiti",
+   "en": "Lime"
+  }
+ },
+ {
+  "id": "coentro",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Coentro fresco",
+   "en": "Fresh cilantro"
+  }
+ },
+ {
+  "id": "pimenta-serrano",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pimenta serrano ou jalapeño fresca",
+   "en": "Fresh serrano or jalapeño pepper"
+  }
+ },
+ {
+  "id": "tomate",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Tomate maduro",
+   "en": "Ripe tomato"
+  }
+ },
+ {
+  "id": "kombu",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Alga kombu",
+   "en": "Kombu seaweed"
+  }
+ },
+ {
+  "id": "katsuobushi",
+  "aisle": "mercearia",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "FISH"
+  ],
+  "name": {
+   "pt": "Katsuobushi (bonito seco em flocos)",
+   "en": "Katsuobushi (dried bonito flakes)"
+  }
+ },
+ {
+  "id": "misso",
+  "aisle": "frios",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "SOY",
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Missô (pasta de soja fermentada)",
+   "en": "Miso (fermented soybean paste)"
+  }
+ },
+ {
+  "id": "tofu-macio",
+  "aisle": "frios",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "SOY"
+  ],
+  "name": {
+   "pt": "Tofu macio",
+   "en": "Silken tofu"
+  }
+ },
+ {
+  "id": "wakame",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Alga wakame desidratada",
+   "en": "Dried wakame seaweed"
+  }
+ },
+ {
+  "id": "cebolinha",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Cebolinha",
+   "en": "Scallions"
+  }
+ },
+ {
+  "id": "peixe-branco",
+  "aisle": "peixes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "FISH"
+  ],
+  "name": {
+   "pt": "Peixe branco firme e muito fresco (ex.: linguado, corvina)",
+   "en": "Very fresh firm white fish (e.g. sole, croaker)"
+  }
+ },
+ {
+  "id": "aji-limo",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pimenta ají limo (ou dedo-de-moça)",
+   "en": "Ají limo pepper (or red chili)"
+  }
+ },
+ {
+  "id": "batata-doce",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Batata-doce",
+   "en": "Sweet potato"
+  }
+ },
+ {
+  "id": "milho-cozido",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Milho verde cozido (choclo)",
+   "en": "Cooked corn (choclo)"
+  }
+ },
+ {
+  "id": "batata",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Batata (tipo asterix ou monalisa)",
+   "en": "Potato"
+  }
+ },
+ {
+  "id": "berinjela",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Berinjela",
+   "en": "Eggplant"
+  }
+ },
+ {
+  "id": "abobrinha",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Abobrinha italiana",
+   "en": "Zucchini"
+  }
+ },
+ {
+  "id": "pimentao-vermelho",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pimentão vermelho",
+   "en": "Red bell pepper"
+  }
+ },
+ {
+  "id": "pimentao-amarelo",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pimentão amarelo",
+   "en": "Yellow bell pepper"
+  }
+ },
+ {
+  "id": "tomilho",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Tomilho fresco",
+   "en": "Fresh thyme"
+  }
+ },
+ {
+  "id": "manjericao",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Manjericão fresco",
+   "en": "Fresh basil"
+  }
+ },
+ {
+  "id": "pimenta-do-reino",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pimenta-do-reino moída na hora",
+   "en": "Freshly ground black pepper"
+  }
+ },
+ {
+  "id": "leite-condensado",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Leite condensado",
+   "en": "Sweetened condensed milk"
+  }
+ },
+ {
+  "id": "cacau-em-po",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Cacau em pó 100%",
+   "en": "100% cocoa powder"
+  }
+ },
+ {
+  "id": "chocolate-granulado",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Chocolate granulado",
+   "en": "Chocolate sprinkles"
+  }
+ },
+ {
+  "id": "azeite-de-dende",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Azeite de dendê",
+   "en": "Red palm oil (dendê)"
+  }
+ },
+ {
+  "id": "leite-de-coco",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Leite de coco",
+   "en": "Coconut milk"
+  }
+ },
+ {
+  "id": "mascarpone",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Mascarpone",
+   "en": "Mascarpone"
+  }
+ },
+ {
+  "id": "acucar",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Açúcar",
+   "en": "Sugar"
+  }
+ },
+ {
+  "id": "biscoito-savoiardi",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": true,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN",
+   "EGG"
+  ],
+  "name": {
+   "pt": "Biscoito champanhe (savoiardi)",
+   "en": "Ladyfingers (savoiardi)"
+  }
+ },
+ {
+  "id": "cafe-espresso",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Café espresso (ou coado forte), frio",
+   "en": "Espresso (or strong brewed coffee), cold"
+  }
+ },
+ {
+  "id": "pao-italiano",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Pão italiano",
+   "en": "Italian bread"
+  }
+ },
+ {
+  "id": "coxa-de-frango",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Coxa de frango desossada, sem pele",
+   "en": "Boneless, skinless chicken thigh"
+  }
+ },
+ {
+  "id": "arroz-cozido",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Arroz branco cozido",
+   "en": "Cooked white rice"
+  }
+ },
+ {
+  "id": "dashi",
+  "aisle": "mercearia",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "FISH"
+  ],
+  "name": {
+   "pt": "Dashi (caldo de kombu e katsuobushi)",
+   "en": "Dashi (kombu and bonito stock)"
+  }
+ },
+ {
+  "id": "shoyu",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "SOY",
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Shoyu (molho de soja)",
+   "en": "Soy sauce"
+  }
+ },
+ {
+  "id": "mirin",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Mirin",
+   "en": "Mirin"
+  }
+ },
+ {
+  "id": "flor-de-hibisco",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Flor de hibisco seca (jamaica)",
+   "en": "Dried hibiscus flowers (jamaica)"
+  }
+ },
+ {
+  "id": "tortilla-de-milho",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Tortilha de milho",
+   "en": "Corn tortilla"
+  }
+ },
+ {
+  "id": "farinha-de-trigo",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Farinha de trigo",
+   "en": "Wheat flour"
+  }
+ },
+ {
+  "id": "pepino",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pepino",
+   "en": "Cucumber"
+  }
+ },
+ {
+  "id": "pimentao-verde",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pimentão verde",
+   "en": "Green bell pepper"
+  }
+ },
+ {
+  "id": "pao-amanhecido",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Pão branco amanhecido, sem casca",
+   "en": "Day-old white bread, crusts removed"
+  }
+ },
+ {
+  "id": "vinagre-de-xerez",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "SULFITE"
+  ],
+  "name": {
+   "pt": "Vinagre de xerez",
+   "en": "Sherry vinegar"
+  }
+ },
+ {
+  "id": "file-mignon",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Filé-mignon (ou alcatra)",
+   "en": "Beef tenderloin (or sirloin)"
+  }
+ },
+ {
+  "id": "aji-amarillo",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pimenta ají amarillo (ou dedo-de-moça)",
+   "en": "Ají amarillo pepper (or red chili)"
+  }
+ },
+ {
+  "id": "vinagre-de-vinho-tinto",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "SULFITE"
+  ],
+  "name": {
+   "pt": "Vinagre de vinho tinto",
+   "en": "Red wine vinegar"
+  }
+ },
+ {
+  "id": "grao-de-bico-cozido",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Grão-de-bico cozido",
+   "en": "Cooked chickpeas"
+  }
+ },
+ {
+  "id": "gengibre",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Gengibre fresco",
+   "en": "Fresh ginger"
+  }
+ },
+ {
+  "id": "pimenta-verde",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pimenta verde fresca",
+   "en": "Fresh green chili"
+  }
+ },
+ {
+  "id": "garam-masala",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Garam masala",
+   "en": "Garam masala"
+  }
+ },
+ {
+  "id": "cominho-em-grao",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Cominho em grão",
+   "en": "Cumin seeds"
+  }
+ },
+ {
+  "id": "curcuma",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Cúrcuma em pó",
+   "en": "Ground turmeric"
+  }
+ },
+ {
+  "id": "coentro-em-po",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Coentro em pó",
+   "en": "Ground coriander"
+  }
+ },
+ {
+  "id": "macarrao-de-arroz",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Macarrão de arroz (talharim largo)",
+   "en": "Rice noodles (wide)"
+  }
+ },
+ {
+  "id": "camarao",
+  "aisle": "peixes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "SHELLFISH"
+  ],
+  "name": {
+   "pt": "Camarão médio limpo",
+   "en": "Medium shrimp, cleaned"
+  }
+ },
+ {
+  "id": "tofu-firme",
+  "aisle": "frios",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "SOY"
+  ],
+  "name": {
+   "pt": "Tofu firme",
+   "en": "Firm tofu"
+  }
+ },
+ {
+  "id": "broto-de-feijao",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Broto de feijão",
+   "en": "Bean sprouts"
+  }
+ },
+ {
+  "id": "amendoim-torrado",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "PEANUT"
+  ],
+  "name": {
+   "pt": "Amendoim torrado sem sal",
+   "en": "Unsalted roasted peanuts"
+  }
+ },
+ {
+  "id": "molho-de-peixe",
+  "aisle": "mercearia",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "FISH"
+  ],
+  "name": {
+   "pt": "Molho de peixe (nam pla)",
+   "en": "Fish sauce (nam pla)"
+  }
+ },
+ {
+  "id": "tamarindo",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Polpa de tamarindo",
+   "en": "Tamarind pulp"
+  }
+ },
+ {
+  "id": "acucar-mascavo",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Açúcar mascavo (ou de palma)",
+   "en": "Brown sugar (or palm sugar)"
+  }
+ },
+ {
+  "id": "couve-galega",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Couve-galega em tiras bem finas",
+   "en": "Collard greens, very thinly sliced"
+  }
+ },
+ {
+  "id": "chourico",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Chouriço português",
+   "en": "Portuguese chouriço"
+  }
+ },
+ {
+  "id": "cordeiro",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Carne de cordeiro em cubos pequenos",
+   "en": "Lamb"
+  }
+ },
+ {
+  "id": "lentilha",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Lentilha",
+   "en": "Lentils"
+  }
+ },
+ {
+  "id": "salsao",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "CELERY"
+  ],
+  "name": {
+   "pt": "Salsão (aipo)",
+   "en": "Celery"
+  }
+ },
+ {
+  "id": "gengibre-em-po",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Gengibre em pó",
+   "en": "Ground ginger"
+  }
+ },
+ {
+  "id": "canela-em-po",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Canela em pó",
+   "en": "Ground cinnamon"
+  }
+ },
+ {
+  "id": "hortela",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Hortelã fresca",
+   "en": "Fresh mint"
+  }
+ },
+ {
+  "id": "trigo-para-quibe",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Trigo para quibe fino (bulgur)",
+   "en": "Fine bulgur wheat"
+  }
+ },
+ {
+  "id": "oregano-seco",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Orégano seco",
+   "en": "Dried oregano"
+  }
+ },
+ {
+  "id": "fermento-quimico",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Fermento químico em pó",
+   "en": "Baking powder"
+  }
+ },
+ {
+  "id": "carne-moida",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Carne bovina moída",
+   "en": "Ground beef"
+  }
+ },
+ {
+  "id": "espinafre",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Espinafre",
+   "en": "Spinach"
+  }
+ },
+ {
+  "id": "cenoura",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Cenoura",
+   "en": "Carrot"
+  }
+ },
+ {
+  "id": "shiitake",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Cogumelo shiitake",
+   "en": "Shiitake mushroom"
+  }
+ },
+ {
+  "id": "gochujang",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "SOY",
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Gochujang (pasta coreana de pimenta)",
+   "en": "Gochujang (Korean chili paste)"
+  }
+ },
+ {
+  "id": "oleo-de-gergelim",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "SESAME"
+  ],
+  "name": {
+   "pt": "Óleo de gergelim torrado",
+   "en": "Toasted sesame oil"
+  }
+ },
+ {
+  "id": "gergelim",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "SESAME"
+  ],
+  "name": {
+   "pt": "Gergelim torrado",
+   "en": "Toasted sesame seeds"
+  }
+ },
+ {
+  "id": "arroz-parboilizado",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Arroz parboilizado (agulhinha)",
+   "en": "Parboiled long-grain rice"
+  }
+ },
+ {
+  "id": "pimenta-habanero",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pimenta habanero (ou scotch bonnet)",
+   "en": "Habanero (or scotch bonnet) pepper"
+  }
+ },
+ {
+  "id": "extrato-de-tomate",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Extrato de tomate",
+   "en": "Tomato paste"
+  }
+ },
+ {
+  "id": "caldo-de-galinha",
+  "aisle": "mercearia",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Caldo de galinha",
+   "en": "Chicken stock"
+  }
+ },
+ {
+  "id": "curry-em-po",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Curry em pó",
+   "en": "Curry powder"
+  }
+ },
+ {
+  "id": "tomilho-seco",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Tomilho seco",
+   "en": "Dried thyme"
+  }
+ },
+ {
+  "id": "goma-de-tapioca",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Goma de tapioca hidratada",
+   "en": "Hydrated tapioca starch"
+  }
+ },
+ {
+  "id": "queijo-coalho",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Queijo coalho ralado",
+   "en": "Grated coalho cheese"
+  }
+ },
+ {
+  "id": "feijao-de-corda",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Feijão-de-corda seco",
+   "en": "Dried cowpeas (feijão-de-corda)"
+  }
+ },
+ {
+  "id": "arroz-branco",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Arroz branco (tipo 1)",
+   "en": "Long-grain white rice"
+  }
+ },
+ {
+  "id": "manteiga-de-garrafa",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Manteiga de garrafa",
+   "en": "Clarified butter (ghee)"
+  }
+ },
+ {
+  "id": "bacalhau",
+  "aisle": "peixes",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "FISH"
+  ],
+  "name": {
+   "pt": "Bacalhau salgado",
+   "en": "Salt cod"
+  }
+ },
+ {
+  "id": "azeitona-preta",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Azeitonas pretas",
+   "en": "Black olives"
+  }
+ },
+ {
+  "id": "arroz-japones",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Arroz japonês (grão curto)",
+   "en": "Japanese short-grain rice"
+  }
+ },
+ {
+  "id": "nori",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Alga nori (folhas)",
+   "en": "Nori seaweed sheets"
+  }
+ },
+ {
+  "id": "macarrao-curto",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Macarrão curto (tipo ave-maria ou cotovelo)",
+   "en": "Short pasta (elbow type)"
+  }
+ },
+ {
+  "id": "vinagre-branco",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Vinagre branco",
+   "en": "White vinegar"
+  }
+ },
+ {
+  "id": "cominho-em-po",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Cominho em pó",
+   "en": "Ground cumin"
+  }
+ },
+ {
+  "id": "paprica-doce",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Páprica doce",
+   "en": "Sweet paprika"
+  }
+ },
+ {
+  "id": "harissa",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Harissa (pasta de pimenta)",
+   "en": "Harissa (chili paste)"
+  }
+ },
+ {
+  "id": "lentilha-vermelha",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Lentilha vermelha",
+   "en": "Red lentils"
+  }
+ },
+ {
+  "id": "berbere",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Berbere (mistura etíope de especiarias)",
+   "en": "Berbere (Ethiopian spice blend)"
+  }
+ },
+ {
+  "id": "farinha-de-milho-pre-cozida",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Farinha de milho pré-cozida (para arepa)",
+   "en": "Precooked corn flour (for arepas)"
+  }
+ },
+ {
+  "id": "twarog-ou-ricota",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Queijo fresco tipo twaróg (ou ricota firme)",
+   "en": "Twaróg-type farmer's cheese (or firm ricotta)"
+  }
+ },
+ {
+  "id": "creme-azedo",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Creme azedo (sour cream)",
+   "en": "Sour cream"
+  }
+ },
+ {
+  "id": "acem-em-cubos",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Acém em cubos",
+   "en": "Beef chuck, cubed"
+  }
+ },
+ {
+  "id": "alcaravia",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Sementes de alcaravia (caraway)",
+   "en": "Caraway seeds"
+  }
+ },
+ {
+  "id": "beterraba",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Beterraba",
+   "en": "Beet"
+  }
+ },
+ {
+  "id": "repolho",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Repolho",
+   "en": "Cabbage"
+  }
+ },
+ {
+  "id": "endro-fresco",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Endro fresco (dill)",
+   "en": "Fresh dill"
+  }
+ },
+ {
+  "id": "kecap-manis",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "SOY",
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Kecap manis (molho de soja doce indonésio)",
+   "en": "Kecap manis (Indonesian sweet soy sauce)"
+  }
+ },
+ {
+  "id": "passas",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Uvas-passas",
+   "en": "Raisins"
+  }
+ },
+ {
+  "id": "amendoas-laminadas",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "TREE_NUT"
+  ],
+  "name": {
+   "pt": "Amêndoas laminadas",
+   "en": "Sliced almonds"
+  }
+ },
+ {
+  "id": "queijo-feta",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Queijo feta",
+   "en": "Feta cheese"
+  }
+ },
+ {
+  "id": "massa-filo",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Massa filo",
+   "en": "Phyllo dough"
+  }
+ },
+ {
+  "id": "noz-moscada",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Noz-moscada ralada",
+   "en": "Grated nutmeg"
+  }
+ },
+ {
+  "id": "iogurte-grego",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Iogurte grego natural",
+   "en": "Plain Greek yogurt"
+  }
+ },
+ {
+  "id": "pimenta-dedo-de-moca",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pimenta dedo-de-moça",
+   "en": "Red chili pepper"
+  }
+ },
+ {
+  "id": "queijo-emmental",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Queijo emmental",
+   "en": "Emmental cheese"
+  }
+ },
+ {
+  "id": "carne-suina-moida",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Carne suína moída",
+   "en": "Ground pork"
+  }
+ },
+ {
+  "id": "farinha-de-rosca",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Farinha de rosca",
+   "en": "Breadcrumbs"
+  }
+ },
+ {
+  "id": "pimenta-da-jamaica",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pimenta-da-jamaica moída (allspice)",
+   "en": "Ground allspice"
+  }
+ },
+ {
+  "id": "creme-de-leite-fresco",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Creme de leite fresco",
+   "en": "Heavy cream"
+  }
+ },
+ {
+  "id": "geleia-de-lingonberry",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Geleia de lingonberry (ou de frutas vermelhas azedinhas)",
+   "en": "Lingonberry jam (or tart berry jam)"
+  }
+ },
+ {
+  "id": "geleia-de-morango",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Geleia de morango",
+   "en": "Strawberry jam"
+  }
+ },
+ {
+  "id": "papel-de-arroz",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Papel de arroz (bánh tráng)",
+   "en": "Rice paper (bánh tráng)"
+  }
+ },
+ {
+  "id": "alface",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Alface",
+   "en": "Lettuce"
+  }
+ },
+ {
+  "id": "molho-hoisin",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "SOY",
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Molho hoisin",
+   "en": "Hoisin sauce"
+  }
+ },
+ {
+  "id": "guanciale",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Guanciale (ou pancetta)",
+   "en": "Guanciale (or pancetta)"
+  }
+ },
+ {
+  "id": "pecorino-romano",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Queijo pecorino romano",
+   "en": "Pecorino Romano cheese"
+  }
+ },
+ {
+  "id": "queijo-gruyere",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Queijo gruyère",
+   "en": "Gruyère cheese"
+  }
+ },
+ {
+  "id": "semente-de-mostarda",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "MUSTARD"
+  ],
+  "name": {
+   "pt": "Sementes de mostarda",
+   "en": "Mustard seeds"
+  }
+ },
+ {
+  "id": "arroz-glutinoso",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Arroz glutinoso (para sobremesas)",
+   "en": "Glutinous (sticky) rice"
+  }
+ },
+ {
+  "id": "manga",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Manga madura",
+   "en": "Ripe mango"
+  }
+ },
+ {
+  "id": "coco-ralado",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Coco ralado sem açúcar",
+   "en": "Unsweetened grated coconut"
+  }
+ },
+ {
+  "id": "cachaca",
+  "aisle": "bebidas",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Cachaça",
+   "en": "Cachaça"
+  }
+ },
+ {
+  "id": "gelo",
+  "aisle": "outros",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Gelo",
+   "en": "Ice"
+  }
+ },
+ {
+  "id": "queijo-fresco",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Queijo fresco",
+   "en": "Fresh white cheese"
+  }
+ },
+ {
+  "id": "leite-evaporado",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Leite evaporado",
+   "en": "Evaporated milk"
+  }
+ },
+ {
+  "id": "fava-cozida",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Fava cozida (em conserva ou cozida em casa)",
+   "en": "Cooked fava beans (canned or home-cooked)"
+  }
+ },
+ {
+  "id": "canela-em-pau",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Canela em pau",
+   "en": "Cinnamon stick"
+  }
+ },
+ {
+  "id": "tahine",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "SESAME"
+  ],
+  "name": {
+   "pt": "Tahine (pasta de gergelim)",
+   "en": "Tahini (sesame paste)"
+  }
+ },
+ {
+  "id": "frango-em-pedacos",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Frango em pedaços, com osso",
+   "en": "Bone-in chicken pieces"
+  }
+ },
+ {
+  "id": "batata-bolinha",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Batata bolinha (ou batata baroa)",
+   "en": "Baby potatoes"
+  }
+ },
+ {
+  "id": "espiga-de-milho",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Espiga de milho verde",
+   "en": "Ear of fresh corn"
+  }
+ },
+ {
+  "id": "guascas",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Guascas (ou orégano seco, na falta)",
+   "en": "Guascas (or dried oregano)"
+  }
+ },
+ {
+  "id": "alcaparras",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Alcaparras",
+   "en": "Capers"
+  }
+ },
+ {
+  "id": "azeitona-verde",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Azeitona verde sem caroço",
+   "en": "Pitted green olives"
+  }
+ },
+ {
+  "id": "paleta-suina",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Paleta suína",
+   "en": "Pork shoulder"
+  }
+ },
+ {
+  "id": "pasta-de-urucum",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pasta de urucum (achiote)",
+   "en": "Annatto paste (achiote)"
+  }
+ },
+ {
+  "id": "pimenta-guajillo",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pimenta seca guajillo (ou outra pimenta seca suave)",
+   "en": "Dried guajillo chili (or another mild dried chili)"
+  }
+ },
+ {
+  "id": "abacaxi",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Abacaxi",
+   "en": "Pineapple"
+  }
+ },
+ {
+  "id": "milho-pozolero",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Milho para pozole (hominy) cozido",
+   "en": "Cooked hominy (for pozole)"
+  }
+ },
+ {
+  "id": "rabanete",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Rabanete",
+   "en": "Radish"
+  }
+ },
+ {
+  "id": "lombo-suino",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Lombo suíno",
+   "en": "Pork loin"
+  }
+ },
+ {
+  "id": "panko",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Farinha panko",
+   "en": "Panko breadcrumbs"
+  }
+ },
+ {
+  "id": "molho-tonkatsu",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "SOY",
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Molho tonkatsu",
+   "en": "Tonkatsu sauce"
+  }
+ },
+ {
+  "id": "sake",
+  "aisle": "bebidas",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Saquê culinário",
+   "en": "Cooking sake"
+  }
+ },
+ {
+  "id": "kimchi",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "FISH",
+   "SHELLFISH"
+  ],
+  "name": {
+   "pt": "Kimchi maduro",
+   "en": "Ripe kimchi"
+  }
+ },
+ {
+  "id": "macarrao-de-batata-doce",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Macarrão de batata-doce (dangmyeon)",
+   "en": "Sweet potato noodles (dangmyeon)"
+  }
+ },
+ {
+  "id": "carne-bovina-em-tiras",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Carne bovina em tiras finas",
+   "en": "Beef, thinly sliced"
+  }
+ },
+ {
+  "id": "doubanjiang",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "SOY",
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Doubanjiang (pasta de pimenta e fava)",
+   "en": "Doubanjiang (chili bean paste)"
+  }
+ },
+ {
+  "id": "pimenta-de-sichuan",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pimenta-de-sichuan",
+   "en": "Sichuan pepper"
+  }
+ },
+ {
+  "id": "amido-de-milho",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Amido de milho",
+   "en": "Cornstarch"
+  }
+ },
+ {
+  "id": "vinagre-preto",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Vinagre preto chinês (chinkiang)",
+   "en": "Chinese black vinegar (Chinkiang)"
+  }
+ },
+ {
+  "id": "pimenta-vermelha-em-po",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pimenta vermelha em pó (tipo caxemira)",
+   "en": "Red chili powder (Kashmiri type)"
+  }
+ },
+ {
+  "id": "cardamomo",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Cardamomo em pó",
+   "en": "Ground cardamom"
+  }
+ },
+ {
+  "id": "paneer",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Queijo paneer",
+   "en": "Paneer cheese"
+  }
+ },
+ {
+  "id": "capim-limao",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Capim-limão",
+   "en": "Lemongrass"
+  }
+ },
+ {
+  "id": "galanga",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Galanga (ou gengibre)",
+   "en": "Galangal (or ginger)"
+  }
+ },
+ {
+  "id": "folha-de-limao-kaffir",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Folhas de limão kaffir (ou raspas de limão)",
+   "en": "Kaffir lime leaves (or lime zest)"
+  }
+ },
+ {
+  "id": "champignon",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Cogumelo champignon",
+   "en": "Button mushrooms"
+  }
+ },
+ {
+  "id": "pasta-de-pimenta-tailandesa",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "SHELLFISH"
+  ],
+  "name": {
+   "pt": "Pasta de pimenta tailandesa (nam prik pao)",
+   "en": "Thai chili paste (nam prik pao)"
+  }
+ },
+ {
+  "id": "mamao-verde",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Mamão verde",
+   "en": "Green papaya"
+  }
+ },
+ {
+  "id": "feijao-vagem",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Vagem",
+   "en": "Green beans"
+  }
+ },
+ {
+  "id": "camarao-seco",
+  "aisle": "peixes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "SHELLFISH"
+  ],
+  "name": {
+   "pt": "Camarão seco",
+   "en": "Dried shrimp"
+  }
+ },
+ {
+  "id": "osso-bovino",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Ossos bovinos com tutano e rabo",
+   "en": "Beef marrow and oxtail bones"
+  }
+ },
+ {
+  "id": "fraldinha-fatiada",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Fraldinha ou patinho em fatias finas",
+   "en": "Flank or round steak, thinly sliced"
+  }
+ },
+ {
+  "id": "anis-estrelado",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Anis-estrelado",
+   "en": "Star anise"
+  }
+ },
+ {
+  "id": "cravo",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Cravo-da-índia",
+   "en": "Cloves"
+  }
+ },
+ {
+  "id": "baguete",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Baguete",
+   "en": "Baguette"
+  }
+ },
+ {
+  "id": "maionese",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "EGG"
+  ],
+  "name": {
+   "pt": "Maionese",
+   "en": "Mayonnaise"
+  }
+ },
+ {
+  "id": "daikon",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Daikon (ou rabanete grande)",
+   "en": "Daikon (or large radish)"
+  }
+ },
+ {
+  "id": "cuscuz-marroquino",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Cuscuz marroquino (sêmola pré-cozida)",
+   "en": "Couscous (precooked semolina)"
+  }
+ },
+ {
+  "id": "abobora",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Abóbora",
+   "en": "Pumpkin"
+  }
+ },
+ {
+  "id": "nabo",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Nabo",
+   "en": "Turnip"
+  }
+ },
+ {
+  "id": "egusi-moido",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Sementes de egusi moídas (ou sementes de melão moídas)",
+   "en": "Ground egusi seeds (or ground melon seeds)"
+  }
+ },
+ {
+  "id": "inhame",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Inhame",
+   "en": "Yam"
+  }
+ },
+ {
+  "id": "coracao-bovino",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Coração bovino",
+   "en": "Beef heart"
+  }
+ },
+ {
+  "id": "pasta-de-aji-panca",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pasta de ají panca (ou pimenta seca suave)",
+   "en": "Ají panca paste (or mild dried chili)"
+  }
+ },
+ {
+  "id": "queijo-cheddar",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Queijo cheddar",
+   "en": "Cheddar cheese"
+  }
+ },
+ {
+  "id": "bicarbonato",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Bicarbonato de sódio",
+   "en": "Baking soda"
+  }
+ },
+ {
+  "id": "ervilha",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Ervilha",
+   "en": "Peas"
+  }
+ },
+ {
+  "id": "molho-ingles",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "FISH"
+  ],
+  "name": {
+   "pt": "Molho inglês",
+   "en": "Worcestershire sauce"
+  }
+ },
+ {
+  "id": "massa-de-lasanha",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": true,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN",
+   "EGG"
+  ],
+  "name": {
+   "pt": "Massa de lasanha fresca",
+   "en": "Fresh lasagna sheets"
+  }
+ },
+ {
+  "id": "fermento-biologico",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Fermento biológico seco",
+   "en": "Active dry yeast"
+  }
+ },
+ {
+  "id": "tomate-pelado",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Tomate pelado em lata",
+   "en": "Canned peeled tomatoes"
+  }
+ },
+ {
+  "id": "mussarela-de-bufala",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Mussarela de búfala",
+   "en": "Buffalo mozzarella"
+  }
+ },
+ {
+  "id": "gelatina-em-po",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Gelatina em pó incolor",
+   "en": "Unflavored powdered gelatin"
+  }
+ },
+ {
+  "id": "baunilha",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Extrato de baunilha",
+   "en": "Vanilla extract"
+  }
+ },
+ {
+  "id": "morango",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Morango",
+   "en": "Strawberry"
+  }
+ },
+ {
+  "id": "vinho-tinto-seco",
+  "aisle": "bebidas",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "SULFITE"
+  ],
+  "name": {
+   "pt": "Vinho tinto seco",
+   "en": "Dry red wine"
+  }
+ },
+ {
+  "id": "arroz-curto",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Arroz de grão curto (tipo arroz bomba)",
+   "en": "Short-grain rice (bomba type)"
+  }
+ },
+ {
+  "id": "coelho",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Coelho em pedaços",
+   "en": "Rabbit pieces"
+  }
+ },
+ {
+  "id": "feijao-manteiga",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Feijão-manteiga (lima bean)",
+   "en": "Lima beans"
+  }
+ },
+ {
+  "id": "alecrim",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Alecrim",
+   "en": "Rosemary"
+  }
+ },
+ {
+  "id": "chocolate-amargo",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Chocolate amargo",
+   "en": "Dark chocolate"
+  }
+ },
+ {
+  "id": "massa-folhada",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN",
+   "MILK"
+  ],
+  "name": {
+   "pt": "Massa folhada",
+   "en": "Puff pastry"
+  }
+ },
+ {
+  "id": "acucar-de-confeiteiro",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Açúcar de confeiteiro",
+   "en": "Powdered sugar"
+  }
+ },
+ {
+  "id": "vitela-em-bifes",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Bifes finos de vitela",
+   "en": "Thin veal cutlets"
+  }
+ },
+ {
+  "id": "peito-de-frango",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Peito de frango",
+   "en": "Chicken breast"
+  }
+ },
+ {
+  "id": "requeijao",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Requeijão cremoso",
+   "en": "Requeijão (creamy cheese spread)"
+  }
+ },
+ {
+  "id": "feijao-fradinho",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Feijão-fradinho seco",
+   "en": "Dried black-eyed peas"
+  }
+ },
+ {
+  "id": "feijao-carioca",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Feijão-carioca seco",
+   "en": "Dried pinto beans"
+  }
+ },
+ {
+  "id": "farinha-de-mandioca",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Farinha de mandioca torrada",
+   "en": "Toasted cassava flour (farofa flour)"
+  }
+ },
+ {
+  "id": "castanha-de-caju",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "TREE_NUT"
+  ],
+  "name": {
+   "pt": "Castanha-de-caju torrada",
+   "en": "Roasted cashews"
+  }
+ },
+ {
+  "id": "mandioca",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Mandioca (aipim)",
+   "en": "Cassava"
+  }
+ },
+ {
+  "id": "banana",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Banana-prata ou nanica",
+   "en": "Banana"
+  }
+ },
+ {
+  "id": "polpa-de-acai",
+  "aisle": "frios",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Polpa de açaí congelada",
+   "en": "Frozen açaí pulp"
+  }
+ },
+ {
+  "id": "granola",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Granola",
+   "en": "Granola"
+  }
+ },
+ {
+  "id": "milho-de-canjica",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Milho para canjica (milho branco seco)",
+   "en": "Dried white hominy corn"
+  }
+ },
+ {
+  "id": "quiabo",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Quiabo",
+   "en": "Okra"
+  }
+ },
+ {
+  "id": "pimenta-malagueta",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pimenta-malagueta (ou piri-piri)",
+   "en": "Malagueta (or piri-piri) chili"
+  }
+ },
+ {
+  "id": "ackee-em-lata",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Ackee em lata",
+   "en": "Canned ackee"
+  }
+ },
+ {
+  "id": "banana-da-terra",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Banana-da-terra",
+   "en": "Plantain"
+  }
+ },
+ {
+  "id": "laranja",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Laranja",
+   "en": "Orange"
+  }
+ },
+ {
+  "id": "farinha-de-milho-nixtamalizada",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Farinha de milho nixtamalizada (masa harina)",
+   "en": "Masa harina (nixtamalized corn flour)"
+  }
+ },
+ {
+  "id": "semente-de-abobora",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Sementes de abóbora sem casca",
+   "en": "Hulled pumpkin seeds"
+  }
+ },
+ {
+  "id": "chuchu",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Chuchu",
+   "en": "Chayote"
+  }
+ },
+ {
+  "id": "fuba",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Fubá",
+   "en": "Fine cornmeal"
+  }
+ },
+ {
+  "id": "erva-doce",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Erva-doce (sementes de anis)",
+   "en": "Anise seeds"
+  }
+ },
+ {
+  "id": "pao-de-sanduiche",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Pão de sanduíche (tipo ciabatta ou de hambúrguer)",
+   "en": "Sandwich roll (ciabatta or burger bun)"
+  }
+ },
+ {
+  "id": "presunto",
+  "aisle": "frios",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Presunto cozido fatiado",
+   "en": "Sliced cooked ham"
+  }
+ },
+ {
+  "id": "queijo-mussarela",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Queijo muçarela",
+   "en": "Mozzarella cheese"
+  }
+ },
+ {
+  "id": "tomatillo",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Tomatillo (tomate verde mexicano)",
+   "en": "Tomatillo"
+  }
+ },
+ {
+  "id": "atum-em-lata",
+  "aisle": "peixes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "FISH"
+  ],
+  "name": {
+   "pt": "Atum em lata",
+   "en": "Canned tuna"
+  }
+ },
+ {
+  "id": "nozes",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "TREE_NUT"
+  ],
+  "name": {
+   "pt": "Nozes (ou pecãs)",
+   "en": "Walnuts (or pecans)"
+  }
+ },
+ {
+  "id": "doce-de-leite",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Doce de leite",
+   "en": "Dulce de leche"
+  }
+ },
+ {
+  "id": "chucrute",
+  "aisle": "frios",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Chucrute",
+   "en": "Sauerkraut"
+  }
+ },
+ {
+  "id": "pao-sirio",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Pão sírio ou pita",
+   "en": "Pita bread"
+  }
+ },
+ {
+  "id": "alcatra",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Alcatra ou miolo de alcatra em peça",
+   "en": "Beef top sirloin roast"
+  }
+ },
+ {
+  "id": "mostarda",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "MUSTARD"
+  ],
+  "name": {
+   "pt": "Mostarda",
+   "en": "Mustard"
+  }
+ },
+ {
+  "id": "mexilhao",
+  "aisle": "peixes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "SHELLFISH"
+  ],
+  "name": {
+   "pt": "Mexilhão fresco na concha",
+   "en": "Fresh mussels in the shell"
+  }
+ },
+ {
+  "id": "acucar-perolado",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Açúcar perolado (ou açúcar cristal grosso)",
+   "en": "Pearl sugar (or coarse sugar)"
+  }
+ },
+ {
+  "id": "farinha-de-trigo-sarraceno",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Farinha de trigo-sarraceno",
+   "en": "Buckwheat flour"
+  }
+ },
+ {
+  "id": "leitelho",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Leitelho (buttermilk)",
+   "en": "Buttermilk"
+  }
+ },
+ {
+  "id": "salmao",
+  "aisle": "peixes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "FISH"
+  ],
+  "name": {
+   "pt": "Salmão (filé sem pele)",
+   "en": "Salmon (skinless fillet)"
+  }
+ },
+ {
+  "id": "alho-poro",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Alho-poró",
+   "en": "Leek"
+  }
+ },
+ {
+  "id": "sal-grosso",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Sal grosso",
+   "en": "Coarse salt"
+  }
+ },
+ {
+  "id": "paprica-picante",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Páprica picante",
+   "en": "Hot paprika"
+  }
+ },
+ {
+  "id": "sardinha",
+  "aisle": "peixes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "FISH"
+  ],
+  "name": {
+   "pt": "Sardinha fresca inteira",
+   "en": "Whole fresh sardines"
+  }
+ },
+ {
+  "id": "maca",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Maçã ácida (tipo verde)",
+   "en": "Tart apple (green type)"
+  }
+ },
+ {
+  "id": "tamara",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Tâmara sem caroço",
+   "en": "Pitted dates"
+  }
+ },
+ {
+  "id": "cogumelo-seco",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Cogumelos secos",
+   "en": "Dried mushrooms"
+  }
+ },
+ {
+  "id": "ameixa-seca",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Ameixa seca sem caroço",
+   "en": "Pitted prunes"
+  }
+ },
+ {
+  "id": "feno-grego",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Folhas secas de feno-grego",
+   "en": "Dried fenugreek leaves"
+  }
+ },
+ {
+  "id": "limao-persa-seco",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Limão seco (limoo amani)",
+   "en": "Dried lime (limoo amani)"
+  }
+ },
+ {
+  "id": "feijao-vermelho",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Feijão-vermelho cozido",
+   "en": "Cooked red kidney beans"
+  }
+ },
+ {
+  "id": "arroz-basmati",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Arroz basmati",
+   "en": "Basmati rice"
+  }
+ },
+ {
+  "id": "melaco-de-roma",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Melaço de romã",
+   "en": "Pomegranate molasses"
+  }
+ },
+ {
+  "id": "kiwi",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Kiwi",
+   "en": "Kiwi"
+  }
+ },
+ {
+  "id": "maracuja",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Maracujá",
+   "en": "Passion fruit"
+  }
+ },
+ {
+  "id": "pimenta-seca-inteira",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pimenta vermelha seca inteira",
+   "en": "Whole dried red chilies"
+  }
+ },
+ {
+  "id": "tteok",
+  "aisle": "frios",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Tteok (bastões de arroz coreanos)",
+   "en": "Tteok (Korean rice cakes)"
+  }
+ },
+ {
+  "id": "cha-preto",
+  "aisle": "bebidas",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Chá preto (folhas ou sachês)",
+   "en": "Black tea (loose or bags)"
+  }
+ },
+ {
+  "id": "pasta-de-curry-verde",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "SHELLFISH"
+  ],
+  "name": {
+   "pt": "Pasta de curry verde tailandesa",
+   "en": "Thai green curry paste"
+  }
+ },
+ {
+  "id": "sumac",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Sumac",
+   "en": "Sumac"
+  }
+ },
+ {
+  "id": "limao-em-conserva",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Limão em conserva de sal",
+   "en": "Preserved lemon"
+  }
+ },
+ {
+  "id": "pao-de-forma-inteiro",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Pão de forma inteiro, sem fatiar",
+   "en": "Unsliced sandwich loaf"
+  }
+ },
+ {
+  "id": "folha-de-pandan",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Folha de pandan",
+   "en": "Pandan leaf"
+  }
+ },
+ {
+  "id": "limao-siciliano",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Limão-siciliano",
+   "en": "Lemon"
+  }
+ },
+ {
+  "id": "lagarto-bovino",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Lagarto bovino (peça inteira)",
+   "en": "Beef eye of round (whole piece)"
+  }
+ },
+ {
+  "id": "bagas-de-zimbro",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Bagas de zimbro",
+   "en": "Juniper berries"
+  }
+ },
+ {
+  "id": "biscoito-de-gengibre",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": true,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN",
+   "EGG"
+  ],
+  "name": {
+   "pt": "Biscoito de gengibre tipo Lebkuchen",
+   "en": "Gingerbread cookies (Lebkuchen)"
+  }
+ },
+ {
+  "id": "frutas-vermelhas",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Frutas vermelhas (frescas ou congeladas)",
+   "en": "Mixed berries (fresh or frozen)"
+  }
+ },
+ {
+  "id": "picanha",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Picanha bovina",
+   "en": "Beef rump cap (picanha)"
+  }
+ },
+ {
+  "id": "raiz-forte",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Raiz-forte ralada",
+   "en": "Grated horseradish"
+  }
+ },
+ {
+  "id": "farinha-de-amendoa",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "TREE_NUT"
+  ],
+  "name": {
+   "pt": "Farinha de amêndoa",
+   "en": "Almond flour"
+  }
+ },
+ {
+  "id": "geleia-de-framboesa",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Geleia de framboesa",
+   "en": "Raspberry jam"
+  }
+ },
+ {
+  "id": "aveia-em-flocos",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Aveia em flocos",
+   "en": "Rolled oats"
+  }
+ },
+ {
+  "id": "mel",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Mel",
+   "en": "Honey"
+  }
+ },
+ {
+  "id": "cerveja-escura",
+  "aisle": "bebidas",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Cerveja escura",
+   "en": "Dark beer"
+  }
+ },
+ {
+  "id": "ervilha-seca-partida",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Ervilha seca partida",
+   "en": "Dried split peas"
+  }
+ },
+ {
+  "id": "salsicha-de-porco",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Linguiça fresca de porco",
+   "en": "Fresh pork sausages"
+  }
+ },
+ {
+  "id": "manjerona-seca",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Manjerona seca",
+   "en": "Dried marjoram"
+  }
+ },
+ {
+  "id": "queijo-edam",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Queijo edam ou gouda (em fatias grossas)",
+   "en": "Edam or gouda cheese (thick slices)"
+  }
+ },
+ {
+  "id": "espadilha-em-conserva",
+  "aisle": "peixes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "FISH"
+  ],
+  "name": {
+   "pt": "Filés de espadilha ou anchova em conserva (ansjovis)",
+   "en": "Pickled sprats or anchovy fillets (ansjovis)"
+  }
+ },
+ {
+  "id": "pao-de-centeio",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Pão de centeio escuro (rugbrød)",
+   "en": "Dark rye bread (rugbrød)"
+  }
+ },
+ {
+  "id": "barriga-suina-com-pele",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Barriga ou lombo suíno com pele",
+   "en": "Pork belly or loin with rind"
+  }
+ },
+ {
+  "id": "cerejas-em-calda",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Cerejas em calda",
+   "en": "Cherries in syrup"
+  }
+ },
+ {
+  "id": "farinha-de-centeio",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Farinha de centeio",
+   "en": "Rye flour"
+  }
+ },
+ {
+  "id": "couve-flor",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Couve-flor",
+   "en": "Cauliflower"
+  }
+ },
+ {
+  "id": "frutas-secas-mistas",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Frutas secas mistas (maçã, pera e ameixa)",
+   "en": "Mixed dried fruit (apple, pear and prune)"
+  }
+ },
+ {
+  "id": "pepino-em-conserva",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pepino em conserva",
+   "en": "Pickled cucumbers"
+  }
+ },
+ {
+  "id": "aguardente",
+  "aisle": "bebidas",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Aguardente ou vodca",
+   "en": "Spirit or vodka"
+  }
+ },
+ {
+  "id": "khmeli-suneli",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Khmeli suneli (mistura georgiana de especiarias)",
+   "en": "Khmeli suneli (Georgian spice blend)"
+  }
+ },
+ {
+  "id": "roma",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Romã",
+   "en": "Pomegranate"
+  }
+ },
+ {
+  "id": "pinhao-europeu",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "TREE_NUT"
+  ],
+  "name": {
+   "pt": "Pinoli (pinhão europeu)",
+   "en": "Pine nuts"
+  }
+ },
+ {
+  "id": "zaatar",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "SESAME"
+  ],
+  "name": {
+   "pt": "Za'atar (mistura de tomilho, sumac e gergelim)",
+   "en": "Za'atar (thyme, sumac and sesame blend)"
+  }
+ },
+ {
+  "id": "massa-kadaif",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Massa kadaif (kataifi)",
+   "en": "Kataifi pastry"
+  }
+ },
+ {
+  "id": "agua-de-flor-de-laranjeira",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Água de flor de laranjeira",
+   "en": "Orange blossom water"
+  }
+ },
+ {
+  "id": "pistache",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "TREE_NUT"
+  ],
+  "name": {
+   "pt": "Pistache sem casca",
+   "en": "Shelled pistachios"
+  }
+ },
+ {
+  "id": "trigo-partido-grosso",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Trigo partido grosso (jareesh)",
+   "en": "Coarse cracked wheat (jareesh)"
+  }
+ },
+ {
+  "id": "berberis-seco",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Bérberis seco (zereshk)",
+   "en": "Dried barberries (zereshk)"
+  }
+ },
+ {
+  "id": "vinho-de-arroz-shaoxing",
+  "aisle": "bebidas",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Vinho de arroz Shaoxing",
+   "en": "Shaoxing rice wine"
+  }
+ },
+ {
+  "id": "rabanete-em-conserva-amarelo",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Rabanete amarelo em conserva (danmuji)",
+   "en": "Yellow pickled radish (danmuji)"
+  }
+ },
+ {
+  "id": "farinha-de-arroz",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Farinha de arroz",
+   "en": "Rice flour"
+  }
+ },
+ {
+  "id": "massa-de-rolinho-primavera",
+  "aisle": "frios",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Massa para rolinho-primavera",
+   "en": "Spring roll wrappers"
+  }
+ },
+ {
+  "id": "molho-de-pimenta-doce",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Molho de pimenta doce (sweet chili)",
+   "en": "Sweet chili sauce"
+  }
+ },
+ {
+  "id": "macarrao-de-trigo-com-ovo",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": true,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN",
+   "EGG"
+  ],
+  "name": {
+   "pt": "Macarrão de trigo com ovo, fino (tipo lámen)",
+   "en": "Thin egg wheat noodles"
+  }
+ },
+ {
+  "id": "molho-de-ostra",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": true,
+  "gluten": true,
+  "allergens": [
+   "SHELLFISH",
+   "GLUTEN",
+   "SOY"
+  ],
+  "name": {
+   "pt": "Molho de ostra",
+   "en": "Oyster sauce"
+  }
+ },
+ {
+  "id": "macarrao-de-arroz-largo",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Macarrão de arroz largo (tipo kway teow)",
+   "en": "Wide flat rice noodles (kway teow)"
+  }
+ },
+ {
+  "id": "linguica-chinesa",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN",
+   "SOY"
+  ],
+  "name": {
+   "pt": "Linguiça chinesa (lap cheong)",
+   "en": "Chinese sausage (lap cheong)"
+  }
+ },
+ {
+  "id": "costela-suina-fresca",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Costelinha suína fresca",
+   "en": "Fresh pork spare ribs"
+  }
+ },
+ {
+  "id": "caranguejo",
+  "aisle": "peixes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "SHELLFISH"
+  ],
+  "name": {
+   "pt": "Caranguejo ou siri inteiro",
+   "en": "Whole crab"
+  }
+ },
+ {
+  "id": "ketchup",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Ketchup",
+   "en": "Ketchup"
+  }
+ },
+ {
+  "id": "ossobuco-bovino",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Ossobuco bovino",
+   "en": "Beef shank (osso buco)"
+  }
+ },
+ {
+  "id": "massa-de-paratha",
+  "aisle": "frios",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Paratha ou tortilla de trigo pronta",
+   "en": "Ready-made paratha or wheat tortillas"
+  }
+ },
+ {
+  "id": "folha-de-curry",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Folhas de curry (karapincha)",
+   "en": "Curry leaves"
+  }
+ },
+ {
+  "id": "ras-el-hanout",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Ras el hanout (mistura marroquina de especiarias)",
+   "en": "Ras el hanout (Moroccan spice blend)"
+  }
+ },
+ {
+  "id": "folhas-de-molokhia",
+  "aisle": "frios",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Folhas de molokhia picadas (congeladas)",
+   "en": "Chopped molokhia leaves (frozen)"
+  }
+ },
+ {
+  "id": "fava-seca-descascada",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Fava seca descascada",
+   "en": "Dried split fava beans"
+  }
+ },
+ {
+  "id": "farinha-de-grao-de-bico",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Farinha de grão-de-bico",
+   "en": "Chickpea flour"
+  }
+ },
+ {
+  "id": "pasta-de-amendoim",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [
+   "PEANUT"
+  ],
+  "name": {
+   "pt": "Pasta de amendoim sem açúcar",
+   "en": "Unsweetened peanut butter"
+  }
+ },
+ {
+  "id": "geleia-de-damasco",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Geleia de damasco",
+   "en": "Apricot jam"
+  }
+ },
+ {
+  "id": "feijao-em-molho-de-tomate",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Feijão branco em molho de tomate (baked beans)",
+   "en": "Baked beans in tomato sauce"
+  }
+ },
+ {
+  "id": "mamao-papaia",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Mamão papaia maduro",
+   "en": "Ripe papaya"
+  }
+ },
+ {
+  "id": "feijao-guandu",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Feijão-guandu cozido (guandules)",
+   "en": "Cooked pigeon peas (gandules)"
+  }
+ },
+ {
+  "id": "peru-coxa",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Coxa e sobrecoxa de peru",
+   "en": "Turkey legs and thighs"
+  }
+ },
+ {
+  "id": "rapadura",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Rapadura (panela)",
+   "en": "Unrefined cane sugar (panela)"
+  }
+ },
+ {
+  "id": "feijao-branco",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Feijão-branco seco",
+   "en": "Dried white beans"
+  }
+ },
+ {
+  "id": "queijo-provolone",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Queijo provolone (em fatia grossa)",
+   "en": "Provolone cheese (thick slice)"
+  }
+ },
+ {
+  "id": "atum-fresco",
+  "aisle": "peixes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "FISH"
+  ],
+  "name": {
+   "pt": "Atum fresco em postas",
+   "en": "Fresh tuna steaks"
+  }
+ },
+ {
+  "id": "farinha-de-milho-roxo",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Farinha de milho roxo (para api)",
+   "en": "Purple corn flour (for api)"
+  }
+ },
+ {
+  "id": "salsicha-viena",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Salsicha tipo viena",
+   "en": "Frankfurter sausages"
+  }
+ },
+ {
+  "id": "doce-de-marmelo",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Doce de marmelo em barra (marmelada)",
+   "en": "Quince paste (membrillo)"
+  }
+ },
+ {
+  "id": "xarope-de-bordo",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Xarope de bordo (maple)",
+   "en": "Maple syrup"
+  }
+ },
+ {
+  "id": "biscoito-maisena",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Biscoito de maisena ou tipo graham",
+   "en": "Graham crackers or plain sweet biscuits"
+  }
+ },
+ {
+  "id": "melado-de-cana",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Melado de cana (ou golden syrup)",
+   "en": "Golden syrup (or cane molasses)"
+  }
+ },
+ {
+  "id": "flocos-de-milho",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Flocos de milho (cereal)",
+   "en": "Cornflakes"
+  }
+ },
+ {
+  "id": "agriao",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Agrião",
+   "en": "Watercress"
+  }
+ },
+ {
+  "id": "damasco-fresco",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Damasco fresco (pequeno e maduro)",
+   "en": "Fresh apricots (small and ripe)"
+  }
+ },
+ {
+  "id": "ameijoa",
+  "aisle": "peixes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "SHELLFISH"
+  ],
+  "name": {
+   "pt": "Amêijoas (vôngoles) vivas",
+   "en": "Live clams"
+  }
+ },
+ {
+  "id": "queijo-raclette",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Queijo raclette (em fatias ou meia roda)",
+   "en": "Raclette cheese (slices or half wheel)"
+  }
+ },
+ {
+  "id": "endivia",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Endívia (chicória belga)",
+   "en": "Belgian endive"
+  }
+ },
+ {
+  "id": "caldo-de-legumes",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Caldo de legumes",
+   "en": "Vegetable stock"
+  }
+ },
+ {
+  "id": "presunto-cru",
+  "aisle": "frios",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Presunto cru curado (tipo serrano)",
+   "en": "Dry-cured ham (serrano type)"
+  }
+ },
+ {
+  "id": "mirtilo",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Mirtilos (frescos ou congelados)",
+   "en": "Blueberries (fresh or frozen)"
+  }
+ },
+ {
+  "id": "kefir",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Kefir (leite fermentado)",
+   "en": "Kefir"
+  }
+ },
+ {
+  "id": "aletria",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Aletria (macarrão cabelo de anjo)",
+   "en": "Vermicelli (angel hair pasta)"
+  }
+ },
+ {
+  "id": "semente-de-girassol",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Sementes de girassol descascadas",
+   "en": "Shelled sunflower seeds"
+  }
+ },
+ {
+  "id": "semolina",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Semolina de trigo (sêmola fina)",
+   "en": "Fine semolina"
+  }
+ },
+ {
+  "id": "cordeiro-moido",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Carne de cordeiro moída",
+   "en": "Minced lamb"
+  }
+ },
+ {
+  "id": "grao-de-bico-seco",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Grão-de-bico seco (cru)",
+   "en": "Dried chickpeas (uncooked)"
+  }
+ },
+ {
+  "id": "agua-de-rosas",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Água de rosas",
+   "en": "Rose water"
+  }
+ },
+ {
+  "id": "pera",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pera madura (de preferência nashi)",
+   "en": "Ripe pear (ideally Asian pear)"
+  }
+ },
+ {
+  "id": "sagu",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Sagu (pérolas de tapioca)",
+   "en": "Small tapioca pearls (sago)"
+  }
+ },
+ {
+  "id": "rabo-bovino",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Rabo bovino em pedaços",
+   "en": "Oxtail pieces"
+  }
+ },
+ {
+  "id": "pasta-de-camarao",
+  "aisle": "mercearia",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "SHELLFISH"
+  ],
+  "name": {
+   "pt": "Pasta de camarão fermentada (bagoong ou belacan)",
+   "en": "Fermented shrimp paste (bagoong or belacan)"
+  }
+ },
+ {
+  "id": "pak-choi",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pak choi (acelga chinesa)",
+   "en": "Bok choy"
+  }
+ },
+ {
+  "id": "xarope-dourado",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Xarope dourado (golden syrup)",
+   "en": "Golden syrup"
+  }
+ },
+ {
+  "id": "farinha-de-teff",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Farinha de teff",
+   "en": "Teff flour"
+  }
+ },
+ {
+  "id": "carne-de-cabrito",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Carne de cabrito em pedaços, com osso",
+   "en": "Goat meat pieces, bone-in"
+  }
+ },
+ {
+  "id": "capeletti",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN",
+   "EGG",
+   "MILK"
+  ],
+  "name": {
+   "pt": "Capeletti recheado (fresco ou seco)",
+   "en": "Filled cappelletti (fresh or dried)"
+  }
+ },
+ {
+  "id": "pessego-em-calda",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pêssegos em calda",
+   "en": "Peaches in syrup"
+  }
+ },
+ {
+  "id": "matambre",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Matambre bovino (peça inteira)",
+   "en": "Beef matambre (flank skirt, whole piece)"
+  }
+ },
+ {
+  "id": "cerveja",
+  "aisle": "bebidas",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Cerveja clara",
+   "en": "Lager beer"
+  }
+ },
+ {
+  "id": "morcela",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Morcela (chouriço de sangue)",
+   "en": "Blood sausage (morcilla)"
+  }
+ },
+ {
+  "id": "cevada",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": true,
+  "allergens": [
+   "GLUTEN"
+  ],
+  "name": {
+   "pt": "Cevada perolada",
+   "en": "Pearl barley"
+  }
+ },
+ {
+  "id": "semente-de-papoula",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Sementes de papoula",
+   "en": "Poppy seeds"
+  }
+ },
+ {
+  "id": "ostra",
+  "aisle": "peixes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "SHELLFISH"
+  ],
+  "name": {
+   "pt": "Ostras frescas sem casca",
+   "en": "Fresh shucked oysters"
+  }
+ },
+ {
+  "id": "lula",
+  "aisle": "peixes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "SHELLFISH"
+  ],
+  "name": {
+   "pt": "Lula limpa (tubos)",
+   "en": "Cleaned squid (tubes)"
+  }
+ },
+ {
+  "id": "pernil-de-cordeiro",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pernil de cordeiro com osso",
+   "en": "Bone-in leg of lamb"
+  }
+ },
+ {
+  "id": "folha-de-mandioca",
+  "aisle": "frios",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Folhas de mandioca moídas (congeladas)",
+   "en": "Ground cassava leaves (frozen)"
+  }
+ },
+ {
+  "id": "goiabada",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Goiabada (pasta de goiaba)",
+   "en": "Guava paste"
+  }
+ },
+ {
+  "id": "erva-mate",
+  "aisle": "bebidas",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Erva-mate",
+   "en": "Yerba mate"
+  }
+ },
+ {
+  "id": "acelga",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Acelga (folhas grandes)",
+   "en": "Swiss chard (large leaves)"
+  }
+ },
+ {
+  "id": "queijo-camembert",
+  "aisle": "frios",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Queijo tipo camembert (ou hermelín)",
+   "en": "Camembert-type cheese (or hermelín)"
+  }
+ },
+ {
+  "id": "trigo-sarraceno-grao",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Trigo-sarraceno em grão (kasha)",
+   "en": "Buckwheat groats (kasha)"
+  }
+ },
+ {
+  "id": "repolho-roxo",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Repolho roxo",
+   "en": "Red cabbage"
+  }
+ },
+ {
+  "id": "estragao",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Estragão fresco",
+   "en": "Fresh tarragon"
+  }
+ },
+ {
+  "id": "feijao-mungo",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Feijão-mungo seco",
+   "en": "Dried mung beans"
+  }
+ },
+ {
+  "id": "cafe-moido",
+  "aisle": "bebidas",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Café moído",
+   "en": "Ground coffee"
+  }
+ },
+ {
+  "id": "pasta-de-curry-massaman",
+  "aisle": "temperos",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Pasta de curry massaman",
+   "en": "Massaman curry paste"
+  }
+ },
+ {
+  "id": "quinoa",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Quinoa",
+   "en": "Quinoa"
+  }
+ },
+ {
+  "id": "costela-bovina",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Costela bovina",
+   "en": "Beef short ribs"
+  }
+ },
+ {
+  "id": "salvia",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Sálvia fresca",
+   "en": "Fresh sage"
+  }
+ },
+ {
+  "id": "marshmallow",
+  "aisle": "mercearia",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Marshmallow",
+   "en": "Marshmallows"
+  }
+ },
+ {
+  "id": "ameixa-fresca",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Ameixa fresca",
+   "en": "Fresh plums"
+  }
+ },
+ {
+  "id": "rabada",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Rabada",
+   "en": "Oxtail"
+  }
+ },
+ {
+  "id": "confeitos-coloridos",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Confeitos coloridos",
+   "en": "Hundreds and thousands (sprinkles)"
+  }
+ },
+ {
+  "id": "uisque",
+  "aisle": "bebidas",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Uísque irlandês",
+   "en": "Irish whiskey"
+  }
+ },
+ {
+  "id": "costela-de-cordeiro",
+  "aisle": "carnes",
+  "meat": true,
+  "animal": true,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Costela de cordeiro",
+   "en": "Lamb ribs"
+  }
+ },
+ {
+  "id": "cha-verde",
+  "aisle": "bebidas",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Chá verde",
+   "en": "Green tea"
+  }
+ },
+ {
+  "id": "geleia-de-ameixa",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Geleia de ameixa",
+   "en": "Plum jam"
+  }
+ },
+ {
+  "id": "uva",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Uva",
+   "en": "Grapes"
+  }
+ },
+ {
+  "id": "suco-de-uva",
+  "aisle": "bebidas",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Suco de uva",
+   "en": "Grape juice"
+  }
+ },
+ {
+  "id": "brocolis",
+  "aisle": "hortifruti",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Brócolis",
+   "en": "Broccoli"
+  }
+ },
+ {
+  "id": "leite-em-po",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": true,
+  "gluten": false,
+  "allergens": [
+   "MILK"
+  ],
+  "name": {
+   "pt": "Leite em pó",
+   "en": "Milk powder"
+  }
+ },
+ {
+  "id": "canjiquinha",
+  "aisle": "mercearia",
+  "meat": false,
+  "animal": false,
+  "gluten": false,
+  "allergens": [],
+  "name": {
+   "pt": "Canjiquinha (milho quebrado)",
+   "en": "Grits (coarse cornmeal)"
+  }
+ }
+]

@@ -1,0 +1,3433 @@
+{
+ "country": "AT",
+ "recipes": [
+  {
+   "id": "at-wiener-schnitzel",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 10,
+   "difficulty": "MEDIUM",
+   "popularity": 85,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍖",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Wiener schnitzel",
+    "en": "Wiener schnitzel"
+   },
+   "description": {
+    "pt": "Bife fino de vitela empanado e frito na manteiga clarificada, com crosta que estufa, servido com batatas.",
+    "en": "Thin veal cutlet breaded and fried in clarified butter, with a crust that puffs up, served with potatoes."
+   },
+   "culturalContext": {
+    "pt": "A primeira receita parecida com o schnitzel, de perdiz empanada, aparece num livro de Nuremberg, de 1691, e o nome Wiener Schnitzel surge em 1831, na primeira menção conhecida. A lenda de que o marechal Radetzky teria trazido a receita da Itália, em 1857, é considerada inventada pelo linguista Heinz-Dieter Pohl, que diz que a história se refere à costeleta milanesa. A lei austríaca exige que o Wiener Schnitzel seja de vitela; de porco, deve chamar Wiener Schnitzel vom Schwein ou Schnitzel Wiener Art. A crosta deve estufar e se soltar da carne, o que se consegue sem apertar o empanado e fritando com bastante gordura. Costuma vir com batatas com salsinha e salada de pepino ou de batata.",
+    "en": "The first recipe resembling schnitzel, a breaded partridge, appears in a 1691 Nuremberg book, and the name Wiener Schnitzel first appears in 1831. The legend that Field Marshal Radetzky brought the recipe from Italy in 1857 is considered invented by linguist Heinz-Dieter Pohl, who says the story refers to the Milanese cutlet. Austrian law requires Wiener Schnitzel to be veal; if pork, it must be called Wiener Schnitzel vom Schwein or Schnitzel Wiener Art. The crust should puff up and come away from the meat, achieved by not pressing the breading and frying in plenty of fat. It is usually served with parsley potatoes and cucumber or potato salad."
+   },
+   "ingredients": [
+    {
+     "id": "vitela-em-bifes",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "4 bifes de cerca de 4 mm, achatados",
+      "en": "4 cutlets about 4 mm thick, pounded"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "batidos",
+      "en": "beaten"
+     }
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "manteiga-de-garrafa",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em gomos",
+      "en": "in wedges"
+     }
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "cozida, com salsinha, para servir",
+      "en": "boiled, with parsley, to serve"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Achate os bifes entre dois plásticos até ficarem com cerca de 4 mm. Tempere com sal.",
+     "en": "Pound the cutlets between two sheets of plastic until about 4 mm thick. Season with salt."
+    },
+    {
+     "pt": "Passe cada bife na farinha, sacudindo o excesso, no ovo batido e na farinha de rosca, sem apertar.",
+     "en": "Dredge each cutlet in flour, shaking off the excess, then beaten egg and breadcrumbs, without pressing."
+    },
+    {
+     "pt": "Aqueça a manteiga clarificada numa frigideira funda a cerca de 170 °C, com gordura suficiente para os bifes nadarem.",
+     "en": "Heat the clarified butter in a deep skillet to about 170 °C, with enough fat for the cutlets to float."
+    },
+    {
+     "pt": "Frite um bife por vez por 1 a 2 minutos de cada lado, sacudindo a frigideira para a crosta estufar, até dourar.",
+     "en": "Fry one cutlet at a time for 1 to 2 minutes per side, shaking the pan so the crust puffs, until golden."
+    },
+    {
+     "pt": "Escorra em papel e sirva com limão, batatas cozidas com manteiga e salsinha.",
+     "en": "Drain on paper and serve with lemon, buttered potatoes and parsley."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não aperte a farinha de rosca na carne: o espaço dá a crosta estufada característica.",
+     "en": "Don't press the breadcrumbs into the meat: the gap creates the signature puffed crust."
+    },
+    {
+     "pt": "Sacuda a frigideira durante a fritura para a gordura correr por cima do bife.",
+     "en": "Shake the pan while frying so the fat washes over the cutlet."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/at-wiener-schnitzel.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Wiener schnitzel (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Wiener_schnitzel",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Viena",
+    "en": "Vienna"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "at-apfelstrudel",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 60,
+   "cookMinutes": 40,
+   "difficulty": "HARD",
+   "popularity": 60,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍏",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Apfelstrudel",
+    "en": "Apfelstrudel"
+   },
+   "description": {
+    "pt": "Massa esticada finíssima enrolada em volta de maçã, canela, passas e farinha de rosca tostada.",
+    "en": "Paper-thin stretched dough rolled around apple, cinnamon, raisins and toasted breadcrumbs."
+   },
+   "culturalContext": {
+    "pt": "O Apfelstrudel é um dos doces mais conhecidos de Viena e da antiga Áustria-Hungria. A técnica de massa muito fina é ligada às massas folhadas do Império Otomano, que chegaram à Europa Central pela Hungria. A receita de strudel mais antiga conhecida é um manuscrito vienense de 1696.",
+    "en": "Apfelstrudel is one of the best-known sweets of Vienna and the former Austro-Hungarian Empire. The very thin dough technique is linked to the layered pastries of the Ottoman Empire, which reached Central Europe through Hungary. The oldest known strudel recipe is a Viennese manuscript from 1696."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 120,
+     "note": {
+      "pt": "morna",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 120,
+     "note": {
+      "pt": "40 g para a farofa e 80 g derretida para pincelar",
+      "en": "40 g for the crumbs and 80 g melted for brushing"
+     }
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "maca",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "descascadas, em fatias finas",
+      "en": "peeled, thinly sliced"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "para servir",
+      "en": "to serve"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o óleo, a água e o sal e sove por 10 minutos, até ficar muito elástica. Pincele com óleo, cubra e descanse por 1 hora.",
+     "en": "Mix the flour, oil, water and salt and knead for 10 minutes, until very elastic. Brush with oil, cover and rest for 1 hour."
+    },
+    {
+     "pt": "Toste a farinha de rosca em 40 g de manteiga até dourar. Misture a maçã com o açúcar, a canela, as passas e o limão.",
+     "en": "Toast the breadcrumbs in 40 g of butter until golden. Mix the apple with the sugar, cinnamon, raisins and lemon."
+    },
+    {
+     "pt": "Abra a massa sobre um pano enfarinhado e estique com o dorso das mãos até ficar finíssima, formando um retângulo grande. Corte as bordas grossas.",
+     "en": "Roll the dough on a floured cloth and stretch with the backs of your hands until paper-thin, forming a large rectangle. Trim the thick edges."
+    },
+    {
+     "pt": "Pincele com manteiga derretida, espalhe a farinha de rosca em um terço da massa e a maçã por cima. Enrole com a ajuda do pano.",
+     "en": "Brush with melted butter, spread the breadcrumbs over a third of the dough and the apple on top. Roll up with the help of the cloth."
+    },
+    {
+     "pt": "Coloque numa assadeira, pincele com manteiga e asse a 190 °C por 35 a 40 minutos. Sirva morno com açúcar de confeiteiro.",
+     "en": "Place on a baking sheet, brush with butter and bake at 190 °C for 35 to 40 minutes. Serve warm with powdered sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A massa deve ficar tão fina que dê para ler um jornal através dela.",
+     "en": "The dough should be so thin you could read a newspaper through it."
+    },
+    {
+     "pt": "Com pressa, use massa filo em várias camadas pinceladas com manteiga.",
+     "en": "In a hurry, use several layers of phyllo brushed with butter."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/at-apfelstrudel.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Apple strudel (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Apple_strudel",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Viena",
+    "en": "Vienna"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "at-kaiserschmarrn",
+   "category": "sobremesas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥞",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Kaiserschmarrn",
+    "en": "Kaiserschmarrn"
+   },
+   "description": {
+    "pt": "Panqueca fofa rasgada em pedaços na frigideira, caramelizada e polvilhada com açúcar.",
+    "en": "Fluffy pancake torn into pieces in the pan, caramelized and dusted with sugar."
+   },
+   "culturalContext": {
+    "pt": "O nome quer dizer algo como bagunça do imperador, e as lendas o ligam ao imperador Francisco José I da Áustria, embora a origem exata seja incerta. É um dos doces mais populares da Áustria e dos Alpes, servido em refúgios de montanha com compota de ameixa (Zwetschkenröster) ou de maçã.",
+    "en": "The name means something like the emperor's mess, and legends link it to Emperor Franz Joseph I of Austria, although its exact origin is uncertain. It is one of the most popular desserts in Austria and the Alps, served in mountain huts with plum compote (Zwetschkenröster) or applesauce."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "gemas e claras separadas",
+      "en": "yolks and whites separated"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 40,
+     "note": {
+      "pt": "opcional",
+      "en": "optional"
+     },
+     "optional": true
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "ameixa-seca",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "em compota, para servir",
+      "en": "stewed, to serve"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata as gemas com o leite, a farinha, metade do açúcar e o sal até ficar liso.",
+     "en": "Whisk the yolks with the milk, flour, half the sugar and the salt until smooth."
+    },
+    {
+     "pt": "Bata as claras em neve firme e incorpore delicadamente à massa. Junte as passas.",
+     "en": "Beat the whites to stiff peaks and gently fold into the batter. Add the raisins."
+    },
+    {
+     "pt": "Derreta metade da manteiga numa frigideira grande e despeje a massa. Cozinhe em fogo médio até dourar embaixo.",
+     "en": "Melt half the butter in a large skillet and pour in the batter. Cook over medium heat until golden underneath."
+    },
+    {
+     "pt": "Vire em partes, rasgue a panqueca em pedaços com duas espátulas e junte o resto da manteiga e do açúcar.",
+     "en": "Flip in sections, tear the pancake into pieces with two spatulas and add the rest of the butter and sugar."
+    },
+    {
+     "pt": "Mexa até caramelizar levemente, polvilhe açúcar de confeiteiro e sirva com a compota.",
+     "en": "Stir until lightly caramelized, dust with powdered sugar and serve with the compote."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata as claras em neve à parte: é o que deixa o Kaiserschmarrn fofo.",
+     "en": "Beat the egg whites separately: that's what makes Kaiserschmarrn fluffy."
+    },
+    {
+     "pt": "Use uma frigideira que possa ir ao forno, se quiser terminar o cozimento lá.",
+     "en": "Use an ovenproof skillet if you want to finish cooking it in the oven."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kaiserschmarrn (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kaiserschmarrn",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "at-tafelspitz",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 180,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Tafelspitz",
+    "en": "Tafelspitz"
+   },
+   "description": {
+    "pt": "Carne bovina cozida lentamente em caldo com legumes, servida com raiz-forte e maçã.",
+    "en": "Beef slowly simmered in broth with vegetables, served with horseradish and apple."
+   },
+   "culturalContext": {
+    "pt": "O Tafelspitz é um clássico da cozinha vienense, associado ao imperador Francisco José I, que segundo os relatos o comia todos os dias. O corte que dá nome ao prato corresponde à picanha. Primeiro se serve o caldo, depois a carne fatiada com batata, molho de maçã com raiz-forte (Apfelkren) e molho de cebolinha.",
+    "en": "Tafelspitz is a classic of Viennese cooking, associated with Emperor Franz Joseph I, who according to accounts ate it every day. The cut that names the dish corresponds to the rump cap. The broth is served first, then the sliced beef with potatoes, apple and horseradish sauce (Apfelkren) and chive sauce."
+   },
+   "ingredients": [
+    {
+     "id": "picanha",
+     "unit": "G",
+     "qty": 1500,
+     "note": {
+      "pt": "peça inteira",
+      "en": "whole piece"
+     }
+    },
+    {
+     "id": "osso-bovino",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "cortada ao meio",
+      "en": "halved"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "salsao",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "talos",
+      "en": "stalks"
+     }
+    },
+    {
+     "id": "alho-poro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 3,
+     "note": {
+      "pt": "em grãos",
+      "en": "whole"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 12
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "maca",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "para o Apfelkren",
+      "en": "for the Apfelkren"
+     }
+    },
+    {
+     "id": "raiz-forte",
+     "unit": "G",
+     "qty": 40
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva a água com os ossos, junte a carne e cozinhe em fogo baixíssimo, retirando a espuma, por 2 horas.",
+     "en": "Boil the water with the bones, add the beef and simmer very gently, skimming the foam, for 2 hours."
+    },
+    {
+     "pt": "Toste a cebola cortada ao meio numa frigideira seca até escurecer e junte à panela com a cenoura, o salsão, o alho-poró, o louro e a pimenta.",
+     "en": "Char the halved onion in a dry pan until dark and add it to the pot with the carrot, celery, leek, bay leaf and pepper."
+    },
+    {
+     "pt": "Cozinhe por mais 1 hora, até a carne ficar macia. Cozinhe as batatas à parte.",
+     "en": "Cook for 1 more hour, until the beef is tender. Boil the potatoes separately."
+    },
+    {
+     "pt": "Para o Apfelkren, rale as maçãs e misture com a raiz-forte e uma pitada de sal.",
+     "en": "For the Apfelkren, grate the apples and mix with the horseradish and a pinch of salt."
+    },
+    {
+     "pt": "Sirva o caldo coado primeiro e depois a carne fatiada com as batatas e o Apfelkren.",
+     "en": "Serve the strained broth first, then the sliced beef with the potatoes and the Apfelkren."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "O caldo não pode ferver forte: fervura leve deixa a carne macia e o caldo limpo.",
+     "en": "The broth must not boil hard: a gentle simmer keeps the beef tender and the broth clear."
+    },
+    {
+     "pt": "Queime a face cortada da cebola numa frigideira seca: dá cor e sabor ao caldo.",
+     "en": "Char the cut side of the onion in a dry pan: it gives the broth color and flavor."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Tafelspitz (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Tafelspitz",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Viena",
+    "en": "Vienna"
+   }
+  },
+  {
+   "id": "at-linzer-torte",
+   "category": "sobremesas",
+   "servings": 10,
+   "prepMinutes": 30,
+   "cookMinutes": 40,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥧",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Linzer Torte",
+    "en": "Linzer Torte"
+   },
+   "description": {
+    "pt": "Torta de massa de amêndoa e canela recheada com geleia de framboesa e coberta com treliça.",
+    "en": "Almond and cinnamon pastry tart filled with raspberry jam and topped with a lattice."
+   },
+   "culturalContext": {
+    "pt": "Leva o nome da cidade de Linz, na Áustria, e é citada com frequência como a torta mais antiga do mundo com nome conhecido: uma receita aparece num manuscrito de 1653 guardado em Viena. A treliça de massa sobre a geleia é sua marca. É muito preparada no Natal.",
+    "en": "It is named after the city of Linz, in Austria, and is often cited as the oldest named cake in the world: a recipe appears in a 1653 manuscript kept in Vienna. The pastry lattice over the jam is its hallmark. It is widely made at Christmas."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "farinha-de-amendoa",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só as raspas",
+      "en": "zest only"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 180,
+     "note": {
+      "pt": "gelada",
+      "en": "cold"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "geleia-de-framboesa",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "para polvilhar",
+      "en": "for dusting"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, a farinha de amêndoa, o açúcar, a canela e as raspas de limão. Junte a manteiga em cubos e esfarele com os dedos.",
+     "en": "Mix the flour, almond flour, sugar, cinnamon and lemon zest. Add the cubed butter and rub it in with your fingers."
+    },
+    {
+     "pt": "Acrescente o ovo e forme uma massa. Embrulhe e leve à geladeira por 30 minutos.",
+     "en": "Add the egg and form a dough. Wrap and refrigerate for 30 minutes."
+    },
+    {
+     "pt": "Forre uma forma de 24 cm com dois terços da massa e espalhe a geleia.",
+     "en": "Line a 24 cm pan with two thirds of the dough and spread the jam."
+    },
+    {
+     "pt": "Abra o restante, corte tiras e monte uma treliça por cima.",
+     "en": "Roll out the rest, cut strips and arrange a lattice on top."
+    },
+    {
+     "pt": "Asse a 180 °C por 35 a 40 minutos. Espere esfriar e polvilhe açúcar de confeiteiro.",
+     "en": "Bake at 180 °C for 35 to 40 minutes. Let cool and dust with powdered sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Gele a massa antes de abrir: ela é delicada e fica mais fácil de trabalhar.",
+     "en": "Chill the dough before rolling: it's delicate and easier to work with cold."
+    },
+    {
+     "pt": "A torta fica ainda melhor no dia seguinte.",
+     "en": "The tart is even better the next day."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Linzer torte (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Linzer%20torte",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Linz",
+    "en": "Linz"
+   }
+  },
+  {
+   "id": "at-sachertorte",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 40,
+   "cookMinutes": 60,
+   "difficulty": "HARD",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍫",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Sachertorte",
+    "en": "Sachertorte"
+   },
+   "description": {
+    "pt": "Bolo denso de chocolate com uma camada de geleia de damasco e cobertura brilhante de chocolate.",
+    "en": "Dense chocolate cake with a layer of apricot jam and a glossy chocolate glaze."
+   },
+   "culturalContext": {
+    "pt": "A torta foi criada em Viena por Franz Sacher, então aprendiz de confeiteiro, em 1832. A receita original é guardada pelo Hotel Sacher, que travou uma longa disputa judicial com a confeitaria Demel sobre quem podia usar o nome. Em Viena ela é servida com creme batido sem açúcar.",
+    "en": "The torte was created in Vienna by Franz Sacher, then an apprentice pastry cook, in 1832. The original recipe is kept by the Hotel Sacher, which fought a long legal dispute with the Demel pastry shop over who could use the name. In Vienna it is served with unsweetened whipped cream."
+   },
+   "ingredients": [
+    {
+     "id": "chocolate-amargo",
+     "unit": "G",
+     "qty": 280
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 130,
+     "note": {
+      "pt": "em temperatura ambiente",
+      "en": "at room temperature"
+     }
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 110
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "gemas e claras separadas",
+      "en": "yolks and whites separated"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 130
+    },
+    {
+     "id": "geleia-de-damasco",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 125
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 200,
+     "note": {
+      "pt": "batido, para servir",
+      "en": "whipped, for serving"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Derreta 130 g do chocolate. Bata a manteiga com o açúcar de confeiteiro, junte as gemas uma a uma e depois o chocolate derretido.",
+     "en": "Melt 130 g of the chocolate. Beat the butter with the icing sugar, add the yolks one at a time and then the melted chocolate."
+    },
+    {
+     "pt": "Bata as claras em neve com 100 g de açúcar. Incorpore à massa alternando com a farinha peneirada.",
+     "en": "Whisk the whites to stiff peaks with 100 g of sugar. Fold into the batter, alternating with the sifted flour."
+    },
+    {
+     "pt": "Asse numa forma de 22 cm untada a 170 °C por cerca de 55 minutos. Deixe esfriar e corte ao meio na horizontal.",
+     "en": "Bake in a greased 22 cm pan at 170 °C for about 55 minutes. Let cool and cut in half horizontally."
+    },
+    {
+     "pt": "Aqueça a geleia, recheie o bolo e pincele a geleia também por cima e nas laterais.",
+     "en": "Warm the jam, fill the cake and brush jam over the top and sides too."
+    },
+    {
+     "pt": "Ferva o açúcar restante com a água por 5 minutos, desligue, junte o chocolate restante e mexa até ficar liso e espesso. Cubra o bolo e deixe firmar.",
+     "en": "Boil the remaining sugar with the water for 5 minutes, take off the heat, add the remaining chocolate and stir until smooth and thick. Glaze the cake and let it set."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata bem as claras: são elas que fazem o bolo crescer.",
+     "en": "Whisk the whites well: they are what makes the cake rise."
+    },
+    {
+     "pt": "A cobertura deve ser despejada de uma vez e espalhada com poucos movimentos, para ficar lisa.",
+     "en": "Pour the glaze in one go and spread it with few strokes so it stays smooth."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sachertorte (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sachertorte",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Viena",
+    "en": "Vienna"
+   }
+  },
+  {
+   "id": "at-kaspressknoedel",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kaspressknödel",
+    "en": "Kaspressknödel"
+   },
+   "description": {
+    "pt": "Bolinhos achatados de pão amanhecido e queijo, dourados na frigideira e servidos no caldo.",
+    "en": "Flattened dumplings of stale bread and cheese, pan-fried and served in broth."
+   },
+   "culturalContext": {
+    "pt": "Os bolinhos de queijo vêm do Tirol e das regiões alpinas vizinhas, onde aproveitavam o pão velho e o queijo das montanhas. São servidos dentro de um caldo quente ou com salada.",
+    "en": "Cheese dumplings come from Tyrol and the neighbouring Alpine regions, where they made use of stale bread and mountain cheese. They are served in hot broth or with salad."
+   },
+   "ingredients": [
+    {
+     "id": "pao-amanhecido",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "queijo-gruyere",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "ou outro queijo alpino",
+      "en": "or another Alpine cheese"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte o pão em cubos pequenos. Junte o leite morno e os ovos batidos e deixe descansar por 15 minutos.",
+     "en": "Cut the bread into small cubes. Add the warm milk and beaten eggs and let soak for 15 minutes."
+    },
+    {
+     "pt": "Refogue a cebola picada na manteiga e junte ao pão com o queijo ralado, a salsinha, sal e pimenta. Misture bem.",
+     "en": "Sauté the chopped onion in the butter and add it to the bread with the grated cheese, parsley, salt and pepper. Mix well."
+    },
+    {
+     "pt": "Modele 8 bolinhos e achate até 2 cm de altura.",
+     "en": "Shape 8 dumplings and flatten them to 2 cm thick."
+    },
+    {
+     "pt": "Frite no óleo em fogo médio por 3 a 4 minutos de cada lado, até dourarem.",
+     "en": "Fry in the oil over medium heat for 3 to 4 minutes per side, until golden."
+    },
+    {
+     "pt": "Aqueça o caldo, coloque os bolinhos nos pratos, cubra com o caldo e finalize com cebolinha.",
+     "en": "Heat the broth, place the dumplings in bowls, ladle the broth over and finish with chives."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use pão bem seco: ele absorve o leite sem desmanchar.",
+     "en": "Use very dry bread: it soaks up the milk without falling apart."
+    },
+    {
+     "pt": "Molhe as mãos para modelar os bolinhos.",
+     "en": "Wet your hands to shape the dumplings."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Knödel (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kn%C3%B6del",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Tirol",
+    "en": "Tyrol"
+   }
+  },
+  {
+   "id": "at-marillenknoedel",
+   "category": "sobremesas",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍑",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Marillenknödel",
+    "en": "Marillenknödel"
+   },
+   "description": {
+    "pt": "Bolinhos de massa de ricota com um damasco inteiro dentro, envoltos em farofa doce de manteiga.",
+    "en": "Quark dough dumplings with a whole apricot inside, rolled in sweet buttered crumbs."
+   },
+   "culturalContext": {
+    "pt": "Os bolinhos de damasco são um doce de verão da Áustria, ligados ao vale do Wachau, famoso pelos seus damascos. No lugar do caroço vai um cubo de açúcar, que derrete durante o cozimento.",
+    "en": "Apricot dumplings are an Austrian summer dessert, tied to the Wachau valley, famous for its apricots. A sugar cube replaces the stone and melts as they cook."
+   },
+   "ingredients": [
+    {
+     "id": "twarog-ou-ricota",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "bem escorrida",
+      "en": "well drained"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 110,
+     "note": {
+      "pt": "40 g para a massa e 70 g para a farofa",
+      "en": "40 g for the dough and 70 g for the crumbs"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 130
+    },
+    {
+     "id": "damasco-fresco",
+     "unit": "UNIT",
+     "qty": 8
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a ricota, a manteiga amolecida, o ovo, a farinha e uma pitada de sal até formar uma massa. Leve à geladeira por 30 minutos.",
+     "en": "Mix the ricotta, softened butter, egg, flour and a pinch of salt into a dough. Chill for 30 minutes."
+    },
+    {
+     "pt": "Abra os damascos de um lado, tire o caroço e coloque 1 colher de chá de açúcar no lugar.",
+     "en": "Slit the apricots on one side, remove the stone and put 1 teaspoon of sugar in its place."
+    },
+    {
+     "pt": "Envolva cada damasco numa porção de massa, fechando bem.",
+     "en": "Wrap each apricot in a portion of dough, sealing well."
+    },
+    {
+     "pt": "Cozinhe em água fervilhando com sal por 12 a 15 minutos, até subirem e ficarem firmes.",
+     "en": "Cook in simmering salted water for 12 to 15 minutes, until they float and firm up."
+    },
+    {
+     "pt": "Doure a farinha de rosca na manteiga com o açúcar e a canela, e role os bolinhos nessa farofa. Polvilhe açúcar de confeiteiro.",
+     "en": "Toast the breadcrumbs in the butter with the sugar and cinnamon, and roll the dumplings in the crumbs. Dust with icing sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A massa deve ficar macia mas não grudenta. Se grudar, junte um pouco de farinha.",
+     "en": "The dough should be soft but not sticky. If it sticks, add a little flour."
+    },
+    {
+     "pt": "Cozinhe em água só fervilhando, para os bolinhos não abrirem.",
+     "en": "Cook in barely simmering water so the dumplings don't split."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Marillenknödel (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Marillenkn%C3%B6del",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Wachau (Baixa Áustria)",
+    "en": "Wachau (Lower Austria)"
+   }
+  },
+  {
+   "id": "at-frittatensuppe",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Frittatensuppe",
+    "en": "Frittatensuppe (pancake strip soup)"
+   },
+   "description": {
+    "pt": "Caldo de carne claro servido com tiras finas de panqueca e cebolinha.",
+    "en": "Clear beef broth served with thin strips of pancake and chives."
+   },
+   "culturalContext": {
+    "pt": "A Frittatensuppe é uma das sopas mais pedidas nos restaurantes da Áustria e do sul da Alemanha. As frittaten são panquecas finas enroladas e cortadas em tiras, que vão para o caldo na hora de servir.",
+    "en": "Frittatensuppe is one of the most ordered soups in restaurants in Austria and southern Germany. Frittaten are thin pancakes rolled and cut into strips, added to the broth when serving."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a farinha, o leite, o ovo, a noz-moscada e o sal até ficar liso.",
+     "en": "Whisk the flour, milk, egg, nutmeg and salt until smooth."
+    },
+    {
+     "pt": "Faça panquecas finas numa frigideira untada com manteiga. Deixe esfriar.",
+     "en": "Make thin pancakes in a buttered pan. Let cool."
+    },
+    {
+     "pt": "Enrole as panquecas e corte em tiras finas.",
+     "en": "Roll up the pancakes and cut into thin strips."
+    },
+    {
+     "pt": "Aqueça bem o caldo, coloque as tiras nos pratos, cubra com o caldo e finalize com cebolinha.",
+     "en": "Heat the broth well, put the strips in bowls, ladle over the broth and finish with chives."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte as panquecas frias, enroladas, para as tiras ficarem iguais.",
+     "en": "Cut the pancakes cold and rolled so the strips are even."
+    },
+    {
+     "pt": "Coloque as tiras no prato e só então o caldo fervente.",
+     "en": "Put the strips in the bowl first and then the boiling broth."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Frittatensuppe (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Frittatensuppe",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "at-germknoedel",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Germknödel",
+    "en": "Germknödel (yeast dumplings with plum jam)"
+   },
+   "description": {
+    "pt": "Bolinho grande de massa fermentada recheado com doce de ameixa, coberto com manteiga, papoula e açúcar.",
+    "en": "Large yeast dumpling filled with plum butter, topped with butter, poppy seeds and sugar."
+   },
+   "culturalContext": {
+    "pt": "O Germknödel é um doce muito comum nas cabanas de esqui da Áustria e da Baviera. O recheio tradicional é o Powidl, uma pasta espessa de ameixa cozida sem açúcar.",
+    "en": "Germknödel is a very common dessert in the ski huts of Austria and Bavaria. The traditional filling is Powidl, a thick paste of plums cooked without sugar."
+   },
+   "ingredients": [
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 200,
+     "note": {
+      "pt": "morno",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 130,
+     "note": {
+      "pt": "40 g para a massa e 90 g para regar",
+      "en": "40 g for the dough and 90 g for drizzling"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "ameixa-seca",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "sem caroço",
+      "en": "pitted"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "semente-de-papoula",
+     "unit": "G",
+     "qty": 50,
+     "note": {
+      "pt": "moídas",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 40
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Dissolva o fermento no leite morno com o açúcar. Junte a farinha, o ovo, a manteiga e o sal, sove e deixe crescer por 1 hora.",
+     "en": "Dissolve the yeast in the warm milk with the sugar. Add the flour, egg, butter and salt, knead and let rise for 1 hour."
+    },
+    {
+     "pt": "Cozinhe as ameixas com um pouco de água e a canela até virar uma pasta grossa.",
+     "en": "Cook the prunes with a little water and the cinnamon into a thick paste."
+    },
+    {
+     "pt": "Divida a massa em 6, abra cada parte, coloque uma colher de pasta de ameixa e feche em bola.",
+     "en": "Divide the dough into 6, flatten each, add a spoonful of plum paste and seal into a ball."
+    },
+    {
+     "pt": "Deixe crescer por 15 minutos e cozinhe no vapor, tampado, por 15 a 18 minutos.",
+     "en": "Let rise for 15 minutes and steam, covered, for 15 to 18 minutes."
+    },
+    {
+     "pt": "Regue com manteiga derretida e polvilhe a papoula moída misturada com o açúcar de confeiteiro.",
+     "en": "Drizzle with melted butter and sprinkle with ground poppy seeds mixed with icing sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Feche bem os bolinhos para o recheio não vazar no vapor.",
+     "en": "Seal the dumplings well so the filling doesn't leak in the steam."
+    },
+    {
+     "pt": "Não abra a panela nos primeiros 10 minutos.",
+     "en": "Don't open the pot for the first 10 minutes."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Germknödel (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Germkn%C3%B6del",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "at-wiener-saftgulasch",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 150,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Wiener Saftgulasch",
+    "en": "Wiener Saftgulasch (Viennese goulash)"
+   },
+   "description": {
+    "pt": "Gulasch vienense de carne e muita cebola, com páprica, cominho e manjerona, num molho escuro.",
+    "en": "Viennese goulash of beef and plenty of onion with paprika, caraway and marjoram in a dark sauce."
+   },
+   "culturalContext": {
+    "pt": "O gulasch chegou a Viena da Hungria no século XIX, no Império Austro-Húngaro, e virou um prato da cidade. A versão vienense usa a mesma quantidade de cebola e carne e é servida com pão ou Semmelknödel.",
+    "en": "Goulash came to Vienna from Hungary in the 19th century, in the Austro-Hungarian Empire, and became a city dish. The Viennese version uses equal amounts of onion and meat and is served with bread or Semmelknödel."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 25
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "vinagre-de-vinho-tinto",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "alcaravia",
+     "unit": "G",
+     "qty": 3,
+     "note": {
+      "pt": "ou cominho",
+      "en": "or cumin"
+     }
+    },
+    {
+     "id": "manjerona-seca",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a cebola no óleo em fogo médio por 25 minutos, até ficar marrom.",
+     "en": "Brown the onion in the oil over medium heat for 25 minutes, until brown."
+    },
+    {
+     "pt": "Fora do fogo, junte a páprica, o extrato e o vinagre e mexa.",
+     "en": "Off the heat, add the paprika, tomato paste and vinegar and stir."
+    },
+    {
+     "pt": "Adicione a carne, o cominho, a manjerona, o alho e o caldo.",
+     "en": "Add the beef, caraway, marjoram, garlic and stock."
+    },
+    {
+     "pt": "Cozinhe tampado em fogo baixo por 2 horas, até a carne ficar macia.",
+     "en": "Cook covered over low heat for 2 hours, until the beef is tender."
+    },
+    {
+     "pt": "Acerte o sal e sirva com pão.",
+     "en": "Adjust the salt and serve with bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A cebola deve cozinhar até quase desaparecer no molho.",
+     "en": "The onion should cook until it almost disappears into the sauce."
+    },
+    {
+     "pt": "Fica melhor no dia seguinte.",
+     "en": "It is better the next day."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Goulash (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Goulash",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "at-vanillekipferl",
+   "category": "sobremesas",
+   "servings": 40,
+   "prepMinutes": 30,
+   "cookMinutes": 12,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌙",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Vanillekipferl",
+    "en": "Vanillekipferl (vanilla crescents)"
+   },
+   "description": {
+    "pt": "Biscoitinhos em forma de meia-lua de amêndoa e manteiga, cobertos com açúcar de baunilha.",
+    "en": "Small almond and butter crescent cookies coated in vanilla sugar."
+   },
+   "culturalContext": {
+    "pt": "Os Vanillekipferl são biscoitos de Natal da Áustria e da Alemanha, feitos aos montes em dezembro. Uma lenda liga o formato de meia-lua ao cerco otomano de Viena em 1683.",
+    "en": "Vanillekipferl are Christmas cookies from Austria and Germany, made in large batches in December. A legend links the crescent shape to the Ottoman siege of Vienna in 1683."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "farinha-de-amendoa",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 70
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "gelada",
+      "en": "cold"
+     }
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 10
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 80
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, a farinha de amêndoa e o açúcar. Junte a manteiga gelada e a baunilha e amasse até formar uma massa.",
+     "en": "Mix the flour, almond flour and sugar. Add the cold butter and vanilla and knead into a dough."
+    },
+    {
+     "pt": "Leve à geladeira por 30 minutos.",
+     "en": "Chill for 30 minutes."
+    },
+    {
+     "pt": "Faça rolinhos de 6 cm, curve em meia-lua e arrume numa assadeira.",
+     "en": "Shape 6 cm logs, bend into crescents and place on a tray."
+    },
+    {
+     "pt": "Asse a 170 °C por 10 a 12 minutos, sem dourar demais.",
+     "en": "Bake at 170 °C for 10 to 12 minutes, without much browning."
+    },
+    {
+     "pt": "Passe os biscoitos mornos no açúcar de confeiteiro com baunilha.",
+     "en": "Roll the warm cookies in icing sugar mixed with vanilla."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Passe no açúcar ainda mornos, para grudar.",
+     "en": "Roll in the sugar while still warm so it sticks."
+    },
+    {
+     "pt": "A massa quebra fácil: trabalhe com as mãos frias.",
+     "en": "The dough breaks easily: work with cold hands."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Vanillekipferl (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Vanillekipferl",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "at-topfenknoedel",
+   "category": "sobremesas",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍡",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Topfenknödel",
+    "en": "Topfenknödel (quark dumplings)"
+   },
+   "description": {
+    "pt": "Bolinhos macios de ricota cozidos e envoltos em farofa de manteiga, servidos com compota de frutas.",
+    "en": "Soft quark dumplings, boiled and rolled in buttered crumbs, served with fruit compote."
+   },
+   "culturalContext": {
+    "pt": "Os Topfenknödel são bolinhos de queijo fresco (Topfen) muito comuns na Áustria como sobremesa ou refeição leve. São servidos com compota de ameixa, damasco ou frutas vermelhas.",
+    "en": "Topfenknödel are fresh cheese (Topfen) dumplings very common in Austria as a dessert or light meal. They are served with plum, apricot or berry compote."
+   },
+   "ingredients": [
+    {
+     "id": "twarog-ou-ricota",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "bem escorrida",
+      "en": "well drained"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 90,
+     "note": {
+      "pt": "30 g para a massa e 60 g para a farofa",
+      "en": "30 g for the dough and 60 g for the crumbs"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "semolina",
+     "unit": "G",
+     "qty": 70
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só as raspas",
+      "en": "zest only"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "frutas-vermelhas",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "em compota",
+      "en": "as compote"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a ricota escorrida com a manteiga, o ovo, a semolina, as raspas de limão e o sal. Leve à geladeira por 1 hora.",
+     "en": "Mix the drained ricotta with the butter, egg, semolina, lemon zest and salt. Chill for 1 hour."
+    },
+    {
+     "pt": "Com as mãos molhadas, faça 8 bolinhos.",
+     "en": "With wet hands, shape 8 dumplings."
+    },
+    {
+     "pt": "Cozinhe em água fervilhando por 12 a 15 minutos.",
+     "en": "Cook in simmering water for 12 to 15 minutes."
+    },
+    {
+     "pt": "Doure a farinha de rosca na manteiga com o açúcar e a canela.",
+     "en": "Toast the breadcrumbs in butter with the sugar and cinnamon."
+    },
+    {
+     "pt": "Role os bolinhos na farofa e sirva com compota de frutas vermelhas.",
+     "en": "Roll the dumplings in the crumbs and serve with berry compote."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a massa descansar na geladeira por 1 hora.",
+     "en": "Rest the dough in the fridge for 1 hour."
+    },
+    {
+     "pt": "Cozinhe em água fervilhando, sem ferver forte.",
+     "en": "Cook in simmering water, not a hard boil."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Topfenknödel (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Topfenkn%C3%B6del",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "at-backhendl",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Wiener Backhendl",
+    "en": "Wiener Backhendl (Viennese fried chicken)"
+   },
+   "description": {
+    "pt": "Pedaços de frango empanados em farinha, ovo e farinha de rosca e fritos até dourar, com salada de batata.",
+    "en": "Chicken pieces coated in flour, egg and breadcrumbs and fried until golden, with potato salad."
+   },
+   "culturalContext": {
+    "pt": "O Backhendl, frango empanado, é um prato clássico de Viena, registrado em livros de receitas desde o século 18. É servido com limão e salada de batata ou de folhas.",
+    "en": "Backhendl, breaded chicken, is a classic Viennese dish, recorded in cookbooks since the 18th century. It is served with lemon and potato or leaf salad."
+   },
+   "ingredients": [
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o frango com sal, pimenta e limão.",
+     "en": "Season the chicken with salt, pepper and lemon."
+    },
+    {
+     "pt": "Passe na farinha, no ovo batido e na farinha de rosca.",
+     "en": "Coat in flour, beaten egg and breadcrumbs."
+    },
+    {
+     "pt": "Frite em óleo a 170 °C por 10 a 12 minutos, virando, até dourar e cozinhar por dentro.",
+     "en": "Fry in oil at 170 °C for 10 to 12 minutes, turning, until golden and cooked through."
+    },
+    {
+     "pt": "Escorra em papel.",
+     "en": "Drain on paper."
+    },
+    {
+     "pt": "Sirva com limão e salada de batata.",
+     "en": "Serve with lemon and potato salad."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não aperte a farinha de rosca: a casca fica mais solta e crocante.",
+     "en": "Don't press the breadcrumbs: the crust stays looser and crisper."
+    },
+    {
+     "pt": "Frite em óleo a 170 °C para cozinhar por dentro sem queimar.",
+     "en": "Fry in oil at 170 °C so the inside cooks without burning."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Backhendl (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Backhendl",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Viena",
+    "en": "Vienna"
+   }
+  },
+  {
+   "id": "at-griessnockerlsuppe",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Grießnockerlsuppe",
+    "en": "Grießnockerlsuppe (semolina dumpling soup)"
+   },
+   "description": {
+    "pt": "Caldo de carne claro com nhoques de semolina, ovo e manteiga, finalizado com cebolinha.",
+    "en": "Clear beef broth with dumplings of semolina, egg and butter, finished with chives."
+   },
+   "culturalContext": {
+    "pt": "A Grießnockerlsuppe é uma das sopas mais comuns da Áustria e da Baviera, servida como entrada nos almoços de domingo e nos Gasthäuser, as tavernas.",
+    "en": "Grießnockerlsuppe is one of the most common soups of Austria and Bavaria, served as a starter at Sunday lunches and in Gasthäuser, the taverns."
+   },
+   "ingredients": [
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "semolina",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a manteiga amolecida até ficar cremosa, junte o ovo, a semolina, o sal e a noz-moscada.",
+     "en": "Beat the softened butter until creamy, add the egg, semolina, salt and nutmeg."
+    },
+    {
+     "pt": "Deixe descansar por 20 minutos na geladeira.",
+     "en": "Rest for 20 minutes in the fridge."
+    },
+    {
+     "pt": "Ferva o caldo e abaixe o fogo.",
+     "en": "Bring the stock to a boil and lower the heat."
+    },
+    {
+     "pt": "Molde os nhoques com duas colheres e coloque no caldo. Cozinhe tampado em fogo baixo por 20 minutos.",
+     "en": "Shape the dumplings with two spoons and drop into the stock. Cook covered over low heat for 20 minutes."
+    },
+    {
+     "pt": "Sirva com cebolinha.",
+     "en": "Serve with chives."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a massa descansar para a semolina hidratar.",
+     "en": "Let the mixture rest so the semolina hydrates."
+    },
+    {
+     "pt": "Cozinhe com a panela tampada e o fogo baixo para os nhoques crescerem sem desmanchar.",
+     "en": "Cook covered over low heat so the dumplings swell without falling apart."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Grießnockerlsuppe (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Grie%C3%9Fnockerlsuppe",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "at-schweinsbraten",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 150,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐖",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Schweinsbraten",
+    "en": "Schweinsbraten (Austrian roast pork)"
+   },
+   "description": {
+    "pt": "Pernil ou paleta de porco assado com alho e alcaravia, com a pele crocante, servido com bolinhos e chucrute.",
+    "en": "Pork shoulder roasted with garlic and caraway, with crisp crackling, served with dumplings and sauerkraut."
+   },
+   "culturalContext": {
+    "pt": "O Schweinsbraten é o assado de domingo da Áustria e da Baviera, servido em Gasthäuser com Knödel (bolinhos) e chucrute ou salada de repolho.",
+    "en": "Schweinsbraten is the Sunday roast of Austria and Bavaria, served in Gasthäuser with Knödel (dumplings) and sauerkraut or cabbage salad."
+   },
+   "ingredients": [
+    {
+     "id": "paleta-suina",
+     "unit": "G",
+     "qty": 1500,
+     "note": {
+      "pt": "com pele",
+      "en": "skin-on"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "alcaravia",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cerveja",
+     "unit": "ML",
+     "qty": 330
+    },
+    {
+     "id": "chucrute",
+     "unit": "G",
+     "qty": 400,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Risque a pele, esfregue o sal, o alho amassado e a alcaravia.",
+     "en": "Score the skin, rub in the salt, crushed garlic and caraway."
+    },
+    {
+     "pt": "Coloque a carne com a pele para baixo numa assadeira com um pouco de água por 30 minutos a 180 °C.",
+     "en": "Place the meat skin side down in a tray with a little water for 30 minutes at 180 °C."
+    },
+    {
+     "pt": "Vire, junte a cebola, a cenoura e a cerveja e asse por 1 hora e 45 minutos, regando.",
+     "en": "Turn, add the onion, carrot and beer and roast for 1 hour 45 minutes, basting."
+    },
+    {
+     "pt": "Aumente para 230 °C nos últimos 15 minutos para estufar a pele.",
+     "en": "Raise to 230 °C for the last 15 minutes to puff the skin."
+    },
+    {
+     "pt": "Coe o caldo e sirva com bolinhos e chucrute.",
+     "en": "Strain the juices and serve with dumplings and sauerkraut."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Risque a pele em losangos para ficar crocante.",
+     "en": "Score the skin into diamonds so it crisps."
+    },
+    {
+     "pt": "Regue com o caldo durante o forno.",
+     "en": "Baste with the juices while roasting."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Schweinsbraten (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Schweinsbraten",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "at-erdaepfelgulasch",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Erdäpfelgulasch",
+    "en": "Erdäpfelgulasch (Austrian potato goulash)"
+   },
+   "description": {
+    "pt": "Gulasch de batata com páprica, cebola, cominho, manjerona e salsicha, a versão econômica do gulasch vienense.",
+    "en": "Potato goulash with paprika, onion, caraway, marjoram and sausage, the thrifty version of Viennese goulash."
+   },
+   "culturalContext": {
+    "pt": "O Erdäpfelgulasch, gulasch de batata, é comida de cantina e de casa na Áustria. Usa a técnica do gulasch de carne, com muita cebola e páprica, mas com batata como base.",
+    "en": "Erdäpfelgulasch, potato goulash, is canteen and home food in Austria. It uses the technique of meat goulash, with lots of onion and paprika, but with potato as the base."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 10
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "alcaravia",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "manjerona-seca",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "caldo-de-legumes",
+     "unit": "ML",
+     "qty": 800
+    },
+    {
+     "id": "salsicha-viena",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola no óleo até dourar.",
+     "en": "Cook the onion in the oil until golden."
+    },
+    {
+     "pt": "Fora do fogo, junte a páprica, o extrato e o vinagre.",
+     "en": "Off the heat, add the paprika, tomato paste and vinegar."
+    },
+    {
+     "pt": "Volte ao fogo, junte a batata em cubos, o cominho, a manjerona, o louro e o caldo e cozinhe por 25 minutos.",
+     "en": "Return to the heat, add the cubed potato, caraway, marjoram, bay leaf and stock and cook for 25 minutes."
+    },
+    {
+     "pt": "Junte a salsicha em rodelas e cozinhe por 5 minutos.",
+     "en": "Add the sliced sausage and cook for 5 minutes."
+    },
+    {
+     "pt": "Amasse algumas batatas e sirva com pão.",
+     "en": "Mash a few potatoes and serve with bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte a páprica fora do fogo para não amargar.",
+     "en": "Add the paprika off the heat so it doesn't turn bitter."
+    },
+    {
+     "pt": "Amasse algumas batatas para engrossar.",
+     "en": "Mash some potatoes to thicken."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Goulash (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Goulash",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "at-salzburger-nockerl",
+   "category": "sobremesas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "⛰️",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Salzburger Nockerl",
+    "en": "Salzburger Nockerl (Salzburg soufflé)"
+   },
+   "description": {
+    "pt": "Suflê doce de claras em neve assado em três montes dourados sobre leite e geleia, polvilhado com açúcar.",
+    "en": "Sweet egg-white soufflé baked in three golden peaks over milk and jam, dusted with sugar."
+   },
+   "culturalContext": {
+    "pt": "O Salzburger Nockerl é a sobremesa de Salzburgo. Os três montes representam as colinas que cercam a cidade, cobertas de neve pelo açúcar.",
+    "en": "Salzburger Nockerl is Salzburg's dessert. The three peaks represent the hills around the city, snow-capped with sugar."
+   },
+   "ingredients": [
+    {
+     "id": "geleia-de-framboesa",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "separados",
+      "en": "separated"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "raspas",
+      "en": "zest"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Espalhe a geleia num refratário e regue com o leite e a baunilha.",
+     "en": "Spread the jam in a baking dish and pour over the milk and vanilla."
+    },
+    {
+     "pt": "Bata as claras em neve, junte o açúcar aos poucos até brilhar.",
+     "en": "Whip the whites, adding the sugar gradually until glossy."
+    },
+    {
+     "pt": "Incorpore as gemas, as raspas de limão e a farinha delicadamente.",
+     "en": "Gently fold in the yolks, lemon zest and flour."
+    },
+    {
+     "pt": "Forme três montes altos no refratário.",
+     "en": "Shape three tall peaks in the dish."
+    },
+    {
+     "pt": "Asse a 200 °C por 10 a 12 minutos, polvilhe açúcar de confeiteiro e sirva já.",
+     "en": "Bake at 200 °C for 10 to 12 minutes, dust with icing sugar and serve at once."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Sirva na hora: o suflê murcha rápido.",
+     "en": "Serve immediately: the soufflé collapses fast."
+    },
+    {
+     "pt": "Não abra o forno durante o cozimento.",
+     "en": "Don't open the oven while it bakes."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Salzburger Nockerl (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Salzburger%20Nockerl",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Salzburgo",
+    "en": "Salzburg"
+   }
+  },
+  {
+   "id": "at-krautfleckerl",
+   "category": "massas",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥬",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Krautfleckerl",
+    "en": "Krautfleckerl (Austrian cabbage pasta)"
+   },
+   "description": {
+    "pt": "Massa em quadradinhos misturada com repolho caramelizado com cebola, açúcar e alcaravia.",
+    "en": "Small square pasta tossed with cabbage caramelised with onion, sugar and caraway."
+   },
+   "culturalContext": {
+    "pt": "Os Krautfleckerl são comida simples e barata da Áustria e da Boêmia, feita com repolho caramelizado lentamente. É um prato da cozinha caseira vienense.",
+    "en": "Krautfleckerl is simple, cheap food from Austria and Bohemia, made with slowly caramelised cabbage. It is a dish of Viennese home cooking."
+   },
+   "ingredients": [
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 700
+    },
+    {
+     "id": "alcaravia",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "macarrao-curto",
+     "unit": "G",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Caramelize o açúcar na manteiga e junte a cebola picada.",
+     "en": "Caramelise the sugar in the butter and add the chopped onion."
+    },
+    {
+     "pt": "Adicione o repolho em quadradinhos, a alcaravia, o sal e a pimenta.",
+     "en": "Add the cabbage in small squares, caraway, salt and pepper."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo por 25 minutos, mexendo, até dourar e amaciar.",
+     "en": "Cook over low heat for 25 minutes, stirring, until golden and soft."
+    },
+    {
+     "pt": "Cozinhe a massa e escorra.",
+     "en": "Cook the pasta and drain."
+    },
+    {
+     "pt": "Misture a massa ao repolho e sirva.",
+     "en": "Toss the pasta with the cabbage and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Caramelize o repolho devagar para ficar doce.",
+     "en": "Caramelise the cabbage slowly so it turns sweet."
+    },
+    {
+     "pt": "A alcaravia é o tempero típico.",
+     "en": "Caraway is the typical seasoning."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Krautfleckerl (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Krautfleckerl",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "at-kaerntner-kasnudeln",
+   "category": "massas",
+   "servings": 4,
+   "prepMinutes": 50,
+   "cookMinutes": 15,
+   "difficulty": "HARD",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Kärntner Kasnudeln",
+    "en": "Kärntner Kasnudeln (Carinthian cheese dumplings)"
+   },
+   "description": {
+    "pt": "Pastéis cozidos de massa recheados com queijo fresco, batata e hortelã, fechados com borda trançada.",
+    "en": "Boiled pasta parcels filled with fresh cheese, potato and mint, sealed with a braided edge."
+   },
+   "culturalContext": {
+    "pt": "As Kasnudeln são o prato típico da Caríntia, no sul da Áustria. A borda trançada à mão (krendeln) é considerada uma arte, e dizem que uma moça só estava pronta para casar quando sabia fazê-la.",
+    "en": "Kasnudeln are the typical dish of Carinthia in southern Austria. The hand-braided edge (krendeln) is considered an art, and it's said a girl was ready to marry only when she could make it."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "cozida",
+      "en": "boiled"
+     }
+    },
+    {
+     "id": "twarog-ou-ricota",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, o ovo, a água, o óleo e o sal e descanse por 30 minutos.",
+     "en": "Make the dough with the flour, egg, water, oil and salt and rest for 30 minutes."
+    },
+    {
+     "pt": "Amasse a batata cozida com a ricota, a cebola refogada, a hortelã, o cerefólio ou salsinha e o sal.",
+     "en": "Mash the boiled potato with the ricotta, sautéed onion, mint, chervil or parsley and salt."
+    },
+    {
+     "pt": "Abra a massa, corte círculos de 10 cm, recheie e dobre em meia-lua.",
+     "en": "Roll out the dough, cut 10 cm circles, fill and fold into half-moons."
+    },
+    {
+     "pt": "Feche trançando a borda.",
+     "en": "Seal by braiding the edge."
+    },
+    {
+     "pt": "Cozinhe em água salgada por 12 minutos e sirva com manteiga derretida.",
+     "en": "Cook in salted water for 12 minutes and serve with melted butter."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Trance a borda bem apertada para não abrir.",
+     "en": "Braid the edge tightly so it doesn't open."
+    },
+    {
+     "pt": "Sirva com manteiga derretida.",
+     "en": "Serve with melted butter."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kärntner Kasnudeln (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=K%C3%A4rntner%20Kasnudeln",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Caríntia",
+    "en": "Carinthia"
+   }
+  },
+  {
+   "id": "at-zwiebelrostbraten",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 25,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧅",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Zwiebelrostbraten",
+    "en": "Zwiebelrostbraten (Viennese onion steak)"
+   },
+   "description": {
+    "pt": "Bifes de contrafilé selados com molho escuro e cobertos com anéis de cebola fritos crocantes.",
+    "en": "Seared sirloin steaks with a dark gravy topped with crisp fried onion rings."
+   },
+   "culturalContext": {
+    "pt": "O Zwiebelrostbraten é um clássico das tavernas vienenses (Beisl), servido com batata assada ou Bratkartoffeln. A cebola frita crocante por cima é a marca do prato.",
+    "en": "Zwiebelrostbraten is a classic of Viennese taverns (Beisl), served with roast potatoes or Bratkartoffeln. The crisp fried onion on top is the dish's signature."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "alcatra",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "ou contrafilé, em 4 bifes",
+      "en": "or sirloin, in 4 steaks"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte a cebola em anéis finos, passe na farinha com páprica e frite até dourar. Escorra.",
+     "en": "Slice the onion into thin rings, dust in flour with paprika and fry until golden. Drain."
+    },
+    {
+     "pt": "Bata levemente os bifes, faça cortes na borda, tempere e passe um lado na farinha.",
+     "en": "Pound the steaks lightly, score the edges, season and dust one side in flour."
+    },
+    {
+     "pt": "Sele os bifes no óleo, 2 minutos de cada lado, e reserve.",
+     "en": "Sear the steaks in the oil, 2 minutes per side, and set aside."
+    },
+    {
+     "pt": "Na mesma frigideira, junte a manteiga, a mostarda e o caldo e reduza por 5 minutos.",
+     "en": "In the same pan, add the butter, mustard and stock and reduce for 5 minutes."
+    },
+    {
+     "pt": "Volte os bifes ao molho, cubra com a cebola frita e sirva com batata.",
+     "en": "Return the steaks to the sauce, top with the fried onion and serve with potatoes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Faça cortes na gordura para os bifes não encolherem.",
+     "en": "Score the fat so the steaks don't curl."
+    },
+    {
+     "pt": "Frite a cebola até ficar bem dourada e crocante.",
+     "en": "Fry the onion until deep golden and crisp."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Zwiebelrostbraten (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Zwiebelrostbraten",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Viena",
+    "en": "Vienna"
+   }
+  },
+  {
+   "id": "at-liptauer",
+   "category": "entradas",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Liptauer",
+    "en": "Liptauer (Austrian paprika cheese spread)"
+   },
+   "description": {
+    "pt": "Pasta de queijo fresco com manteiga, páprica, cebola, alcaparras, alcaravia e mostarda, servida com pão de centeio.",
+    "en": "Spread of fresh cheese with butter, paprika, onion, capers, caraway and mustard, served with rye bread."
+   },
+   "culturalContext": {
+    "pt": "O Liptauer é servido nas Heurigen, as tabernas de vinho novo de Viena, com pão de centeio. O nome vem da região de Liptov, na atual Eslováquia, de onde vinha o queijo de ovelha original.",
+    "en": "Liptauer is served at Heurigen, Vienna's new-wine taverns, with rye bread. The name comes from the Liptov region, in today's Slovakia, where the original sheep's cheese came from."
+   },
+   "ingredients": [
+    {
+     "id": "twarog-ou-ricota",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "alcaravia",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "alcaparras",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "pepino-em-conserva",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "pao-de-centeio",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "rabanete",
+     "unit": "UNIT",
+     "qty": 6
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata o queijo fresco com a manteiga amolecida até ficar liso.",
+     "en": "Beat the fresh cheese with the softened butter until smooth."
+    },
+    {
+     "pt": "Junte a páprica, a mostarda, a alcaravia moída e o sal.",
+     "en": "Add the paprika, mustard, ground caraway and salt."
+    },
+    {
+     "pt": "Adicione a cebola, as alcaparras e o pepino em conserva bem picados.",
+     "en": "Add the very finely chopped onion, capers and pickle."
+    },
+    {
+     "pt": "Leve à geladeira por 1 hora.",
+     "en": "Refrigerate for 1 hour."
+    },
+    {
+     "pt": "Sirva com pão de centeio e rabanete.",
+     "en": "Serve with rye bread and radishes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe descansar 1 hora para os sabores se misturarem.",
+     "en": "Rest for 1 hour so the flavours meld."
+    },
+    {
+     "pt": "A páprica dá a cor laranja.",
+     "en": "Paprika gives the orange colour."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Liptauer (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Liptauer",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Viena",
+    "en": "Vienna"
+   }
+  },
+  {
+   "id": "at-mohr-im-hemd",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 25,
+   "cookMinutes": 45,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍫",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Mohr im Hemd",
+    "en": "Mohr im Hemd (Viennese chocolate pudding)"
+   },
+   "description": {
+    "pt": "Pudim quente de chocolate e amêndoas cozido em banho-maria, servido com calda de chocolate e chantili.",
+    "en": "Warm chocolate and almond pudding cooked in a water bath, served with chocolate sauce and whipped cream."
+   },
+   "culturalContext": {
+    "pt": "O Mohr im Hemd é uma sobremesa clássica dos cafés vienenses. Nos últimos anos alguns cardápios passaram a usar outros nomes, como Schokoladenpudding, por causa da conotação racial do nome tradicional.",
+    "en": "Mohr im Hemd is a classic Viennese café dessert. In recent years some menus have switched to other names, such as Schokoladenpudding, because of the traditional name's racial connotation."
+   },
+   "ingredients": [
+    {
+     "id": "chocolate-amargo",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "100 g na massa e 100 g na calda",
+      "en": "100 g in the pudding and 100 g in the sauce"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "separados",
+      "en": "separated"
+     }
+    },
+    {
+     "id": "farinha-de-amendoa",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "pao-amanhecido",
+     "unit": "G",
+     "qty": 40,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "100 ml na calda e 200 ml batido",
+      "en": "100 ml in the sauce and 200 ml whipped"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Derreta metade do chocolate. Bata a manteiga com metade do açúcar e as gemas, junte o chocolate derretido.",
+     "en": "Melt half the chocolate. Beat the butter with half the sugar and the yolks, add the melted chocolate."
+    },
+    {
+     "pt": "Misture a farinha de amêndoa e o pão amanhecido ralado.",
+     "en": "Mix in the ground almonds and grated stale bread."
+    },
+    {
+     "pt": "Bata as claras em neve com o resto do açúcar e incorpore.",
+     "en": "Whip the whites with the remaining sugar and fold in."
+    },
+    {
+     "pt": "Encha forminhas untadas e cozinhe em banho-maria no forno a 170 °C por 40 a 45 minutos.",
+     "en": "Fill greased moulds and cook in a water bath in the oven at 170 °C for 40 to 45 minutes."
+    },
+    {
+     "pt": "Derreta o resto do chocolate com o creme e sirva por cima, com chantili.",
+     "en": "Melt the rest of the chocolate with the cream and pour over, with whipped cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Unte e polvilhe as forminhas com açúcar.",
+     "en": "Grease the moulds and dust with sugar."
+    },
+    {
+     "pt": "Sirva quente, logo depois de desenformar.",
+     "en": "Serve hot, right after turning out."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Mohr im Hemd (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Mohr%20im%20Hemd",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Viena",
+    "en": "Vienna"
+   }
+  },
+  {
+   "id": "at-eiernockerl",
+   "category": "massas",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥚",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Eiernockerl",
+    "en": "Eiernockerl (Austrian egg dumplings)"
+   },
+   "description": {
+    "pt": "Nhoquinhos austríacos de farinha (Nockerl) salteados na manteiga com ovos mexidos e cebolinha.",
+    "en": "Austrian flour dumplings (Nockerl) tossed in butter with scrambled eggs and chives."
+   },
+   "culturalContext": {
+    "pt": "O Eiernockerl é um prato simples e muito popular na Áustria, comido no almoço com salada verde. É conhecido por ter sido um prato preferido de Adolf Hitler, e por isso há quem evite servi-lo em 20 de abril.",
+    "en": "Eiernockerl is a simple and very popular dish in Austria, eaten at lunch with green salad. It's known for having been a favourite of Adolf Hitler, which is why some avoid serving it on 20 April."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "3 na massa e 3 mexidos",
+      "en": "3 in the batter and 3 scrambled"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "alface",
+     "unit": "G",
+     "qty": 100,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a farinha com os ovos, o leite e o sal numa massa mole.",
+     "en": "Beat the flour with the eggs, milk and salt into a soft batter."
+    },
+    {
+     "pt": "Passe a massa por um ralador de Spätzle ou corte pedacinhos com a colher direto na água fervente com sal.",
+     "en": "Press the batter through a Spätzle grater or cut small pieces with a spoon straight into boiling salted water."
+    },
+    {
+     "pt": "Cozinhe até subirem e escorra.",
+     "en": "Cook until they float and drain."
+    },
+    {
+     "pt": "Salteie os nhoquinhos na manteiga, junte os ovos batidos e mexa até firmar.",
+     "en": "Toss the dumplings in butter, add the beaten eggs and stir until set."
+    },
+    {
+     "pt": "Sirva com cebolinha e salada verde.",
+     "en": "Serve with chives and green salad."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A massa deve ser mole e grudenta.",
+     "en": "The batter should be soft and sticky."
+    },
+    {
+     "pt": "Desligue o fogo com o ovo ainda cremoso.",
+     "en": "Turn off the heat while the egg is still creamy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Nockerl (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Nockerl",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "at-powidltascherl",
+   "category": "sobremesas",
+   "servings": 4,
+   "prepMinutes": 40,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🟣",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Powidltascherl",
+    "en": "Powidltascherl (Austrian plum jam pockets)"
+   },
+   "description": {
+    "pt": "Pastéis de massa de batata recheados com doce espesso de ameixa (powidl), cozidos e passados em farofa de pão na manteiga.",
+    "en": "Potato dough pockets filled with thick plum butter (powidl), boiled and rolled in buttered breadcrumbs."
+   },
+   "culturalContext": {
+    "pt": "Os Powidltascherl são uma sobremesa da cozinha boêmia e austríaca. O powidl é um doce de ameixa cozido por horas sem açúcar, até ficar escuro e espesso.",
+    "en": "Powidltascherl are a dessert of Bohemian and Austrian cooking. Powidl is a plum butter cooked for hours without sugar, until dark and thick."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "cozida",
+      "en": "boiled"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 80,
+     "note": {
+      "pt": "20 g na massa e 60 g na farofa",
+      "en": "20 g in the dough and 60 g in the crumbs"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "geleia-de-ameixa",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "ou powidl",
+      "en": "or powidl"
+     }
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a batata cozida amassada, a farinha, o ovo, a manteiga e o sal.",
+     "en": "Make the dough with the mashed boiled potato, flour, egg, butter and salt."
+    },
+    {
+     "pt": "Abra a massa e corte quadrados de 7 cm.",
+     "en": "Roll out and cut 7 cm squares."
+    },
+    {
+     "pt": "Coloque uma colherinha de doce de ameixa, dobre em triângulo e aperte as bordas.",
+     "en": "Put a teaspoon of plum butter on each, fold into a triangle and press the edges."
+    },
+    {
+     "pt": "Cozinhe em água salgada fervendo baixo por 8 minutos.",
+     "en": "Cook in gently boiling salted water for 8 minutes."
+    },
+    {
+     "pt": "Passe na farinha de rosca dourada na manteiga e polvilhe açúcar com canela.",
+     "en": "Roll in breadcrumbs toasted in butter and dust with cinnamon sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Feche bem as bordas para o doce não escapar.",
+     "en": "Seal the edges well so the filling doesn't leak."
+    },
+    {
+     "pt": "Doure a farinha de rosca devagar.",
+     "en": "Toast the breadcrumbs slowly."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Powidl (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Powidl",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "at-kuerbiscremesuppe",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🎃",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Steirische Kürbiscremesuppe",
+    "en": "Steirische Kürbiscremesuppe (Styrian pumpkin soup)"
+   },
+   "description": {
+    "pt": "Sopa cremosa de abóbora com cebola e creme, finalizada com óleo de semente de abóbora e sementes tostadas.",
+    "en": "Creamy pumpkin soup with onion and cream, finished with pumpkin seed oil and toasted seeds."
+   },
+   "culturalContext": {
+    "pt": "A sopa de abóbora da Estíria é finalizada com o Kürbiskernöl, óleo verde-escuro de sementes de abóbora tostadas, produto com origem protegida da região.",
+    "en": "Styrian pumpkin soup is finished with Kürbiskernöl, the dark green oil of roasted pumpkin seeds, a product of protected origin from the region."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "caldo-de-legumes",
+     "unit": "ML",
+     "qty": 800
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "semente-de-abobora",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 15,
+     "note": {
+      "pt": "ou óleo de semente de abóbora",
+      "en": "or pumpkin seed oil"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola na manteiga.",
+     "en": "Sauté the onion in the butter."
+    },
+    {
+     "pt": "Junte a abóbora em cubos e o caldo e cozinhe por 20 minutos.",
+     "en": "Add the cubed pumpkin and stock and cook for 20 minutes."
+    },
+    {
+     "pt": "Bata até ficar liso e junte o creme, a noz-moscada, o sal e a pimenta.",
+     "en": "Blend until smooth and add the cream, nutmeg, salt and pepper."
+    },
+    {
+     "pt": "Toste as sementes de abóbora numa frigideira seca.",
+     "en": "Toast the pumpkin seeds in a dry pan."
+    },
+    {
+     "pt": "Sirva com um fio de óleo de semente de abóbora e as sementes por cima.",
+     "en": "Serve with a drizzle of pumpkin seed oil and the seeds on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata bem para ficar aveludada.",
+     "en": "Blend well so it's velvety."
+    },
+    {
+     "pt": "Sem óleo de semente de abóbora, use sementes tostadas e azeite.",
+     "en": "Without pumpkin seed oil, use toasted seeds and olive oil."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pumpkin seed oil (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pumpkin%20seed%20oil",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Estíria",
+    "en": "Styria"
+   }
+  }
+ ]
+}

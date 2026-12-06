@@ -1,0 +1,3230 @@
+{
+ "country": "UZ",
+ "recipes": [
+  {
+   "id": "uz-plov",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 90,
+   "difficulty": "MEDIUM",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Plov (palov)",
+    "en": "Plov (palov)"
+   },
+   "description": {
+    "pt": "Arroz cozido com cordeiro, muita cenoura em tiras, cebola, cominho e cabeças de alho inteiras.",
+    "en": "Rice cooked with lamb, plenty of carrot strips, onion, cumin and whole garlic heads."
+   },
+   "culturalContext": {
+    "pt": "O plov é o prato mais importante do Uzbequistão, preparado em grandes caldeirões de ferro (kazan) em casamentos, nascimentos e festas, quase sempre por homens. A cultura e as tradições do plov uzbeque foram incluídas na lista de patrimônio imaterial da UNESCO em 2016. A cenoura amarela em tiras grossas e o cominho são essenciais.",
+    "en": "Plov is Uzbekistan's most important dish, cooked in large iron cauldrons (kazan) at weddings, births and celebrations, almost always by men. Uzbek palov culture and traditions were added to UNESCO's intangible heritage list in 2016. Thick strips of yellow carrot and cumin are essential."
+   },
+   "ingredients": [
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em meias-luas",
+      "en": "in half-moons"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "em tiras grossas",
+      "en": "in thick strips"
+     }
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 12
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 900,
+     "note": {
+      "pt": "quente",
+      "en": "hot"
+     }
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "lavado e de molho",
+      "en": "rinsed and soaked"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "cabeças inteiras",
+      "en": "whole heads"
+     }
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 40,
+     "note": {
+      "pt": "opcional",
+      "en": "optional"
+     },
+     "optional": true
+    },
+    {
+     "id": "grao-de-bico-cozido",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "opcional",
+      "en": "optional"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça bem o óleo numa panela de fundo grosso e doure a carne. Junte a cebola e doure.",
+     "en": "Heat the oil well in a heavy pot and brown the lamb. Add the onion and brown."
+    },
+    {
+     "pt": "Acrescente a cenoura e frite por 10 minutos sem mexer muito. Junte metade do cominho, o sal e 500 ml de água e cozinhe por 30 minutos. Esta base se chama zirvak.",
+     "en": "Add the carrot and fry for 10 minutes without stirring much. Add half the cumin, the salt and 500 ml of water and cook for 30 minutes. This base is called zirvak."
+    },
+    {
+     "pt": "Espalhe o arroz escorrido por cima, sem mexer. Junte o grão-de-bico e as passas, se usar, e afunde as cabeças de alho.",
+     "en": "Spread the drained rice on top, without stirring. Add the chickpeas and raisins, if using, and push in the garlic heads."
+    },
+    {
+     "pt": "Despeje o restante da água quente até cobrir o arroz em 1 cm, polvilhe o resto do cominho e cozinhe em fogo alto até a água secar.",
+     "en": "Pour in the rest of the hot water until it covers the rice by 1 cm, sprinkle with the rest of the cumin and cook over high heat until the water is absorbed."
+    },
+    {
+     "pt": "Faça furos com um cabo de colher, tampe e cozinhe em fogo baixíssimo por 25 minutos. Misture na hora de servir.",
+     "en": "Poke holes with a spoon handle, cover and cook over very low heat for 25 minutes. Mix at serving time."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não mexa o arroz depois de colocá-lo na panela.",
+     "en": "Don't stir the rice once it's in the pot."
+    },
+    {
+     "pt": "Lave o arroz até a água sair limpa e deixe de molho por 30 minutos.",
+     "en": "Rinse the rice until the water runs clear and soak for 30 minutes."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/uz-plov.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Pilaf (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Pilaf",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "uz-samsa",
+   "category": "paes-e-salgados",
+   "servings": 8,
+   "prepMinutes": 40,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Samsa",
+    "en": "Samsa"
+   },
+   "description": {
+    "pt": "Pastéis assados de massa folhada recheados com cordeiro, cebola e cominho, cobertos com gergelim.",
+    "en": "Baked puff pastry turnovers filled with lamb, onion and cumin, topped with sesame."
+   },
+   "culturalContext": {
+    "pt": "A samsa é um dos salgados mais populares do Uzbequistão e da Ásia Central, parente da samosa indiana. Tradicionalmente é assada grudada nas paredes do tandir, o forno de barro, mas também vai ao forno comum. O recheio clássico é de cordeiro picado na faca com cebola, gordura e cominho.",
+    "en": "Samsa is one of the most popular savory pastries in Uzbekistan and Central Asia, related to the Indian samosa. Traditionally it is baked stuck to the walls of the tandir, the clay oven, but it also goes in a regular oven. The classic filling is knife-chopped lamb with onion, fat and cumin."
+   },
+   "ingredients": [
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "picado na faca, com um pouco de gordura",
+      "en": "knife-chopped, with some fat"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "massa-folhada",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só a gema",
+      "en": "yolk only"
+     }
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o cordeiro picado, a cebola picada, o cominho, o sal e a pimenta.",
+     "en": "Mix the chopped lamb, chopped onion, cumin, salt and pepper."
+    },
+    {
+     "pt": "Abra a massa folhada e corte em quadrados de 12 cm.",
+     "en": "Roll out the puff pastry and cut into 12 cm squares."
+    },
+    {
+     "pt": "Coloque uma porção de recheio no centro e feche em triângulo, apertando as bordas.",
+     "en": "Place a portion of filling in the center and fold into a triangle, pressing the edges."
+    },
+    {
+     "pt": "Arrume numa assadeira com a emenda para baixo, pincele com a gema e polvilhe gergelim.",
+     "en": "Arrange on a baking tray seam side down, brush with the yolk and sprinkle sesame seeds."
+    },
+    {
+     "pt": "Asse a 220 °C por 25 a 30 minutos, até dourar.",
+     "en": "Bake at 220 °C for 25 to 30 minutes, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pique a carne na faca em vez de moer: o recheio fica mais suculento.",
+     "en": "Chop the meat with a knife instead of grinding it: the filling stays juicier."
+    },
+    {
+     "pt": "Asse em forno bem quente para a massa crescer.",
+     "en": "Bake in a very hot oven so the pastry rises."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Samsa (food) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Samsa%20%28food%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-shashlik",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍢",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Shashlik",
+    "en": "Shashlik"
+   },
+   "description": {
+    "pt": "Espetos de cordeiro marinados com cebola, cominho e vinagre, grelhados na brasa.",
+    "en": "Lamb skewers marinated with onion, cumin and vinegar, grilled over coals."
+   },
+   "culturalContext": {
+    "pt": "O shashlik é o churrasco de espeto da Ásia Central e do Cáucaso, muito popular no Uzbequistão, onde é vendido em todas as chaikhanas, as casas de chá. Os pedaços de cordeiro, às vezes alternados com gordura de rabo de carneiro, são marinados com cebola e grelhados no carvão. É servido com cebola crua e pão.",
+    "en": "Shashlik is the skewer barbecue of Central Asia and the Caucasus, very popular in Uzbekistan, where it is sold in every chaikhana, the teahouses. Pieces of lamb, sometimes alternating with sheep's tail fat, are marinated with onion and grilled over charcoal. It is served with raw onion and bread."
+   },
+   "ingredients": [
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 1200,
+     "note": {
+      "pt": "pernil ou paleta",
+      "en": "leg or shoulder"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "2 para a marinada, 1 para servir",
+      "en": "2 for the marinade, 1 to serve"
+     }
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 14
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte o cordeiro em cubos de 4 cm.",
+     "en": "Cut the lamb into 4 cm cubes."
+    },
+    {
+     "pt": "Misture com a cebola em rodelas, o cominho, o coentro em pó, o vinagre, o sal e a pimenta, apertando a cebola com as mãos.",
+     "en": "Mix with the sliced onion, cumin, ground coriander, vinegar, salt and pepper, squeezing the onion with your hands."
+    },
+    {
+     "pt": "Cubra e marine na geladeira por pelo menos 6 horas.",
+     "en": "Cover and marinate in the fridge for at least 6 hours."
+    },
+    {
+     "pt": "Espete a carne e grelhe na brasa por 12 a 15 minutos, virando sempre.",
+     "en": "Thread the meat and grill over coals for 12 to 15 minutes, turning constantly."
+    },
+    {
+     "pt": "Sirva com cebola crua fatiada, salsinha e pão.",
+     "en": "Serve with sliced raw onion, parsley and bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine de um dia para o outro: a cebola amacia a carne.",
+     "en": "Marinate overnight: the onion tenderizes the meat."
+    },
+    {
+     "pt": "Não aperte os pedaços no espeto: o calor precisa circular.",
+     "en": "Don't pack the pieces tightly on the skewer: the heat needs to circulate."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Shashlik (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Shashlik",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-achichuk",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍅",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Achichuk",
+    "en": "Achichuk"
+   },
+   "description": {
+    "pt": "Salada de tomate em fatias finas com cebola, pimenta e manjericão.",
+    "en": "Salad of thinly sliced tomatoes with onion, chili and basil."
+   },
+   "culturalContext": {
+    "pt": "O achichuk, também chamado shakarob, é a salada que acompanha o plov no Uzbequistão: tomates maduros e cebola cortados bem finos, com pimenta e ervas. O frescor e a acidez do tomate equilibram a gordura do plov e do shashlik.",
+    "en": "Achichuk, also called shakarob, is the salad that accompanies plov in Uzbekistan: ripe tomatoes and onion sliced very thin, with chili and herbs. The freshness and acidity of the tomato balance the richness of plov and shashlik."
+   },
+   "ingredients": [
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "manjericao",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte a cebola em meias-luas bem finas, deixe de molho em água com sal por 10 minutos e escorra.",
+     "en": "Cut the onion into very thin half-moons, soak in salted water for 10 minutes and drain."
+    },
+    {
+     "pt": "Corte os tomates em fatias finas.",
+     "en": "Slice the tomatoes thinly."
+    },
+    {
+     "pt": "Misture os tomates, a cebola e a pimenta picada.",
+     "en": "Mix the tomatoes, onion and chopped chili."
+    },
+    {
+     "pt": "Tempere com sal e pimenta-do-reino.",
+     "en": "Season with salt and black pepper."
+    },
+    {
+     "pt": "Finalize com as folhas de manjericão e sirva com plov.",
+     "en": "Finish with the basil leaves and serve with plov."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a cebola de molho em água com sal por 10 minutos para ficar mais suave.",
+     "en": "Soak the onion in salted water for 10 minutes to mellow it."
+    },
+    {
+     "pt": "Use tomates bem maduros e firmes.",
+     "en": "Use very ripe, firm tomatoes."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Achichuk (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Achichuk",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-lagman",
+   "category": "massas",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍜",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Lagman",
+    "en": "Lagman (Central Asian noodles)"
+   },
+   "description": {
+    "pt": "Macarrão grosso de trigo com ensopado de cordeiro, pimentão, rabanete e tomate.",
+    "en": "Thick wheat noodles with a stew of lamb, peppers, radish and tomato."
+   },
+   "culturalContext": {
+    "pt": "O lagman é um prato de macarrão puxado à mão da Ásia Central, trazido pelos uigures e dungans. No Uzbequistão é servido com caldo, como sopa, ou mais seco, salteado.",
+    "en": "Lagman is a hand-pulled noodle dish of Central Asia, brought by the Uyghurs and Dungans. In Uzbekistan it is served in broth, as a soup, or drier, stir-fried."
+   },
+   "ingredients": [
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "daikon",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "pimenta-calabresa",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "macarrao-de-trigo-com-ovo",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "grosso, ou lagman caseiro",
+      "en": "thick, or homemade lagman"
+     }
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure o cordeiro em tiras no óleo em fogo alto. Junte a cebola e o alho.",
+     "en": "Brown the lamb strips in the oil over high heat. Add the onion and garlic."
+    },
+    {
+     "pt": "Adicione o pimentão, a cenoura e o rabanete em cubos e refogue por 5 minutos.",
+     "en": "Add the diced pepper, carrot and radish and sauté for 5 minutes."
+    },
+    {
+     "pt": "Junte o tomate, o extrato, o cominho, a pimenta calabresa e sal. Cubra com a água e cozinhe por 40 minutos.",
+     "en": "Add the tomato, tomato paste, cumin, chilli flakes and salt. Cover with the water and cook for 40 minutes."
+    },
+    {
+     "pt": "Cozinhe o macarrão em água com sal e escorra.",
+     "en": "Cook the noodles in salted water and drain."
+    },
+    {
+     "pt": "Coloque o macarrão nas tigelas, cubra com o ensopado e finalize com coentro.",
+     "en": "Put the noodles in bowls, top with the stew and finish with coriander."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte todos os legumes em tiras ou cubos do mesmo tamanho.",
+     "en": "Cut all the vegetables into strips or cubes of the same size."
+    },
+    {
+     "pt": "Cozinhe o macarrão à parte e só junte no prato.",
+     "en": "Cook the noodles separately and combine only in the bowl."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Laghman (food) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Laghman%20%28food%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-manti",
+   "category": "massas",
+   "servings": 6,
+   "prepMinutes": 60,
+   "cookMinutes": 45,
+   "difficulty": "HARD",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Manti uzbeque",
+    "en": "Uzbek manti"
+   },
+   "description": {
+    "pt": "Pastéis grandes cozidos no vapor, recheados com cordeiro, cebola e cominho.",
+    "en": "Large steamed dumplings filled with lamb, onion and cumin."
+   },
+   "culturalContext": {
+    "pt": "Os manti são servidos em toda a Ásia Central e na Turquia, mas no Uzbequistão eles são grandes e cozidos no vapor numa panela de vários andares, a kaskan. A cebola em abundância deixa o recheio suculento.",
+    "en": "Manti are served throughout Central Asia and Turkey, but in Uzbekistan they are large and steamed in a multi-tier pot, the kaskan. Plenty of onion keeps the filling juicy."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 220
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "com um pouco de gordura",
+      "en": "with some fat"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o ovo, a água e o sal até formar uma massa firme. Descanse por 30 minutos.",
+     "en": "Mix the flour, egg, water and salt into a firm dough. Rest for 30 minutes."
+    },
+    {
+     "pt": "Pique o cordeiro e a cebola bem miúdos e tempere com o cominho, sal e pimenta.",
+     "en": "Chop the lamb and onion very finely and season with cumin, salt and pepper."
+    },
+    {
+     "pt": "Abra a massa fina, corte quadrados de 12 cm, coloque recheio e um cubinho de manteiga e feche unindo as pontas.",
+     "en": "Roll the dough thin, cut 12 cm squares, add filling and a small cube of butter and seal by joining the corners."
+    },
+    {
+     "pt": "Arrume numa panela de vapor untada e cozinhe por 40 a 45 minutos.",
+     "en": "Arrange in a greased steamer and steam for 40 to 45 minutes."
+    },
+    {
+     "pt": "Sirva com creme azedo ou iogurte e pimenta.",
+     "en": "Serve with sour cream or yogurt and chilli."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pique a carne na faca em vez de moer, para o recheio ficar suculento.",
+     "en": "Chop the meat with a knife instead of mincing for a juicier filling."
+    },
+    {
+     "pt": "Unte as grades do vapor para os pastéis não grudarem.",
+     "en": "Grease the steamer racks so the dumplings don't stick."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Manti (food) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Manti%20%28food%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-shurpa",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 120,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Shurpa",
+    "en": "Shurpa (lamb soup)"
+   },
+   "description": {
+    "pt": "Sopa de cordeiro cozido devagar com batata, cenoura, grão-de-bico e tomate.",
+    "en": "Lamb soup simmered slowly with potato, carrot, chickpeas and tomato."
+   },
+   "culturalContext": {
+    "pt": "A shurpa é a sopa de carne da Ásia Central, do Oriente Médio e dos Bálcãs, cada região com sua versão. No Uzbequistão leva legumes em pedaços grandes e é finalizada com ervas frescas.",
+    "en": "Shurpa is the meat soup of Central Asia, the Middle East and the Balkans, each region with its own version. In Uzbekistan it has large vegetable chunks and is finished with fresh herbs."
+   },
+   "ingredients": [
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "com osso",
+      "en": "on the bone"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "grao-de-bico-cozido",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cubra o cordeiro com a água fria, aqueça devagar e tire a espuma. Cozinhe em fogo baixo por 1 hora.",
+     "en": "Cover the lamb with cold water, heat slowly and skim off the foam. Simmer for 1 hour."
+    },
+    {
+     "pt": "Junte a cebola, a cenoura em pedaços grandes, o grão-de-bico, o tomate e o pimentão. Cozinhe por 30 minutos.",
+     "en": "Add the onion, carrot in large chunks, chickpeas, tomato and pepper. Cook for 30 minutes."
+    },
+    {
+     "pt": "Adicione a batata em pedaços grandes, o cominho, sal e pimenta e cozinhe por mais 25 minutos.",
+     "en": "Add the potato in large chunks, cumin, salt and pepper and cook for 25 more minutes."
+    },
+    {
+     "pt": "Sirva com endro, coentro e cebola crua fatiada.",
+     "en": "Serve with dill, coriander and sliced raw onion."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe a carne devagar e tire a espuma no começo, para o caldo ficar claro.",
+     "en": "Cook the meat slowly and skim at the start so the broth stays clear."
+    },
+    {
+     "pt": "Mantenha os legumes em pedaços grandes.",
+     "en": "Keep the vegetables in large pieces."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Shurpa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Shurpa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-dimlama",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 90,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥘",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Dimlama",
+    "en": "Dimlama (Uzbek layered stew)"
+   },
+   "description": {
+    "pt": "Ensopado em camadas de carne, batata, cenoura, repolho, tomate e pimentão, cozido no próprio vapor.",
+    "en": "Layered stew of meat, potato, carrot, cabbage, tomato and pepper, cooked in its own steam."
+   },
+   "culturalContext": {
+    "pt": "A dimlama é um prato do outono no Uzbequistão, feito na época da colheita dos legumes. Tudo vai em camadas numa panela pesada e cozinha devagar no próprio suco, quase sem água.",
+    "en": "Dimlama is an autumn dish in Uzbekistan, made at vegetable harvest time. Everything goes in layers into a heavy pot and cooks slowly in its own juices, with almost no water."
+   },
+   "ingredients": [
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 700,
+     "note": {
+      "pt": "ou acém",
+      "en": "or beef chuck"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "berinjela",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "em folhas inteiras",
+      "en": "whole leaves"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a carne em cubos no óleo, no fundo de uma panela pesada. Tempere com cominho, sal e pimenta.",
+     "en": "Brown the cubed meat in the oil at the bottom of a heavy pot. Season with cumin, salt and pepper."
+    },
+    {
+     "pt": "Faça camadas por cima: cebola, cenoura, batata, berinjela, pimentão e tomate, salgando cada camada e espalhando o alho.",
+     "en": "Layer on top: onion, carrot, potato, eggplant, pepper and tomato, salting each layer and scattering the garlic."
+    },
+    {
+     "pt": "Cubra com folhas inteiras de repolho e junte meio copo de água.",
+     "en": "Cover with whole cabbage leaves and add half a glass of water."
+    },
+    {
+     "pt": "Tampe bem e cozinhe em fogo baixo por 1 hora e 30 minutos, sem mexer.",
+     "en": "Cover tightly and cook over low heat for 1 hour 30 minutes without stirring."
+    },
+    {
+     "pt": "Sirva em pratos fundos, com o caldo e coentro.",
+     "en": "Serve in deep plates with the juices and coriander."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Feche bem a panela: o prato cozinha no vapor dos legumes.",
+     "en": "Seal the pot well: the dish cooks in the vegetables' steam."
+    },
+    {
+     "pt": "Coloque folhas inteiras de repolho por cima, como tampa.",
+     "en": "Place whole cabbage leaves on top as a lid."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Dimlama (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Dimlama",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-mastava",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Mastava",
+    "en": "Mastava (Uzbek rice soup)"
+   },
+   "description": {
+    "pt": "Sopa uzbeque de arroz com carne, batata, cenoura e tomate, servida com iogurte e ervas.",
+    "en": "Uzbek rice soup with meat, potato, carrot and tomato, served with yogurt and herbs."
+   },
+   "culturalContext": {
+    "pt": "A mastava é uma das sopas mais comuns do Uzbequistão, mais grossa que um caldo por causa do arroz. É servida com katyk, um iogurte azedo, e ervas frescas.",
+    "en": "Mastava is one of the most common soups in Uzbekistan, thicker than a broth because of the rice. It is served with katyk, a sour yogurt, and fresh herbs."
+   },
+   "ingredients": [
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a carne em cubos pequenos no óleo com a cebola.",
+     "en": "Brown the small meat cubes in the oil with the onion."
+    },
+    {
+     "pt": "Junte a cenoura em cubos, o tomate e o pimentão e refogue por 5 minutos.",
+     "en": "Add the diced carrot, tomato and pepper and sauté for 5 minutes."
+    },
+    {
+     "pt": "Adicione a água, o cominho, sal e pimenta e cozinhe por 30 minutos.",
+     "en": "Add the water, cumin, salt and pepper and cook for 30 minutes."
+    },
+    {
+     "pt": "Junte a batata e o arroz lavado e cozinhe por mais 20 minutos.",
+     "en": "Add the potato and rinsed rice and cook 20 more minutes."
+    },
+    {
+     "pt": "Sirva com iogurte, endro e coentro.",
+     "en": "Serve with yogurt, dill and coriander."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte o arroz só quando os legumes estiverem quase prontos.",
+     "en": "Add the rice only when the vegetables are almost done."
+    },
+    {
+     "pt": "Sirva com iogurte por cima, não misturado.",
+     "en": "Serve with yogurt on top, not stirred in."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Mastava (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Mastava",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-non",
+   "category": "paes-e-salgados",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫓",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Non (pão uzbeque)",
+    "en": "Non (Uzbek bread)"
+   },
+   "description": {
+    "pt": "Pão redondo de borda alta e centro fino carimbado com desenhos, coberto de gergelim.",
+    "en": "Round bread with a raised rim and a thin, stamped centre, sprinkled with sesame."
+   },
+   "culturalContext": {
+    "pt": "O non é o pão do Uzbequistão, assado tradicionalmente nas paredes de um forno de barro (tandir). É tratado com respeito: nunca se coloca virado para baixo nem se joga fora. O centro é marcado com um carimbo chamado chekich.",
+    "en": "Non is the bread of Uzbekistan, traditionally baked on the walls of a clay oven (tandir). It is treated with respect: never placed upside down or thrown away. The centre is marked with a stamp called a chekich."
+   },
+   "ingredients": [
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 320,
+     "note": {
+      "pt": "morna",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 15
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Dissolva o fermento na água morna com o açúcar. Junte a farinha e o sal e sove por 10 minutos. Deixe crescer por 1 hora.",
+     "en": "Dissolve the yeast in the warm water with the sugar. Add the flour and salt and knead for 10 minutes. Let rise for 1 hour."
+    },
+    {
+     "pt": "Divida em 4 bolas, achate em discos de 18 cm, deixando a borda mais grossa.",
+     "en": "Divide into 4 balls and flatten into 18 cm discs, leaving the rim thicker."
+    },
+    {
+     "pt": "Pressione o centro com um garfo formando desenhos, até ficar bem fino.",
+     "en": "Press the centre with a fork in patterns until very thin."
+    },
+    {
+     "pt": "Pincele com leite, polvilhe gergelim e deixe descansar por 15 minutos.",
+     "en": "Brush with milk, sprinkle with sesame and rest for 15 minutes."
+    },
+    {
+     "pt": "Asse a 250 °C por 12 a 15 minutos, até dourar.",
+     "en": "Bake at 250 °C for 12 to 15 minutes, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pressione bem o centro com um garfo para ele não crescer.",
+     "en": "Press the centre well with a fork so it doesn't rise."
+    },
+    {
+     "pt": "Asse em forno no máximo, de preferência sobre uma pedra ou assadeira pré-aquecida.",
+     "en": "Bake at maximum heat, ideally on a preheated stone or tray."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Uzbek cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Uzbek%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-chuchvara",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 50,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Chuchvara",
+    "en": "Chuchvara (Uzbek dumpling soup)"
+   },
+   "description": {
+    "pt": "Pequenos pastéis de cordeiro cozidos e servidos em caldo, com iogurte e endro.",
+    "en": "Small lamb dumplings boiled and served in broth with yogurt and dill."
+   },
+   "culturalContext": {
+    "pt": "A chuchvara é a versão pequena dos pastéis da Ásia Central, parente dos pelmeni russos. No Uzbequistão é servida em caldo ou com iogurte e vinagre.",
+    "en": "Chuchvara is the small version of Central Asian dumplings, related to Russian pelmeni. In Uzbekistan it is served in broth or with yogurt and vinegar."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "cordeiro-moido",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o ovo, a água e o sal e sove até ficar lisa. Descanse por 30 minutos.",
+     "en": "Mix the flour, egg, water and salt and knead until smooth. Rest for 30 minutes."
+    },
+    {
+     "pt": "Misture a carne com a cebola ralada, o cominho, sal e pimenta.",
+     "en": "Mix the meat with the grated onion, cumin, salt and pepper."
+    },
+    {
+     "pt": "Abra a massa fina, corte quadrados de 4 cm, recheie, dobre em triângulo e una as pontas.",
+     "en": "Roll the dough thin, cut 4 cm squares, fill, fold into triangles and join the tips."
+    },
+    {
+     "pt": "Cozinhe no caldo fervendo por 8 minutos depois que subirem.",
+     "en": "Cook in the boiling broth for 8 minutes after they float."
+    },
+    {
+     "pt": "Sirva no caldo com iogurte, endro e pimenta.",
+     "en": "Serve in the broth with yogurt, dill and chilli."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Abra a massa bem fina.",
+     "en": "Roll the dough very thin."
+    },
+    {
+     "pt": "Junte uma pedrinha de gelo ou água ao recheio para ficar suculento.",
+     "en": "Add a little ice or water to the filling so it stays juicy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chuchvara (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Chuchvara",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-kazan-kebab",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥘",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Kazan kebab",
+    "en": "Kazan kebab (Uzbek lamb and potatoes)"
+   },
+   "description": {
+    "pt": "Cordeiro e batatas fritos juntos no caldeirão (kazan) com cominho, servidos com cebola crua.",
+    "en": "Lamb and potatoes fried together in the cauldron (kazan) with cumin, served with raw onion."
+   },
+   "culturalContext": {
+    "pt": "O kazan kebab é feito no kazan, o caldeirão de ferro usado em toda a Ásia Central para o plov. A carne e as batatas fritam na gordura do cordeiro até dourarem.",
+    "en": "Kazan kebab is made in the kazan, the cast-iron cauldron used across Central Asia for plov. The meat and potatoes fry in the lamb fat until golden."
+   },
+   "ingredients": [
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "com osso",
+      "en": "on the bone"
+     }
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o óleo no kazan ou numa panela pesada e doure o cordeiro em pedaços com osso.",
+     "en": "Heat the oil in the kazan or a heavy pot and brown the bone-in lamb pieces."
+    },
+    {
+     "pt": "Tempere com cominho, sal e pimenta, tampe e cozinhe em fogo baixo por 30 minutos.",
+     "en": "Season with cumin, salt and pepper, cover and cook over low heat for 30 minutes."
+    },
+    {
+     "pt": "Junte as batatas em pedaços grandes e frite junto, virando, por 10 minutos.",
+     "en": "Add the potatoes in large pieces and fry together, turning, for 10 minutes."
+    },
+    {
+     "pt": "Tampe e cozinhe por mais 15 minutos, até as batatas ficarem macias.",
+     "en": "Cover and cook 15 more minutes, until the potatoes are tender."
+    },
+    {
+     "pt": "Sirva com cebola em rodelas com vinagre e endro.",
+     "en": "Serve with onion rings in vinegar and dill."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use a gordura do próprio cordeiro para fritar.",
+     "en": "Use the lamb's own fat for frying."
+    },
+    {
+     "pt": "Tampe no fim para a batata cozinhar por dentro.",
+     "en": "Cover at the end so the potatoes cook through."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Uzbek cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Uzbek%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-moshkichiri",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Moshkichiri",
+    "en": "Moshkichiri (Uzbek mung bean rice)"
+   },
+   "description": {
+    "pt": "Arroz cremoso cozido com feijão-mungo, carne, cenoura e cominho, servido com iogurte.",
+    "en": "Creamy rice cooked with mung beans, meat, carrot and cumin, served with yogurt."
+   },
+   "culturalContext": {
+    "pt": "O moshkichiri é um prato caseiro do Uzbequistão, de arroz com feijão-mungo, parente do khichdi do sul da Ásia. É comido no inverno e servido com iogurte (katyk).",
+    "en": "Moshkichiri is a home dish from Uzbekistan, rice with mung beans, related to the khichdi of South Asia. It is eaten in winter and served with yogurt (katyk)."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-mungo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "ou acém",
+      "en": "or beef chuck"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o feijão-mungo em água por 25 minutos, até começar a abrir.",
+     "en": "Cook the mung beans in water for 25 minutes, until they start to split."
+    },
+    {
+     "pt": "Doure a carne no óleo, junte a cebola, a cenoura em tiras e o tomate.",
+     "en": "Brown the meat in the oil, add the onion, carrot strips and tomato."
+    },
+    {
+     "pt": "Adicione o cominho, sal, o feijão com a água do cozimento e o arroz lavado.",
+     "en": "Add the cumin, salt, the beans with their cooking water and the rinsed rice."
+    },
+    {
+     "pt": "Cozinhe tampado em fogo baixo por 25 minutos, mexendo de vez em quando, até ficar cremoso.",
+     "en": "Cook covered over low heat for 25 minutes, stirring now and then, until creamy."
+    },
+    {
+     "pt": "Sirva com iogurte.",
+     "en": "Serve with yogurt."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o feijão-mungo antes, até abrir.",
+     "en": "Cook the mung beans first, until they split."
+    },
+    {
+     "pt": "O prato deve ficar úmido, quase cremoso.",
+     "en": "The dish should be moist, almost creamy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Uzbek cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Uzbek%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-tukhum-barak",
+   "category": "massas",
+   "servings": 4,
+   "prepMinutes": 40,
+   "cookMinutes": 15,
+   "difficulty": "HARD",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Tukhum barak",
+    "en": "Tukhum barak (Uzbek egg dumplings)"
+   },
+   "description": {
+    "pt": "Pastéis cozidos de massa fina recheados com ovo cru batido com leite, servidos com manteiga e iogurte.",
+    "en": "Boiled dumplings of thin dough filled with raw egg whisked with milk, served with butter and yogurt."
+   },
+   "culturalContext": {
+    "pt": "O tukhum barak é uma especialidade de Corásmia (Khorezm), no oeste do Uzbequistão. O recheio líquido de ovo exige técnica para fechar a massa sem vazar.",
+    "en": "Tukhum barak is a speciality of Khorezm in western Uzbekistan. The liquid egg filling takes skill to seal without leaking."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 7,
+     "note": {
+      "pt": "1 na massa e 6 no recheio",
+      "en": "1 in the dough and 6 in the filling"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça uma massa firme com a farinha, o ovo, a água e o sal e descanse por 30 minutos.",
+     "en": "Make a firm dough with the flour, egg, water and salt and rest for 30 minutes."
+    },
+    {
+     "pt": "Bata os ovos com o leite, a manteiga derretida e o sal.",
+     "en": "Whisk the eggs with the milk, melted butter and salt."
+    },
+    {
+     "pt": "Abra a massa bem fina, corte quadrados e dobre em meia-lua, selando as laterais e deixando uma abertura.",
+     "en": "Roll the dough very thin, cut squares and fold into half-moons, sealing the sides and leaving an opening."
+    },
+    {
+     "pt": "Com cuidado, encha com o ovo e sele.",
+     "en": "Carefully fill with the egg and seal."
+    },
+    {
+     "pt": "Cozinhe em água fervendo baixo por 5 minutos e sirva com manteiga e iogurte.",
+     "en": "Cook in gently boiling water for 5 minutes and serve with butter and yogurt."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Feche primeiro as laterais e encha pela abertura, com a massa em pé.",
+     "en": "Seal the sides first and fill through the opening, holding the dough upright."
+    },
+    {
+     "pt": "Cozinhe em água fervendo baixo.",
+     "en": "Cook in gently boiling water."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Uzbek cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Uzbek%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Corásmia",
+    "en": "Khorezm"
+   }
+  },
+  {
+   "id": "uz-shivit-oshi",
+   "category": "massas",
+   "servings": 4,
+   "prepMinutes": 40,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍜",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Shivit oshi",
+    "en": "Shivit oshi (Uzbek green dill noodles)"
+   },
+   "description": {
+    "pt": "Macarrão verde feito com endro, servido com um ensopado de carne e legumes e iogurte.",
+    "en": "Green noodles made with dill, served with a meat and vegetable stew and yogurt."
+   },
+   "culturalContext": {
+    "pt": "O shivit oshi é outro prato de Corásmia: a massa ganha cor verde do endro batido. É servido com um ensopado de carne, batata, cenoura e pimentão, e iogurte por cima.",
+    "en": "Shivit oshi is another Khorezm dish: the noodles turn green from blended dill. It is served with a stew of meat, potato, carrot and pepper, with yogurt on top."
+   },
+   "ingredients": [
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 350,
+     "note": {
+      "pt": "150 ml na massa e 200 ml no ensopado",
+      "en": "150 ml in the dough and 200 ml in the stew"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 350
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "ou carne bovina",
+      "en": "or beef"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 200
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata o endro com a água e faça uma massa com a farinha e o sal. Descanse por 30 minutos.",
+     "en": "Blend the dill with the water and make a dough with the flour and salt. Rest for 30 minutes."
+    },
+    {
+     "pt": "Abra fina, corte em tiras e cozinhe em água salgada por 3 minutos.",
+     "en": "Roll thin, cut into strips and cook in salted water for 3 minutes."
+    },
+    {
+     "pt": "Doure a carne no óleo com a cebola, junte a batata, a cenoura, o pimentão, o tomate e um pouco de água.",
+     "en": "Brown the meat in the oil with the onion, add the potato, carrot, pepper, tomato and a little water."
+    },
+    {
+     "pt": "Cozinhe por 25 minutos, até a carne ficar macia.",
+     "en": "Cook for 25 minutes, until the meat is tender."
+    },
+    {
+     "pt": "Sirva o macarrão com o ensopado e iogurte por cima.",
+     "en": "Serve the noodles with the stew and yogurt on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata o endro com a água para tingir bem a massa.",
+     "en": "Blend the dill with the water to colour the dough well."
+    },
+    {
+     "pt": "Deixe a massa descansar antes de abrir.",
+     "en": "Rest the dough before rolling."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Uzbek cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Uzbek%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Corásmia",
+    "en": "Khorezm"
+   }
+  },
+  {
+   "id": "uz-naryn",
+   "category": "massas",
+   "servings": 6,
+   "prepMinutes": 40,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍜",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Naryn",
+    "en": "Naryn (Uzbek hand-cut noodles with meat)"
+   },
+   "description": {
+    "pt": "Massa fina cortada em fios muito finos misturada com carne cozida em tirinhas e cebola, servida com caldo.",
+    "en": "Thin dough cut into very fine strands mixed with shredded boiled meat and onion, served with broth."
+   },
+   "culturalContext": {
+    "pt": "O naryn é um prato de festa do Uzbequistão e do Cazaquistão, feito tradicionalmente com carne de cavalo. A massa e a carne são cortadas em tiras finíssimas à mão.",
+    "en": "Naryn is a festive dish of Uzbekistan and Kazakhstan, traditionally made with horse meat. The dough and meat are cut into very fine strips by hand."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "em pedaço (tradicionalmente cavalo)",
+      "en": "in a piece (traditionally horse)"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne em água com sal, louro e pimenta por 2 horas. Guarde o caldo.",
+     "en": "Simmer the beef in salted water with bay leaf and pepper for 2 hours. Keep the broth."
+    },
+    {
+     "pt": "Faça uma massa firme com a farinha, o ovo, a água e o sal, abra fina e cozinhe em folhas no caldo por 3 minutos.",
+     "en": "Make a firm dough with the flour, egg, water and salt, roll thin and cook in sheets in the broth for 3 minutes."
+    },
+    {
+     "pt": "Corte a massa e a carne fria em tiras muito finas.",
+     "en": "Cut the dough and the cold meat into very thin strips."
+    },
+    {
+     "pt": "Misture com a cebola fatiada fina e a pimenta-do-reino.",
+     "en": "Mix with the thinly sliced onion and black pepper."
+    },
+    {
+     "pt": "Sirva frio ou morno, com o caldo quente à parte.",
+     "en": "Serve cold or warm, with hot broth on the side."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte a massa e a carne bem fino.",
+     "en": "Cut the dough and meat very thin."
+    },
+    {
+     "pt": "Sirva o caldo à parte, em tigelas.",
+     "en": "Serve the broth separately, in bowls."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Naryn (food) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Naryn%20%28food%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-gumma",
+   "category": "comidas-de-rua",
+   "servings": 12,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Gumma",
+    "en": "Gumma (Uzbek fried pies)"
+   },
+   "description": {
+    "pt": "Pastéis fritos de massa fermentada recheados com batata ou carne, vendidos nos bazares.",
+    "en": "Fried yeast dough pies filled with potato or meat, sold in bazaars."
+   },
+   "culturalContext": {
+    "pt": "A gumma é um lanche de rua do Uzbequistão, vendido nos bazares de Tashkent e Samarcanda, com recheio de batata, carne ou fígado.",
+    "en": "Gumma is a street snack of Uzbekistan, sold in the bazaars of Tashkent and Samarkand, with potato, meat or liver filling."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "morna",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, o fermento, a água morna e o sal e deixe crescer por 1 hora.",
+     "en": "Make the dough with the flour, yeast, warm water and salt and let rise for 1 hour."
+    },
+    {
+     "pt": "Amasse a batata cozida com a cebola refogada, o endro e o sal.",
+     "en": "Mash the boiled potato with the sautéed onion, dill and salt."
+    },
+    {
+     "pt": "Divida a massa, abra discos, recheie e feche em meia-lua.",
+     "en": "Divide the dough, roll discs, fill and fold into half-moons."
+    },
+    {
+     "pt": "Deixe descansar por 15 minutos.",
+     "en": "Rest for 15 minutes."
+    },
+    {
+     "pt": "Frite em óleo a 170 °C até dourar.",
+     "en": "Fry in oil at 170 °C until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Feche bem as bordas.",
+     "en": "Seal the edges well."
+    },
+    {
+     "pt": "Frite em óleo médio para cozinhar a massa por dentro.",
+     "en": "Fry in medium-hot oil so the dough cooks through."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pirozhki (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pirozhki",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-holvaytar",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 5,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍯",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Holvaytar",
+    "en": "Holvaytar (Central Asian flour halva)"
+   },
+   "description": {
+    "pt": "Doce de farinha tostada na manteiga, cozida com calda de açúcar até virar um creme espesso.",
+    "en": "Sweet of flour toasted in butter, cooked with sugar syrup into a thick cream."
+   },
+   "culturalContext": {
+    "pt": "O holvaytar é um doce da Ásia Central servido em datas especiais e preparado em memória de parentes falecidos. É comido quente com chá verde.",
+    "en": "Holvaytar is a Central Asian sweet served on special occasions and prepared in memory of departed relatives. It is eaten hot with green tea."
+   },
+   "ingredients": [
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 40,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Derreta a manteiga e toste a farinha em fogo baixo, mexendo, até ficar dourada.",
+     "en": "Melt the butter and toast the flour over low heat, stirring, until golden."
+    },
+    {
+     "pt": "Ferva a água com o açúcar até dissolver.",
+     "en": "Boil the water with the sugar until dissolved."
+    },
+    {
+     "pt": "Junte a calda quente à farinha aos poucos, mexendo sem parar.",
+     "en": "Add the hot syrup to the flour gradually, stirring constantly."
+    },
+    {
+     "pt": "Cozinhe por 5 minutos, até engrossar e soltar da panela.",
+     "en": "Cook for 5 minutes, until thick and pulling away from the pan."
+    },
+    {
+     "pt": "Sirva quente com nozes e chá verde.",
+     "en": "Serve hot with walnuts and green tea."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste a farinha devagar até ficar dourada.",
+     "en": "Toast the flour slowly until golden."
+    },
+    {
+     "pt": "Junte a calda aos poucos, mexendo, para não empelotar.",
+     "en": "Add the syrup gradually, stirring, so it doesn't go lumpy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Halva (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Halva",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-chalop",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥒",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Chalop",
+    "en": "Chalop (Uzbek cold yoghurt soup)"
+   },
+   "description": {
+    "pt": "Sopa fria de iogurte diluído em água com pepino, rabanete, endro, coentro e cebolinha.",
+    "en": "Cold soup of yoghurt thinned with water, with cucumber, radish, dill, coriander and spring onion."
+   },
+   "culturalContext": {
+    "pt": "O chalop é a sopa fria do verão quente do Uzbequistão, feita com katyk, iogurte local, ou suzma, coalhada escorrida, diluídos em água gelada.",
+    "en": "Chalop is the cold soup of Uzbekistan's hot summer, made with katyk, the local yoghurt, or suzma, strained curd, thinned with iced water."
+   },
+   "ingredients": [
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "gelada",
+      "en": "iced"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "rabanete",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "PINCH",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata o iogurte com a água gelada e o sal até ficar liso.",
+     "en": "Whisk the yoghurt with the iced water and salt until smooth."
+    },
+    {
+     "pt": "Junte o pepino e o rabanete em tiras finas.",
+     "en": "Add the cucumber and radish in thin strips."
+    },
+    {
+     "pt": "Adicione o endro, o coentro e a cebolinha picados.",
+     "en": "Add the chopped dill, coriander and spring onion."
+    },
+    {
+     "pt": "Tempere com pimenta-do-reino e um pouco de pimenta vermelha.",
+     "en": "Season with black pepper and a little red chilli."
+    },
+    {
+     "pt": "Leve à geladeira por 30 minutos e sirva com pão.",
+     "en": "Refrigerate for 30 minutes and serve with bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use água bem gelada.",
+     "en": "Use very cold water."
+    },
+    {
+     "pt": "Sirva com pão non.",
+     "en": "Serve with non bread."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chalop (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Chalop",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-tandir-gosht",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 240,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍖",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Tandir go'sht",
+    "en": "Tandir go'sht (Uzbek slow-roast lamb)"
+   },
+   "description": {
+    "pt": "Pernil ou costela de cordeiro temperado com sal, cominho e pimenta, assado lentamente até soltar do osso.",
+    "en": "Leg or ribs of lamb seasoned with salt, cumin and pepper, slow-roasted until falling off the bone."
+   },
+   "culturalContext": {
+    "pt": "O tandir go'sht é assado no tandir, forno de barro, pendurado em ganchos e lacrado por horas. Em casa, uma versão no forno embrulhada em papel-alumínio chega perto.",
+    "en": "Tandir go'sht is roasted in the tandir, a clay oven, hung from hooks and sealed for hours. At home, a foil-wrapped oven version comes close."
+   },
+   "ingredients": [
+    {
+     "id": "pernil-de-cordeiro",
+     "unit": "G",
+     "qty": 2000
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 8,
+     "note": {
+      "pt": "moído",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 20
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o cordeiro com o sal, o cominho moído, a pimenta e o coentro em pó.",
+     "en": "Season the lamb with the salt, ground cumin, pepper and ground coriander."
+    },
+    {
+     "pt": "Deixe marinar por 2 horas ou de um dia para o outro.",
+     "en": "Marinate for 2 hours or overnight."
+    },
+    {
+     "pt": "Embrulhe em papel-alumínio com a cebola em rodelas e asse a 160 °C por 3 horas e 30 minutos.",
+     "en": "Wrap in foil with the sliced onion and roast at 160 °C for 3 hours 30 minutes."
+    },
+    {
+     "pt": "Abra o papel e asse a 220 °C por 20 minutos para dourar.",
+     "en": "Open the foil and roast at 220 °C for 20 minutes to brown."
+    },
+    {
+     "pt": "Sirva com pão non e cebola crua com vinagre.",
+     "en": "Serve with non bread and raw onion with vinegar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Embrulhe bem para a carne cozinhar no próprio vapor.",
+     "en": "Wrap tightly so the meat cooks in its own steam."
+    },
+    {
+     "pt": "Abra no fim para dourar.",
+     "en": "Unwrap at the end to brown."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Tandoor bread (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Tandoor%20bread",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Samarcanda",
+    "en": "Samarkand"
+   }
+  },
+  {
+   "id": "uz-ugra-osh",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 40,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍜",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Ugra osh",
+    "en": "Ugra osh (Uzbek noodle soup)"
+   },
+   "description": {
+    "pt": "Sopa de macarrão caseiro cortado fino com carne, cenoura, tomate, pimentão e ervas.",
+    "en": "Soup of thin homemade noodles with meat, carrot, tomato, pepper and herbs."
+   },
+   "culturalContext": {
+    "pt": "A ugra osh é uma sopa de macarrão do Uzbequistão e do Tajiquistão, feita com massa cortada à faca bem fina. É comida de casa no inverno.",
+    "en": "Ugra osh is a noodle soup of Uzbekistan and Tajikistan, made with very thin knife-cut dough. It is winter home food."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1800,
+     "note": {
+      "pt": "80 ml na massa e o resto na sopa",
+      "en": "80 ml in the dough and the rest in the soup"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça uma massa firme com a farinha, o ovo, a água e o sal, abra fina e corte em tiras finas.",
+     "en": "Make a firm dough with the flour, egg, water and salt, roll thin and cut into thin strips."
+    },
+    {
+     "pt": "Doure a carne em cubinhos no óleo com a cebola.",
+     "en": "Brown the diced meat in the oil with the onion."
+    },
+    {
+     "pt": "Junte a cenoura, o pimentão e o tomate e refogue.",
+     "en": "Add the carrot, pepper and tomato and sauté."
+    },
+    {
+     "pt": "Adicione a água e cozinhe por 45 minutos.",
+     "en": "Add the water and simmer for 45 minutes."
+    },
+    {
+     "pt": "Junte o macarrão e cozinhe por 5 minutos. Sirva com endro e coentro.",
+     "en": "Add the noodles and cook for 5 minutes. Serve with dill and coriander."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte o macarrão bem fino.",
+     "en": "Cut the noodles very thin."
+    },
+    {
+     "pt": "Cozinhe a massa no caldo só no fim.",
+     "en": "Cook the noodles in the broth only at the end."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Uzbek cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Uzbek%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-patir",
+   "category": "paes-e-salgados",
+   "servings": 6,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫓",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Patir",
+    "en": "Patir (Uzbek layered flatbread)"
+   },
+   "description": {
+    "pt": "Pão redondo uzbeque folhado com gordura, de centro fino e carimbado e borda alta, assado no tandir.",
+    "en": "Round Uzbek bread layered with fat, with a thin stamped centre and raised rim, baked in the tandir."
+   },
+   "culturalContext": {
+    "pt": "O patir é um pão festivo do Uzbequistão, mais rico que o non comum, servido em casamentos e oferecido a hóspedes. O centro é marcado com um carimbo (chekich).",
+    "en": "Patir is a festive Uzbek bread, richer than everyday non, served at weddings and offered to guests. The centre is marked with a stamp (chekich)."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 180,
+     "note": {
+      "pt": "150 ml na massa e 30 ml para pincelar",
+      "en": "150 ml in the dough and 30 ml for brushing"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, o fermento, o leite morno, a água e o sal e deixe crescer por 1 hora.",
+     "en": "Make the dough with the flour, yeast, warm milk, water and salt and let rise for 1 hour."
+    },
+    {
+     "pt": "Abra a massa, pincele manteiga derretida, enrole e torça em espiral. Descanse 15 minutos.",
+     "en": "Roll out, brush with melted butter, roll up and twist into a spiral. Rest 15 minutes."
+    },
+    {
+     "pt": "Abra em discos de 20 cm, com o centro fino e a borda grossa.",
+     "en": "Roll into 20 cm discs, thin in the centre with a thick rim."
+    },
+    {
+     "pt": "Fure o centro com um garfo em desenho, pincele leite e polvilhe gergelim.",
+     "en": "Prick the centre with a fork in a pattern, brush with milk and sprinkle with sesame."
+    },
+    {
+     "pt": "Asse a 240 °C sobre pedra ou assadeira quente por 15 a 20 minutos.",
+     "en": "Bake at 240 °C on a hot stone or tray for 15 to 20 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pincele bem a gordura entre as dobras.",
+     "en": "Brush the fat well between the folds."
+    },
+    {
+     "pt": "Fure bastante o centro para não estufar.",
+     "en": "Prick the centre a lot so it doesn't puff."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Uzbek cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Uzbek%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-moshxorda",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 75,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Moshxo'rda",
+    "en": "Moshxo'rda (Uzbek mung bean and rice soup)"
+   },
+   "description": {
+    "pt": "Sopa espessa de feijão-mungo e arroz com carne, cenoura, cebola e tomate, servida com iogurte e ervas.",
+    "en": "Thick soup of mung beans and rice with meat, carrot, onion and tomato, served with yoghurt and herbs."
+   },
+   "culturalContext": {
+    "pt": "A moshxo'rda é uma sopa caseira do Uzbequistão, feita no outono e no inverno. O feijão-mungo (mosh) é muito usado na cozinha uzbeque, em sopas e pratos de arroz.",
+    "en": "Moshxo'rda is an Uzbek home soup, made in autumn and winter. Mung beans (mosh) are widely used in Uzbek cooking, in soups and rice dishes."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "feijao-mungo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "arroz-curto",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a carne em cubinhos no óleo com a cebola.",
+     "en": "Brown the diced meat in the oil with the onion."
+    },
+    {
+     "pt": "Junte a cenoura e o tomate e refogue.",
+     "en": "Add the carrot and tomato and sauté."
+    },
+    {
+     "pt": "Adicione o feijão-mungo e a água e cozinhe por 40 minutos.",
+     "en": "Add the mung beans and water and cook for 40 minutes."
+    },
+    {
+     "pt": "Junte o arroz, o cominho e o sal e cozinhe por 20 minutos, até engrossar.",
+     "en": "Add the rice, cumin and salt and cook for 20 minutes, until thick."
+    },
+    {
+     "pt": "Sirva com iogurte, endro e coentro.",
+     "en": "Serve with yoghurt, dill and coriander."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o mungo antes do arroz.",
+     "en": "Cook the mung beans before the rice."
+    },
+    {
+     "pt": "Sirva com iogurte (katyk) e endro.",
+     "en": "Serve with yoghurt (katyk) and dill."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Uzbek cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Uzbek%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-kuk-somsa",
+   "category": "paes-e-salgados",
+   "servings": 12,
+   "prepMinutes": 40,
+   "cookMinutes": 25,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌿",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Ko'k somsa",
+    "en": "Ko'k somsa (Uzbek green herb pastries)"
+   },
+   "description": {
+    "pt": "Pastéis assados de massa folhada recheados com ervas verdes (espinafre, endro, coentro, cebolinha) e cebola, da primavera.",
+    "en": "Baked flaky pastries filled with green herbs (spinach, dill, coriander, spring onion) and onion, for spring."
+   },
+   "culturalContext": {
+    "pt": "A ko'k somsa, somsa verde, é feita na primavera no Uzbequistão com as primeiras ervas da estação, sobretudo no Navruz, o Ano-Novo persa, em março.",
+    "en": "Ko'k somsa, green somsa, is made in spring in Uzbekistan with the season's first herbs, especially for Navruz, the Persian New Year in March."
+   },
+   "ingredients": [
+    {
+     "id": "espinafre",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "massa-folhada",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só a gema",
+      "en": "yolk only"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Pique as ervas e o espinafre, salgue e esprema.",
+     "en": "Chop the herbs and spinach, salt and squeeze."
+    },
+    {
+     "pt": "Misture com a cebola picada, o óleo, a pimenta e o sal.",
+     "en": "Mix with the chopped onion, oil, pepper and salt."
+    },
+    {
+     "pt": "Abra a massa e corte quadrados.",
+     "en": "Roll out the pastry and cut squares."
+    },
+    {
+     "pt": "Recheie, feche em triângulos e pincele gema.",
+     "en": "Fill, fold into triangles and brush with yolk."
+    },
+    {
+     "pt": "Asse a 200 °C por 20 a 25 minutos.",
+     "en": "Bake at 200 °C for 20 to 25 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esprema bem as ervas para não molhar a massa.",
+     "en": "Squeeze the herbs well so they don't wet the pastry."
+    },
+    {
+     "pt": "Feche em triângulo.",
+     "en": "Fold into triangles."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Samsa (food) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Samsa%20%28food%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uz-bakhsh",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 90,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Bakhsh",
+    "en": "Bakhsh (Bukharan green plov)"
+   },
+   "description": {
+    "pt": "Plov verde de Bukhara com arroz, carne em cubinhos e muitas ervas, cozido num saco de pano em água.",
+    "en": "Green plov from Bukhara with rice, diced meat and lots of herbs, cooked in a cloth bag in water."
+   },
+   "culturalContext": {
+    "pt": "O bakhsh é um plov verde tradicional da comunidade judaica de Bukhara, preparado na sexta-feira para o Shabat. Era cozido num saco de pano dentro da panela.",
+    "en": "Bakhsh is a traditional green plov of the Jewish community of Bukhara, prepared on Friday for Shabbat. It was cooked in a cloth bag inside the pot."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "arroz-curto",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 700
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte a carne em cubinhos e doure no óleo com a cebola.",
+     "en": "Dice the meat and brown in the oil with the onion."
+    },
+    {
+     "pt": "Junte o coentro e o endro picados e refogue.",
+     "en": "Add the chopped coriander and dill and sauté."
+    },
+    {
+     "pt": "Adicione o arroz lavado, o sal, a pimenta e o cominho e misture.",
+     "en": "Add the rinsed rice, salt, pepper and cumin and mix."
+    },
+    {
+     "pt": "Junte a água quente até cobrir 1 cm acima do arroz.",
+     "en": "Add hot water to 1 cm above the rice."
+    },
+    {
+     "pt": "Tampe e cozinhe em fogo baixíssimo por 1 hora e 15 minutos.",
+     "en": "Cover and cook on the lowest heat for 1 hour 15 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use bastante coentro para a cor verde.",
+     "en": "Use plenty of coriander for the green colour."
+    },
+    {
+     "pt": "Sem saco de pano, cozinhe tampado em fogo baixíssimo.",
+     "en": "Without a cloth bag, cook covered on the lowest heat."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bakhsh (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bakhsh",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Bukhara",
+    "en": "Bukhara"
+   }
+  }
+ ]
+}

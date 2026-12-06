@@ -1,0 +1,3357 @@
+{
+ "country": "CU",
+ "recipes": [
+  {
+   "id": "cu-moros-y-cristianos",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 100,
+   "difficulty": "MEDIUM",
+   "popularity": 60,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Moros y cristianos",
+    "en": "Moros y cristianos"
+   },
+   "description": {
+    "pt": "Arroz e feijão-preto cozidos juntos com sofrito, cominho e louro, no estilo cubano.",
+    "en": "Rice and black beans cooked together with sofrito, cumin and bay leaf, Cuban style."
+   },
+   "culturalContext": {
+    "pt": "O nome quer dizer mouros e cristãos: os mouros são o feijão-preto e os cristãos, o arroz branco, numa alusão ao domínio muçulmano da Península Ibérica e à Reconquista. É a versão cubana de arroz com feijão, comum em toda a América Latina e no Caribe, e se distingue do arroz com feijão servido separado porque os dois cozinham juntos. O congrí é outro nome, mas costuma indicar uma versão parecida, com feijão vermelho, tradicional no leste de Cuba.",
+    "en": "The name means Moors and Christians: the Moors are the black beans and the Christians the white rice, an allusion to Muslim rule in the Iberian Peninsula and the Reconquista. It is the Cuban version of rice and beans, common throughout Latin America and the Caribbean, and differs from rice and beans served separately because the two cook together. Congrí is another name, but it usually refers to a similar version with red beans, traditional in eastern Cuba."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-preto",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "de molho desde a véspera",
+      "en": "soaked since the day before"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500,
+     "note": {
+      "pt": "para cozinhar o feijão",
+      "en": "for cooking the beans"
+     }
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 80,
+     "note": {
+      "pt": "em cubinhos",
+      "en": "finely diced"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "lavado",
+      "en": "rinsed"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Escorra o feijão do molho e cozinhe em 1,5 litro de água com 1 folha de louro por cerca de 1 hora, até ficar macio. Escorra, guardando o caldo.",
+     "en": "Drain the soaked beans and cook them in 1.5 liters of water with 1 bay leaf for about 1 hour, until soft. Drain, keeping the broth."
+    },
+    {
+     "pt": "Numa panela grande, aqueça o azeite e frite o bacon até soltar a gordura.",
+     "en": "In a large pot, heat the olive oil and fry the bacon until it releases its fat."
+    },
+    {
+     "pt": "Junte a cebola, o pimentão e o alho e refogue por 5 minutos. Acrescente o cominho e o orégano.",
+     "en": "Add the onion, bell pepper and garlic and sauté for 5 minutes. Add the cumin and oregano."
+    },
+    {
+     "pt": "Junte o arroz e mexa por 1 minuto. Adicione 600 ml do caldo do feijão, a outra folha de louro e sal.",
+     "en": "Add the rice and stir for 1 minute. Add 600 ml of the bean broth, the other bay leaf and salt."
+    },
+    {
+     "pt": "Acrescente o feijão cozido, mexa, deixe ferver, tampe e cozinhe em fogo baixo por 18 a 20 minutos, até o arroz secar.",
+     "en": "Add the cooked beans, stir, bring to a boil, cover and cook over low heat for 18 to 20 minutes, until the rice is dry."
+    },
+    {
+     "pt": "Desligue, deixe descansar tampado por 10 minutos e solte com um garfo antes de servir.",
+     "en": "Turn off the heat, rest covered for 10 minutes and fluff with a fork before serving."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o feijão de molho de um dia para o outro: o cozimento fica bem mais rápido.",
+     "en": "Soak the beans overnight: they cook much faster."
+    },
+    {
+     "pt": "Use o caldo do cozimento do feijão para cozinhar o arroz: é o que dá cor e sabor.",
+     "en": "Use the bean cooking liquid to cook the rice: it gives color and flavor."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/cu-moros-y-cristianos.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Moros y Cristianos (dish) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Moros_y_Cristianos_(dish)",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "cu-ropa-vieja",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 150,
+   "difficulty": "EASY",
+   "popularity": 55,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥩",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Ropa vieja",
+    "en": "Ropa vieja"
+   },
+   "description": {
+    "pt": "Carne bovina desfiada cozida num molho de tomate, pimentão, vinho e cominho.",
+    "en": "Shredded beef cooked in a sauce of tomato, bell pepper, wine and cumin."
+   },
+   "culturalContext": {
+    "pt": "Ropa vieja quer dizer roupa velha, pelos fios de carne que lembram tecido gasto. O prato tem origem na Espanha, especialmente nas Ilhas Canárias, e chegou a Cuba com imigrantes, onde se tornou um dos pratos nacionais. Acompanha arroz branco, feijão-preto e banana-da-terra frita.",
+    "en": "Ropa vieja means old clothes, after the strands of meat that look like worn cloth. The dish originated in Spain, especially the Canary Islands, and reached Cuba with immigrants, where it became one of the national dishes. It is served with white rice, black beans and fried plantain."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "em um pedaço",
+      "en": "in one piece"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 45
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em tiras",
+      "en": "in strips"
+     }
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em tiras",
+      "en": "in strips"
+     }
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em tiras",
+      "en": "in strips"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "vinho-branco-seco",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "azeitona-verde",
+     "unit": "G",
+     "qty": 60
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne na água com o louro e o sal por 1h30 a 2 horas, até ficar muito macia. Desfie em fios e reserve 250 ml do caldo.",
+     "en": "Cook the beef in the water with the bay leaves and salt for 1 hour 30 minutes to 2 hours, until very tender. Shred into strands and save 250 ml of the broth."
+    },
+    {
+     "pt": "Refogue a cebola, os pimentões e o alho no azeite por 8 minutos.",
+     "en": "Sauté the onion, bell peppers and garlic in the olive oil for 8 minutes."
+    },
+    {
+     "pt": "Junte o cominho, o orégano e o vinho e deixe evaporar por 2 minutos.",
+     "en": "Add the cumin, oregano and wine and let evaporate for 2 minutes."
+    },
+    {
+     "pt": "Acrescente o tomate, o caldo reservado e a carne e cozinhe em fogo baixo por 20 minutos.",
+     "en": "Add the tomato, saved broth and beef and cook over low heat for 20 minutes."
+    },
+    {
+     "pt": "Junte a azeitona e sirva com arroz, feijão-preto e banana-da-terra.",
+     "en": "Add the olives and serve with rice, black beans and plantain."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte a carne no sentido da fibra para os fios ficarem longos.",
+     "en": "Cut the beef along the grain so the strands are long."
+    },
+    {
+     "pt": "Fica ainda melhor no dia seguinte.",
+     "en": "It's even better the next day."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/cu-ropa-vieja.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Ropa vieja (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Ropa_vieja",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "cu-picadillo",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍛",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Picadillo a la habanera",
+    "en": "Picadillo a la habanera"
+   },
+   "description": {
+    "pt": "Carne moída refogada com tomate, azeitonas e passas, servida com arroz e banana frita.",
+    "en": "Ground beef sautéed with tomato, olives and raisins, served with rice and fried plantain."
+   },
+   "culturalContext": {
+    "pt": "O picadillo é um dos pratos caseiros mais comuns de Cuba, feito com carne moída refogada num sofrito de cebola, pimentão e alho, com tomate, azeitonas e passas, que dão o contraste de salgado e doce. É servido com arroz branco, feijão preto e banana-da-terra madura frita.",
+    "en": "Picadillo is one of Cuba's most common home dishes, made with ground beef cooked in a sofrito of onion, bell pepper and garlic, with tomato, olives and raisins, which give the contrast of salty and sweet. It is served with white rice, black beans and fried ripe plantain."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "vinho-branco-seco",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "azeitona-verde",
+     "unit": "G",
+     "qty": 50,
+     "note": {
+      "pt": "fatiadas",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "alcaparras",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "opcional",
+      "en": "optional"
+     },
+     "optional": true
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "cozido, para servir",
+      "en": "cooked, to serve"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola, o pimentão e o alho no azeite por 5 minutos.",
+     "en": "Sauté the onion, bell pepper and garlic in the olive oil for 5 minutes."
+    },
+    {
+     "pt": "Junte a carne e cozinhe, soltando bem, até perder a cor.",
+     "en": "Add the beef and cook, breaking it up well, until it loses its color."
+    },
+    {
+     "pt": "Acrescente o tomate pelado, o vinho, o cominho, o orégano e o sal e cozinhe por 15 minutos.",
+     "en": "Add the canned tomatoes, wine, cumin, oregano and salt and cook for 15 minutes."
+    },
+    {
+     "pt": "Junte as azeitonas, as passas e as alcaparras e cozinhe por mais 5 minutos.",
+     "en": "Add the olives, raisins and capers and cook for 5 more minutes."
+    },
+    {
+     "pt": "Sirva com arroz branco e banana-da-terra frita.",
+     "en": "Serve with white rice and fried plantain."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Refogue bem o sofrito antes de juntar a carne.",
+     "en": "Sauté the sofrito well before adding the meat."
+    },
+    {
+     "pt": "Junte as azeitonas e as passas no fim, para manterem a textura.",
+     "en": "Add the olives and raisins at the end so they keep their texture."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Picadillo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Picadillo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Havana",
+    "en": "Havana"
+   }
+  },
+  {
+   "id": "cu-yuca-con-mojo",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧄",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Yuca con mojo",
+    "en": "Yuca con mojo"
+   },
+   "description": {
+    "pt": "Mandioca cozida e macia regada com mojo quente de alho, laranja azeda e azeite.",
+    "en": "Tender boiled cassava drizzled with hot mojo of garlic, sour orange and olive oil."
+   },
+   "culturalContext": {
+    "pt": "A mandioca com mojo é um acompanhamento clássico da mesa cubana, presente na ceia de Natal (Nochebuena) ao lado do porco assado. O mojo é um molho de muito alho, suco de laranja azeda e azeite quente, que também serve para marinar carnes.",
+    "en": "Cassava with mojo is a classic side on the Cuban table, present at Christmas Eve dinner (Nochebuena) next to roast pork. Mojo is a sauce of plenty of garlic, sour orange juice and hot olive oil, which also serves as a marinade for meats."
+   },
+   "ingredients": [
+    {
+     "id": "mandioca",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 8,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "laranja",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em rodelas finas",
+      "en": "thinly sliced"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a mandioca em água salgada até ficar bem macia, cerca de 25 minutos, e escorra.",
+     "en": "Boil the cassava in salted water until very tender, about 25 minutes, and drain."
+    },
+    {
+     "pt": "Retire a fibra central e arrume numa travessa.",
+     "en": "Remove the central fiber and arrange on a platter."
+    },
+    {
+     "pt": "Amasse o alho com o sal e misture com o suco de laranja e de limão, o cominho e o orégano.",
+     "en": "Mash the garlic with the salt and mix with the orange and lime juices, cumin and oregano."
+    },
+    {
+     "pt": "Aqueça o azeite com a cebola em rodelas por 2 minutos e despeje sobre o alho.",
+     "en": "Heat the olive oil with the sliced onion for 2 minutes and pour over the garlic."
+    },
+    {
+     "pt": "Regue a mandioca com o mojo quente e sirva.",
+     "en": "Drizzle the cassava with the hot mojo and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Despeje o azeite quente sobre o alho na hora de servir: ele perfuma tudo.",
+     "en": "Pour the hot oil over the garlic right before serving: it perfumes everything."
+    },
+    {
+     "pt": "Sem laranja azeda, misture suco de laranja com suco de limão.",
+     "en": "Without sour orange, mix orange juice with lime juice."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Yuca con mojo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Yuca%20con%20mojo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-tostones",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍌",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Tostones",
+    "en": "Tostones"
+   },
+   "description": {
+    "pt": "Rodelas de banana-da-terra verde fritas, amassadas e fritas de novo até ficarem crocantes.",
+    "en": "Green plantain slices fried, flattened and fried again until crispy."
+   },
+   "culturalContext": {
+    "pt": "Os tostones são banana-da-terra verde frita duas vezes, comuns em Cuba, Porto Rico, República Dominicana e em boa parte da América Latina, onde também se chamam patacones. Acompanham carnes, peixes e feijão, ou são comidos como petisco com sal e mojo de alho.",
+    "en": "Tostones are twice-fried green plantains, common in Cuba, Puerto Rico, the Dominican Republic and much of Latin America, where they are also called patacones. They go with meats, fish and beans, or are eaten as a snack with salt and garlic mojo."
+   },
+   "ingredients": [
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "verdes",
+      "en": "green"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes, amassados no azeite, opcional",
+      "en": "cloves, crushed in olive oil, optional"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Descasque as bananas e corte em rodelas de 3 cm.",
+     "en": "Peel the plantains and cut into 3 cm slices."
+    },
+    {
+     "pt": "Frite em óleo médio por 3 minutos de cada lado, até amolecerem, sem dourar.",
+     "en": "Fry in medium-hot oil for 3 minutes per side, until softened, without browning."
+    },
+    {
+     "pt": "Escorra e amasse cada rodela até ficar com 1 cm de espessura.",
+     "en": "Drain and flatten each slice to 1 cm thick."
+    },
+    {
+     "pt": "Frite de novo em óleo bem quente até dourar e ficar crocante.",
+     "en": "Fry again in very hot oil until golden and crispy."
+    },
+    {
+     "pt": "Escorra, polvilhe sal e sirva com alho amassado no azeite, se quiser.",
+     "en": "Drain, sprinkle with salt and serve with garlic crushed in olive oil, if you like."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use banana bem verde: a madura não fica crocante.",
+     "en": "Use very green plantains: ripe ones don't get crispy."
+    },
+    {
+     "pt": "Amasse com o fundo de um copo ou uma tostonera.",
+     "en": "Flatten with the bottom of a glass or a tostonera."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Tostones (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Tostones",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-sandwich-cubano",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥪",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Sándwich cubano",
+    "en": "Cuban sandwich (sándwich cubano)"
+   },
+   "description": {
+    "pt": "Pão prensado na chapa com porco assado no mojo, presunto, queijo suíço, picles e mostarda.",
+    "en": "Bread pressed on a griddle with mojo roast pork, ham, Swiss cheese, pickles and mustard."
+   },
+   "culturalContext": {
+    "pt": "O sanduíche cubano era vendido nos cafés de Havana e foi levado por imigrantes cubanos para Tampa e Miami, na Flórida, no fim do século XIX e no século XX. As duas cidades americanas disputam a receita mais fiel.",
+    "en": "The Cuban sandwich was sold in Havana cafés and was taken by Cuban immigrants to Tampa and Miami, Florida, in the late 19th and 20th centuries. The two American cities argue over the most faithful recipe."
+   },
+   "ingredients": [
+    {
+     "id": "baguete",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "ou pão cubano",
+      "en": "or Cuban bread"
+     }
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "lombo-suino",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "assado no mojo, fatiado",
+      "en": "mojo-roasted, sliced"
+     }
+    },
+    {
+     "id": "presunto",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "queijo-emmental",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "pepino-em-conserva",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "fatiados",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte os pães ao meio no comprimento e passe mostarda nos dois lados.",
+     "en": "Split the breads lengthwise and spread mustard on both sides."
+    },
+    {
+     "pt": "Monte com o porco fatiado, o presunto, o queijo e os picles.",
+     "en": "Layer with the sliced pork, ham, cheese and pickles."
+    },
+    {
+     "pt": "Pincele a parte de fora do pão com manteiga.",
+     "en": "Brush the outside of the bread with butter."
+    },
+    {
+     "pt": "Doure numa chapa ou frigideira, pressionando com outra frigideira pesada, por 3 a 4 minutos de cada lado, até o queijo derreter.",
+     "en": "Cook on a griddle or pan, pressing with another heavy pan, for 3 to 4 minutes per side, until the cheese melts."
+    },
+    {
+     "pt": "Corte na diagonal e sirva quente.",
+     "en": "Cut diagonally and serve hot."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pressione com uma frigideira pesada se não tiver prensa.",
+     "en": "Press with a heavy pan if you don't have a sandwich press."
+    },
+    {
+     "pt": "Use sobras de porco assado no mojo: o sabor cítrico faz diferença.",
+     "en": "Use leftover mojo roast pork: the citrus flavour makes the difference."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cuban sandwich (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cuban%20sandwich",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-vaca-frita",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥩",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Vaca frita",
+    "en": "Vaca frita (crispy shredded beef)"
+   },
+   "description": {
+    "pt": "Carne cozida e desfiada, marinada em limão e alho, frita com cebola até ficar crocante.",
+    "en": "Boiled and shredded beef, marinated in lime and garlic, fried with onion until crisp."
+   },
+   "culturalContext": {
+    "pt": "A vaca frita é prima da ropa vieja: a carne é cozida e desfiada do mesmo jeito, mas depois vai à frigideira até criar bordas crocantes. É servida com arroz branco, feijão preto e banana frita.",
+    "en": "Vaca frita is a cousin of ropa vieja: the beef is cooked and shredded the same way, but then goes into the pan until it gets crispy edges. It is served with white rice, black beans and fried plantain."
+   },
+   "ingredients": [
+    {
+     "id": "fraldinha-fatiada",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "fraldinha em peça",
+      "en": "whole flank steak"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "o suco",
+      "en": "juice"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne em água com metade da cebola, o louro e sal por 1 hora e 30 minutos, até desfiar fácil.",
+     "en": "Simmer the beef in water with half the onion, the bay leaf and salt for 1 hour 30 minutes, until it shreds easily."
+    },
+    {
+     "pt": "Desfie em tiras grossas e misture com o suco de limão, o alho amassado e sal. Deixe por 30 minutos.",
+     "en": "Shred into thick strips and mix with the lime juice, crushed garlic and salt. Leave for 30 minutes."
+    },
+    {
+     "pt": "Aqueça o azeite numa frigideira grande em fogo alto e junte a carne espremida.",
+     "en": "Heat the olive oil in a large pan over high heat and add the squeezed beef."
+    },
+    {
+     "pt": "Frite sem mexer muito até dourar e ficar crocante, cerca de 10 minutos.",
+     "en": "Fry without stirring much until browned and crisp, about 10 minutes."
+    },
+    {
+     "pt": "Junte o restante da cebola em rodelas e cozinhe por mais 3 minutos. Sirva com arroz e feijão.",
+     "en": "Add the rest of the onion in rings and cook 3 more minutes. Serve with rice and beans."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Seque bem a carne desfiada antes de fritar, para dourar e não cozinhar no vapor.",
+     "en": "Dry the shredded beef well before frying so it browns instead of steaming."
+    },
+    {
+     "pt": "Não mexa demais: deixe a carne pegar cor no fundo da frigideira.",
+     "en": "Don't stir too much: let the meat colour on the bottom of the pan."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Vaca frita (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Vaca%20frita",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-boniatillo",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍠",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Boniatillo",
+    "en": "Boniatillo (Cuban sweet potato pudding)"
+   },
+   "description": {
+    "pt": "Doce cremoso de batata-doce com açúcar, canela e casca de limão.",
+    "en": "Creamy sweet potato pudding with sugar, cinnamon and lemon peel."
+   },
+   "culturalContext": {
+    "pt": "O boniatillo é um doce caseiro e antigo de Cuba, feito com boniato, uma batata-doce de polpa clara. É servido frio, polvilhado com canela.",
+    "en": "Boniatillo is an old home-style Cuban dessert made with boniato, a pale-fleshed sweet potato. It is served cold, dusted with cinnamon."
+   },
+   "ingredients": [
+    {
+     "id": "batata-doce",
+     "unit": "G",
+     "qty": 700,
+     "note": {
+      "pt": "de polpa clara",
+      "en": "pale-fleshed"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só a casca",
+      "en": "peel only"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "só as gemas",
+      "en": "yolks only"
+     }
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a batata-doce descascada em água até ficar macia. Escorra e amasse.",
+     "en": "Boil the peeled sweet potato until tender. Drain and mash."
+    },
+    {
+     "pt": "Ferva o açúcar com a água, a canela em pau e a casca de limão por 5 minutos.",
+     "en": "Boil the sugar with the water, cinnamon stick and lemon peel for 5 minutes."
+    },
+    {
+     "pt": "Junte o purê à calda e cozinhe em fogo baixo por 15 minutos, mexendo.",
+     "en": "Add the mash to the syrup and cook over low heat for 15 minutes, stirring."
+    },
+    {
+     "pt": "Fora do fogo, junte as gemas batidas aos poucos e volte ao fogo por 2 minutos, mexendo.",
+     "en": "Off the heat, add the beaten yolks gradually and return to the heat for 2 minutes, stirring."
+    },
+    {
+     "pt": "Retire a canela e a casca, distribua em taças e sirva frio com canela em pó.",
+     "en": "Remove the cinnamon and peel, divide into bowls and serve cold with ground cinnamon."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Passe a batata-doce pela peneira para o doce ficar bem liso.",
+     "en": "Push the sweet potato through a sieve so the pudding is very smooth."
+    },
+    {
+     "pt": "Junte as gemas fora do fogo, aos poucos, para não talharem.",
+     "en": "Add the yolks off the heat, gradually, so they don't curdle."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Boniatillo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Boniatillo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-tamal-en-cazuela",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Tamal en cazuela",
+    "en": "Tamal en cazuela (Cuban corn stew)"
+   },
+   "description": {
+    "pt": "Creme espesso de milho verde ralado cozido com carne de porco e refogado cubano, servido na panela.",
+    "en": "Thick cream of grated fresh corn cooked with pork and Cuban sofrito, served from the pot."
+   },
+   "culturalContext": {
+    "pt": "O tamal en cazuela é a versão cubana do tamal sem a folha: a massa de milho cozinha na panela com o recheio misturado. É comida caseira, feita na época do milho verde.",
+    "en": "Tamal en cazuela is the Cuban version of tamal without the husk: the corn dough cooks in the pot with the filling mixed in. It is home food, made in fresh corn season."
+   },
+   "ingredients": [
+    {
+     "id": "lombo-suino",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "vinho-branco-seco",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "espiga-de-milho",
+     "unit": "UNIT",
+     "qty": 8
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a carne de porco em cubinhos no óleo.",
+     "en": "Brown the diced pork in the oil."
+    },
+    {
+     "pt": "Junte a cebola, o pimentão e o alho, depois o tomate, o cominho, o orégano e o vinho, e cozinhe por 15 minutos.",
+     "en": "Add the onion, pepper and garlic, then the tomato, cumin, oregano and wine, and cook for 15 minutes."
+    },
+    {
+     "pt": "Rale o milho das espigas, bata com a água e coe.",
+     "en": "Grate the corn off the cobs, blend with the water and strain."
+    },
+    {
+     "pt": "Junte o creme de milho ao refogado e cozinhe em fogo baixo por 25 minutos, mexendo sempre, até engrossar.",
+     "en": "Add the corn cream to the sofrito and cook over low heat for 25 minutes, stirring constantly, until thick."
+    },
+    {
+     "pt": "Acerte o sal e sirva quente.",
+     "en": "Adjust the salt and serve hot."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa sem parar depois de juntar o milho, para não grudar.",
+     "en": "Stir constantly once the corn goes in so it doesn't stick."
+    },
+    {
+     "pt": "Use milho bem fresco e leitoso.",
+     "en": "Use very fresh, milky corn."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Tamale (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Tamale",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-pastelitos-de-guayaba",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 20,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥮",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Pastelitos de guayaba",
+    "en": "Pastelitos de guayaba (guava pastries)"
+   },
+   "description": {
+    "pt": "Pasteizinhos de massa folhada recheados com goiabada e cream cheese, polvilhados com açúcar.",
+    "en": "Puff pastry turnovers filled with guava paste and cream cheese, sprinkled with sugar."
+   },
+   "culturalContext": {
+    "pt": "Os pastelitos de guayaba são vendidos nas padarias cubanas da ilha e de Miami, tomados com café cubano. A goiabada com queijo cremoso é uma combinação clássica.",
+    "en": "Pastelitos de guayaba are sold in Cuban bakeries on the island and in Miami, eaten with Cuban coffee. Guava paste with cream cheese is a classic pairing."
+   },
+   "ingredients": [
+    {
+     "id": "massa-folhada",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "goiabada",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "requeijao",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "ou cream cheese",
+      "en": "or cream cheese"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Abra as folhas de massa e corte em 12 quadrados.",
+     "en": "Roll out the pastry sheets and cut into 12 squares."
+    },
+    {
+     "pt": "Coloque um pedaço de goiabada e uma colher de cream cheese no centro de metade dos quadrados.",
+     "en": "Place a piece of guava paste and a spoonful of cream cheese in the centre of half the squares."
+    },
+    {
+     "pt": "Cubra com os outros quadrados e aperte as bordas com um garfo.",
+     "en": "Cover with the other squares and crimp the edges with a fork."
+    },
+    {
+     "pt": "Pincele com ovo e polvilhe açúcar.",
+     "en": "Brush with egg and sprinkle with sugar."
+    },
+    {
+     "pt": "Asse a 200 °C por 20 a 25 minutos, até dourar.",
+     "en": "Bake at 200 °C for 20 to 25 minutes, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mantenha a massa gelada até a hora de assar.",
+     "en": "Keep the pastry cold until baking."
+    },
+    {
+     "pt": "Feche bem as bordas para a goiabada não vazar.",
+     "en": "Seal the edges well so the guava doesn't leak."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pastelito (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pastelito",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-frijoles-negros",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 120,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Frijoles negros cubanos",
+    "en": "Cuban black beans"
+   },
+   "description": {
+    "pt": "Feijão-preto cozido devagar com sofrito de cebola, pimentão e alho, cominho, orégano e um toque de vinagre.",
+    "en": "Black beans slowly cooked with an onion, pepper and garlic sofrito, cumin, oregano and a touch of vinegar."
+   },
+   "culturalContext": {
+    "pt": "O feijão-preto é presença diária na mesa cubana, servido sobre arroz branco ou como sopa espessa. O sofrito e o vinagre no fim dão o sabor característico.",
+    "en": "Black beans are a daily presence on the Cuban table, served over white rice or as a thick soup. The sofrito and the vinegar at the end give the characteristic flavour."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-preto",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "seco, demolhado",
+      "en": "dried, soaked"
+     }
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o feijão demolhado com metade do pimentão e o louro por 1 hora e 30 minutos.",
+     "en": "Cook the soaked beans with half the green pepper and the bay leaf for 1 hour 30 minutes."
+    },
+    {
+     "pt": "Refogue a cebola, o restante do pimentão e o alho no azeite com o cominho e o orégano.",
+     "en": "Sauté the onion, the rest of the pepper and the garlic in the olive oil with the cumin and oregano."
+    },
+    {
+     "pt": "Junte o sofrito ao feijão e cozinhe por mais 20 minutos.",
+     "en": "Add the sofrito to the beans and cook 20 more minutes."
+    },
+    {
+     "pt": "Amasse uma concha de feijão e volte à panela.",
+     "en": "Mash a ladleful of beans and return to the pot."
+    },
+    {
+     "pt": "Junte o vinagre e o açúcar, acerte o sal e sirva com arroz.",
+     "en": "Add the vinegar and sugar, season with salt and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Amasse uma parte do feijão para engrossar o caldo.",
+     "en": "Mash some of the beans to thicken the broth."
+    },
+    {
+     "pt": "Fica melhor no dia seguinte.",
+     "en": "It's even better the next day."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Black bean soup (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Black%20bean%20soup",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-fricase-de-pollo",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 50,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Fricasé de pollo",
+    "en": "Fricasé de pollo (Cuban chicken fricassee)"
+   },
+   "description": {
+    "pt": "Frango ensopado com sofrito, tomate, vinho, batata, azeitonas e passas.",
+    "en": "Chicken stewed with sofrito, tomato, wine, potato, olives and raisins."
+   },
+   "culturalContext": {
+    "pt": "O fricasé de pollo é um ensopado caseiro de Cuba, de origem espanhola e francesa, com o contraste doce e salgado das passas e das azeitonas.",
+    "en": "Fricasé de pollo is a Cuban home stew of Spanish and French origin, with the sweet-salty contrast of raisins and olives."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "laranja",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "vinho-branco-seco",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "azeitona-verde",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Marine o frango com o alho, o suco de laranja e de limão, o cominho e o sal por 30 minutos.",
+     "en": "Marinate the chicken with the garlic, orange and lime juice, cumin and salt for 30 minutes."
+    },
+    {
+     "pt": "Doure o frango no azeite e retire.",
+     "en": "Brown the chicken in the olive oil and remove."
+    },
+    {
+     "pt": "Refogue a cebola e o pimentão, junte o tomate, o vinho e o frango e cozinhe por 20 minutos.",
+     "en": "Sauté the onion and pepper, add the tomato, wine and chicken and cook for 20 minutes."
+    },
+    {
+     "pt": "Adicione a batata, as azeitonas e as passas e cozinhe por mais 25 minutos.",
+     "en": "Add the potato, olives and raisins and cook 25 more minutes."
+    },
+    {
+     "pt": "Sirva com arroz branco.",
+     "en": "Serve with white rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine o frango em laranja-azeda ou limão com alho antes.",
+     "en": "Marinate the chicken in sour orange or lime with garlic first."
+    },
+    {
+     "pt": "Junte as batatas na metade do cozimento.",
+     "en": "Add the potatoes halfway through cooking."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Fricassee (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Fricassee",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-croquetas-de-jamon",
+   "category": "comidas-de-rua",
+   "servings": 20,
+   "prepMinutes": 40,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥖",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Croquetas cubanas de jamón",
+    "en": "Cuban croquetas de jamón (ham croquettes)"
+   },
+   "description": {
+    "pt": "Croquetes cremosos de presunto feitos com bechamel grosso, empanados e fritos.",
+    "en": "Creamy ham croquettes made with thick béchamel, breaded and fried."
+   },
+   "culturalContext": {
+    "pt": "As croquetas são um lanche de padarias e cafés cubanos, herdado da Espanha. Em Miami, são vendidas às dezenas nas ventanitas cubanas, com café.",
+    "en": "Croquetas are a snack of Cuban bakeries and cafés, inherited from Spain. In Miami they are sold by the dozen at Cuban ventanitas, with coffee."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "presunto",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "vinho-branco-seco",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola na manteiga, junte a farinha e cozinhe por 2 minutos.",
+     "en": "Sauté the onion in the butter, add the flour and cook for 2 minutes."
+    },
+    {
+     "pt": "Junte o leite aos poucos, mexendo, até virar um creme bem grosso. Junte o presunto picado, a noz-moscada e o vinho.",
+     "en": "Add the milk gradually, stirring, into a very thick cream. Add the chopped ham, nutmeg and wine."
+    },
+    {
+     "pt": "Espalhe numa travessa, cubra e leve à geladeira por 3 horas.",
+     "en": "Spread in a dish, cover and chill for 3 hours."
+    },
+    {
+     "pt": "Modele cilindros, passe no ovo e na farinha de rosca.",
+     "en": "Shape into cylinders and coat in egg and breadcrumbs."
+    },
+    {
+     "pt": "Frite em óleo a 180 °C até dourar.",
+     "en": "Fry in oil at 180 °C until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a massa na geladeira por pelo menos 3 horas para modelar.",
+     "en": "Chill the mixture for at least 3 hours before shaping."
+    },
+    {
+     "pt": "Empane duas vezes para não abrir na fritura.",
+     "en": "Bread them twice so they don't burst when frying."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Croquette (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Croquette",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-arroz-con-pollo",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 50,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Arroz con pollo a la cubana",
+    "en": "Arroz con pollo a la cubana (Cuban chicken and rice)"
+   },
+   "description": {
+    "pt": "Arroz amarelo cozido com frango, sofrito, cerveja, ervilha e pimentão, servido úmido.",
+    "en": "Yellow rice cooked with chicken, sofrito, beer, peas and bell pepper, served moist."
+   },
+   "culturalContext": {
+    "pt": "O arroz con pollo é um prato de domingo e de festa em Cuba, de origem espanhola. A cerveja no caldo e o arroz úmido (a la chorrera, em algumas famílias) são marcas cubanas.",
+    "en": "Arroz con pollo is a Sunday and festive dish in Cuba, of Spanish origin. Beer in the broth and moist rice (a la chorrera, in some families) are Cuban hallmarks."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "laranja",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pasta-de-urucum",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cerveja",
+     "unit": "ML",
+     "qty": 350
+    },
+    {
+     "id": "caldo-de-galinha",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "ervilha",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Marine o frango com o alho, o suco de laranja e de limão, o cominho e o sal.",
+     "en": "Marinate the chicken with the garlic, orange and lime juice, cumin and salt."
+    },
+    {
+     "pt": "Doure o frango no azeite e reserve.",
+     "en": "Brown the chicken in the olive oil and set aside."
+    },
+    {
+     "pt": "Refogue a cebola e o pimentão, junte o tomate e o urucum.",
+     "en": "Sauté the onion and pepper, add the tomato and annatto."
+    },
+    {
+     "pt": "Volte o frango, junte o arroz, a cerveja e o caldo e cozinhe tampado por 25 minutos.",
+     "en": "Return the chicken, add the rice, beer and stock and cook covered for 25 minutes."
+    },
+    {
+     "pt": "Junte a ervilha, cozinhe por mais 5 minutos e sirva.",
+     "en": "Add the peas, cook 5 more minutes and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine o frango no alho e na laranja-azeda.",
+     "en": "Marinate the chicken in garlic and sour orange."
+    },
+    {
+     "pt": "Sirva com pimentão vermelho em tiras por cima.",
+     "en": "Serve with strips of red pepper on top."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Arroz con pollo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Arroz%20con%20pollo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-ajiaco-criollo",
+   "category": "sopas",
+   "servings": 8,
+   "prepMinutes": 30,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Ajiaco criollo",
+    "en": "Ajiaco criollo (Cuban root vegetable stew)"
+   },
+   "description": {
+    "pt": "Cozido espesso de carnes com mandioca, banana-da-terra, inhame, abóbora, batata-doce e milho.",
+    "en": "Thick stew of meats with cassava, plantain, yam, pumpkin, sweet potato and corn."
+   },
+   "culturalContext": {
+    "pt": "O ajiaco criollo é considerado um dos pratos mais antigos de Cuba, mistura de raízes indígenas, africanas e espanholas. O escritor Fernando Ortiz usou o ajiaco como metáfora da formação do povo cubano.",
+    "en": "Ajiaco criollo is considered one of Cuba's oldest dishes, a mix of Indigenous, African and Spanish roots. Writer Fernando Ortiz used ajiaco as a metaphor for the formation of the Cuban people."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "paleta-suina",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3000
+    },
+    {
+     "id": "espiga-de-milho",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "1 verde e 1 madura",
+      "en": "1 green and 1 ripe"
+     }
+    },
+    {
+     "id": "mandioca",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "inhame",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "batata-doce",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne bovina e a de porco na água por 1 hora.",
+     "en": "Simmer the beef and pork in the water for 1 hour."
+    },
+    {
+     "pt": "Junte o milho, a banana-da-terra verde e a mandioca e cozinhe por 20 minutos.",
+     "en": "Add the corn, green plantain and cassava and cook for 20 minutes."
+    },
+    {
+     "pt": "Adicione o inhame, a batata-doce, a abóbora e a banana madura e cozinhe por 20 minutos.",
+     "en": "Add the yam, sweet potato, pumpkin and ripe plantain and cook for 20 minutes."
+    },
+    {
+     "pt": "Faça um sofrito de cebola, alho, pimentão e cominho e junte ao cozido.",
+     "en": "Make a sofrito of onion, garlic, pepper and cumin and add to the stew."
+    },
+    {
+     "pt": "Amasse alguns pedaços, acerte o sal e sirva com limão.",
+     "en": "Mash a few pieces, season and serve with lime."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte os tubérculos por tempo de cozimento.",
+     "en": "Add the roots in order of cooking time."
+    },
+    {
+     "pt": "Amasse uma parte para engrossar.",
+     "en": "Mash some to thicken."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ajiaco (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ajiaco",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-lechon-asado",
+   "category": "pratos-principais",
+   "servings": 10,
+   "prepMinutes": 20,
+   "cookMinutes": 240,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐖",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Lechón asado",
+    "en": "Lechón asado (Cuban roast pork)"
+   },
+   "description": {
+    "pt": "Pernil de porco marinado em mojo de laranja-azeda, alho e orégano, assado devagar até a pele ficar crocante.",
+    "en": "Pork shoulder marinated in sour orange, garlic and oregano mojo, slow-roasted until the skin crackles."
+   },
+   "culturalContext": {
+    "pt": "O lechón asado é o prato da Nochebuena, a ceia de Natal cubana. Tradicionalmente é um porco inteiro assado num buraco no chão ou numa caixa (caja china).",
+    "en": "Lechón asado is the dish of Nochebuena, Cuban Christmas Eve. Traditionally it is a whole pig roasted in a pit or in a box (caja china)."
+   },
+   "ingredients": [
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 12,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "laranja",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "paleta-suina",
+     "unit": "G",
+     "qty": 3000,
+     "note": {
+      "pt": "com pele",
+      "en": "skin-on"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata o alho com o sal, o orégano e o cominho e misture o suco de laranja e de limão para o mojo.",
+     "en": "Pound the garlic with the salt, oregano and cumin and mix in the orange and lime juice for the mojo."
+    },
+    {
+     "pt": "Fure a carne e marine no mojo de véspera.",
+     "en": "Pierce the meat and marinate in the mojo overnight."
+    },
+    {
+     "pt": "Asse coberto a 160 °C por 3 horas e 30 minutos, regando.",
+     "en": "Roast covered at 160 °C for 3 hours 30 minutes, basting."
+    },
+    {
+     "pt": "Destampe e asse a 220 °C por 30 minutos, até a pele estourar.",
+     "en": "Uncover and roast at 220 °C for 30 minutes, until the skin crackles."
+    },
+    {
+     "pt": "Sirva com moros, yuca con mojo e cebola.",
+     "en": "Serve with moros, yuca con mojo and onion."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine de véspera.",
+     "en": "Marinate overnight."
+    },
+    {
+     "pt": "Aumente o forno no fim para a pele estourar.",
+     "en": "Raise the oven at the end so the skin crackles."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Lechón (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Lech%C3%B3n",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-congri",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Congrí",
+    "en": "Congrí (Cuban red beans and rice)"
+   },
+   "description": {
+    "pt": "Arroz cozido com feijão vermelho, bacon e sofrito de cebola, pimentão e alho.",
+    "en": "Rice cooked with red beans, bacon and a sofrito of onion, pepper and garlic."
+   },
+   "culturalContext": {
+    "pt": "O congrí é do oriente de Cuba e leva feijão vermelho. O moros y cristianos, mais comum em Havana, é feito com feijão-preto.",
+    "en": "Congrí comes from eastern Cuba and uses red beans. Moros y cristianos, more common in Havana, is made with black beans."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-vermelho",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "seco, demolhado",
+      "en": "dried, soaked"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o feijão demolhado até ficar macio e guarde o caldo.",
+     "en": "Cook the soaked beans until tender and keep the broth."
+    },
+    {
+     "pt": "Frite o bacon, junte a cebola, o pimentão, o alho, o cominho e o orégano.",
+     "en": "Fry the bacon, add the onion, pepper, garlic, cumin and oregano."
+    },
+    {
+     "pt": "Adicione o arroz e refogue.",
+     "en": "Add the rice and sauté."
+    },
+    {
+     "pt": "Junte o feijão e o caldo, acerte o sal, tampe e cozinhe em fogo baixo por 20 minutos.",
+     "en": "Add the beans and broth, season, cover and cook over low heat for 20 minutes."
+    },
+    {
+     "pt": "Solte com garfo e sirva.",
+     "en": "Fluff with a fork and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o arroz no caldo do feijão.",
+     "en": "Cook the rice in the bean broth."
+    },
+    {
+     "pt": "Não mexa depois de tampar.",
+     "en": "Don't stir after covering."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Congrí (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Congr%C3%AD",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Oriente cubano",
+    "en": "Eastern Cuba"
+   }
+  },
+  {
+   "id": "cu-flan-cubano",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍮",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Flan cubano",
+    "en": "Flan cubano (Cuban caramel custard)"
+   },
+   "description": {
+    "pt": "Pudim cremoso de ovos, leite condensado e leite evaporado com casca de limão, coberto de caramelo.",
+    "en": "Creamy custard of eggs, condensed milk and evaporated milk with lemon peel, topped with caramel."
+   },
+   "culturalContext": {
+    "pt": "O flan é uma das sobremesas mais comuns de Cuba, de origem espanhola. A versão cubana usa leite condensado e evaporado, comuns na ilha desde o século 20.",
+    "en": "Flan is one of Cuba's most common desserts, of Spanish origin. The Cuban version uses condensed and evaporated milk, common on the island since the 20th century."
+   },
+   "ingredients": [
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 5
+    },
+    {
+     "id": "leite-condensado",
+     "unit": "G",
+     "qty": 395
+    },
+    {
+     "id": "leite-evaporado",
+     "unit": "ML",
+     "qty": 350
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "raspas",
+      "en": "zest"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Derreta o açúcar até virar caramelo e espalhe na forma.",
+     "en": "Melt the sugar into caramel and spread in the tin."
+    },
+    {
+     "pt": "Bata levemente os ovos com o leite condensado, o leite evaporado, a baunilha e as raspas de limão.",
+     "en": "Lightly whisk the eggs with the condensed milk, evaporated milk, vanilla and lemon zest."
+    },
+    {
+     "pt": "Coe sobre o caramelo.",
+     "en": "Strain over the caramel."
+    },
+    {
+     "pt": "Asse em banho-maria a 160 °C por 55 a 60 minutos.",
+     "en": "Bake in a water bath at 160 °C for 55 to 60 minutes."
+    },
+    {
+     "pt": "Esfrie, leve à geladeira e desenforme.",
+     "en": "Cool, chill and unmould."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe em banho-maria em forno baixo.",
+     "en": "Bake in a water bath in a low oven."
+    },
+    {
+     "pt": "Deixe na geladeira por 4 horas antes de desenformar.",
+     "en": "Chill for 4 hours before unmoulding."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Flan (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Flan",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-bistec-de-palomilla",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥩",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Bistec de palomilla",
+    "en": "Bistec de palomilla (Cuban thin steak)"
+   },
+   "description": {
+    "pt": "Bifes finos marinados em alho, limão e cominho, selados e cobertos com cebola refogada e salsinha.",
+    "en": "Thin steaks marinated in garlic, lime and cumin, seared and topped with sautéed onion and parsley."
+   },
+   "culturalContext": {
+    "pt": "O bistec de palomilla é um dos pratos mais pedidos em restaurantes cubanos, em Cuba e em Miami. É servido com arroz branco, feijão-preto e banana frita.",
+    "en": "Bistec de palomilla is one of the most ordered dishes in Cuban restaurants, in Cuba and in Miami. It's served with white rice, black beans and fried plantain."
+   },
+   "ingredients": [
+    {
+     "id": "alcatra",
+     "unit": "G",
+     "qty": 700,
+     "note": {
+      "pt": "em bifes finos",
+      "en": "in thin steaks"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata os bifes até ficarem bem finos.",
+     "en": "Pound the steaks very thin."
+    },
+    {
+     "pt": "Marine com o alho amassado, o suco de limão, o cominho, o sal e a pimenta por 1 hora.",
+     "en": "Marinate with the crushed garlic, lime juice, cumin, salt and pepper for 1 hour."
+    },
+    {
+     "pt": "Sele os bifes no óleo bem quente, 1 minuto de cada lado.",
+     "en": "Sear the steaks in very hot oil, 1 minute per side."
+    },
+    {
+     "pt": "Refogue a cebola em rodelas na mesma frigideira até amaciar.",
+     "en": "Sauté the sliced onion in the same pan until soft."
+    },
+    {
+     "pt": "Cubra os bifes com a cebola e a salsinha e sirva com arroz e feijão-preto.",
+     "en": "Top the steaks with the onion and parsley and serve with rice and black beans."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata bem os bifes para ficarem finos.",
+     "en": "Pound the steaks thin."
+    },
+    {
+     "pt": "Sele em fogo alto, rapidinho.",
+     "en": "Sear over high heat, quickly."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cuban cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cuban%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-papas-rellenas",
+   "category": "comidas-de-rua",
+   "servings": 12,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Papas rellenas",
+    "en": "Papas rellenas (Cuban stuffed potato balls)"
+   },
+   "description": {
+    "pt": "Bolas de purê de batata recheadas com picadillo de carne, empanadas e fritas.",
+    "en": "Balls of mashed potato stuffed with beef picadillo, breaded and fried."
+   },
+   "culturalContext": {
+    "pt": "As papas rellenas são vendidas em cafeterias e janelas de lanche cubanas. O recheio é o picadillo, carne moída com tomate, azeitonas e passas.",
+    "en": "Papas rellenas are sold at Cuban cafeterias and snack windows. The filling is picadillo, minced beef with tomato, olives and raisins."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "azeitona-verde",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 800,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a batata, amasse sem leite e tempere com sal. Esfrie.",
+     "en": "Boil the potatoes, mash without milk and season with salt. Cool."
+    },
+    {
+     "pt": "Refogue a carne com a cebola, o alho, o pimentão, o tomate, o cominho, as azeitonas e as passas até secar. Esfrie.",
+     "en": "Sauté the meat with the onion, garlic, pepper, tomato, cumin, olives and raisins until dry. Cool."
+    },
+    {
+     "pt": "Pegue uma porção de purê, abra na mão, recheie e feche numa bola.",
+     "en": "Take a portion of mash, flatten in your hand, fill and close into a ball."
+    },
+    {
+     "pt": "Passe no ovo e na farinha de rosca e gele por 30 minutos.",
+     "en": "Dip in egg and breadcrumbs and chill for 30 minutes."
+    },
+    {
+     "pt": "Frite em óleo quente até dourar.",
+     "en": "Fry in hot oil until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Gele as bolas antes de fritar para não abrirem.",
+     "en": "Chill the balls before frying so they don't burst."
+    },
+    {
+     "pt": "O purê deve ser firme, sem leite.",
+     "en": "The mash should be firm, without milk."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Papa rellena (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Papa%20rellena",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-natilla",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍮",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Natilla cubana",
+    "en": "Natilla cubana (Cuban custard)"
+   },
+   "description": {
+    "pt": "Creme de leite, gemas, açúcar, canela e limão, cozido até engrossar e polvilhado com canela.",
+    "en": "Custard of milk, yolks, sugar, cinnamon and lime, cooked until thick and dusted with cinnamon."
+   },
+   "culturalContext": {
+    "pt": "A natilla é uma das sobremesas caseiras mais comuns de Cuba, herdada da Espanha. É servida fria em tacinhas, com canela por cima.",
+    "en": "Natilla is one of Cuba's most common home desserts, inherited from Spain. It's served cold in small bowls, with cinnamon on top."
+   },
+   "ingredients": [
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 750
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "a casca",
+      "en": "peel"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "só as gemas",
+      "en": "yolks only"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 180
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva o leite com a canela em pau e a casca de limão.",
+     "en": "Boil the milk with the cinnamon stick and lime peel."
+    },
+    {
+     "pt": "Bata as gemas com o açúcar, o amido e uma pitada de sal.",
+     "en": "Whisk the yolks with the sugar, starch and a pinch of salt."
+    },
+    {
+     "pt": "Junte o leite quente às gemas aos poucos, mexendo.",
+     "en": "Add the hot milk to the yolks gradually, stirring."
+    },
+    {
+     "pt": "Volte ao fogo baixo e cozinhe, mexendo, até engrossar. Junte a baunilha e coe.",
+     "en": "Return to low heat and cook, stirring, until thick. Add the vanilla and strain."
+    },
+    {
+     "pt": "Distribua em tacinhas, gele e polvilhe canela.",
+     "en": "Pour into bowls, chill and dust with cinnamon."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe em fogo baixo, mexendo sempre.",
+     "en": "Cook over low heat, stirring constantly."
+    },
+    {
+     "pt": "Coe para ficar lisa.",
+     "en": "Strain so it's smooth."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Natillas (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Natillas",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-masitas-de-puerco",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐖",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Masitas de puerco fritas",
+    "en": "Masitas de puerco fritas (Cuban fried pork chunks)"
+   },
+   "description": {
+    "pt": "Cubos de porco marinados no mojo de laranja, alho e cominho, cozidos e depois fritos até ficarem crocantes.",
+    "en": "Pork cubes marinated in orange, garlic and cumin mojo, simmered and then fried until crisp."
+   },
+   "culturalContext": {
+    "pt": "As masitas de puerco são servidas em restaurantes cubanos com arroz, feijão-preto e banana frita. A marinada de mojo criollo usa laranja-azeda, que pode ser trocada por laranja com limão.",
+    "en": "Masitas de puerco are served in Cuban restaurants with rice, black beans and fried plantain. The mojo criollo marinade uses sour orange, which can be swapped for orange with lime."
+   },
+   "ingredients": [
+    {
+     "id": "laranja",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "paleta-suina",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "em cubos",
+      "en": "cubed"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o suco de laranja e de limão com o alho amassado, o cominho, o orégano e o sal e marine o porco por 4 horas.",
+     "en": "Mix the orange and lime juice with the crushed garlic, cumin, oregano and salt and marinate the pork for 4 hours."
+    },
+    {
+     "pt": "Cozinhe o porco na marinada com um pouco de água por 40 minutos, até secar.",
+     "en": "Simmer the pork in the marinade with a little water for 40 minutes, until dry."
+    },
+    {
+     "pt": "Frite os cubos no óleo até ficarem dourados e crocantes.",
+     "en": "Fry the cubes in the oil until golden and crisp."
+    },
+    {
+     "pt": "Refogue a cebola em rodelas no mesmo óleo.",
+     "en": "Sauté the sliced onion in the same oil."
+    },
+    {
+     "pt": "Sirva com a cebola por cima, arroz e feijão-preto.",
+     "en": "Serve with the onion on top, rice and black beans."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine por pelo menos 4 horas.",
+     "en": "Marinate for at least 4 hours."
+    },
+    {
+     "pt": "Cozinhe antes de fritar para ficarem macias por dentro.",
+     "en": "Simmer before frying so they're tender inside."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cuban cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cuban%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-cafecito",
+   "category": "bebidas",
+   "servings": 4,
+   "prepMinutes": 5,
+   "cookMinutes": 5,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "☕",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Cafecito cubano",
+    "en": "Cafecito cubano (Cuban coffee)"
+   },
+   "description": {
+    "pt": "Café espresso forte adoçado com uma espuma de açúcar batido com as primeiras gotas do café (espumita).",
+    "en": "Strong espresso sweetened with a foam of sugar whipped with the first drops of coffee (espumita)."
+   },
+   "culturalContext": {
+    "pt": "O cafecito é o café cubano, tomado em xícaras pequenas várias vezes por dia em Cuba e em Miami. A espumita, açúcar batido com o primeiro café, dá a camada clara por cima.",
+    "en": "Cafecito is Cuban coffee, drunk in small cups several times a day in Cuba and Miami. The espumita, sugar whipped with the first coffee, gives the pale layer on top."
+   },
+   "ingredients": [
+    {
+     "id": "cafe-moido",
+     "unit": "G",
+     "qty": 30,
+     "note": {
+      "pt": "torra escura",
+      "en": "dark roast"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 40
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Prepare o café na cafeteira italiana (moka).",
+     "en": "Make the coffee in a stovetop moka pot."
+    },
+    {
+     "pt": "Coloque o açúcar numa jarrinha.",
+     "en": "Put the sugar in a small jug."
+    },
+    {
+     "pt": "Junte as primeiras colheradas de café que saírem e bata com força até virar um creme claro.",
+     "en": "Add the first spoonfuls of coffee that come out and whip hard until it becomes a pale cream."
+    },
+    {
+     "pt": "Despeje o resto do café sobre o creme e misture.",
+     "en": "Pour the rest of the coffee onto the cream and stir."
+    },
+    {
+     "pt": "Sirva em xícaras pequenas, com a espuma por cima.",
+     "en": "Serve in small cups, with the foam on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata o açúcar com pouco café para fazer creme.",
+     "en": "Whip the sugar with a little coffee to make a cream."
+    },
+    {
+     "pt": "Use café de torra escura.",
+     "en": "Use dark-roast coffee."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cuban espresso (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cuban%20espresso",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-arroz-imperial",
+   "category": "pratos-principais",
+   "servings": 8,
+   "prepMinutes": 30,
+   "cookMinutes": 50,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Arroz imperial",
+    "en": "Arroz imperial (Cuban layered chicken rice)"
+   },
+   "description": {
+    "pt": "Camadas de arroz amarelo com frango desfiado ao molho de tomate, maionese e queijo, gratinadas no forno.",
+    "en": "Layers of yellow rice with shredded chicken in tomato sauce, mayonnaise and cheese, baked until golden."
+   },
+   "culturalContext": {
+    "pt": "O arroz imperial é um prato cubano de festas e almoços de família, montado em camadas como uma torta. É feito com arroz com frango de véspera ou preparado na hora.",
+    "en": "Arroz imperial is a Cuban dish for parties and family lunches, layered like a pie. It's made with leftover chicken rice or cooked fresh."
+   },
+   "ingredients": [
+    {
+     "id": "peito-de-frango",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "cozido e desfiado",
+      "en": "cooked and shredded"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "caldo-de-galinha",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "pasta-de-urucum",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "maionese",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "queijo-edam",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue o frango desfiado com a cebola, o alho, o pimentão, o tomate pelado e o cominho.",
+     "en": "Sauté the shredded chicken with the onion, garlic, pepper, peeled tomatoes and cumin."
+    },
+    {
+     "pt": "Cozinhe o arroz no caldo de galinha com o urucum para ficar amarelo.",
+     "en": "Cook the rice in chicken stock with the annatto so it turns yellow."
+    },
+    {
+     "pt": "Numa travessa, faça uma camada de arroz, uma de frango e uma de maionese.",
+     "en": "In a dish, make a layer of rice, one of chicken and one of mayonnaise."
+    },
+    {
+     "pt": "Repita e termine com arroz, maionese e queijo ralado.",
+     "en": "Repeat and finish with rice, mayonnaise and grated cheese."
+    },
+    {
+     "pt": "Gratine a 200 °C por 15 minutos.",
+     "en": "Bake at 200 °C for 15 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Monte em camadas firmes.",
+     "en": "Pack the layers firmly."
+    },
+    {
+     "pt": "Gratine só até o queijo derreter.",
+     "en": "Bake only until the cheese melts."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cuban cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cuban%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cu-frituras-de-malanga",
+   "category": "entradas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🟤",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Frituras de malanga",
+    "en": "Frituras de malanga (Cuban taro fritters)"
+   },
+   "description": {
+    "pt": "Bolinhos fritos de malanga (taioba) ralada com alho, salsinha e sal, crocantes por fora e macios por dentro.",
+    "en": "Fried fritters of grated malanga (taro) with garlic, parsley and salt, crisp outside and soft inside."
+   },
+   "culturalContext": {
+    "pt": "As frituras de malanga são petiscos cubanos de festa e de rua. A malanga é uma raiz muito usada em Cuba, inclusive como primeira comida de bebês.",
+    "en": "Malanga fritters are Cuban party and street snacks. Malanga is a much-used root in Cuba, even as a first food for babies."
+   },
+   "ingredients": [
+    {
+     "id": "inhame",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "ou malanga/taioba",
+      "en": "or malanga/taro"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Descasque e rale a malanga fino.",
+     "en": "Peel and finely grate the malanga."
+    },
+    {
+     "pt": "Misture com o ovo, o alho, a salsinha e o sal.",
+     "en": "Mix with the egg, garlic, parsley and salt."
+    },
+    {
+     "pt": "Aqueça o óleo.",
+     "en": "Heat the oil."
+    },
+    {
+     "pt": "Frite colheradas até dourar, virando.",
+     "en": "Fry spoonfuls until golden, turning."
+    },
+    {
+     "pt": "Escorra e sirva quente com limão.",
+     "en": "Drain and serve hot with lime."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Rale fino e use logo para não escurecer.",
+     "en": "Grate finely and use at once so it doesn't darken."
+    },
+    {
+     "pt": "Frite colheradas pequenas.",
+     "en": "Fry small spoonfuls."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Malanga (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Malanga",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

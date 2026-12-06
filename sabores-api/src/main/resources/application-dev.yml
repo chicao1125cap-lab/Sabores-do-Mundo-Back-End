@@ -1,0 +1,41 @@
+# Desenvolvimento local (fora do Docker): banco e MinIO do docker-compose, chaves de teste.
+# Estas chaves são PÚBLICAS (estão no repositório): nunca use em produção.
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/sabores}
+    username: ${SPRING_DATASOURCE_USERNAME:sabores_app}
+    password: ${SPRING_DATASOURCE_PASSWORD:app-local}
+  flyway:
+    user: ${FLYWAY_USER:sabores_dono}
+    password: ${FLYWAY_PASSWORD:dono-local}
+
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+
+sabores:
+  seguranca:
+    jwt-chave: ZGV2LWp3dC1jaGF2ZS1zby1wYXJhLXRlc3Rlcy0zMmI=
+    cripto-chave: ZGV2LWNyaXB0by1jaGF2ZS1zby1wYXJhLXRlc3RlczE=
+    indice-cego-chave: ZGV2LWluZGljZS1jZWdvLWNoYXZlLXNvLXRlc3RlcyE=
+    cookie-seguro: false
+  cors:
+    origens-permitidas: ${SABORES_CORS_ORIGENS:http://localhost:5173}
+  app:
+    url-front: ${SABORES_URL_FRONT:http://localhost:5173}
+  armazenamento:
+    endpoint: ${S3_ENDPOINT:http://localhost:9000}
+    regiao: us-east-1
+    bucket: ${S3_BUCKET:sabores-fotos}
+    chave-acesso: ${S3_CHAVE_ACESSO:minio-local}
+    chave-secreta: ${S3_CHAVE_SECRETA:minio-local-senha}
+    criar-bucket-se-faltar: true
+  pagamento:
+    provedor: demo
+    webhook-segredo: dev-webhook-segredo-so-local
+  tarefas:
+    segredo: dev-tarefas-segredo-so-local
+  email:
+    modo: log

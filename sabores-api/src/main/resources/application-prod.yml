@@ -1,0 +1,9 @@
+# Produção. Nenhum segredo tem padrão aqui nem no application.yml: faltou variável, não sobe.
+# A ValidacaoDeProducao também recusa subir com provedor demo, e-mail em log, cookie sem Secure ou CORS sem https.
+spring:
+  jpa:
+    show-sql: false
+logging:
+  level:
+    root: WARN
+    br.com.saboresdomundo: INFO

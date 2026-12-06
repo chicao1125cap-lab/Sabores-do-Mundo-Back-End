@@ -1,0 +1,3442 @@
+{
+ "country": "PL",
+ "recipes": [
+  {
+   "id": "pl-pierogi-ruskie",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 60,
+   "cookMinutes": 25,
+   "difficulty": "MEDIUM",
+   "popularity": 75,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Pierogi ruskie",
+    "en": "Pierogi ruskie"
+   },
+   "description": {
+    "pt": "Pastéis cozidos de massa fina recheados com batata, queijo fresco e cebola, finalizados na manteiga.",
+    "en": "Boiled thin-dough dumplings filled with potato, farmer's cheese and onion, finished in butter."
+   },
+   "culturalContext": {
+    "pt": "Pierogi ruskie quer dizer pierogi rutênios (de Rus), e quem não conhece a origem do nome costuma chamá-los de russos por engano. O recheio clássico é de batata, queijo fresco e cebola frita. Já foram comida de camponeses e depois chegaram a todas as classes sociais; são presença central na ceia de Natal polonesa (Wigilia). A origem dos dumplings na Europa é debatida: há quem aponte a China e a Rota da Seda, e a primeira receita polonesa conhecida está num livro de 1682.",
+    "en": "Pierogi ruskie means Ruthenian pierogi (from Rus), and people who don't know the origin of the name often call them Russian by mistake. The classic filling is potato, fresh cheese and fried onion. Once peasant food, they later reached every social class and are central to the Polish Christmas Eve supper (Wigilia). The origin of dumplings in Europe is debated: some point to China and the Silk Road, and the first known Polish recipe is in a 1682 book."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150,
+     "note": {
+      "pt": "morna",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6,
+     "note": {
+      "pt": "mais um pouco para a água do cozimento",
+      "en": "plus a little for the cooking water"
+     }
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "descascada",
+      "en": "peeled"
+     }
+    },
+    {
+     "id": "twarog-ou-ricota",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "esfarelada",
+      "en": "crumbled"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "uma para o recheio e uma para dourar",
+      "en": "one for the filling and one for browning"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "para servir",
+      "en": "to serve"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o sal, o ovo e a água morna e sove por uns 5 minutos até obter uma massa lisa. Cubra e deixe descansar por 30 minutos.",
+     "en": "Mix the flour, salt, egg and warm water and knead for about 5 minutes until smooth. Cover and rest for 30 minutes."
+    },
+    {
+     "pt": "Cozinhe as batatas em água com sal até ficarem macias, escorra e amasse bem. Deixe esfriar um pouco.",
+     "en": "Cook the potatoes in salted water until soft, drain and mash well. Let cool a little."
+    },
+    {
+     "pt": "Pique uma cebola e doure em 20 g de manteiga até ficar macia. Misture com a batata, o queijo esfarelado, sal e pimenta.",
+     "en": "Chop one onion and cook it in 20 g of butter until soft. Mix with the potato, crumbled cheese, salt and pepper."
+    },
+    {
+     "pt": "Abra a massa bem fina numa bancada enfarinhada e corte discos de 7 a 8 cm com um copo.",
+     "en": "Roll the dough very thin on a floured counter and cut 7 to 8 cm discs with a glass."
+    },
+    {
+     "pt": "Coloque uma colher cheia de recheio no centro de cada disco, dobre ao meio e aperte bem as bordas, sem deixar ar dentro.",
+     "en": "Place a heaped spoonful of filling in the center of each disc, fold in half and press the edges well, leaving no air inside."
+    },
+    {
+     "pt": "Cozinhe os pierogi em água fervente com sal, poucos por vez, até boiarem e passarem mais 2 minutos. Escorra com uma escumadeira.",
+     "en": "Cook the pierogi in boiling salted water, a few at a time, until they float, plus 2 minutes. Lift out with a slotted spoon."
+    },
+    {
+     "pt": "Frite a outra cebola, em fatias, no restante da manteiga e doure os pierogi na mesma frigideira. Sirva com a cebola e o creme azedo.",
+     "en": "Fry the other onion, sliced, in the rest of the butter and brown the pierogi in the same pan. Serve with the onion and sour cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Descanse a massa coberta por pelo menos 30 minutos: ela fica elástica e fácil de abrir.",
+     "en": "Rest the dough covered for at least 30 minutes: it becomes elastic and easy to roll."
+    },
+    {
+     "pt": "Cozinhe poucos pierogi por vez, para não grudarem uns nos outros. Sobras podem ser congeladas cruas e cozidas ainda congeladas.",
+     "en": "Cook a few pierogi at a time so they don't stick together. Leftovers can be frozen raw and cooked from frozen."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/pl-pierogi-ruskie.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Pierogi (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Pierogi",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Wikibooks Cookbook — Pierogi I",
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Pierogi",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "pl-bigos",
+   "category": "pratos-principais",
+   "servings": 8,
+   "prepMinutes": 30,
+   "cookMinutes": 180,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Bigos",
+    "en": "Bigos"
+   },
+   "description": {
+    "pt": "Ensopado de caçador com chucrute, repolho, carnes, linguiça, cogumelos secos e ameixas.",
+    "en": "Hunter's stew of sauerkraut, cabbage, meats, sausage, dried mushrooms and prunes."
+   },
+   "culturalContext": {
+    "pt": "O bigos, ensopado do caçador, é considerado um dos pratos nacionais da Polônia. Leva chucrute, repolho e várias carnes e é famoso por melhorar a cada reaquecimento, por isso é feito em grandes panelas por vários dias. Aparece até no poema épico Pan Tadeusz, de Adam Mickiewicz.",
+    "en": "Bigos, hunter's stew, is considered one of Poland's national dishes. It has sauerkraut, cabbage and several meats and is famous for getting better with every reheating, so it is made in large pots over several days. It even appears in the epic poem Pan Tadeusz by Adam Mickiewicz."
+   },
+   "ingredients": [
+    {
+     "id": "chucrute",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "escorrido",
+      "en": "drained"
+     }
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "fatiado",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "paleta-suina",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "em cubos",
+      "en": "cubed"
+     }
+    },
+    {
+     "id": "linguica-calabresa",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em rodelas",
+      "en": "sliced into rounds"
+     }
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "em cubos",
+      "en": "diced"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "cogumelo-seco",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "hidratados em 200 ml de água",
+      "en": "soaked in 200 ml of water"
+     }
+    },
+    {
+     "id": "ameixa-seca",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "vinho-tinto-seco",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 2,
+     "note": {
+      "pt": "em grãos",
+      "en": "whole berries"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure o bacon, junte a carne e a linguiça e doure. Acrescente a cebola e refogue por 5 minutos.",
+     "en": "Brown the bacon, add the pork and sausage and brown. Add the onion and sauté for 5 minutes."
+    },
+    {
+     "pt": "Junte o chucrute, o repolho, os cogumelos picados com a água, as ameixas, o extrato, o louro, a pimenta e a água.",
+     "en": "Add the sauerkraut, cabbage, chopped mushrooms with their water, prunes, tomato paste, bay leaves, allspice and water."
+    },
+    {
+     "pt": "Tampe e cozinhe em fogo baixo por 2 horas, mexendo de vez em quando.",
+     "en": "Cover and cook over low heat for 2 hours, stirring now and then."
+    },
+    {
+     "pt": "Adicione o vinho e cozinhe por mais 30 minutos sem tampa.",
+     "en": "Add the wine and cook for 30 more minutes uncovered."
+    },
+    {
+     "pt": "Acerte o sal. Sirva com pão de centeio ou batatas.",
+     "en": "Adjust the salt. Serve with rye bread or potatoes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Prepare com um ou dois dias de antecedência e reaqueça: fica muito melhor.",
+     "en": "Make it one or two days ahead and reheat: it's much better."
+    },
+    {
+     "pt": "Use a água de hidratar os cogumelos no ensopado.",
+     "en": "Use the mushroom soaking water in the stew."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/pl-bigos.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Bigos (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Bigos",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "pl-golabki",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 40,
+   "cookMinutes": 90,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥬",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Gołąbki",
+    "en": "Gołąbki"
+   },
+   "description": {
+    "pt": "Folhas de repolho recheadas com carne e arroz, cozidas em molho de tomate.",
+    "en": "Cabbage leaves stuffed with meat and rice, simmered in tomato sauce."
+   },
+   "culturalContext": {
+    "pt": "Gołąbki quer dizer pombinhos, embora não levem pombo: o nome viria do formato. São folhas de repolho recheadas com carne moída e arroz ou cevadinha, um prato presente em toda a Europa Central e do Leste, com versões vizinhas como o sarma. Na Polônia aparecem em festas, casamentos e na mesa do dia a dia.",
+    "en": "Gołąbki means little pigeons, though they contain no pigeon: the name would come from their shape. They are cabbage leaves stuffed with ground meat and rice or barley, a dish found all over Central and Eastern Europe, with neighboring versions such as sarma. In Poland they appear at parties, weddings and on everyday tables."
+   },
+   "ingredients": [
+    {
+     "id": "repolho",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "grande",
+      "en": "large"
+     }
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "carne-suina-moida",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "meio cozido",
+      "en": "half-cooked"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada e refogada",
+      "en": "chopped and sautéed"
+     }
+    },
+    {
+     "id": "manjerona-seca",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Escalde o repolho em água fervente e solte 12 folhas grandes. Raspe as nervuras grossas.",
+     "en": "Blanch the cabbage in boiling water and remove 12 large leaves. Shave the thick ribs."
+    },
+    {
+     "pt": "Misture as carnes com o arroz meio cozido, a cebola refogada, a manjerona, o sal e a pimenta.",
+     "en": "Mix the meats with the half-cooked rice, sautéed onion, marjoram, salt and pepper."
+    },
+    {
+     "pt": "Coloque uma porção de recheio em cada folha, dobre as laterais e enrole.",
+     "en": "Place a portion of filling on each leaf, fold in the sides and roll up."
+    },
+    {
+     "pt": "Arrume os rolinhos numa panela forrada com folhas que sobraram, cubra com o tomate pelado amassado e o caldo.",
+     "en": "Arrange the rolls in a pot lined with the leftover leaves, cover with the crushed canned tomatoes and the stock."
+    },
+    {
+     "pt": "Tampe e cozinhe em fogo baixo por 1h15. Sirva com o molho.",
+     "en": "Cover and cook over low heat for 1 hour 15 minutes. Serve with the sauce."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Escalde o repolho inteiro e vá soltando as folhas conforme amolecem.",
+     "en": "Blanch the whole cabbage and peel off the leaves as they soften."
+    },
+    {
+     "pt": "Raspe a nervura grossa de cada folha para enrolar com facilidade.",
+     "en": "Shave the thick rib of each leaf so it rolls easily."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Gołąbki (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Go%C5%82%C4%85bki",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-kotlet-schabowy",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍖",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kotlet schabowy",
+    "en": "Kotlet schabowy"
+   },
+   "description": {
+    "pt": "Bife de lombo de porco empanado e frito, servido com batata e salada de pepino com creme azedo.",
+    "en": "Breaded fried pork loin cutlet, served with potatoes and cucumber salad with sour cream."
+   },
+   "culturalContext": {
+    "pt": "O kotlet schabowy é o prato de almoço de domingo mais clássico da Polônia, parente do schnitzel austríaco, mas feito com lombo de porco. Aparece em livros de receitas poloneses desde o século XIX. O acompanhamento tradicional é batata cozida com endro e mizeria, uma salada de pepino com creme azedo.",
+    "en": "Kotlet schabowy is Poland's most classic Sunday lunch, related to the Austrian schnitzel but made with pork loin. It has appeared in Polish cookbooks since the 19th century. The traditional sides are boiled potatoes with dill and mizeria, a cucumber salad with sour cream."
+   },
+   "ingredients": [
+    {
+     "id": "lombo-suino",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "em 4 bifes",
+      "en": "in 4 steaks"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "cozida",
+      "en": "boiled"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata os bifes de lombo até ficarem finos e tempere com sal e pimenta.",
+     "en": "Pound the loin steaks thin and season with salt and pepper."
+    },
+    {
+     "pt": "Passe na farinha, no ovo batido e na farinha de rosca.",
+     "en": "Dredge in flour, beaten egg and breadcrumbs."
+    },
+    {
+     "pt": "Frite em óleo quente por 3 a 4 minutos de cada lado, até dourar.",
+     "en": "Fry in hot oil for 3 to 4 minutes per side, until golden."
+    },
+    {
+     "pt": "Para a mizeria, fatie o pepino fino, salgue, espere 10 minutos, escorra e misture com o creme azedo e metade do endro.",
+     "en": "For the mizeria, thinly slice the cucumber, salt it, wait 10 minutes, drain and mix with the sour cream and half the dill."
+    },
+    {
+     "pt": "Sirva com a batata cozida polvilhada com o resto do endro e a mizeria.",
+     "en": "Serve with the boiled potatoes sprinkled with the rest of the dill and the mizeria."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata a carne até ficar com meio centímetro: ela frita por igual.",
+     "en": "Pound the meat to half a centimeter: it fries evenly."
+    },
+    {
+     "pt": "Faça a mizeria antes e escorra a água do pepino.",
+     "en": "Make the mizeria first and drain the cucumber's water."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kotlet schabowy (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kotlet%20schabowy",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-paczki",
+   "category": "sobremesas",
+   "servings": 16,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "HARD",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍩",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Pączki",
+    "en": "Pączki"
+   },
+   "description": {
+    "pt": "Sonhos fritos de massa rica com gemas, recheados com geleia e polvilhados com açúcar.",
+    "en": "Rich fried doughnuts made with egg yolks, filled with jam and dusted with sugar."
+   },
+   "culturalContext": {
+    "pt": "Os pączki são o doce do Tłusty Czwartek, a Quinta-feira Gorda antes da Quaresma, quando os poloneses comem milhões deles. A massa é mais rica que a de um sonho comum, com muitas gemas, e um pouco de aguardente ajuda a absorver menos óleo. O recheio tradicional é geleia de pétalas de rosa.",
+    "en": "Pączki are the treat of Tłusty Czwartek, Fat Thursday before Lent, when Poles eat millions of them. The dough is richer than a regular doughnut, with many egg yolks, and a little spirit helps it absorb less oil. The traditional filling is rose petal jam."
+   },
+   "ingredients": [
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 25
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 250,
+     "note": {
+      "pt": "morno",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "só as gemas",
+      "en": "yolks only"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "aguardente",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 80,
+     "note": {
+      "pt": "derretida",
+      "en": "melted"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1500,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "geleia-de-framboesa",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "ou geleia de rosa",
+      "en": "or rose jam"
+     }
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 30
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o fermento com o leite morno e uma colher de açúcar e espere espumar.",
+     "en": "Mix the yeast with the warm milk and a spoonful of sugar and wait until foamy."
+    },
+    {
+     "pt": "Bata as gemas com o restante do açúcar, junte a farinha, o fermento, o sal e a aguardente e sove, acrescentando a manteiga derretida, até a massa soltar das mãos.",
+     "en": "Beat the yolks with the rest of the sugar, add the flour, yeast, salt and spirit and knead, adding the melted butter, until the dough comes away from your hands."
+    },
+    {
+     "pt": "Deixe crescer até dobrar. Abra com 1,5 cm, corte discos de 7 cm e deixe crescer por mais 30 minutos.",
+     "en": "Let rise until doubled. Roll out to 1.5 cm, cut 7 cm rounds and let rise for 30 more minutes."
+    },
+    {
+     "pt": "Frite em óleo a 170 °C por 2 a 3 minutos de cada lado. Escorra.",
+     "en": "Fry in oil at 170 °C for 2 to 3 minutes per side. Drain."
+    },
+    {
+     "pt": "Recheie com a geleia usando um saco de confeitar e polvilhe açúcar de confeiteiro.",
+     "en": "Fill with the jam using a piping bag and dust with powdered sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Frite em óleo a 170 °C: mais quente, queima por fora e fica crua por dentro.",
+     "en": "Fry in oil at 170 °C: any hotter and they burn outside and stay raw inside."
+    },
+    {
+     "pt": "A faixa clara em volta do pączek é sinal de boa fritura.",
+     "en": "The pale band around the pączek is a sign of good frying."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pączki (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=P%C4%85czki",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-zurek",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 40,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Żurek",
+    "en": "Żurek (Polish sour rye soup)"
+   },
+   "description": {
+    "pt": "Sopa azeda de fermentado de centeio com linguiça branca, batata, ovo cozido e manjerona.",
+    "en": "Sour soup of fermented rye with white sausage, potato, boiled egg and marjoram."
+   },
+   "culturalContext": {
+    "pt": "O żurek é uma das sopas mais antigas da Polônia e não pode faltar na Páscoa, quando costuma ser servido com ovos e linguiça branca, às vezes dentro de um pão. O sabor azedo vem do zakwas, um fermentado de farinha de centeio.",
+    "en": "Żurek is one of Poland's oldest soups and a must at Easter, when it is usually served with eggs and white sausage, sometimes in a bread bowl. Its sour taste comes from zakwas, a fermented rye flour starter."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-centeio",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "integral",
+      "en": "wholemeal"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "salsicha-de-porco",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "linguiça branca (biała kiełbasa)",
+      "en": "white sausage (biała kiełbasa)"
+     }
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "manjerona-seca",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "raiz-forte",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "cozidos",
+      "en": "hard-boiled"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Fermentado (com 5 dias de antecedência): misture a farinha de centeio, 2 dentes de alho e 500 ml de água morna num pote, cubra com pano e deixe em local morno, mexendo uma vez por dia, até ficar azedo.",
+     "en": "Starter (5 days ahead): mix the rye flour, 2 garlic cloves and 500 ml of warm water in a jar, cover with a cloth and keep somewhere warm, stirring once a day, until sour."
+    },
+    {
+     "pt": "Cozinhe as linguiças em 1,5 litro de água com o louro e a pimenta-da-jamaica por 20 minutos. Retire e fatie.",
+     "en": "Simmer the sausages in 1.5 litres of water with the bay leaf and allspice for 20 minutes. Remove and slice."
+    },
+    {
+     "pt": "No caldo, cozinhe as batatas em cubos e a cebola refogada no bacon por 15 minutos.",
+     "en": "In the broth, cook the diced potatoes and the onion sautéed in the bacon for 15 minutes."
+    },
+    {
+     "pt": "Junte o fermentado coado, o alho restante amassado e a manjerona e deixe ferver por 5 minutos.",
+     "en": "Add the strained starter, the remaining crushed garlic and the marjoram and boil for 5 minutes."
+    },
+    {
+     "pt": "Volte as linguiças, tempere com raiz-forte, sal e pimenta e sirva com metades de ovo cozido.",
+     "en": "Return the sausages, season with horseradish, salt and pepper and serve with halved boiled eggs."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "O fermentado leva de 4 a 5 dias. Prepare com antecedência ou use zakwas pronto.",
+     "en": "The starter takes 4 to 5 days. Make it ahead or use ready-made zakwas."
+    },
+    {
+     "pt": "Prove antes de salgar: o fermentado e a linguiça já trazem sal.",
+     "en": "Taste before salting: the starter and sausage are already salty."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Żurek (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=%C5%BBurek",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-rosol",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 150,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍜",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Rosół",
+    "en": "Rosół (Polish chicken broth)"
+   },
+   "description": {
+    "pt": "Caldo claro de frango cozido devagar com legumes e servido com macarrão fino.",
+    "en": "Clear chicken broth simmered slowly with vegetables and served with thin noodles."
+   },
+   "culturalContext": {
+    "pt": "O rosół é o almoço de domingo de muitas famílias polonesas e é considerado remédio para gripe. O caldo deve ficar límpido, por isso nunca ferve forte.",
+    "en": "Rosół is Sunday lunch for many Polish families and is considered a cure for colds. The broth must stay clear, so it never boils hard."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3000
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "salsao",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "talos",
+      "en": "stalks"
+     }
+    },
+    {
+     "id": "alho-poro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "aletria",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Coloque o frango em água fria e aqueça devagar, tirando a espuma que subir.",
+     "en": "Put the chicken in cold water and heat slowly, skimming off the foam."
+    },
+    {
+     "pt": "Toste a cebola cortada ao meio, com casca, numa frigideira seca até escurecer.",
+     "en": "Char the halved onion, skin on, in a dry pan until dark."
+    },
+    {
+     "pt": "Junte ao caldo a cebola, a cenoura, o salsão, o alho-poró, o louro e a pimenta-da-jamaica. Cozinhe em fogo mínimo por 2 horas e 30 minutos.",
+     "en": "Add the onion, carrot, celery, leek, bay leaf and allspice to the broth. Simmer on the lowest heat for 2 hours 30 minutes."
+    },
+    {
+     "pt": "Coe, tempere com sal e pimenta e cozinhe o macarrão à parte.",
+     "en": "Strain, season with salt and pepper and cook the noodles separately."
+    },
+    {
+     "pt": "Sirva o caldo sobre o macarrão, com a cenoura em rodelas e salsinha picada.",
+     "en": "Serve the broth over the noodles, with sliced carrot and chopped parsley."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mantenha o caldo apenas tremendo: fervura forte deixa o caldo turvo.",
+     "en": "Keep the broth barely trembling: a hard boil makes it cloudy."
+    },
+    {
+     "pt": "Tostar a cebola com casca na chapa dá cor dourada ao caldo.",
+     "en": "Charring the onion in its skin gives the broth a golden colour."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Rosół (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ros%C3%B3%C5%82",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-sernik",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 30,
+   "cookMinutes": 70,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍰",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Sernik",
+    "en": "Sernik (Polish cheesecake)"
+   },
+   "description": {
+    "pt": "Torta assada de queijo twaróg com baunilha e limão sobre base de biscoito.",
+    "en": "Baked cheesecake of twaróg cheese with vanilla and lemon on a biscuit base."
+   },
+   "culturalContext": {
+    "pt": "O sernik é presença certa nas festas polonesas, sobretudo na Páscoa e no Natal. É feito com twaróg, um queijo fresco ácido, o que o deixa mais leve que o cheesecake americano.",
+    "en": "Sernik is a fixture at Polish celebrations, especially Easter and Christmas. It is made with twaróg, a tangy fresh cheese, which makes it lighter than American cheesecake."
+   },
+   "ingredients": [
+    {
+     "id": "biscoito-maisena",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "twarog-ou-ricota",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 5
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 10
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só as raspas",
+      "en": "zest only"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Triture os biscoitos, misture com 50 g de manteiga derretida e forre o fundo de uma forma de 24 cm.",
+     "en": "Crush the biscuits, mix with 50 g of melted butter and press into the bottom of a 24 cm pan."
+    },
+    {
+     "pt": "Bata o queijo até ficar liso. Junte o restante da manteiga amolecida, o açúcar, os ovos um a um, o amido, a baunilha e as raspas de limão.",
+     "en": "Beat the cheese until smooth. Add the rest of the softened butter, the sugar, the eggs one at a time, the cornstarch, vanilla and lemon zest."
+    },
+    {
+     "pt": "Despeje sobre a base.",
+     "en": "Pour over the base."
+    },
+    {
+     "pt": "Asse a 160 °C por cerca de 1 hora e 10 minutos, até as bordas firmarem e o centro ainda tremer levemente.",
+     "en": "Bake at 160 °C for about 1 hour 10 minutes, until the edges are set and the centre still wobbles slightly."
+    },
+    {
+     "pt": "Deixe esfriar no forno e depois na geladeira por pelo menos 4 horas.",
+     "en": "Cool in the oven and then in the fridge for at least 4 hours."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Passe o queijo pela peneira ou bata no processador para a torta ficar lisa.",
+     "en": "Press the cheese through a sieve or blend it so the cake is smooth."
+    },
+    {
+     "pt": "Deixe esfriar dentro do forno com a porta entreaberta, para não rachar.",
+     "en": "Let it cool inside the oven with the door ajar so it doesn't crack."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sernik (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sernik",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-kopytka",
+   "category": "massas",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kopytka",
+    "en": "Kopytka (Polish potato dumplings)"
+   },
+   "description": {
+    "pt": "Nhoques poloneses de batata em forma de losango, servidos com manteiga, cebola e bacon.",
+    "en": "Diamond-shaped Polish potato dumplings served with butter, onion and bacon."
+   },
+   "culturalContext": {
+    "pt": "Kopytka quer dizer cascos pequenos, pelo formato dos nhoques cortados na diagonal. São um prato simples da Polônia, servidos como acompanhamento de carnes com molho ou sozinhos, com torresmo.",
+    "en": "Kopytka means little hooves, for the diagonal-cut shape. They are a simple Polish dish, served as a side with meat in sauce or on their own with crackling."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "cozida e fria",
+      "en": "boiled and cold"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Amasse as batatas cozidas e frias.",
+     "en": "Mash the cold boiled potatoes."
+    },
+    {
+     "pt": "Junte o ovo, a farinha e o sal e amasse rapidamente até formar uma massa macia.",
+     "en": "Add the egg, flour and salt and knead quickly into a soft dough."
+    },
+    {
+     "pt": "Faça rolos de 2 cm e corte na diagonal, formando losangos.",
+     "en": "Roll into 2 cm ropes and cut diagonally into diamonds."
+    },
+    {
+     "pt": "Cozinhe em água com sal até subirem e mais 2 minutos.",
+     "en": "Cook in salted water until they float plus 2 minutes."
+    },
+    {
+     "pt": "Doure a cebola e o bacon na manteiga e sirva por cima.",
+     "en": "Brown the onion and bacon in the butter and spoon over."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use batata cozida e bem fria, de preferência da véspera.",
+     "en": "Use cooked potato that is very cold, ideally from the day before."
+    },
+    {
+     "pt": "Junte farinha só até a massa parar de grudar.",
+     "en": "Add flour only until the dough stops sticking."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kopytka (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kopytka",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-mizeria",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥒",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Mizeria",
+    "en": "Mizeria (Polish cucumber salad)"
+   },
+   "description": {
+    "pt": "Salada de pepino em fatias finas com creme azedo, endro e uma pitada de açúcar.",
+    "en": "Thinly sliced cucumber salad with sour cream, dill and a pinch of sugar."
+   },
+   "culturalContext": {
+    "pt": "A mizeria é a salada de pepino da Polônia, servida no verão com batatas novas e costeleta empanada (kotlet schabowy). Uma das histórias liga o nome à rainha Bona Sforza, saudosa da Itália.",
+    "en": "Mizeria is Poland's cucumber salad, served in summer with new potatoes and breaded pork cutlet (kotlet schabowy). One story links the name to Queen Bona Sforza, homesick for Italy."
+   },
+   "ingredients": [
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Fatie os pepinos bem finos, salgue e deixe escorrer por 15 minutos. Esprema levemente.",
+     "en": "Slice the cucumbers very thin, salt and drain for 15 minutes. Squeeze lightly."
+    },
+    {
+     "pt": "Misture o creme azedo com o endro, o açúcar, o vinagre e pimenta.",
+     "en": "Mix the sour cream with the dill, sugar, vinegar and pepper."
+    },
+    {
+     "pt": "Junte os pepinos e misture.",
+     "en": "Add the cucumbers and toss."
+    },
+    {
+     "pt": "Sirva gelada.",
+     "en": "Serve chilled."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Salgue o pepino e escorra a água antes de temperar, para a salada não ficar aguada.",
+     "en": "Salt the cucumber and drain the water before dressing so the salad isn't watery."
+    },
+    {
+     "pt": "Faça pouco antes de servir.",
+     "en": "Make it shortly before serving."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Mizeria (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Mizeria",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-zapiekanka",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥖",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Zapiekanka",
+    "en": "Zapiekanka (Polish open baguette)"
+   },
+   "description": {
+    "pt": "Meia baguete gratinada com cogumelos refogados e queijo, coberta com ketchup.",
+    "en": "Half baguette grilled with sautéed mushrooms and cheese, topped with ketchup."
+   },
+   "culturalContext": {
+    "pt": "A zapiekanka surgiu na Polônia nos anos 1970, como lanche barato no período comunista, e virou a comida de rua mais famosa do país. A praça Nowy, em Cracóvia, é conhecida pelas suas barracas.",
+    "en": "Zapiekanka appeared in Poland in the 1970s as a cheap snack in the communist era and became the country's most famous street food. Plac Nowy in Kraków is known for its stalls."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "champignon",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "baguete",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "queijo-mussarela",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "ketchup",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola e os cogumelos fatiados na manteiga até a água evaporar. Tempere com sal e pimenta.",
+     "en": "Sauté the onion and sliced mushrooms in the butter until the water evaporates. Season with salt and pepper."
+    },
+    {
+     "pt": "Corte as baguetes ao meio no comprimento e na largura.",
+     "en": "Cut the baguettes in half lengthwise and crosswise."
+    },
+    {
+     "pt": "Espalhe os cogumelos sobre o pão e cubra com o queijo ralado.",
+     "en": "Spread the mushrooms on the bread and cover with the grated cheese."
+    },
+    {
+     "pt": "Asse a 220 °C por 10 a 12 minutos, até o queijo derreter e dourar.",
+     "en": "Bake at 220 °C for 10 to 12 minutes, until the cheese melts and browns."
+    },
+    {
+     "pt": "Sirva com ketchup e cebolinha.",
+     "en": "Serve with ketchup and spring onions."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Refogue bem os cogumelos para secarem.",
+     "en": "Sauté the mushrooms well so they dry out."
+    },
+    {
+     "pt": "Use um queijo que derreta bem.",
+     "en": "Use a good melting cheese."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Zapiekanka (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Zapiekanka",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Cracóvia",
+    "en": "Kraków"
+   }
+  },
+  {
+   "id": "pl-faworki",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🎀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Faworki",
+    "en": "Faworki (Polish angel wings)"
+   },
+   "description": {
+    "pt": "Laços de massa finíssima fritos até ficarem crocantes e polvilhados com açúcar de confeiteiro.",
+    "en": "Paper-thin dough bows fried until crisp and dusted with icing sugar."
+   },
+   "culturalContext": {
+    "pt": "Os faworki, ou chruściki, são fritos na Polônia na Quinta-feira Gorda (Tłusty Czwartek), o último dia de festa antes da Quaresma, junto com os pączki.",
+    "en": "Faworki, or chruściki, are fried in Poland on Fat Thursday (Tłusty Czwartek), the last feast day before Lent, along with pączki."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "só as gemas",
+      "en": "yolks only"
+     }
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "aguardente",
+     "unit": "ML",
+     "qty": 15,
+     "note": {
+      "pt": "ou vodca",
+      "en": "or vodka"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 50
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, as gemas, o creme azedo, a aguardente e o sal e sove por 10 minutos. Bata a massa com o rolo por alguns minutos.",
+     "en": "Mix the flour, yolks, sour cream, spirit and salt and knead for 10 minutes. Beat the dough with the rolling pin for a few minutes."
+    },
+    {
+     "pt": "Abra bem fina e corte tiras de 3 x 10 cm com um corte no meio.",
+     "en": "Roll very thin and cut 3 x 10 cm strips with a slit in the middle."
+    },
+    {
+     "pt": "Passe uma ponta pelo corte para formar um laço.",
+     "en": "Pull one end through the slit to form a bow."
+    },
+    {
+     "pt": "Frite em óleo quente por 30 segundos de cada lado, até dourarem levemente.",
+     "en": "Fry in hot oil for 30 seconds per side, until lightly golden."
+    },
+    {
+     "pt": "Escorra e polvilhe bastante açúcar de confeiteiro.",
+     "en": "Drain and dust generously with icing sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata a massa com o rolo para ela ficar leve e cheia de bolhas.",
+     "en": "Beat the dough with the rolling pin so it becomes light and full of bubbles."
+    },
+    {
+     "pt": "Abra tão fina que quase dê para ver através.",
+     "en": "Roll it so thin you can almost see through it."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chruściki (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Chru%C5%9Bciki",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-kluski-slaskie",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Kluski śląskie",
+    "en": "Kluski śląskie (Silesian potato dumplings)"
+   },
+   "description": {
+    "pt": "Bolinhos macios de batata e amido com uma covinha no centro, servidos com molho ou torresmo.",
+    "en": "Soft potato and starch dumplings with a dimple in the centre, served with gravy or crackling."
+   },
+   "culturalContext": {
+    "pt": "Os kluski śląskie são da Silésia, no sudoeste da Polônia, e acompanham o almoço de domingo com roladas de carne (rolada) e repolho roxo. A covinha no centro segura o molho.",
+    "en": "Kluski śląskie come from Silesia in southwestern Poland and accompany Sunday lunch with beef rolls (rolada) and red cabbage. The dimple in the centre holds the gravy."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "ou amido de batata",
+      "en": "or potato starch"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 100,
+     "optional": true
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe as batatas, amasse bem e deixe esfriar.",
+     "en": "Boil the potatoes, mash well and let cool."
+    },
+    {
+     "pt": "Achate o purê na tigela, retire um quarto do volume e preencha esse espaço com amido. Junte o sal e amasse até formar uma massa lisa.",
+     "en": "Flatten the mash in the bowl, remove a quarter and fill that space with starch. Add the salt and knead into a smooth dough."
+    },
+    {
+     "pt": "Faça bolinhas, achate levemente e marque uma covinha no centro com o dedo.",
+     "en": "Shape balls, flatten slightly and press a dimple in the centre with your finger."
+    },
+    {
+     "pt": "Cozinhe em água com sal até subirem e mais 2 minutos.",
+     "en": "Cook in salted water until they float plus 2 minutes."
+    },
+    {
+     "pt": "Sirva com molho de carne ou bacon frito com cebola.",
+     "en": "Serve with meat gravy or fried bacon with onion."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use um quarto do volume das batatas em amido.",
+     "en": "Use starch equal to a quarter of the potato volume."
+    },
+    {
+     "pt": "Faça a covinha com o dedo em cada bolinho.",
+     "en": "Press a dimple with your finger in each dumpling."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Silesian dumplings (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Silesian%20dumplings",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Silésia",
+    "en": "Silesia"
+   }
+  },
+  {
+   "id": "pl-barszcz-czerwony",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Barszcz czerwony",
+    "en": "Barszcz czerwony (Polish clear beetroot soup)"
+   },
+   "description": {
+    "pt": "Caldo claro e vermelho de beterraba, azedinho e temperado com alho e manjerona, servido na ceia de Natal com uszka.",
+    "en": "Clear, red, slightly sour beetroot broth seasoned with garlic and marjoram, served at Christmas Eve with uszka."
+   },
+   "culturalContext": {
+    "pt": "O barszcz czerwony polonês é um caldo coado e transparente, diferente do borscht ucraniano com pedaços de legumes. Na Wigilia, a ceia de Natal, é servido com uszka, pasteizinhos de cogumelo.",
+    "en": "Polish barszcz czerwony is a strained, clear broth, different from Ukrainian borscht with chunks of vegetables. At Wigilia, Christmas Eve dinner, it is served with uszka, little mushroom dumplings."
+   },
+   "ingredients": [
+    {
+     "id": "beterraba",
+     "unit": "UNIT",
+     "qty": 5
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "salsao",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "talo",
+      "en": "stalk"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "caldo-de-legumes",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "manjerona-seca",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a beterraba ralada, a cenoura, o salsão, a cebola, o alho, o louro e a pimenta-da-jamaica no caldo por 45 minutos.",
+     "en": "Simmer the grated beetroot, carrot, celery, onion, garlic, bay leaf and allspice in the stock for 45 minutes."
+    },
+    {
+     "pt": "Coe e descarte os legumes.",
+     "en": "Strain and discard the vegetables."
+    },
+    {
+     "pt": "Tempere com o suco de limão, o açúcar, a manjerona, o sal e a pimenta.",
+     "en": "Season with the lemon juice, sugar, marjoram, salt and pepper."
+    },
+    {
+     "pt": "Aqueça sem ferver.",
+     "en": "Heat without boiling."
+    },
+    {
+     "pt": "Sirva em xícaras ou com pasteizinhos.",
+     "en": "Serve in cups or with dumplings."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte o vinagre ou o limão no fim para manter a cor vermelha.",
+     "en": "Add the vinegar or lemon at the end to keep the red colour."
+    },
+    {
+     "pt": "Não deixe ferver depois de acidificar.",
+     "en": "Don't let it boil after adding the acid."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Borscht (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Borscht",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-szarlotka",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 30,
+   "cookMinutes": 50,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍎",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Szarlotka",
+    "en": "Szarlotka (Polish apple cake)"
+   },
+   "description": {
+    "pt": "Torta de maçã com massa amanteigada quebradiça, recheio de maçã com canela e cobertura de massa ralada.",
+    "en": "Apple cake with crumbly buttery pastry, cinnamon apple filling and a grated pastry topping."
+   },
+   "culturalContext": {
+    "pt": "A szarlotka é a torta de maçã mais popular da Polônia, feita em casas e cafés com maçãs ácidas polonesas. A massa da cobertura costuma ser ralada sobre as maçãs.",
+    "en": "Szarlotka is Poland's most popular apple cake, made at home and in cafés with tart Polish apples. The topping pastry is usually grated over the apples."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "120 g na massa e 80 g nas maçãs",
+      "en": "120 g in the dough and 80 g in the apples"
+     }
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "só as gemas",
+      "en": "yolks only"
+     }
+    },
+    {
+     "id": "maca",
+     "unit": "UNIT",
+     "qty": 8
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 20
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o açúcar, o fermento, a manteiga gelada e as gemas até formar uma massa. Congele um terço.",
+     "en": "Mix the flour, sugar, baking powder, cold butter and yolks into a dough. Freeze a third."
+    },
+    {
+     "pt": "Forre uma forma de 20 x 30 cm com o restante e asse a 180 °C por 15 minutos.",
+     "en": "Press the rest into a 20 x 30 cm tin and bake at 180 °C for 15 minutes."
+    },
+    {
+     "pt": "Cozinhe as maçãs raladas com o açúcar e a canela até secar o líquido.",
+     "en": "Cook the grated apples with the sugar and cinnamon until the liquid evaporates."
+    },
+    {
+     "pt": "Espalhe as maçãs sobre a massa e rale a massa congelada por cima.",
+     "en": "Spread the apples over the base and grate the frozen dough on top."
+    },
+    {
+     "pt": "Asse por 35 minutos e polvilhe açúcar de confeiteiro.",
+     "en": "Bake for 35 minutes and dust with icing sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Congele um terço da massa para ralar por cima.",
+     "en": "Freeze a third of the dough to grate on top."
+    },
+    {
+     "pt": "Cozinhe as maçãs antes para tirar o excesso de líquido.",
+     "en": "Cook the apples first to remove excess liquid."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Szarlotka (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Szarlotka",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-krokiety",
+   "category": "entradas",
+   "servings": 8,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥞",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Krokiety",
+    "en": "Krokiety (Polish breaded crêpes)"
+   },
+   "description": {
+    "pt": "Panquecas recheadas com chucrute e cogumelos, enroladas, empanadas e fritas, servidas com barszcz.",
+    "en": "Crêpes filled with sauerkraut and mushrooms, rolled, breaded and fried, served with barszcz."
+   },
+   "culturalContext": {
+    "pt": "Os krokiety são servidos na Polônia com barszcz czerwony na ceia de Natal e no dia a dia. O recheio mais clássico é de chucrute com cogumelos.",
+    "en": "Krokiety are served in Poland with barszcz czerwony at Christmas Eve and every day. The most classic filling is sauerkraut with mushrooms."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "2 na massa e 2 para empanar",
+      "en": "2 in the batter and 2 for coating"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "chucrute",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "champignon",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça panquecas finas com a farinha, o leite, os ovos e o sal.",
+     "en": "Make thin crêpes with the flour, milk, eggs and salt."
+    },
+    {
+     "pt": "Refogue a cebola com o chucrute picado e os cogumelos até secar.",
+     "en": "Sauté the onion with the chopped sauerkraut and mushrooms until dry."
+    },
+    {
+     "pt": "Recheie as panquecas e enrole como rolinhos, fechando as pontas.",
+     "en": "Fill the crêpes and roll up, closing the ends."
+    },
+    {
+     "pt": "Passe no ovo batido e na farinha de rosca.",
+     "en": "Dip in beaten egg and breadcrumbs."
+    },
+    {
+     "pt": "Frite na manteiga até dourar e sirva com barszcz.",
+     "en": "Fry in butter until golden and serve with barszcz."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o recheio bem seco.",
+     "en": "Keep the filling very dry."
+    },
+    {
+     "pt": "Feche as laterais ao enrolar.",
+     "en": "Close the sides when rolling."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Krokiety (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Krokiety",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-makowiec",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 50,
+   "cookMinutes": 45,
+   "difficulty": "HARD",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Makowiec",
+    "en": "Makowiec (Polish poppy seed roll)"
+   },
+   "description": {
+    "pt": "Rocambole de massa fermentada recheado com pasta de semente de papoula, mel, nozes e passas.",
+    "en": "Yeast roll filled with a paste of poppy seeds, honey, walnuts and raisins."
+   },
+   "culturalContext": {
+    "pt": "O makowiec é o bolo de papoula da ceia de Natal polonesa e da Páscoa. A papoula simboliza fartura na tradição do Leste Europeu.",
+    "en": "Makowiec is the poppy seed cake of the Polish Christmas Eve dinner and Easter. Poppy symbolises abundance in Eastern European tradition."
+   },
+   "ingredients": [
+    {
+     "id": "semente-de-papoula",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 650,
+     "note": {
+      "pt": "500 ml para a papoula e 150 ml na massa",
+      "en": "500 ml for the poppy and 150 ml in the dough"
+     }
+    },
+    {
+     "id": "mel",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 230,
+     "note": {
+      "pt": "80 g no recheio, 50 g na massa e 100 g no glacê",
+      "en": "80 g in the filling, 50 g in the dough and 100 g in the icing"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 110
+    },
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "1 clara no recheio e 2 gemas na massa",
+      "en": "1 white in the filling and 2 yolks in the dough"
+     }
+    },
+    {
+     "id": "laranja",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "raspas",
+      "en": "zest"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe as sementes de papoula no leite por 30 minutos, escorra e moa.",
+     "en": "Cook the poppy seeds in the milk for 30 minutes, drain and grind."
+    },
+    {
+     "pt": "Misture com o mel, o açúcar, a manteiga, as nozes, as passas, a clara batida e as raspas de laranja.",
+     "en": "Mix with the honey, sugar, butter, walnuts, raisins, whipped egg white and orange zest."
+    },
+    {
+     "pt": "Faça a massa com a farinha, o fermento, o leite morno, as gemas, a manteiga e o açúcar e deixe crescer por 1 hora.",
+     "en": "Make the dough with the flour, yeast, warm milk, yolks, butter and sugar and let rise for 1 hour."
+    },
+    {
+     "pt": "Abra num retângulo, espalhe o recheio e enrole. Embrulhe frouxo em papel-manteiga e deixe crescer por 30 minutos.",
+     "en": "Roll into a rectangle, spread the filling and roll up. Wrap loosely in baking paper and let rise for 30 minutes."
+    },
+    {
+     "pt": "Asse a 180 °C por 40 a 45 minutos e cubra com glacê de açúcar.",
+     "en": "Bake at 180 °C for 40 to 45 minutes and cover with sugar icing."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Moa bem as sementes de papoula depois de cozinhar.",
+     "en": "Grind the poppy seeds well after cooking."
+    },
+    {
+     "pt": "Embrulhe em papel-manteiga para não rachar no forno.",
+     "en": "Wrap in baking paper so it doesn't crack in the oven."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Makowiec (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Makowiec",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-pierniki",
+   "category": "sobremesas",
+   "servings": 30,
+   "prepMinutes": 30,
+   "cookMinutes": 12,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍪",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Pierniki",
+    "en": "Pierniki (Polish honey gingerbread)"
+   },
+   "description": {
+    "pt": "Biscoitos de mel e especiarias, macios ou crocantes, cortados em formas e decorados com glacê.",
+    "en": "Honey and spice cookies, soft or crisp, cut into shapes and decorated with icing."
+   },
+   "culturalContext": {
+    "pt": "Os pierniki de Toruń são famosos desde a Idade Média e protegidos como produto de origem. No Natal, as famílias polonesas fazem pierniki em formas de estrela, coração e árvore.",
+    "en": "Pierniki from Toruń have been famous since the Middle Ages and are protected as a product of origin. At Christmas, Polish families make pierniki in star, heart and tree shapes."
+   },
+   "ingredients": [
+    {
+     "id": "mel",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 450
+    },
+    {
+     "id": "bicarbonato",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "cacau-em-po",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "gengibre-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "moídos",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 100
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o mel com o açúcar e a manteiga até derreter e esfrie.",
+     "en": "Heat the honey with the sugar and butter until melted and cool."
+    },
+    {
+     "pt": "Misture a farinha, o bicarbonato, o cacau e as especiarias.",
+     "en": "Mix the flour, baking soda, cocoa and spices."
+    },
+    {
+     "pt": "Junte o mel e o ovo e amasse até ficar lisa. Gele por pelo menos 1 hora.",
+     "en": "Add the honey and egg and knead until smooth. Chill for at least 1 hour."
+    },
+    {
+     "pt": "Abra com 5 mm e corte em formas.",
+     "en": "Roll out 5 mm thick and cut into shapes."
+    },
+    {
+     "pt": "Asse a 180 °C por 10 a 12 minutos e decore com glacê.",
+     "en": "Bake at 180 °C for 10 to 12 minutes and decorate with icing."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A massa fica melhor depois de alguns dias na geladeira.",
+     "en": "The dough is better after a few days in the fridge."
+    },
+    {
+     "pt": "Guarde em pote fechado com uma fatia de maçã para amolecer.",
+     "en": "Store in an airtight jar with an apple slice to soften them."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Toruń gingerbread (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Toru%C5%84%20gingerbread",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-placki-ziemniaczane",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Placki ziemniaczane",
+    "en": "Placki ziemniaczane (Polish potato pancakes)"
+   },
+   "description": {
+    "pt": "Panquecas de batata crua ralada com cebola e ovo, fritas até ficarem crocantes, com creme azedo.",
+    "en": "Pancakes of grated raw potato with onion and egg, fried until crisp, with sour cream."
+   },
+   "culturalContext": {
+    "pt": "Os placki ziemniaczane são comida caseira de toda a Polônia. São servidos com creme azedo, açúcar ou, na versão à moda húngara, com gulasch por cima.",
+    "en": "Placki ziemniaczane are home food throughout Poland. They are served with sour cream, sugar or, Hungarian-style, topped with goulash."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 200
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Rale a batata e a cebola finas e esprema num pano.",
+     "en": "Finely grate the potato and onion and squeeze in a cloth."
+    },
+    {
+     "pt": "Junte o ovo, a farinha, o sal e a pimenta.",
+     "en": "Add the egg, flour, salt and pepper."
+    },
+    {
+     "pt": "Aqueça o óleo numa frigideira.",
+     "en": "Heat the oil in a pan."
+    },
+    {
+     "pt": "Frite colheradas da massa achatadas, 3 minutos de cada lado, até dourar.",
+     "en": "Fry flattened spoonfuls of batter, 3 minutes per side, until golden."
+    },
+    {
+     "pt": "Escorra e sirva com creme azedo.",
+     "en": "Drain and serve with sour cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esprema bem a batata para tirar o líquido.",
+     "en": "Squeeze the potato well to remove the liquid."
+    },
+    {
+     "pt": "Frite em óleo bem quente para ficarem crocantes.",
+     "en": "Fry in very hot oil so they're crisp."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Potato pancake (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Potato%20pancake",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-chlodnik-litewski",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🩷",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Chłodnik litewski",
+    "en": "Chłodnik litewski (Polish cold beet soup)"
+   },
+   "description": {
+    "pt": "Sopa fria rosa de beterraba com kefir, pepino, rabanete, endro e ovo cozido.",
+    "en": "Cold pink beetroot soup with kefir, cucumber, radish, dill and boiled egg."
+   },
+   "culturalContext": {
+    "pt": "O chłodnik é a sopa fria do verão polonês. O nome litewski, lituano, lembra a origem na antiga República das Duas Nações; a Lituânia tem a sua versão, o šaltibarščiai.",
+    "en": "Chłodnik is the cold soup of Polish summer. The name litewski, Lithuanian, recalls its origin in the old Polish-Lithuanian Commonwealth; Lithuania has its own version, šaltibarščiai."
+   },
+   "ingredients": [
+    {
+     "id": "beterraba",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "kefir",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "ou leitelho",
+      "en": "or buttermilk"
+     }
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "dente",
+      "en": "clove"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "rabanete",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "cozidos",
+      "en": "hard-boiled"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a beterraba até ficar macia, esfrie e rale.",
+     "en": "Cook the beetroot until tender, cool and grate."
+    },
+    {
+     "pt": "Misture o kefir com o creme azedo, o alho, o sal e o suco de limão.",
+     "en": "Mix the kefir with the sour cream, garlic, salt and lemon juice."
+    },
+    {
+     "pt": "Junte a beterraba, o pepino e o rabanete picados, o endro e a cebolinha.",
+     "en": "Add the beetroot, chopped cucumber and radish, dill and chives."
+    },
+    {
+     "pt": "Leve à geladeira por 2 horas.",
+     "en": "Refrigerate for 2 hours."
+    },
+    {
+     "pt": "Sirva com ovo cozido em metades.",
+     "en": "Serve with halved boiled eggs."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Sirva bem gelada.",
+     "en": "Serve very cold."
+    },
+    {
+     "pt": "Use as folhas da beterraba se tiver.",
+     "en": "Use the beetroot leaves if you have them."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chłodnik (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ch%C5%82odnik",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-krupnik",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 75,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Krupnik",
+    "en": "Krupnik (Polish barley soup)"
+   },
+   "description": {
+    "pt": "Sopa de cevada com caldo de carne, batata, cenoura, salsão, alho-poró e endro.",
+    "en": "Barley soup with meat broth, potato, carrot, celery, leek and dill."
+   },
+   "culturalContext": {
+    "pt": "O krupnik, de krupa, grão, é uma das sopas mais antigas da Polônia, servida em casas e cantinas. Não confundir com o licor de mel de mesmo nome.",
+    "en": "Krupnik, from krupa, grain, is one of Poland's oldest soups, served at home and in canteens. Not to be confused with the honey liqueur of the same name."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "cevada",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "salsao",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "talo",
+      "en": "stalk"
+     }
+    },
+    {
+     "id": "alho-poro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 15
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne em água com o louro e a pimenta-da-jamaica por 40 minutos, tirando a espuma.",
+     "en": "Simmer the meat in water with the bay leaf and allspice for 40 minutes, skimming."
+    },
+    {
+     "pt": "Junte a cevada lavada e cozinhe por 20 minutos.",
+     "en": "Add the rinsed barley and cook for 20 minutes."
+    },
+    {
+     "pt": "Adicione a batata, a cenoura, o salsão e o alho-poró em cubos e cozinhe por 15 minutos.",
+     "en": "Add the diced potato, carrot, celery and leek and cook for 15 minutes."
+    },
+    {
+     "pt": "Desfie a carne e volte à sopa.",
+     "en": "Shred the meat and return to the soup."
+    },
+    {
+     "pt": "Acerte o sal e sirva com endro.",
+     "en": "Season and serve with dill."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Lave bem a cevada antes.",
+     "en": "Rinse the barley well first."
+    },
+    {
+     "pt": "Endro fresco na hora de servir.",
+     "en": "Fresh dill when serving."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Krupnik (soup) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Krupnik%20%28soup%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-fasolka-po-bretonsku",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Fasolka po bretońsku",
+    "en": "Fasolka po bretońsku (Polish Breton-style beans)"
+   },
+   "description": {
+    "pt": "Feijão-branco cozido em molho de tomate com linguiça, bacon, cebola, manjerona e páprica.",
+    "en": "White beans cooked in tomato sauce with sausage, bacon, onion, marjoram and paprika."
+   },
+   "culturalContext": {
+    "pt": "A fasolka po bretońsku, feijão à bretã, é comida de casa e de cantina na Polônia. Apesar do nome, não tem relação clara com a Bretanha; é parente do feijão com molho de tomate.",
+    "en": "Fasolka po bretońsku, Breton-style beans, is home and canteen food in Poland. Despite the name, it has no clear link to Brittany; it's related to baked beans."
+   },
+   "ingredients": [
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "salsicha-de-porco",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "ou kiełbasa",
+      "en": "or kiełbasa"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "manjerona-seca",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "feijao-branco",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "cozido",
+      "en": "cooked"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pao-de-centeio",
+     "unit": "G",
+     "qty": 200
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure o bacon e a linguiça em rodelas.",
+     "en": "Brown the bacon and sliced sausage."
+    },
+    {
+     "pt": "Junte a cebola e refogue.",
+     "en": "Add the onion and sauté."
+    },
+    {
+     "pt": "Adicione o tomate, o extrato, a páprica, a manjerona e a água e cozinhe por 15 minutos.",
+     "en": "Add the tomato, paste, paprika, marjoram and water and cook for 15 minutes."
+    },
+    {
+     "pt": "Junte o feijão cozido e cozinhe por mais 20 minutos.",
+     "en": "Add the cooked beans and cook 20 more minutes."
+    },
+    {
+     "pt": "Acerte o sal e sirva com pão.",
+     "en": "Season and serve with bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A manjerona é o tempero típico.",
+     "en": "Marjoram is the typical seasoning."
+    },
+    {
+     "pt": "Fica melhor no dia seguinte.",
+     "en": "It's better the next day."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Polish cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Polish%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-racuchy",
+   "category": "sobremesas",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍎",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Racuchy z jabłkami",
+    "en": "Racuchy z jabłkami (Polish apple pancakes)"
+   },
+   "description": {
+    "pt": "Panquequinhas grossas e fofas de massa fermentada com pedaços de maçã, fritas e polvilhadas com açúcar.",
+    "en": "Thick, fluffy yeasted pancakes with pieces of apple, fried and dusted with sugar."
+   },
+   "culturalContext": {
+    "pt": "Os racuchy são panquecas de massa fermentada comidas no lanche na Polônia, muitas vezes com maçã. Eram feitas com kefir ou leite azedo para aproveitar o leite.",
+    "en": "Racuchy are yeasted pancakes eaten as a snack in Poland, often with apple. They were made with kefir or sour milk to use up milk."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "maca",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o fermento, o açúcar, o leite morno, o ovo e o sal e deixe crescer por 45 minutos.",
+     "en": "Mix the flour, yeast, sugar, warm milk, egg and salt and let rise for 45 minutes."
+    },
+    {
+     "pt": "Descasque as maçãs e corte em fatias finas ou cubinhos.",
+     "en": "Peel the apples and cut into thin slices or cubes."
+    },
+    {
+     "pt": "Junte as maçãs à massa.",
+     "en": "Add the apples to the batter."
+    },
+    {
+     "pt": "Frite colheradas no óleo em fogo médio, 2 minutos de cada lado.",
+     "en": "Fry spoonfuls in oil over medium heat, 2 minutes per side."
+    },
+    {
+     "pt": "Polvilhe açúcar de confeiteiro e canela.",
+     "en": "Dust with icing sugar and cinnamon."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a massa crescer bem.",
+     "en": "Let the batter rise well."
+    },
+    {
+     "pt": "Frite em fogo médio para cozinhar por dentro.",
+     "en": "Fry over medium heat so they cook inside."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Racuchy (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Racuchy",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-kotlet-mielony",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍔",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kotlet mielony",
+    "en": "Kotlet mielony (Polish minced cutlet)"
+   },
+   "description": {
+    "pt": "Bifes de carne moída com pão, ovo e cebola, empanados e fritos, servidos com batata e salada de pepino.",
+    "en": "Patties of minced meat with bread, egg and onion, breaded and fried, served with potatoes and cucumber salad."
+   },
+   "culturalContext": {
+    "pt": "O kotlet mielony é um dos pratos mais comuns no almoço de domingo e nas cantinas (bar mleczny) da Polônia, servido com batata cozida com endro e mizeria.",
+    "en": "Kotlet mielony is one of the most common Sunday lunch and canteen (bar mleczny) dishes in Poland, served with dill potatoes and mizeria."
+   },
+   "ingredients": [
+    {
+     "id": "pao-amanhecido",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "carne-suina-moida",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Deixe o pão de molho no leite e esprema.",
+     "en": "Soak the bread in the milk and squeeze."
+    },
+    {
+     "pt": "Misture a carne com o pão, o ovo, a cebola, o sal e a pimenta.",
+     "en": "Mix the meat with the bread, egg, onion, salt and pepper."
+    },
+    {
+     "pt": "Modele bifes ovais e passe na farinha de rosca.",
+     "en": "Shape oval patties and coat in breadcrumbs."
+    },
+    {
+     "pt": "Frite no óleo em fogo médio, 5 minutos de cada lado.",
+     "en": "Fry in oil over medium heat, 5 minutes per side."
+    },
+    {
+     "pt": "Sirva com batata cozida com endro e salada de pepino.",
+     "en": "Serve with dill potatoes and cucumber salad."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Molhe o pão no leite antes.",
+     "en": "Soak the bread in milk first."
+    },
+    {
+     "pt": "Frite em fogo médio.",
+     "en": "Fry over medium heat."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Polish cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Polish%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-kluski-leniwe",
+   "category": "massas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Kluski leniwe",
+    "en": "Kluski leniwe (Polish lazy cheese dumplings)"
+   },
+   "description": {
+    "pt": "Nhoques preguiçosos de queijo fresco (twaróg), ovo e farinha, servidos com manteiga, açúcar e canela.",
+    "en": "Lazy dumplings of fresh cheese (twaróg), egg and flour, served with butter, sugar and cinnamon."
+   },
+   "culturalContext": {
+    "pt": "Os kluski leniwe, nhoques preguiçosos, são comida de criança e de cantina na Polônia. O nome vem da preguiça: são como pierogi de queijo sem a massa por fora.",
+    "en": "Kluski leniwe, lazy dumplings, are children's and canteen food in Poland. The name comes from laziness: they're like cheese pierogi without the outer dough."
+   },
+   "ingredients": [
+    {
+     "id": "twarog-ou-ricota",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 50,
+     "note": {
+      "pt": "10 g na massa e 40 g para servir",
+      "en": "10 g in the dough and 40 g to serve"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 180
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Amasse o queijo com os ovos, o sal e um pouco de açúcar.",
+     "en": "Mash the cheese with the eggs, salt and a little sugar."
+    },
+    {
+     "pt": "Junte a farinha até formar uma massa macia.",
+     "en": "Add flour until a soft dough forms."
+    },
+    {
+     "pt": "Role em cordões e corte em diagonal.",
+     "en": "Roll into ropes and cut on the diagonal."
+    },
+    {
+     "pt": "Cozinhe em água fervente até subirem e mais 1 minuto.",
+     "en": "Cook in boiling water until they float and 1 minute more."
+    },
+    {
+     "pt": "Sirva com manteiga derretida, açúcar e canela ou farinha de rosca dourada.",
+     "en": "Serve with melted butter, sugar and cinnamon or toasted breadcrumbs."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não ponha farinha demais para ficarem macios.",
+     "en": "Don't add too much flour so they stay soft."
+    },
+    {
+     "pt": "Cozinhe até subirem e mais 1 minuto.",
+     "en": "Cook until they float and 1 minute more."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kluski (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kluski",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "pl-grochowka",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 90,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫛",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Grochówka",
+    "en": "Grochówka (Polish split pea soup)"
+   },
+   "description": {
+    "pt": "Sopa espessa de ervilha seca com linguiça defumada, bacon, batata, cenoura e manjerona.",
+    "en": "Thick split pea soup with smoked sausage, bacon, potato, carrot and marjoram."
+   },
+   "culturalContext": {
+    "pt": "A grochówka é a sopa de ervilha da Polônia, servida no Exército, em festas ao ar livre e em eventos públicos, muitas vezes em panelões de campanha.",
+    "en": "Grochówka is Poland's pea soup, served in the Army, at outdoor festivals and public events, often from field kitchens."
+   },
+   "ingredients": [
+    {
+     "id": "ervilha-seca-partida",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "salsicha-de-porco",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "defumada (kiełbasa)",
+      "en": "smoked (kiełbasa)"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "manjerona-seca",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a ervilha seca com o louro e a pimenta-da-jamaica por 1 hora.",
+     "en": "Cook the split peas with the bay leaf and allspice for 1 hour."
+    },
+    {
+     "pt": "Doure o bacon e a linguiça em rodelas com a cebola.",
+     "en": "Brown the bacon and sliced sausage with the onion."
+    },
+    {
+     "pt": "Junte à sopa com a batata e a cenoura em cubos e cozinhe por 25 minutos.",
+     "en": "Add to the soup with the cubed potato and carrot and cook for 25 minutes."
+    },
+    {
+     "pt": "Amasse parte da ervilha para engrossar.",
+     "en": "Mash some of the peas to thicken."
+    },
+    {
+     "pt": "Tempere com manjerona, sal e pimenta e sirva com pão.",
+     "en": "Season with marjoram, salt and pepper and serve with bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a ervilha de molho antes.",
+     "en": "Soak the peas first."
+    },
+    {
+     "pt": "Manjerona no fim.",
+     "en": "Marjoram at the end."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pea soup (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pea%20soup",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

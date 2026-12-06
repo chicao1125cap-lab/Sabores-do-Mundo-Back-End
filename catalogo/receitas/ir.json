@@ -1,0 +1,3443 @@
+{
+ "country": "IR",
+ "recipes": [
+  {
+   "id": "ir-ghormeh-sabzi",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 150,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌿",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Ghormeh sabzi (قورمه سبزی)",
+    "en": "Ghormeh sabzi (قورمه سبزی)"
+   },
+   "description": {
+    "pt": "Ensopado persa de ervas refogadas com carne, feijão-vermelho e limão seco, servido com arroz.",
+    "en": "Persian stew of sautéed herbs with meat, kidney beans and dried lime, served with rice."
+   },
+   "culturalContext": {
+    "pt": "O ghormeh sabzi é frequentemente apontado como o prato nacional do Irã. Leva uma grande quantidade de ervas refogadas, como salsinha, coentro, cebolinha e feno-grego, cozidas lentamente com carne, feijão e limão seco, que dá um sabor azedo e terroso. É servido com arroz branco e, muitas vezes, com o tahdig, a crosta crocante do fundo da panela.",
+    "en": "Ghormeh sabzi is often named Iran's national dish. It has a large amount of sautéed herbs, such as parsley, cilantro, scallions and fenugreek, slowly cooked with meat, beans and dried lime, which gives a sour, earthy flavor. It is served with white rice and often with tahdig, the crispy crust from the bottom of the pot."
+   },
+   "ingredients": [
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "em cubos",
+      "en": "cubed"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "picada fina",
+      "en": "finely chopped"
+     }
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "picado fino",
+      "en": "finely chopped"
+     }
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "picada fina",
+      "en": "finely chopped"
+     }
+    },
+    {
+     "id": "feno-grego",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "limao-persa-seco",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "furados",
+      "en": "pierced"
+     }
+    },
+    {
+     "id": "feijao-vermelho",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "cozido, para servir",
+      "en": "cooked, to serve"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola em 30 ml de óleo até dourar, junte a carne e o açafrão-da-terra e doure.",
+     "en": "Sauté the onion in 30 ml of oil until golden, add the lamb and turmeric and brown."
+    },
+    {
+     "pt": "Em outra panela, refogue as ervas e o feno-grego no restante do óleo por 15 minutos, até ficarem verde-escuras e perfumadas.",
+     "en": "In another pan, sauté the herbs and fenugreek in the rest of the oil for 15 minutes, until dark green and fragrant."
+    },
+    {
+     "pt": "Junte as ervas à carne, adicione a água e os limões secos e cozinhe tampado em fogo baixo por 1h30.",
+     "en": "Add the herbs to the meat, add the water and dried limes and cook covered over low heat for 1 hour 30 minutes."
+    },
+    {
+     "pt": "Acrescente o feijão e cozinhe por mais 30 minutos, até o molho encorpar.",
+     "en": "Add the beans and cook for 30 more minutes, until the sauce thickens."
+    },
+    {
+     "pt": "Acerte o sal e sirva com arroz.",
+     "en": "Adjust the salt and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Refogue as ervas até escurecerem bem: é o que dá o sabor profundo.",
+     "en": "Sauté the herbs until they darken well: that's what gives the deep flavor."
+    },
+    {
+     "pt": "Fure os limões secos antes de cozinhar para soltarem o sabor.",
+     "en": "Pierce the dried limes before cooking so they release their flavor."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ghormeh sabzi (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Ghormeh_sabzi",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-kuku-sabzi",
+   "category": "entradas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌿",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Kuku sabzi",
+    "en": "Kuku sabzi"
+   },
+   "description": {
+    "pt": "Omelete grossa de ervas frescas com nozes e bérberis, verde por dentro.",
+    "en": "Thick fresh herb omelet with walnuts and barberries, green inside."
+   },
+   "culturalContext": {
+    "pt": "O kuku sabzi é uma omelete persa que leva mais ervas do que ovos, o que deixa o interior bem verde. É um dos pratos tradicionais do Nowruz, o Ano-Novo persa, quando o verde simboliza o renascimento da primavera. Pode ser comido quente ou frio, com pão e iogurte.",
+    "en": "Kuku sabzi is a Persian omelet with more herbs than eggs, which makes the inside very green. It is one of the traditional dishes of Nowruz, the Persian New Year, when green symbolizes spring's rebirth. It can be eaten hot or cold, with bread and yogurt."
+   },
+   "ingredients": [
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 40,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "berberis-seco",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "opcional",
+      "en": "optional"
+     },
+     "optional": true
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 50
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Pique bem fino a salsinha, o coentro, o endro e a cebolinha.",
+     "en": "Finely chop the parsley, cilantro, dill and scallions."
+    },
+    {
+     "pt": "Bata os ovos com a cúrcuma, o fermento, o sal e a pimenta.",
+     "en": "Whisk the eggs with the turmeric, baking powder, salt and pepper."
+    },
+    {
+     "pt": "Misture as ervas, as nozes picadas e o bérberis aos ovos.",
+     "en": "Mix the herbs, chopped walnuts and barberries into the eggs."
+    },
+    {
+     "pt": "Aqueça o óleo numa frigideira com tampa, despeje a mistura e cozinhe tampado em fogo baixo por 20 minutos.",
+     "en": "Heat the oil in a lidded skillet, pour in the mixture and cook covered over low heat for 20 minutes."
+    },
+    {
+     "pt": "Vire com a ajuda de um prato e cozinhe o outro lado por 8 a 10 minutos. Corte em fatias.",
+     "en": "Flip with the help of a plate and cook the other side for 8 to 10 minutes. Cut into wedges."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Seque bem as ervas depois de lavar: a umidade deixa a omelete mole.",
+     "en": "Dry the herbs well after washing: moisture makes the omelet soggy."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo e tampado para firmar por dentro sem queimar.",
+     "en": "Cook covered over low heat so it sets inside without burning."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kuku sabzi (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kuku%20sabzi",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-fesenjan",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Fesenjan (khoresh-e fesenjan)",
+    "en": "Fesenjan (khoresh-e fesenjan)"
+   },
+   "description": {
+    "pt": "Frango cozido lentamente num molho espesso de nozes moídas e melaço de romã.",
+    "en": "Chicken slowly cooked in a thick sauce of ground walnuts and pomegranate molasses."
+   },
+   "culturalContext": {
+    "pt": "O fesenjan é um ensopado persa de festa, de sabor agridoce, feito com nozes moídas e melaço de romã cozidos por horas até o molho escurecer e soltar o óleo das nozes. Tem origem atribuída à região de Gilan, no norte do Irã, e costuma aparecer em casamentos e no Shab-e Yalda, a noite mais longa do ano.",
+    "en": "Fesenjan is a festive Persian stew with a sweet-and-sour flavor, made with ground walnuts and pomegranate molasses cooked for hours until the sauce darkens and the walnuts release their oil. Its origin is attributed to the Gilan region, in northern Iran, and it often appears at weddings and on Shab-e Yalda, the longest night of the year."
+   },
+   "ingredients": [
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "melaco-de-roma",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "a gosto",
+      "en": "to taste"
+     }
+    },
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "cozido, para servir",
+      "en": "cooked, to serve"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Toste as nozes numa frigideira seca e moa bem fino.",
+     "en": "Toast the walnuts in a dry skillet and grind very finely."
+    },
+    {
+     "pt": "Cozinhe as nozes na água em fogo baixo por 45 minutos, mexendo, até começarem a soltar óleo.",
+     "en": "Cook the walnuts in the water over low heat for 45 minutes, stirring, until they start releasing oil."
+    },
+    {
+     "pt": "Doure o frango e a cebola no óleo com a cúrcuma.",
+     "en": "Brown the chicken and onion in the oil with the turmeric."
+    },
+    {
+     "pt": "Junte o frango ao molho de nozes com o melaço de romã, a canela e o sal e cozinhe tampado por 1 hora.",
+     "en": "Add the chicken to the walnut sauce with the pomegranate molasses, cinnamon and salt and cook covered for 1 hour."
+    },
+    {
+     "pt": "Prove, ajuste com o açúcar e sirva com arroz basmati.",
+     "en": "Taste, adjust with the sugar and serve with basmati rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste as nozes antes de moer: o molho fica mais escuro e saboroso.",
+     "en": "Toast the walnuts before grinding: the sauce gets darker and tastier."
+    },
+    {
+     "pt": "Ajuste o equilíbrio entre doce e azedo no final, com açúcar ou mais melaço.",
+     "en": "Balance the sweet and sour at the end, with sugar or more molasses."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Fesenjān (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Fesenj%C4%81n",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Gilan",
+    "en": "Gilan"
+   }
+  },
+  {
+   "id": "ir-salada-shirazi",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥒",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Salad-e Shirazi",
+    "en": "Salad-e Shirazi"
+   },
+   "description": {
+    "pt": "Salada picadinha de pepino, tomate e cebola-roxa com hortelã seca e limão.",
+    "en": "Finely chopped salad of cucumber, tomato and red onion with dried mint and lime."
+   },
+   "culturalContext": {
+    "pt": "A salada Shirazi leva o nome da cidade de Shiraz, no sul do Irã. É a salada mais comum das mesas iranianas, servida ao lado de arroz, kebabs e ensopados. Os legumes são cortados em cubinhos, e o tempero de limão, ou de suco de uva verde (abghooreh), e hortelã seca é simples e refrescante.",
+    "en": "Shirazi salad is named after the city of Shiraz, in southern Iran. It is the most common salad on Iranian tables, served alongside rice, kebabs and stews. The vegetables are diced, and the dressing of lime, or unripe grape juice (abghooreh), and dried mint is simple and refreshing."
+   },
+   "ingredients": [
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "sem sementes",
+      "en": "seeded"
+     }
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 3,
+     "note": {
+      "pt": "seca",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 4
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte o pepino e o tomate sem sementes em cubinhos.",
+     "en": "Dice the cucumber and seeded tomato."
+    },
+    {
+     "pt": "Pique a cebola-roxa bem fina.",
+     "en": "Finely chop the red onion."
+    },
+    {
+     "pt": "Misture os legumes numa tigela.",
+     "en": "Mix the vegetables in a bowl."
+    },
+    {
+     "pt": "Tempere com o suco de limão, o azeite, a hortelã seca esfregada entre os dedos e o sal.",
+     "en": "Dress with the lime juice, olive oil, dried mint rubbed between your fingers and salt."
+    },
+    {
+     "pt": "Sirva gelada, ao lado de arroz ou kebab.",
+     "en": "Serve chilled, alongside rice or kebab."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte tudo em cubinhos bem pequenos e do mesmo tamanho.",
+     "en": "Dice everything very small and evenly."
+    },
+    {
+     "pt": "Tempere só na hora de servir.",
+     "en": "Dress it only when serving."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Shirazi salad (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Shirazi%20salad",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Shiraz",
+    "en": "Shiraz"
+   }
+  },
+  {
+   "id": "ir-tahdig",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Tahdig",
+    "en": "Tahdig"
+   },
+   "description": {
+    "pt": "Arroz persa perfumado com açafrão e uma crosta dourada e crocante no fundo da panela.",
+    "en": "Fragrant saffron Persian rice with a golden, crispy crust at the bottom of the pot."
+   },
+   "culturalContext": {
+    "pt": "Tahdig quer dizer fundo da panela. É a crosta dourada de arroz que se forma embaixo do chelow, o arroz persa cozido no vapor, e é a parte mais disputada da refeição nas casas iranianas. Pode ser feita só com arroz, com iogurte e açafrão, ou com fatias de batata ou pão no fundo.",
+    "en": "Tahdig means bottom of the pot. It is the golden rice crust that forms beneath chelow, Persian steamed rice, and it is the most fought-over part of the meal in Iranian homes. It can be made with rice alone, with yogurt and saffron, or with slices of potato or bread at the bottom."
+   },
+   "ingredients": [
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só a gema",
+      "en": "yolk only"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Deixe o arroz de molho em água com sal por 1 hora. Ferva em bastante água salgada por 6 minutos e escorra.",
+     "en": "Soak the rice in salted water for 1 hour. Boil in plenty of salted water for 6 minutes and drain."
+    },
+    {
+     "pt": "Dissolva o açafrão em 30 ml de água quente. Misture uma parte do arroz com o iogurte, a gema e metade do açafrão.",
+     "en": "Dissolve the saffron in 30 ml of hot water. Mix part of the rice with the yogurt, yolk and half the saffron."
+    },
+    {
+     "pt": "Aqueça o óleo e a manteiga na panela e espalhe a mistura de iogurte no fundo, pressionando.",
+     "en": "Heat the oil and butter in the pot and spread the yogurt mixture over the bottom, pressing down."
+    },
+    {
+     "pt": "Cubra com o restante do arroz em monte, faça furos com o cabo de uma colher e regue com o resto do açafrão.",
+     "en": "Mound the rest of the rice on top, poke holes with a spoon handle and drizzle with the rest of the saffron."
+    },
+    {
+     "pt": "Tampe com a tampa enrolada num pano e cozinhe 10 minutos em fogo médio e 45 minutos em fogo baixo. Vire sobre uma travessa.",
+     "en": "Cover with the cloth-wrapped lid and cook 10 minutes over medium heat and 45 minutes over low heat. Flip onto a platter."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use uma panela antiaderente de fundo grosso.",
+     "en": "Use a heavy-bottomed nonstick pot."
+    },
+    {
+     "pt": "Enrole a tampa num pano: ele absorve o vapor e o arroz fica soltinho.",
+     "en": "Wrap the lid in a cloth: it absorbs the steam and keeps the rice fluffy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Tahdig (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Tahdig",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-joojeh-kabab",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍢",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Joojeh kabab",
+    "en": "Joojeh kabab (Persian saffron chicken)"
+   },
+   "description": {
+    "pt": "Espetinhos de frango marinados em iogurte, cebola, limão e açafrão, grelhados na brasa.",
+    "en": "Chicken skewers marinated in yogurt, onion, lemon and saffron, grilled over embers."
+   },
+   "culturalContext": {
+    "pt": "O joojeh kabab é um dos kababs mais comuns do Irã, servido com arroz de açafrão, tomates grelhados e manteiga. O açafrão iraniano dá a cor dourada.",
+    "en": "Joojeh kabab is one of the most common kebabs in Iran, served with saffron rice, grilled tomatoes and butter. Iranian saffron gives it its golden colour."
+   },
+   "ingredients": [
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 2
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "o suco",
+      "en": "juice"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "desossada, em cubos",
+      "en": "boneless, cubed"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "para grelhar",
+      "en": "for grilling"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Moa o açafrão e dissolva em 2 colheres de água quente.",
+     "en": "Grind the saffron and dissolve it in 2 spoonfuls of hot water."
+    },
+    {
+     "pt": "Rale a cebola e misture com o iogurte, o suco de limão, metade do açafrão, o azeite, sal e pimenta.",
+     "en": "Grate the onion and mix with the yogurt, lemon juice, half the saffron, olive oil, salt and pepper."
+    },
+    {
+     "pt": "Junte o frango e deixe marinando por pelo menos 4 horas.",
+     "en": "Add the chicken and marinate for at least 4 hours."
+    },
+    {
+     "pt": "Monte os espetos e grelhe por 12 a 15 minutos, virando.",
+     "en": "Thread onto skewers and grill for 12 to 15 minutes, turning."
+    },
+    {
+     "pt": "Regue com a manteiga derretida misturada ao açafrão restante e sirva com arroz e tomates grelhados.",
+     "en": "Brush with the melted butter mixed with the remaining saffron and serve with rice and grilled tomatoes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Dissolva o açafrão moído em água quente 10 minutos antes de usar.",
+     "en": "Dissolve the ground saffron in hot water 10 minutes before using."
+    },
+    {
+     "pt": "Regue com manteiga derretida e açafrão ao tirar da grelha.",
+     "en": "Brush with melted butter and saffron as it comes off the grill."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Jujeh kabab (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Jujeh%20kabab",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-mirza-ghasemi",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 35,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍆",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Mirza ghasemi",
+    "en": "Mirza ghasemi (smoky eggplant with eggs)"
+   },
+   "description": {
+    "pt": "Berinjela defumada amassada com alho, tomate e ovos, temperada com cúrcuma.",
+    "en": "Smoky mashed eggplant with garlic, tomato and eggs, seasoned with turmeric."
+   },
+   "culturalContext": {
+    "pt": "O mirza ghasemi vem da província de Gilan, no norte do Irã, à beira do mar Cáspio, e leva o nome de um governante local do século XIX. É servido com pão ou arroz.",
+    "en": "Mirza ghasemi comes from Gilan province in northern Iran, on the Caspian Sea, and is named after a 19th-century local governor. It is served with bread or rice."
+   },
+   "ingredients": [
+    {
+     "id": "berinjela",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Asse as berinjelas inteiras direto na chama ou no forno a 220 °C até a casca queimar. Descasque e amasse a polpa.",
+     "en": "Roast the whole eggplants over a flame or in the oven at 220 °C until the skin chars. Peel and mash the flesh."
+    },
+    {
+     "pt": "Doure o alho fatiado no óleo e junte a cúrcuma.",
+     "en": "Brown the sliced garlic in the oil and add the turmeric."
+    },
+    {
+     "pt": "Adicione o tomate picado e cozinhe por 5 minutos.",
+     "en": "Add the chopped tomato and cook for 5 minutes."
+    },
+    {
+     "pt": "Junte a berinjela, tempere com sal e pimenta e cozinhe por 10 minutos.",
+     "en": "Add the eggplant, season with salt and pepper and cook for 10 minutes."
+    },
+    {
+     "pt": "Abra espaço no centro, quebre os ovos, mexa até começarem a firmar e incorpore à berinjela.",
+     "en": "Make a space in the middle, crack in the eggs, stir until they start to set and fold into the eggplant."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Queime as berinjelas até a casca rachar: o defumado é a alma do prato.",
+     "en": "Char the eggplants until the skin cracks: the smokiness is the soul of the dish."
+    },
+    {
+     "pt": "Mexa os ovos só até cozinharem, sem ressecar.",
+     "en": "Stir the eggs only until cooked, without drying them out."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Mirza ghassemi (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Mirza%20ghassemi",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Gilan",
+    "en": "Gilan"
+   }
+  },
+  {
+   "id": "ir-shole-zard",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 10,
+   "cookMinutes": 75,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sholeh zard",
+    "en": "Sholeh zard (saffron rice pudding)"
+   },
+   "description": {
+    "pt": "Pudim de arroz com açafrão e água de rosas, decorado com canela, amêndoas e pistache.",
+    "en": "Rice pudding with saffron and rose water, decorated with cinnamon, almonds and pistachios."
+   },
+   "culturalContext": {
+    "pt": "O sholeh zard, arroz amarelo, é preparado no Irã em grandes panelas para ser distribuído em datas religiosas e no cumprimento de promessas (nazri). A decoração com canela costuma formar desenhos e palavras.",
+    "en": "Sholeh zard, yellow rice, is made in Iran in large pots to be shared on religious occasions and when fulfilling vows (nazri). The cinnamon decoration often forms patterns and words."
+   },
+   "ingredients": [
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "de grão curto",
+      "en": "short grain"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 2
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "agua-de-rosas",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "amendoas-laminadas",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "pistache",
+     "unit": "G",
+     "qty": 20
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Lave o arroz e cozinhe na água por 40 minutos, até ficar bem macio e cremoso.",
+     "en": "Rinse the rice and cook it in the water for 40 minutes, until very soft and creamy."
+    },
+    {
+     "pt": "Junte o açúcar e cozinhe por 15 minutos, mexendo.",
+     "en": "Add the sugar and cook for 15 minutes, stirring."
+    },
+    {
+     "pt": "Adicione o açafrão dissolvido em água quente, a manteiga, o cardamomo e a água de rosas. Cozinhe tampado em fogo mínimo por 20 minutos.",
+     "en": "Add the saffron dissolved in hot water, the butter, cardamom and rose water. Cook covered on the lowest heat for 20 minutes."
+    },
+    {
+     "pt": "Distribua em taças e decore com canela, amêndoas e pistache. Sirva frio ou em temperatura ambiente.",
+     "en": "Pour into bowls and decorate with cinnamon, almonds and pistachios. Serve cold or at room temperature."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o arroz até desmanchar antes de juntar o açúcar.",
+     "en": "Cook the rice until it falls apart before adding the sugar."
+    },
+    {
+     "pt": "Junte a água de rosas e o açafrão no fim, para não perderem o aroma.",
+     "en": "Add the rose water and saffron at the end so they keep their aroma."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sholeh zard (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sholeh%20zard",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-zereshk-polo-ba-morgh",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 90,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Zereshk polo ba morgh",
+    "en": "Zereshk polo ba morgh (barberry rice with chicken)"
+   },
+   "description": {
+    "pt": "Arroz de açafrão com bérberis azedinhas caramelizadas, servido com frango cozido com cebola e cúrcuma.",
+    "en": "Saffron rice with caramelised tart barberries, served with chicken braised with onion and turmeric."
+   },
+   "culturalContext": {
+    "pt": "O zereshk polo é um prato de festa no Irã, servido em casamentos e celebrações. As bérberis (zereshk) são frutinhas vermelhas e azedas, salteadas na manteiga com açúcar, que contrastam com o arroz.",
+    "en": "Zereshk polo is a festive dish in Iran, served at weddings and celebrations. Barberries (zereshk) are small, sour red berries, sautéed in butter with sugar, which contrast with the rice."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "berberis-seco",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 2,
+     "note": {
+      "pt": "dissolvido em água quente",
+      "en": "dissolved in hot water"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a cebola no óleo, junte a cúrcuma e o frango e doure. Adicione a água, o tomate, sal e pimenta e cozinhe por 45 minutos.",
+     "en": "Brown the onion in the oil, add the turmeric and chicken and brown. Add the water, tomato, salt and pepper and cook for 45 minutes."
+    },
+    {
+     "pt": "Ferva o arroz lavado em bastante água com sal por 6 minutos e escorra.",
+     "en": "Boil the rinsed rice in plenty of salted water for 6 minutes and drain."
+    },
+    {
+     "pt": "Derreta metade da manteiga no fundo da panela, junte o arroz em monte, faça furos com o cabo da colher, tampe com um pano e cozinhe em fogo mínimo por 40 minutos.",
+     "en": "Melt half the butter in the bottom of the pot, mound the rice, poke holes with a spoon handle, cover with a cloth and cook on the lowest heat for 40 minutes."
+    },
+    {
+     "pt": "Salteie as bérberis com a manteiga restante e o açúcar por 1 minuto e junte metade do açafrão dissolvido.",
+     "en": "Sauté the barberries with the remaining butter and sugar for 1 minute and add half the dissolved saffron."
+    },
+    {
+     "pt": "Misture parte do arroz com o restante do açafrão, sirva com as bérberis por cima e o frango ao lado.",
+     "en": "Mix part of the rice with the rest of the saffron, serve topped with the barberries and the chicken alongside."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Lave e escorra as bérberis: elas queimam rápido, então salteie por só 1 minuto.",
+     "en": "Rinse and drain the barberries: they burn quickly, so sauté for just 1 minute."
+    },
+    {
+     "pt": "Cozinhe o arroz à moda persa para os grãos ficarem soltos e longos.",
+     "en": "Cook the rice the Persian way so the grains stay separate and long."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Zereshk polo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Zereshk%20polo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-kashk-e-bademjan",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍆",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Kashk-e bademjan",
+    "en": "Kashk-e bademjan (eggplant with kashk)"
+   },
+   "description": {
+    "pt": "Pasta de berinjela frita com kashk, cebola dourada, hortelã frita e nozes.",
+    "en": "Fried eggplant purée with kashk, golden onion, fried mint and walnuts."
+   },
+   "culturalContext": {
+    "pt": "O kashk-e bademjan é uma das entradas mais populares do Irã. O kashk é um laticínio fermentado e salgado, feito do soro do iogurte, que dá um sabor forte e ácido.",
+    "en": "Kashk-e bademjan is one of Iran's most popular starters. Kashk is a fermented, salty dairy product made from yogurt whey, with a strong, tangy taste."
+   },
+   "ingredients": [
+    {
+     "id": "berinjela",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "ou kashk",
+      "en": "or kashk"
+     }
+    },
+    {
+     "id": "queijo-feta",
+     "unit": "G",
+     "qty": 40,
+     "note": {
+      "pt": "se usar iogurte no lugar do kashk",
+      "en": "if using yogurt instead of kashk"
+     },
+     "optional": true
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 5,
+     "note": {
+      "pt": "seca",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Descasque as berinjelas, corte em fatias e frite no óleo até dourarem. Escorra.",
+     "en": "Peel the eggplants, slice and fry in the oil until golden. Drain."
+    },
+    {
+     "pt": "Doure a cebola fatiada no óleo até ficar bem marrom e reserve metade para decorar.",
+     "en": "Brown the sliced onion in oil until deep brown and set half aside to garnish."
+    },
+    {
+     "pt": "Junte à cebola restante o alho, a cúrcuma e a berinjela, amasse e cozinhe com um pouco de água por 10 minutos.",
+     "en": "Add the garlic, turmeric and eggplant to the remaining onion, mash and cook with a little water for 10 minutes."
+    },
+    {
+     "pt": "Adicione o kashk (ou o iogurte com feta), misture e acerte o sal.",
+     "en": "Add the kashk (or the yogurt with feta), mix and adjust the salt."
+    },
+    {
+     "pt": "Frite a hortelã seca rapidamente no óleo e sirva a pasta coberta com a cebola, a hortelã, as nozes e um fio de kashk.",
+     "en": "Quickly fry the dried mint in oil and serve the purée topped with the onion, mint, walnuts and a swirl of kashk."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Sem kashk, misture iogurte grego bem escorrido com um pouco de queijo feta.",
+     "en": "Without kashk, mix well-drained Greek yogurt with a little feta cheese."
+    },
+    {
+     "pt": "Doure a cebola devagar até ficar bem marrom.",
+     "en": "Brown the onion slowly until deep brown."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kashk e bademjan (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kashk%20e%20bademjan",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-ash-reshteh",
+   "category": "sopas",
+   "servings": 8,
+   "prepMinutes": 30,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍜",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Ash reshteh",
+    "en": "Ash reshteh (Persian noodle and herb soup)"
+   },
+   "description": {
+    "pt": "Sopa espessa de feijões, lentilha, macarrão e muitas ervas, coberta com kashk, cebola e hortelã fritas.",
+    "en": "Thick soup of beans, lentils, noodles and lots of herbs, topped with kashk, fried onion and mint."
+   },
+   "culturalContext": {
+    "pt": "O ash reshteh é servido no Irã no Nowruz, o Ano-Novo persa, quando o macarrão (reshteh) simboliza os caminhos da vida. É também oferecido em datas religiosas.",
+    "en": "Ash reshteh is served in Iran at Nowruz, the Persian New Year, when the noodles (reshteh) symbolise life's paths. It is also offered on religious occasions."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-vermelho",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "feijao-branco",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "grao-de-bico-seco",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "lentilha",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3000
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "espinafre",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "aletria",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "ou reshteh",
+      "en": "or reshteh"
+     }
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "seca",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "ou kashk",
+      "en": "or kashk"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe os feijões e o grão-de-bico demolhados por 1 hora. Junte a lentilha e cozinhe por mais 20 minutos.",
+     "en": "Cook the soaked beans and chickpeas for 1 hour. Add the lentils and cook 20 more minutes."
+    },
+    {
+     "pt": "Doure a cebola fatiada no óleo; reserve metade para cobrir e junte a outra metade, com a cúrcuma, à sopa.",
+     "en": "Brown the sliced onion in oil; set half aside for topping and add the other half, with the turmeric, to the soup."
+    },
+    {
+     "pt": "Adicione as ervas picadas e o espinafre e cozinhe por 20 minutos.",
+     "en": "Add the chopped herbs and spinach and cook for 20 minutes."
+    },
+    {
+     "pt": "Junte o macarrão e cozinhe por 10 minutos. Acerte o sal.",
+     "en": "Add the noodles and cook for 10 minutes. Adjust the salt."
+    },
+    {
+     "pt": "Frite a hortelã seca no óleo e sirva a sopa coberta com o iogurte (kashk), a cebola e a hortelã.",
+     "en": "Fry the dried mint in oil and serve the soup topped with the yogurt (kashk), onion and mint."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use muitas ervas: elas são a base da sopa.",
+     "en": "Use lots of herbs: they are the base of the soup."
+    },
+    {
+     "pt": "Junte o macarrão só no fim.",
+     "en": "Add the noodles only at the end."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ash reshteh (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ash%20reshteh",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-khoresh-bademjan",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 25,
+   "cookMinutes": 105,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍆",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Khoresh bademjan",
+    "en": "Khoresh bademjan (Persian eggplant stew)"
+   },
+   "description": {
+    "pt": "Ensopado de cordeiro com berinjelas fritas, tomate, limão seco, cúrcuma e açafrão, servido com arroz.",
+    "en": "Lamb stew with fried eggplants, tomato, dried lime, turmeric and saffron, served with rice."
+   },
+   "culturalContext": {
+    "pt": "Os khoresh são os ensopados da cozinha persa, servidos sobre arroz (chelow). O de berinjela é um dos mais populares do Irã, com o azedo do limão seco ou da uva verde.",
+    "en": "Khoresh are the stews of Persian cooking, served over rice (chelow). The eggplant one is among Iran's most popular, with the sourness of dried lime or unripe grapes."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 700
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "limao-persa-seco",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 700
+    },
+    {
+     "id": "berinjela",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "cozido",
+      "en": "cooked"
+     },
+     "optional": true
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a cebola no óleo, junte a cúrcuma e a carne e doure.",
+     "en": "Brown the onion in the oil, add the turmeric and meat and brown."
+    },
+    {
+     "pt": "Adicione o extrato, o tomate, os limões secos furados e a água e cozinhe tampado por 1 hora e 15 minutos.",
+     "en": "Add the tomato paste, tomato, pierced dried limes and water and cook covered for 1 hour 15 minutes."
+    },
+    {
+     "pt": "Descasque as berinjelas, corte no comprimento, salgue, seque e frite até dourarem.",
+     "en": "Peel the eggplants, cut lengthwise, salt, pat dry and fry until golden."
+    },
+    {
+     "pt": "Junte as berinjelas e o açafrão ao ensopado e cozinhe por mais 20 minutos.",
+     "en": "Add the eggplants and saffron to the stew and cook 20 more minutes."
+    },
+    {
+     "pt": "Sirva com arroz basmati.",
+     "en": "Serve with basmati rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Salgue e escorra as berinjelas antes de fritar.",
+     "en": "Salt and drain the eggplants before frying."
+    },
+    {
+     "pt": "Junte as berinjelas só no fim, para não desmancharem.",
+     "en": "Add the eggplants only at the end so they don't fall apart."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Khoresh bademjan (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Khoresh%20bademjan",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-baghali-polo",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Baghali polo",
+    "en": "Baghali polo (Persian dill and fava bean rice)"
+   },
+   "description": {
+    "pt": "Arroz persa em camadas com favas e muito endro, com açafrão e crosta crocante (tahdig).",
+    "en": "Layered Persian rice with fava beans and lots of dill, with saffron and a crisp crust (tahdig)."
+   },
+   "culturalContext": {
+    "pt": "O baghali polo é servido no Irã na primavera, quando as favas frescas e o endro estão na época. Costuma acompanhar pernil de cordeiro (mahicheh) ou frango.",
+    "en": "Baghali polo is served in Iran in spring, when fresh fava beans and dill are in season. It usually accompanies lamb shank (mahicheh) or chicken."
+   },
+   "ingredients": [
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "fava-cozida",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "descascada",
+      "en": "peeled"
+     }
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva o arroz lavado em bastante água com sal por 6 minutos. Escorra.",
+     "en": "Boil the rinsed rice in plenty of salted water for 6 minutes. Drain."
+    },
+    {
+     "pt": "Misture o arroz com as favas e o endro picado.",
+     "en": "Mix the rice with the fava beans and chopped dill."
+    },
+    {
+     "pt": "Derreta metade da manteiga no fundo da panela, espalhe o arroz em monte e faça furos com o cabo da colher.",
+     "en": "Melt half the butter in the bottom of the pot, mound the rice and poke holes with a spoon handle."
+    },
+    {
+     "pt": "Tampe com um pano e cozinhe em fogo baixo por 45 minutos.",
+     "en": "Cover with a cloth and cook over low heat for 45 minutes."
+    },
+    {
+     "pt": "Misture parte do arroz com o açafrão dissolvido e a manteiga restante e sirva com a crosta do fundo em pedaços.",
+     "en": "Mix part of the rice with the dissolved saffron and remaining butter and serve with the crust in pieces."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o arroz à moda persa, escaldando e depois no vapor.",
+     "en": "Cook the rice the Persian way, parboiling and then steaming."
+    },
+    {
+     "pt": "Não mexa no fundo: é lá que se forma a crosta.",
+     "en": "Don't stir the bottom: that's where the crust forms."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Baghali polo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Baghali%20polo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-kotlet",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Kotlet",
+    "en": "Kotlet (Persian meat and potato patties)"
+   },
+   "description": {
+    "pt": "Bolinhos achatados de carne moída e batata ralada com cebola e cúrcuma, fritos na frigideira.",
+    "en": "Flat patties of minced meat and grated potato with onion and turmeric, pan-fried."
+   },
+   "culturalContext": {
+    "pt": "O kotlet é comida caseira e de piquenique no Irã, servido com pão, picles e tomate. A palavra vem de côtelette, do francês, mas a receita é bem persa.",
+    "en": "Kotlet is home and picnic food in Iran, served with bread, pickles and tomato. The word comes from French côtelette, but the recipe is thoroughly Persian."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "pao-sirio",
+     "unit": "UNIT",
+     "qty": 4,
+     "optional": true
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pepino-em-conserva",
+     "unit": "UNIT",
+     "qty": 2,
+     "optional": true
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Rale a batata e a cebola e esprema bem.",
+     "en": "Grate the potato and onion and squeeze well."
+    },
+    {
+     "pt": "Misture com a carne, o ovo, a cúrcuma, o sal e a pimenta.",
+     "en": "Mix with the meat, egg, turmeric, salt and pepper."
+    },
+    {
+     "pt": "Modele bolinhos ovais achatados.",
+     "en": "Shape flat oval patties."
+    },
+    {
+     "pt": "Frite em óleo médio por 5 minutos de cada lado, até dourar.",
+     "en": "Fry in medium-hot oil for 5 minutes per side, until golden."
+    },
+    {
+     "pt": "Sirva com pão, tomate e picles.",
+     "en": "Serve with bread, tomato and pickles."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esprema a batata e a cebola raladas.",
+     "en": "Squeeze the grated potato and onion."
+    },
+    {
+     "pt": "Molhe as mãos para modelar.",
+     "en": "Wet your hands to shape them."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kotlet (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kotlet",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-adas-polo",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Adas polo",
+    "en": "Adas polo (Persian lentil rice)"
+   },
+   "description": {
+    "pt": "Arroz persa com lentilha, cebola caramelizada, tâmaras, passas e açafrão, com crosta de tahdig.",
+    "en": "Persian rice with lentils, caramelised onion, dates, raisins and saffron, with a tahdig crust."
+   },
+   "culturalContext": {
+    "pt": "O adas polo é um arroz misto do Irã, de sabor doce e salgado, feito em casa e na noite do Yalda, a festa do solstício de inverno. Às vezes leva carne moída.",
+    "en": "Adas polo is a mixed rice from Iran, sweet and savoury, made at home and on Yalda night, the winter solstice festival. It sometimes includes minced meat."
+   },
+   "ingredients": [
+    {
+     "id": "lentilha",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 450
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3000
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 90
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "tamara",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a lentilha por 15 minutos e escorra. Ferva o arroz demolhado em água salgada por 6 minutos e escorra.",
+     "en": "Cook the lentils for 15 minutes and drain. Parboil the soaked rice in salted water for 6 minutes and drain."
+    },
+    {
+     "pt": "Unte a panela com manteiga, faça camadas de arroz e lentilha e cozinhe tampado em fogo baixo por 40 minutos.",
+     "en": "Grease the pot with butter, layer rice and lentils and cook covered over low heat for 40 minutes."
+    },
+    {
+     "pt": "Caramelize a cebola na manteiga.",
+     "en": "Caramelise the onion in butter."
+    },
+    {
+     "pt": "Salteie as tâmaras e as passas na manteiga.",
+     "en": "Sauté the dates and raisins in butter."
+    },
+    {
+     "pt": "Regue com o açafrão dissolvido e sirva com a cebola, as frutas e o tahdig.",
+     "en": "Drizzle with the dissolved saffron and serve with the onion, fruit and tahdig."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o arroz em duas etapas, à moda persa, para ficar soltinho.",
+     "en": "Cook the rice in two stages, Persian style, so it stays fluffy."
+    },
+    {
+     "pt": "As tâmaras e passas vão na manteiga só no fim.",
+     "en": "The dates and raisins go in the butter only at the end."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Adas polo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Adas%20polo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-abgoosht",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 180,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Abgoosht (dizi)",
+    "en": "Abgoosht (dizi, Persian lamb and chickpea stew)"
+   },
+   "description": {
+    "pt": "Ensopado de cordeiro com grão-de-bico, feijão, batata e limão seco, servido em duas etapas: caldo com pão e purê de carne.",
+    "en": "Lamb stew with chickpeas, beans, potato and dried lime, served in two stages: broth with bread and mashed meat."
+   },
+   "culturalContext": {
+    "pt": "O abgoosht, também chamado dizi pelo pote de barro em que é servido, é comida tradicional de casas de chá no Irã. O caldo é bebido com pão e o resto é amassado num purê.",
+    "en": "Abgoosht, also called dizi after the clay pot it's served in, is traditional teahouse food in Iran. The broth is eaten with bread and the rest is pounded into a mash."
+   },
+   "ingredients": [
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "com osso",
+      "en": "bone-in"
+     }
+    },
+    {
+     "id": "grao-de-bico-seco",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "feijao-branco",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "limao-persa-seco",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pao-sirio",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o cordeiro com o grão-de-bico, o feijão, a cebola, a cúrcuma e a água por 2 horas.",
+     "en": "Simmer the lamb with the chickpeas, beans, onion, turmeric and water for 2 hours."
+    },
+    {
+     "pt": "Junte a batata, o tomate, o extrato e o limão seco furado e cozinhe por mais 45 minutos.",
+     "en": "Add the potato, tomato, paste and pierced dried lime and cook 45 more minutes."
+    },
+    {
+     "pt": "Coe o caldo e sirva numa tigela com pão em pedaços.",
+     "en": "Strain the broth and serve in a bowl with torn bread."
+    },
+    {
+     "pt": "Amasse a carne, o grão e os legumes até formar um purê grosso (goosht kubideh).",
+     "en": "Pound the meat, chickpeas and vegetables into a coarse mash (goosht kubideh)."
+    },
+    {
+     "pt": "Sirva o purê com pão, cebola crua e picles.",
+     "en": "Serve the mash with bread, raw onion and pickles."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o grão de molho de véspera.",
+     "en": "Soak the chickpeas overnight."
+    },
+    {
+     "pt": "Amasse a carne e os legumes com um pilão.",
+     "en": "Mash the meat and vegetables with a pestle."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Abgoosht (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Abgoosht",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-sabzi-polo-ba-mahi",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 25,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Sabzi polo ba mahi",
+    "en": "Sabzi polo ba mahi (Persian herb rice with fish)"
+   },
+   "description": {
+    "pt": "Arroz com ervas frescas e peixe frito, o prato do Nowruz, o Ano-Novo persa.",
+    "en": "Rice with fresh herbs and fried fish, the dish of Nowruz, the Persian New Year."
+   },
+   "culturalContext": {
+    "pt": "O sabzi polo ba mahi é servido na primeira refeição do Nowruz, o Ano-Novo persa, no início da primavera. As ervas verdes simbolizam renovação, e o peixe, prosperidade.",
+    "en": "Sabzi polo ba mahi is served at the first meal of Nowruz, the Persian New Year, at the start of spring. The green herbs symbolise renewal and the fish prosperity."
+   },
+   "ingredients": [
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 450
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3000
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "feno-grego",
+     "unit": "G",
+     "qty": 2,
+     "note": {
+      "pt": "folhas secas",
+      "en": "dried leaves"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 700,
+     "note": {
+      "pt": "em postas",
+      "en": "steaks"
+     }
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva o arroz demolhado em água salgada por 6 minutos e escorra.",
+     "en": "Parboil the soaked rice in salted water for 6 minutes and drain."
+    },
+    {
+     "pt": "Misture o arroz com a salsinha, o coentro, o endro, a cebolinha e o feno-grego picados.",
+     "en": "Mix the rice with the chopped parsley, coriander, dill, spring onions and fenugreek."
+    },
+    {
+     "pt": "Unte a panela com óleo, coloque o arroz em monte, tampe com pano e cozinhe em fogo baixo por 45 minutos.",
+     "en": "Oil the pot, mound the rice, cover with a cloth and lid and cook over low heat for 45 minutes."
+    },
+    {
+     "pt": "Tempere o peixe com sal, cúrcuma e farinha e frite até dourar.",
+     "en": "Season the fish with salt, turmeric and flour and fry until golden."
+    },
+    {
+     "pt": "Sirva o arroz com o açafrão e o tahdig, o peixe e limão.",
+     "en": "Serve the rice with saffron and the tahdig, the fish and lemon."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pique as ervas bem fino e seque bem.",
+     "en": "Chop the herbs very finely and dry well."
+    },
+    {
+     "pt": "Faça o tahdig no fundo da panela.",
+     "en": "Make the tahdig at the bottom of the pot."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sabzi polo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sabzi%20polo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-faloodeh",
+   "category": "sobremesas",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 10,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍧",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Faloodeh",
+    "en": "Faloodeh (Persian rose water sorbet)"
+   },
+   "description": {
+    "pt": "Sobremesa gelada de fios finos de macarrão de arroz numa calda semicongelada de água de rosas, servida com limão.",
+    "en": "Frozen dessert of thin rice noodle strands in a semi-frozen rose water syrup, served with lime."
+   },
+   "culturalContext": {
+    "pt": "O faloodeh é uma das sobremesas geladas mais antigas do mundo, associado à cidade de Shiraz, no Irã. É servido com suco de limão e às vezes com sorvete de açafrão.",
+    "en": "Faloodeh is one of the oldest frozen desserts in the world, associated with the city of Shiraz in Iran. It is served with lime juice and sometimes saffron ice cream."
+   },
+   "ingredients": [
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "agua-de-rosas",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "macarrao-de-arroz",
+     "unit": "G",
+     "qty": 50,
+     "note": {
+      "pt": "bem fino",
+      "en": "very thin"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 3
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva a água com o açúcar até dissolver e esfrie. Junte a água de rosas.",
+     "en": "Boil the water with the sugar until dissolved and cool. Add the rose water."
+    },
+    {
+     "pt": "Cozinhe o macarrão de arroz por 3 minutos, escorra e corte em fios curtos.",
+     "en": "Cook the rice noodles for 3 minutes, drain and cut into short strands."
+    },
+    {
+     "pt": "Lave o macarrão em água gelada e junte à calda.",
+     "en": "Rinse the noodles in ice water and add to the syrup."
+    },
+    {
+     "pt": "Leve ao congelador por 3 horas, raspando com um garfo a cada 30 minutos.",
+     "en": "Freeze for 3 hours, scraping with a fork every 30 minutes."
+    },
+    {
+     "pt": "Sirva em taças com suco de limão por cima.",
+     "en": "Serve in glasses with lime juice on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Raspe com um garfo durante o congelamento para formar cristais.",
+     "en": "Scrape with a fork while freezing to form crystals."
+    },
+    {
+     "pt": "Sirva com bastante limão.",
+     "en": "Serve with plenty of lime."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Faloodeh (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Faloodeh",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-khoresh-gheymeh",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍛",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Khoresh gheymeh",
+    "en": "Khoresh gheymeh (Persian split pea stew)"
+   },
+   "description": {
+    "pt": "Ensopado de carne com ervilha amarela partida, tomate, limão seco e açafrão, coberto com batata palha.",
+    "en": "Meat stew with yellow split peas, tomato, dried lime and saffron, topped with fried potato sticks."
+   },
+   "culturalContext": {
+    "pt": "O gheymeh é um dos ensopados (khoresh) mais comuns no Irã e é tradicionalmente distribuído em grandes panelas no mês de Muharram, como oferenda.",
+    "en": "Gheymeh is one of the most common stews (khoresh) in Iran and is traditionally distributed from large pots during the month of Muharram, as an offering."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 200,
+     "note": {
+      "pt": "50 ml no ensopado e 150 ml para fritar a batata",
+      "en": "50 ml in the stew and 150 ml for frying the potato"
+     }
+    },
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "em cubinhos",
+      "en": "diced"
+     }
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "limao-persa-seco",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "ervilha-seca-partida",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "amarela",
+      "en": "yellow"
+     }
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em palitos finos",
+      "en": "in thin sticks"
+     }
+    },
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 400
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a cebola no óleo, junte a carne em cubinhos e a cúrcuma e doure.",
+     "en": "Brown the onion in the oil, add the diced meat and turmeric and brown."
+    },
+    {
+     "pt": "Junte a pasta de tomate, a canela, os limões secos furados e a água e cozinhe por 1 hora.",
+     "en": "Add the tomato paste, cinnamon, pierced dried limes and water and simmer for 1 hour."
+    },
+    {
+     "pt": "Junte a ervilha partida e cozinhe por mais 45 minutos.",
+     "en": "Add the split peas and cook for 45 more minutes."
+    },
+    {
+     "pt": "Adicione o açafrão dissolvido em água quente e acerte o sal.",
+     "en": "Add the saffron dissolved in hot water and season with salt."
+    },
+    {
+     "pt": "Sirva com arroz e cubra com batata palha frita.",
+     "en": "Serve with rice and top with fried potato sticks."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Fure os limões secos para soltarem o sabor.",
+     "en": "Pierce the dried limes so they release flavour."
+    },
+    {
+     "pt": "A batata palha vai por cima na hora de servir.",
+     "en": "The potato sticks go on top when serving."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Gheymeh (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Gheymeh",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-kuku-sibzamini",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Kuku sibzamini",
+    "en": "Kuku sibzamini (Persian potato frittata)"
+   },
+   "description": {
+    "pt": "Fritada persa de batata ralada com ovos, cebola, cúrcuma e açafrão, dourada na frigideira.",
+    "en": "Persian frittata of grated potato with eggs, onion, turmeric and saffron, browned in a pan."
+   },
+   "culturalContext": {
+    "pt": "O kuku é a fritada persa, com muitas versões. O de batata é o mais simples e barato, comido como prato leve ou em sanduíche de pão lavash.",
+    "en": "Kuku is the Persian frittata, with many versions. The potato one is the simplest and cheapest, eaten as a light meal or in a lavash bread sandwich."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "cozida",
+      "en": "boiled"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 150,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Rale a batata cozida e a cebola.",
+     "en": "Grate the boiled potato and the onion."
+    },
+    {
+     "pt": "Bata os ovos com a cúrcuma, o açafrão dissolvido, o sal, a pimenta e o fermento.",
+     "en": "Whisk the eggs with the turmeric, dissolved saffron, salt, pepper and baking powder."
+    },
+    {
+     "pt": "Junte a batata e a cebola e misture.",
+     "en": "Add the potato and onion and mix."
+    },
+    {
+     "pt": "Despeje numa frigideira com óleo quente e cozinhe tampado em fogo baixo por 15 minutos.",
+     "en": "Pour into a pan with hot oil and cook covered over low heat for 15 minutes."
+    },
+    {
+     "pt": "Vire e doure o outro lado por 8 minutos. Sirva com pão e iogurte.",
+     "en": "Flip and brown the other side for 8 minutes. Serve with bread and yoghurt."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esprema bem a batata.",
+     "en": "Squeeze the potato well."
+    },
+    {
+     "pt": "Cozinhe com tampa em fogo baixo para firmar por dentro.",
+     "en": "Cook covered over low heat so it sets inside."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kuku (food) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kuku%20%28food%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-halva",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 5,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🟫",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Halva persa",
+    "en": "Persian halva"
+   },
+   "description": {
+    "pt": "Doce denso de farinha tostada na manteiga com calda de açúcar, açafrão e água de rosas, decorado com pistache.",
+    "en": "Dense sweet of flour toasted in butter with sugar syrup, saffron and rosewater, decorated with pistachio."
+   },
+   "culturalContext": {
+    "pt": "A halva persa é feita em funerais, no sétimo e no quadragésimo dia, e também no Ramadã. É servida em pratos decorados com desenhos feitos com colher.",
+    "en": "Persian halva is made at funerals, on the seventh and fortieth days, and also during Ramadan. It is served on plates decorated with patterns made with a spoon."
+   },
+   "ingredients": [
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 2
+    },
+    {
+     "id": "agua-de-rosas",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 180
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "pistache",
+     "unit": "G",
+     "qty": 20
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva a água com o açúcar até dissolver, junte o açafrão e a água de rosas e reserve quente.",
+     "en": "Boil the water with the sugar until dissolved, add the saffron and rosewater and keep hot."
+    },
+    {
+     "pt": "Derreta a manteiga e junte a farinha.",
+     "en": "Melt the butter and add the flour."
+    },
+    {
+     "pt": "Toste em fogo médio-baixo, mexendo sem parar, por 20 minutos, até ficar marrom-dourada.",
+     "en": "Toast over medium-low heat, stirring constantly, for 20 minutes, until golden brown."
+    },
+    {
+     "pt": "Junte a calda quente aos poucos, mexendo, até formar uma massa que solta da panela.",
+     "en": "Add the hot syrup gradually, stirring, until it forms a mass that leaves the pan."
+    },
+    {
+     "pt": "Espalhe num prato, faça desenhos com a colher e decore com pistache.",
+     "en": "Spread on a plate, make patterns with a spoon and decorate with pistachio."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste a farinha devagar até cor de caramelo.",
+     "en": "Toast the flour slowly to caramel colour."
+    },
+    {
+     "pt": "Cuidado ao juntar a calda: espirra.",
+     "en": "Careful when adding the syrup: it spatters."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Halva (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Halva",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-kabab-koobideh",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍢",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Kabab koobideh",
+    "en": "Kabab koobideh (Persian minced meat kebab)"
+   },
+   "description": {
+    "pt": "Espetos longos de carne moída com cebola ralada e açafrão, grelhados e servidos com arroz, tomate grelhado e sumagre.",
+    "en": "Long skewers of minced meat with grated onion and saffron, grilled and served with rice, grilled tomato and sumac."
+   },
+   "culturalContext": {
+    "pt": "O kabab koobideh é o kebab mais popular do Irã, servido em restaurantes com chelow (arroz com açafrão), manteiga e tomate grelhado. É o prato do chelow kabab, considerado nacional.",
+    "en": "Kabab koobideh is Iran's most popular kebab, served in restaurants with chelow (saffron rice), butter and grilled tomato. It's the dish of chelow kabab, considered national."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "com gordura, ou com cordeiro",
+      "en": "with fat, or with lamb"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "sumac",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Rale a cebola e esprema todo o líquido.",
+     "en": "Grate the onion and squeeze out all the liquid."
+    },
+    {
+     "pt": "Misture com a carne, o sal, a pimenta, o açafrão dissolvido e a cúrcuma e sove por 5 minutos até ficar pegajosa.",
+     "en": "Mix with the meat, salt, pepper, dissolved saffron and turmeric and knead for 5 minutes until sticky."
+    },
+    {
+     "pt": "Gele por 1 hora.",
+     "en": "Chill for 1 hour."
+    },
+    {
+     "pt": "Molde a carne em volta de espetos chatos, apertando com os dedos.",
+     "en": "Mould the meat around flat skewers, pressing with your fingers."
+    },
+    {
+     "pt": "Grelhe em fogo alto, virando, por 8 a 10 minutos. Sirva com arroz, tomate grelhado e sumagre.",
+     "en": "Grill over high heat, turning, for 8 to 10 minutes. Serve with rice, grilled tomato and sumac."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esprema bem a cebola para a carne grudar no espeto.",
+     "en": "Squeeze the onion well so the meat clings to the skewer."
+    },
+    {
+     "pt": "Use espetos largos e chatos.",
+     "en": "Use wide, flat skewers."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Koobideh kebab (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Koobideh%20kebab",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-khoresh-karafs",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 90,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌿",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Khoresh karafs",
+    "en": "Khoresh karafs (Persian celery stew)"
+   },
+   "description": {
+    "pt": "Ensopado persa de carne com salsão, hortelã e salsinha refogadas e limão, levemente azedo.",
+    "en": "Persian stew of meat with sautéed celery, mint and parsley and lemon, slightly sour."
+   },
+   "culturalContext": {
+    "pt": "O khoresh karafs, ensopado de salsão, é um dos khoresh clássicos do Irã, servido com arroz. As ervas refogadas por bastante tempo dão a cor verde-escura e o sabor.",
+    "en": "Khoresh karafs, celery stew, is one of Iran's classic khoresh, served with rice. The herbs sautéed for a long time give the dark green colour and flavour."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 800
+    },
+    {
+     "id": "salsao",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "talos",
+      "en": "stalks"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 400
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a cebola no óleo, junte a carne e a cúrcuma e doure.",
+     "en": "Brown the onion in the oil, add the meat and turmeric and brown."
+    },
+    {
+     "pt": "Junte a água e cozinhe por 50 minutos.",
+     "en": "Add the water and simmer for 50 minutes."
+    },
+    {
+     "pt": "Refogue o salsão em pedaços no óleo e, à parte, a salsinha e a hortelã picadas até escurecerem.",
+     "en": "Sauté the celery pieces in oil and, separately, the chopped parsley and mint until dark."
+    },
+    {
+     "pt": "Junte o salsão e as ervas ao ensopado e cozinhe por 30 minutos.",
+     "en": "Add the celery and herbs to the stew and cook for 30 minutes."
+    },
+    {
+     "pt": "Adicione o suco de limão e o sal e sirva com arroz.",
+     "en": "Add the lemon juice and salt and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Refogue as ervas até escurecerem, sem queimar.",
+     "en": "Sauté the herbs until dark, without burning."
+    },
+    {
+     "pt": "Ajuste o azedo com limão no fim.",
+     "en": "Adjust the sourness with lemon at the end."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Khoresh (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Khoresh",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-shami-kabab",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥙",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Shami kabab",
+    "en": "Shami kabab (Persian meat and pea patties)"
+   },
+   "description": {
+    "pt": "Bolinhos achatados de carne moída, grão-de-bico ou ervilha amarela cozida, cebola e cúrcuma, fritos e servidos com pão.",
+    "en": "Flattened patties of minced meat, cooked yellow split peas or chickpeas, onion and turmeric, fried and served with bread."
+   },
+   "culturalContext": {
+    "pt": "O shami kabab persa é comida de casa e de piquenique no Irã, servido com pão, picles e ervas. O formato com um furo no meio é comum no norte do país.",
+    "en": "Persian shami kabab is home and picnic food in Iran, served with bread, pickles and herbs. The shape with a hole in the middle is common in the north."
+   },
+   "ingredients": [
+    {
+     "id": "ervilha-seca-partida",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "amarela",
+      "en": "yellow"
+     }
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "pao-sirio",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 15
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a ervilha amarela partida até ficar macia e escorra bem.",
+     "en": "Cook the yellow split peas until tender and drain well."
+    },
+    {
+     "pt": "Bata a ervilha com a carne, a cebola, o ovo, a cúrcuma, o sal e a pimenta.",
+     "en": "Blend the peas with the meat, onion, egg, turmeric, salt and pepper."
+    },
+    {
+     "pt": "Modele bolinhos achatados e ovais com as mãos molhadas.",
+     "en": "Shape flat oval patties with wet hands."
+    },
+    {
+     "pt": "Frite no óleo, 4 minutos de cada lado.",
+     "en": "Fry in oil, 4 minutes per side."
+    },
+    {
+     "pt": "Sirva com pão, picles, tomate e ervas.",
+     "en": "Serve with bread, pickles, tomato and herbs."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata bem a mistura para dar liga.",
+     "en": "Blend the mixture well so it binds."
+    },
+    {
+     "pt": "Molhe as mãos para modelar.",
+     "en": "Wet your hands to shape."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Shami kebab (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Shami%20kebab",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ir-zeytoon-parvardeh",
+   "category": "entradas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫒",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Zeytoon parvardeh",
+    "en": "Zeytoon parvardeh (Persian marinated olives)"
+   },
+   "description": {
+    "pt": "Azeitonas verdes marinadas em pasta de nozes, melaço de romã, alho, hortelã e azeite, da província de Gilan.",
+    "en": "Green olives marinated in walnut paste, pomegranate molasses, garlic, mint and olive oil, from Gilan province."
+   },
+   "culturalContext": {
+    "pt": "O zeytoon parvardeh é um meze de Gilan, no norte do Irã, perto do mar Cáspio, região de oliveiras. É servido como entrada com pão e ervas.",
+    "en": "Zeytoon parvardeh is a meze from Gilan, in northern Iran near the Caspian Sea, an olive-growing region. It's served as a starter with bread and herbs."
+   },
+   "ingredients": [
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "melaco-de-roma",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 4,
+     "note": {
+      "pt": "seca",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "azeitona-verde",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "sem caroço",
+      "en": "pitted"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Moa as nozes grosseiramente.",
+     "en": "Grind the walnuts coarsely."
+    },
+    {
+     "pt": "Misture com o melaço de romã, o alho amassado, a hortelã seca, o azeite e um pouco de água.",
+     "en": "Mix with the pomegranate molasses, crushed garlic, dried mint, olive oil and a little water."
+    },
+    {
+     "pt": "Junte as azeitonas e misture bem.",
+     "en": "Add the olives and mix well."
+    },
+    {
+     "pt": "Leve à geladeira por 1 dia.",
+     "en": "Refrigerate for 1 day."
+    },
+    {
+     "pt": "Sirva com sementes de romã e pão.",
+     "en": "Serve with pomegranate seeds and bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe marinar pelo menos 1 dia.",
+     "en": "Marinate for at least 1 day."
+    },
+    {
+     "pt": "Use azeitonas sem caroço.",
+     "en": "Use pitted olives."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Zeytoon parvardeh (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Zeytoon%20parvardeh",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Gilan",
+    "en": "Gilan"
+   }
+  },
+  {
+   "id": "ir-doogh",
+   "category": "bebidas",
+   "servings": 4,
+   "prepMinutes": 5,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥛",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Doogh",
+    "en": "Doogh (Persian yoghurt drink)"
+   },
+   "description": {
+    "pt": "Bebida gelada de iogurte batido com água e sal, perfumada com hortelã seca, às vezes com gás.",
+    "en": "Iced drink of yoghurt whisked with water and salt, scented with dried mint, sometimes fizzy."
+   },
+   "culturalContext": {
+    "pt": "O doogh é a bebida mais comum nas refeições do Irã, servida com kebab e arroz. Há versões gaseificadas, vendidas em garrafas, e caseiras, sem gás.",
+    "en": "Doogh is the most common drink with meals in Iran, served with kebab and rice. There are carbonated versions, sold in bottles, and homemade still ones."
+   },
+   "ingredients": [
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 600,
+     "note": {
+      "pt": "gelada ou com gás",
+      "en": "iced or sparkling"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 2
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 3,
+     "note": {
+      "pt": "seca",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "gelo",
+     "unit": "G",
+     "qty": 200
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata o iogurte com a água gelada até ficar liso.",
+     "en": "Whisk the yoghurt with the iced water until smooth."
+    },
+    {
+     "pt": "Junte o sal.",
+     "en": "Add the salt."
+    },
+    {
+     "pt": "Adicione a hortelã seca esfregada entre as mãos.",
+     "en": "Add the dried mint, rubbed between your hands."
+    },
+    {
+     "pt": "Bata de novo.",
+     "en": "Whisk again."
+    },
+    {
+     "pt": "Sirva com gelo.",
+     "en": "Serve over ice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Sirva bem gelado.",
+     "en": "Serve very cold."
+    },
+    {
+     "pt": "Água com gás deixa espumante.",
+     "en": "Sparkling water makes it fizzy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Doogh (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Doogh",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

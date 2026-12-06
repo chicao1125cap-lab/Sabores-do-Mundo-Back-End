@@ -1,0 +1,7 @@
+# Comando de importação do catálogo: não sobe servidor web nem tarefas agendadas.
+spring:
+  main:
+    web-application-type: none
+sabores:
+  tarefas:
+    agendadas: false

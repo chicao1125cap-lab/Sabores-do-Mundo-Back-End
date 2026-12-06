@@ -1,0 +1,3402 @@
+{
+ "country": "GT",
+ "recipes": [
+  {
+   "id": "gt-pepian",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Pepián de pollo",
+    "en": "Pepián de pollo"
+   },
+   "description": {
+    "pt": "Ensopado de frango e legumes num molho espesso de sementes, pimentas e tomates tostados.",
+    "en": "Chicken and vegetable stew in a thick sauce of toasted seeds, chilies and tomatoes."
+   },
+   "culturalContext": {
+    "pt": "O pepián é considerado um dos pratos nacionais da Guatemala e é visto como um encontro entre as cozinhas maia e espanhola. O molho é feito de sementes de abóbora e gergelim, pimentas secas e tomates, todos tostados antes de moídos, o que dá cor escura e sabor defumado.",
+    "en": "Pepián is considered one of Guatemala's national dishes and is seen as a meeting of Mayan and Spanish cuisines. The sauce is made from pumpkin and sesame seeds, dried chilies and tomatoes, all toasted before grinding, which gives a dark color and smoky flavor."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "semente-de-abobora",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "pimenta-guajillo",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "sem sementes",
+      "en": "seeded"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "tomatillo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em quartos",
+      "en": "quartered"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "um pedaço",
+      "en": "a piece"
+     }
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "chuchu",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "feijao-vagem",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o frango na água com sal por 25 minutos. Reserve o frango e o caldo.",
+     "en": "Cook the chicken in the water with salt for 25 minutes. Set aside the chicken and the broth."
+    },
+    {
+     "pt": "Numa frigideira seca, toste separadamente as sementes de abóbora, o gergelim, as pimentas e a canela, por 1 a 2 minutos cada.",
+     "en": "In a dry skillet, toast the pumpkin seeds, sesame, chilies and cinnamon separately, for 1 to 2 minutes each."
+    },
+    {
+     "pt": "Toste também o tomate, o tomatillo, a cebola e o alho até ficarem manchados de preto.",
+     "en": "Also toast the tomato, tomatillo, onion and garlic until charred in spots."
+    },
+    {
+     "pt": "Bata tudo o que foi tostado com 500 ml do caldo até formar um molho liso.",
+     "en": "Blend everything toasted with 500 ml of the broth into a smooth sauce."
+    },
+    {
+     "pt": "Leve o molho a uma panela com o restante do caldo, o frango, a batata, o chuchu e a vagem e cozinhe por 25 minutos, até os legumes ficarem macios e o molho encorpar. Finalize com o coentro.",
+     "en": "Put the sauce in a pot with the rest of the broth, the chicken, potato, chayote and green beans and cook for 25 minutes, until the vegetables are tender and the sauce thickens. Finish with the cilantro."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste cada ingrediente do molho separadamente, sem deixar queimar.",
+     "en": "Toast each sauce ingredient separately, without letting it burn."
+    },
+    {
+     "pt": "Sirva com arroz e tortillas de milho.",
+     "en": "Serve with rice and corn tortillas."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/gt-pepian.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Pepián (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Pepi%C3%A1n",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "gt-kakik",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 90,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🦃",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Kak'ik",
+    "en": "Kak'ik"
+   },
+   "description": {
+    "pt": "Sopa vermelha de peru com tomate, tomatillo, pimentas secas, urucum e ervas.",
+    "en": "Red turkey soup with tomato, tomatillo, dried chilies, annatto and herbs."
+   },
+   "culturalContext": {
+    "pt": "O kak'ik é um prato do povo maia q'eqchi', da região de Cobán, em Alta Verapaz, e foi declarado patrimônio cultural imaterial da Guatemala em 2007. A sopa de peru tem cor vermelha intensa, vinda das pimentas secas, do tomate e do urucum, e é perfumada com coentro e hortelã.",
+    "en": "Kak'ik is a dish of the Q'eqchi' Maya people, from the Cobán region in Alta Verapaz, and was declared intangible cultural heritage of Guatemala in 2007. The turkey soup has an intense red color, from the dried chilies, tomato and annatto, and is perfumed with cilantro and mint."
+   },
+   "ingredients": [
+    {
+     "id": "peru-coxa",
+     "unit": "G",
+     "qty": 1500
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "tomatillo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "pimenta-guajillo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-seca-inteira",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "semente-de-abobora",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "pasta-de-urucum",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "cozido, para servir",
+      "en": "cooked, to serve"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o peru na água com o sal, metade do alho e a cebola por 1 hora.",
+     "en": "Cook the turkey in the water with the salt, half the garlic and the onion for 1 hour."
+    },
+    {
+     "pt": "Toste o tomate, o tomatillo, as pimentas, o restante do alho, o gergelim e as sementes de abóbora.",
+     "en": "Toast the tomatoes, tomatillos, chilies, the rest of the garlic, sesame and pumpkin seeds."
+    },
+    {
+     "pt": "Bata tudo com o urucum e um pouco do caldo e coe.",
+     "en": "Blend everything with the annatto and a little broth and strain."
+    },
+    {
+     "pt": "Junte o molho ao caldo com o peru, o coentro e a hortelã e cozinhe por mais 30 minutos.",
+     "en": "Add the sauce to the broth with the turkey, cilantro and mint and cook for 30 more minutes."
+    },
+    {
+     "pt": "Acerte o sal e sirva com arroz.",
+     "en": "Adjust the salt and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste bem as pimentas e as sementes antes de bater: o caldo fica mais saboroso.",
+     "en": "Toast the chilies and seeds well before blending: the broth gets tastier."
+    },
+    {
+     "pt": "Sirva com arroz e tamalitos, como na Guatemala.",
+     "en": "Serve with rice and tamalitos, as in Guatemala."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kak'ik (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kak%27ik",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Alta Verapaz",
+    "en": "Alta Verapaz"
+   }
+  },
+  {
+   "id": "gt-chiles-rellenos",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 40,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫑",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Chiles rellenos guatemaltecos",
+    "en": "Guatemalan chiles rellenos"
+   },
+   "description": {
+    "pt": "Pimentões recheados com carne e legumes picados, empanados em ovo batido e fritos, com molho de tomate.",
+    "en": "Bell peppers stuffed with minced meat and vegetables, coated in beaten egg and fried, with tomato sauce."
+   },
+   "culturalContext": {
+    "pt": "Na Guatemala, os chiles rellenos são feitos com pimentões doces, recheados com um picadinho de carne e legumes como cenoura, vagem e batata, envolvidos em ovo batido e fritos. São servidos com molho de tomate ou dentro do pão, como lanche.",
+    "en": "In Guatemala, chiles rellenos are made with sweet peppers, stuffed with a hash of meat and vegetables such as carrots, green beans and potatoes, coated in beaten egg and fried. They are served with tomato sauce or inside bread, as a snack."
+   },
+   "ingredients": [
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picadinha e cozida",
+      "en": "diced and cooked"
+     }
+    },
+    {
+     "id": "feijao-vagem",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "picadinha e cozida",
+      "en": "diced and cooked"
+     }
+    },
+    {
+     "id": "batata",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picadinha e cozida",
+      "en": "diced and cooked"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "claras e gemas separadas",
+      "en": "whites and yolks separated"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "para o molho",
+      "en": "for the sauce"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Toste os pimentões na chama, descasque, abra um corte lateral e retire as sementes.",
+     "en": "Char the peppers over the flame, peel, cut a slit on one side and remove the seeds."
+    },
+    {
+     "pt": "Refogue a carne com a cebola e o alho, junte a cenoura, a vagem e a batata picadinhas cozidas e o sal. Esfrie.",
+     "en": "Sauté the meat with the onion and garlic, add the finely diced cooked carrot, green beans and potato and the salt. Cool."
+    },
+    {
+     "pt": "Recheie os pimentões e passe na farinha.",
+     "en": "Stuff the peppers and dust with flour."
+    },
+    {
+     "pt": "Bata as claras em neve, junte as gemas, mergulhe os pimentões e frite em óleo quente até dourar.",
+     "en": "Beat the whites to stiff peaks, fold in the yolks, dip the peppers and fry in hot oil until golden."
+    },
+    {
+     "pt": "Sirva com molho de tomate batido com cebola e cozido por 10 minutos.",
+     "en": "Serve with tomato sauce blended with onion and cooked for 10 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata as claras em neve para a cobertura ficar fofa.",
+     "en": "Beat the whites to stiff peaks so the coating is fluffy."
+    },
+    {
+     "pt": "Gele os pimentões recheados por 15 minutos antes de empanar.",
+     "en": "Chill the stuffed peppers for 15 minutes before coating."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chile relleno (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Chile%20relleno",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-rellenitos",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 30,
+   "cookMinutes": 25,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍌",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Rellenitos de plátano",
+    "en": "Rellenitos de plátano"
+   },
+   "description": {
+    "pt": "Bolinhos de banana-da-terra madura recheados com feijão preto doce com chocolate e canela, fritos.",
+    "en": "Ripe plantain dumplings filled with sweet black beans with chocolate and cinnamon, fried."
+   },
+   "culturalContext": {
+    "pt": "Os rellenitos são um doce típico da Guatemala que surpreende quem não conhece: a massa de banana-da-terra madura é recheada com feijão preto amassado, adoçado e temperado com chocolate e canela. São fritos e polvilhados com açúcar, e vendidos em mercados e confeitarias.",
+    "en": "Rellenitos are a typical Guatemalan sweet that surprises newcomers: the ripe plantain dough is filled with mashed black beans, sweetened and spiced with chocolate and cinnamon. They are fried and dusted with sugar, and sold at markets and bakeries."
+   },
+   "ingredients": [
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "bem maduras",
+      "en": "very ripe"
+     }
+    },
+    {
+     "id": "feijao-preto",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "cozido",
+      "en": "cooked"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 520,
+     "note": {
+      "pt": "20 ml para o feijão, o resto para fritar",
+      "en": "20 ml for the beans, the rest for frying"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 80,
+     "note": {
+      "pt": "60 g no recheio, 20 g para polvilhar",
+      "en": "60 g in the filling, 20 g for dusting"
+     }
+    },
+    {
+     "id": "chocolate-amargo",
+     "unit": "G",
+     "qty": 30,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe as bananas com casca em água por 15 minutos, descasque e amasse.",
+     "en": "Boil the plantains in their skins for 15 minutes, peel and mash."
+    },
+    {
+     "pt": "Bata o feijão cozido e frite no óleo com o açúcar, o chocolate e a canela até virar uma pasta firme.",
+     "en": "Blend the cooked beans and fry in the oil with the sugar, chocolate and cinnamon into a firm paste."
+    },
+    {
+     "pt": "Pegue porções de banana, abra na palma da mão, coloque o recheio e feche em forma oval.",
+     "en": "Take portions of plantain, flatten in your palm, add the filling and close into an oval."
+    },
+    {
+     "pt": "Frite em óleo quente até dourar.",
+     "en": "Fry in hot oil until golden."
+    },
+    {
+     "pt": "Escorra e polvilhe açúcar.",
+     "en": "Drain and dust with sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use banana-da-terra bem madura, de casca preta.",
+     "en": "Use very ripe plantains, with black skins."
+    },
+    {
+     "pt": "Unte as mãos para modelar a massa sem grudar.",
+     "en": "Oil your hands to shape the dough without sticking."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Rellenitos de plátano (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Rellenitos%20de%20pl%C3%A1tano",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-atol-de-elote",
+   "category": "bebidas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Atol de elote",
+    "en": "Atol de elote"
+   },
+   "description": {
+    "pt": "Bebida quente e cremosa de milho verde batido com leite, açúcar e canela.",
+    "en": "Warm, creamy drink of fresh corn blended with milk, sugar and cinnamon."
+   },
+   "culturalContext": {
+    "pt": "O atol de elote é uma bebida quente e espessa de milho verde, tradicional na Guatemala e em outros países da América Central, herdeira das bebidas de milho dos povos maias. É vendido em mercados e tomado nos fins de tarde frescos, com canela por cima.",
+    "en": "Atol de elote is a thick, hot drink of fresh corn, traditional in Guatemala and other Central American countries, heir to the corn drinks of the Maya peoples. It is sold at markets and drunk on cool late afternoons, topped with cinnamon."
+   },
+   "ingredients": [
+    {
+     "id": "espiga-de-milho",
+     "unit": "UNIT",
+     "qty": 5
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 1,
+     "note": {
+      "pt": "para servir",
+      "en": "to serve"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte os grãos das espigas.",
+     "en": "Cut the kernels off the cobs."
+    },
+    {
+     "pt": "Bata o milho com a água e coe.",
+     "en": "Blend the corn with the water and strain."
+    },
+    {
+     "pt": "Leve ao fogo com o leite, o açúcar, a canela em pau e o sal.",
+     "en": "Heat with the milk, sugar, cinnamon stick and salt."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo, mexendo sempre, por 20 a 25 minutos, até engrossar.",
+     "en": "Simmer, stirring constantly, for 20 to 25 minutes, until thick."
+    },
+    {
+     "pt": "Sirva quente, com canela em pó por cima.",
+     "en": "Serve hot, topped with ground cinnamon."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Coe o milho batido para uma bebida bem lisa.",
+     "en": "Strain the blended corn for a very smooth drink."
+    },
+    {
+     "pt": "Mexa sempre para não grudar no fundo.",
+     "en": "Stir constantly so it doesn't stick to the bottom."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Atole (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Atole",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-hilachas",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 25,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥩",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Hilachas",
+    "en": "Hilachas (Guatemalan shredded beef stew)"
+   },
+   "description": {
+    "pt": "Carne desfiada em fios cozida num molho de tomate, tomatillo e pimenta guajillo com batata e cenoura.",
+    "en": "Finely shredded beef in a sauce of tomato, tomatillo and guajillo chilli with potato and carrot."
+   },
+   "culturalContext": {
+    "pt": "Hilachas quer dizer fiapos, pela carne desfiada bem fina. É um dos guisados tradicionais da Guatemala, servido com arroz e tortilhas.",
+    "en": "Hilachas means threads, for the finely shredded beef. It is one of Guatemala's traditional stews, served with rice and tortillas."
+   },
+   "ingredients": [
+    {
+     "id": "fraldinha-fatiada",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "fraldinha em peça",
+      "en": "whole flank steak"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "tomatillo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "pimenta-guajillo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "tortilla-de-milho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne em água com sal e metade da cebola por 1 hora e 30 minutos, até desfiar. Guarde o caldo e desfie a carne.",
+     "en": "Simmer the beef in salted water with half the onion for 1 hour 30 minutes, until it shreds. Keep the broth and shred the beef."
+    },
+    {
+     "pt": "Asse os tomates, os tomatillos e as pimentas sem sementes. Bata com o alho, o restante da cebola, a tortilha e 400 ml do caldo.",
+     "en": "Roast the tomatoes, tomatillos and seeded chillies. Blend with the garlic, the rest of the onion, the tortilla and 400 ml of the broth."
+    },
+    {
+     "pt": "Refogue o molho no óleo por 10 minutos.",
+     "en": "Fry the sauce in the oil for 10 minutes."
+    },
+    {
+     "pt": "Junte a carne, a batata e a cenoura em cubos e cozinhe por 25 minutos, até os legumes ficarem macios.",
+     "en": "Add the beef and the diced potato and carrot and cook for 25 minutes, until the vegetables are tender."
+    },
+    {
+     "pt": "Acerte o sal e sirva com arroz e tortilhas.",
+     "en": "Adjust the salt and serve with rice and tortillas."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Desfie a carne bem fina, em fiapos.",
+     "en": "Shred the beef very finely, into threads."
+    },
+    {
+     "pt": "Engrosse o molho com tortilha ou pão, como na receita tradicional.",
+     "en": "Thicken the sauce with tortilla or bread, as in the traditional recipe."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Hilachas (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Hilachas",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-platanos-en-mole",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍌",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Plátanos en mole",
+    "en": "Plátanos en mole (plantains in chocolate mole)"
+   },
+   "description": {
+    "pt": "Banana-da-terra frita servida num molho doce de chocolate, tomate, sementes e canela.",
+    "en": "Fried plantain served in a sweet sauce of chocolate, tomato, seeds and cinnamon."
+   },
+   "culturalContext": {
+    "pt": "O mole de plátano guatemalteco é uma sobremesa, ao contrário dos moles salgados do México. É tradicional na Semana Santa e no Natal, e o chocolate é ingrediente maia antigo na região.",
+    "en": "Guatemalan plantain mole is a dessert, unlike the savoury moles of Mexico. It is traditional at Holy Week and Christmas, and chocolate is an ancient Maya ingredient in the region."
+   },
+   "ingredients": [
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "maduras",
+      "en": "ripe"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "semente-de-abobora",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "pimenta-guajillo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "pao-amanhecido",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "chocolate-amargo",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 50
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte as bananas em fatias diagonais e frite no óleo até dourarem. Reserve.",
+     "en": "Slice the plantains diagonally and fry in the oil until golden. Set aside."
+    },
+    {
+     "pt": "Toste as sementes de abóbora, o gergelim, a pimenta sem sementes e a canela numa frigideira seca.",
+     "en": "Toast the pumpkin seeds, sesame, seeded chilli and cinnamon in a dry pan."
+    },
+    {
+     "pt": "Asse os tomates e bata com as sementes tostadas, o pão e a água.",
+     "en": "Roast the tomatoes and blend with the toasted seeds, the bread and the water."
+    },
+    {
+     "pt": "Cozinhe o molho por 10 minutos, junte o chocolate e o açúcar e mexa até derreter e engrossar.",
+     "en": "Cook the sauce for 10 minutes, add the chocolate and sugar and stir until melted and thick."
+    },
+    {
+     "pt": "Junte as bananas, aqueça por 5 minutos e sirva polvilhado com gergelim.",
+     "en": "Add the plantains, heat for 5 minutes and serve sprinkled with sesame."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste as sementes com cuidado: queimadas, deixam o molho amargo.",
+     "en": "Toast the seeds carefully: burnt, they make the sauce bitter."
+    },
+    {
+     "pt": "O molho deve ficar espesso, cobrindo as bananas.",
+     "en": "The sauce should be thick, coating the plantains."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Guatemalan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Guatemalan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-jocon",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 50,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Jocón",
+    "en": "Jocón (Guatemalan green chicken stew)"
+   },
+   "description": {
+    "pt": "Frango cozido num molho verde de tomatillo, coentro, cebolinha e pimentão, engrossado com sementes e tortilha.",
+    "en": "Chicken in a green sauce of tomatillo, coriander, spring onion and pepper, thickened with seeds and tortilla."
+   },
+   "culturalContext": {
+    "pt": "O jocón é um dos guisados tradicionais da Guatemala, de origem maia, com o molho verde engrossado por sementes de abóbora, gergelim e tortilha. É servido com arroz e tortilhas.",
+    "en": "Jocón is one of Guatemala's traditional stews, of Maya origin, with a green sauce thickened by pumpkin seeds, sesame and tortilla. It is served with rice and tortillas."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "semente-de-abobora",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "tomatillo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-serrano",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "tortilla-de-milho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o frango em água com sal e metade da cebola por 25 minutos. Guarde o caldo.",
+     "en": "Simmer the chicken in salted water with half the onion for 25 minutes. Keep the broth."
+    },
+    {
+     "pt": "Toste as sementes de abóbora e o gergelim numa frigideira seca.",
+     "en": "Toast the pumpkin seeds and sesame in a dry pan."
+    },
+    {
+     "pt": "Bata o tomatillo, o coentro, a cebolinha, o pimentão, a pimenta, o alho, a cebola restante, as sementes e a tortilha com 400 ml do caldo.",
+     "en": "Blend the tomatillo, coriander, spring onion, pepper, chilli, garlic, remaining onion, seeds and tortilla with 400 ml of the broth."
+    },
+    {
+     "pt": "Refogue o molho no óleo por 5 minutos, junte o frango e cozinhe por 20 minutos.",
+     "en": "Fry the sauce in the oil for 5 minutes, add the chicken and cook for 20 minutes."
+    },
+    {
+     "pt": "Acerte o sal e sirva com arroz.",
+     "en": "Adjust the salt and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste as sementes antes de bater: elas dão o sabor.",
+     "en": "Toast the seeds before blending: they give the flavour."
+    },
+    {
+     "pt": "Engrosse com a tortilha aos poucos.",
+     "en": "Thicken with the tortilla gradually."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Jocón (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Joc%C3%B3n",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-caldo-de-res",
+   "category": "sopas",
+   "servings": 8,
+   "prepMinutes": 25,
+   "cookMinutes": 150,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Caldo de res",
+    "en": "Caldo de res (Guatemalan beef soup)"
+   },
+   "description": {
+    "pt": "Sopa farta de carne com osso, milho em pedaços, chuchu, mandioca, repolho, cenoura e ervas.",
+    "en": "Hearty soup of bone-in beef, corn on the cob, chayote, cassava, cabbage, carrot and herbs."
+   },
+   "culturalContext": {
+    "pt": "O caldo de res é a sopa de domingo da Guatemala e de toda a América Central. Os legumes vão em pedaços grandes, e a sopa é servida com arroz, tortilhas, limão e pimenta.",
+    "en": "Caldo de res is the Sunday soup of Guatemala and all of Central America. The vegetables go in large pieces, and the soup is served with rice, tortillas, lime and chilli."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "osso-bovino",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "espiga-de-milho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "mandioca",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "chuchu",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "abobrinha",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne e o osso em água fria com a cebola, o alho e o tomate por 1 hora e 30 minutos, tirando a espuma.",
+     "en": "Simmer the beef and bone in cold water with the onion, garlic and tomato for 1 hour 30 minutes, skimming."
+    },
+    {
+     "pt": "Junte o milho em pedaços, a mandioca e a cenoura e cozinhe por 20 minutos.",
+     "en": "Add the corn pieces, cassava and carrot and cook for 20 minutes."
+    },
+    {
+     "pt": "Adicione o chuchu, a batata e a abobrinha e cozinhe por 15 minutos.",
+     "en": "Add the chayote, potato and zucchini and cook for 15 minutes."
+    },
+    {
+     "pt": "Junte o repolho em gomos, o coentro e a hortelã e cozinhe por mais 5 minutos.",
+     "en": "Add the cabbage wedges, coriander and mint and cook 5 more minutes."
+    },
+    {
+     "pt": "Acerte o sal e sirva com arroz, tortilhas e limão.",
+     "en": "Adjust the salt and serve with rice, tortillas and lime."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte os legumes do mais duro para o mais macio.",
+     "en": "Add the vegetables from hardest to softest."
+    },
+    {
+     "pt": "Tire a espuma no começo para o caldo ficar limpo.",
+     "en": "Skim at the start so the broth stays clear."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Caldo de res (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Caldo%20de%20res",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-champurradas",
+   "category": "sobremesas",
+   "servings": 30,
+   "prepMinutes": 20,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍪",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Champurradas",
+    "en": "Champurradas (Guatemalan sesame cookies)"
+   },
+   "description": {
+    "pt": "Biscoitos finos e crocantes de gergelim, tradicionais para molhar no café.",
+    "en": "Thin, crisp sesame cookies, traditionally dunked in coffee."
+   },
+   "culturalContext": {
+    "pt": "As champurradas são os biscoitos das padarias da Guatemala, comidos à tarde molhados no café. São grandes, finos e cobertos de gergelim.",
+    "en": "Champurradas are the cookies of Guatemalan bakeries, eaten in the afternoon dunked in coffee. They are large, thin and covered in sesame."
+   },
+   "ingredients": [
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "1 para a massa e 1 para pincelar",
+      "en": "1 for the dough and 1 for brushing"
+     }
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 350
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 60
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a manteiga com o açúcar, junte o ovo e a baunilha.",
+     "en": "Beat the butter with the sugar, add the egg and vanilla."
+    },
+    {
+     "pt": "Adicione a farinha com o fermento e o sal e amasse até formar uma massa.",
+     "en": "Add the flour with the baking powder and salt and knead into a dough."
+    },
+    {
+     "pt": "Abra fino, corte círculos de 8 cm e arrume numa assadeira.",
+     "en": "Roll thin, cut 8 cm circles and place on a tray."
+    },
+    {
+     "pt": "Pincele com ovo, polvilhe bastante gergelim e pressione.",
+     "en": "Brush with egg, sprinkle generously with sesame and press."
+    },
+    {
+     "pt": "Asse a 180 °C por 12 a 15 minutos, até dourar.",
+     "en": "Bake at 180 °C for 12 to 15 minutes, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Abra a massa bem fina para ficarem crocantes.",
+     "en": "Roll the dough very thin so they turn crisp."
+    },
+    {
+     "pt": "Pressione o gergelim na massa para grudar.",
+     "en": "Press the sesame into the dough so it sticks."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Guatemalan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Guatemalan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-pollo-en-crema",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Pollo en crema",
+    "en": "Pollo en crema (Guatemalan creamy chicken)"
+   },
+   "description": {
+    "pt": "Frango cozido num molho cremoso de pimentão, cebola e creme de leite, servido com arroz.",
+    "en": "Chicken simmered in a creamy sauce of bell pepper, onion and cream, served with rice."
+   },
+   "culturalContext": {
+    "pt": "O pollo en crema é um prato caseiro e de festas na Guatemala, menos picante que outros guisados do país. É servido com arroz e tortillas.",
+    "en": "Pollo en crema is a home and festive dish in Guatemala, milder than other stews of the country. It is served with rice and tortillas."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 800
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "arroz-cozido",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "tortilla-de-milho",
+     "unit": "UNIT",
+     "qty": 8,
+     "optional": true
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o frango com a água, o alho e o sal por 25 minutos. Reserve o caldo.",
+     "en": "Simmer the chicken with the water, garlic and salt for 25 minutes. Keep the broth."
+    },
+    {
+     "pt": "Refogue a cebola e os pimentões na manteiga.",
+     "en": "Sauté the onion and peppers in the butter."
+    },
+    {
+     "pt": "Junte o frango e um pouco do caldo e cozinhe por 10 minutos.",
+     "en": "Add the chicken and some broth and cook for 10 minutes."
+    },
+    {
+     "pt": "Adicione o creme de leite e o queijo e aqueça sem ferver.",
+     "en": "Add the cream and cheese and heat without boiling."
+    },
+    {
+     "pt": "Sirva com arroz e tortillas.",
+     "en": "Serve with rice and tortillas."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte o creme no fim e não deixe ferver forte.",
+     "en": "Add the cream at the end and don't let it boil hard."
+    },
+    {
+     "pt": "Use pimentões vermelho e verde para a cor.",
+     "en": "Use red and green peppers for colour."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Guatemalan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Guatemalan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-frijoles-volteados",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Frijoles volteados",
+    "en": "Frijoles volteados (Guatemalan refried black beans)"
+   },
+   "description": {
+    "pt": "Feijão-preto cozido, batido e frito na frigideira até virar uma pasta firme que se vira como omelete.",
+    "en": "Cooked black beans blended and fried in a pan into a firm paste that is flipped like an omelette."
+   },
+   "culturalContext": {
+    "pt": "Os frijoles volteados são o acompanhamento diário da Guatemala, servidos no café da manhã com ovos, banana frita, creme e tortillas. Voltear quer dizer virar.",
+    "en": "Frijoles volteados are Guatemala's everyday side, served at breakfast with eggs, fried plantain, cream and tortillas. Voltear means to flip."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-preto",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "cozido, com um pouco do caldo",
+      "en": "cooked, with some of the liquid"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata o feijão cozido com um pouco do caldo até ficar liso.",
+     "en": "Blend the cooked beans with a little of their liquid until smooth."
+    },
+    {
+     "pt": "Refogue a cebola no óleo até dourar e retire a cebola.",
+     "en": "Fry the onion in the oil until golden and remove the onion."
+    },
+    {
+     "pt": "Junte o purê de feijão e cozinhe em fogo médio, mexendo, por 15 minutos, até secar e soltar.",
+     "en": "Add the bean purée and cook over medium heat, stirring, for 15 minutes, until dry and loose."
+    },
+    {
+     "pt": "Dobre a pasta como omelete e vire num prato.",
+     "en": "Fold the paste like an omelette and turn onto a plate."
+    },
+    {
+     "pt": "Sirva com queijo fresco e creme.",
+     "en": "Serve with fresh cheese and cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Frite até a pasta soltar da frigideira inteira.",
+     "en": "Fry until the paste comes away from the pan in one piece."
+    },
+    {
+     "pt": "Use feijão bem cozido e escorrido.",
+     "en": "Use well-cooked, drained beans."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Refried beans (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Refried%20beans",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-tostadas",
+   "category": "comidas-de-rua",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫓",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Tostadas guatemaltecas",
+    "en": "Tostadas guatemaltecas (Guatemalan tostadas)"
+   },
+   "description": {
+    "pt": "Tortillas fritas crocantes cobertas com feijão, guacamol ou molho de tomate, queijo e salsinha.",
+    "en": "Crisp fried tortillas topped with beans, guacamole or tomato sauce, cheese and parsley."
+   },
+   "culturalContext": {
+    "pt": "As tostadas são vendidas em barracas e feiras de toda a Guatemala, sobretudo nas festas de Semana Santa e no Dia da Independência. As coberturas mais comuns são feijão, guacamol e molho de tomate.",
+    "en": "Tostadas are sold at stalls and fairs all over Guatemala, especially during Holy Week and Independence Day. The most common toppings are beans, guacamole and tomato sauce."
+   },
+   "ingredients": [
+    {
+     "id": "tortilla-de-milho",
+     "unit": "UNIT",
+     "qty": 12
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "dente",
+      "en": "clove"
+     }
+    },
+    {
+     "id": "abacate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "feijao-preto",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "cozido e amassado",
+      "en": "cooked and mashed"
+     }
+    },
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Frite as tortillas no óleo até ficarem crocantes e escorra.",
+     "en": "Fry the tortillas in the oil until crisp and drain."
+    },
+    {
+     "pt": "Cozinhe o tomate com a cebola e o alho e bata para o molho.",
+     "en": "Cook the tomato with the onion and garlic and blend for the sauce."
+    },
+    {
+     "pt": "Amasse o abacate com limão e sal.",
+     "en": "Mash the avocado with lime and salt."
+    },
+    {
+     "pt": "Cubra algumas tostadas com feijão amassado, outras com molho e outras com abacate.",
+     "en": "Top some tostadas with mashed beans, others with sauce and others with avocado."
+    },
+    {
+     "pt": "Finalize com queijo esfarelado, cebola e salsinha.",
+     "en": "Finish with crumbled cheese, onion and parsley."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Frite as tortillas até ficarem rígidas.",
+     "en": "Fry the tortillas until rigid."
+    },
+    {
+     "pt": "Monte só na hora.",
+     "en": "Assemble just before serving."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Tostada (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Tostada",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-shucos",
+   "category": "comidas-de-rua",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌭",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Shucos",
+    "en": "Shucos (Guatemalan hot dogs)"
+   },
+   "description": {
+    "pt": "Cachorro-quente guatemalteco com pão tostado, guacamol, repolho, linguiça e salsicha, mostarda e maionese.",
+    "en": "Guatemalan hot dog with toasted bun, guacamole, cabbage, sausage and frankfurter, mustard and mayonnaise."
+   },
+   "culturalContext": {
+    "pt": "O shuco é o cachorro-quente de rua da Cidade da Guatemala, vendido em carrinhos. O nome vem de shuco, sujo em gíria guatemalteca, mas o lanche é muito querido.",
+    "en": "Shuco is the street hot dog of Guatemala City, sold from carts. The name comes from shuco, dirty in Guatemalan slang, but the snack is much loved."
+   },
+   "ingredients": [
+    {
+     "id": "pao-de-sanduiche",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "de cachorro-quente",
+      "en": "hot dog buns"
+     }
+    },
+    {
+     "id": "salsicha-viena",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "linguica-calabresa",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "abacate",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em guacamol",
+      "en": "as guacamole"
+     }
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "maionese",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "ketchup",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Toste os pães abertos na chapa.",
+     "en": "Toast the split buns on the griddle."
+    },
+    {
+     "pt": "Grelhe as salsichas e a linguiça em fatias.",
+     "en": "Grill the frankfurters and sliced sausage."
+    },
+    {
+     "pt": "Refogue rapidamente o repolho picado com vinagre e sal.",
+     "en": "Briefly cook the chopped cabbage with vinegar and salt."
+    },
+    {
+     "pt": "Espalhe o guacamol no pão e coloque o repolho e as carnes.",
+     "en": "Spread guacamole on the bun and add the cabbage and meats."
+    },
+    {
+     "pt": "Finalize com mostarda, maionese e ketchup.",
+     "en": "Finish with mustard, mayonnaise and ketchup."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste o pão na chapa.",
+     "en": "Toast the bun on the griddle."
+    },
+    {
+     "pt": "Espalhe o guacamol primeiro, direto no pão.",
+     "en": "Spread the guacamole first, straight onto the bun."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Shuco (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Shuco",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-dulce-de-ayote",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🎃",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Dulce de ayote",
+    "en": "Dulce de ayote (squash in panela syrup)"
+   },
+   "description": {
+    "pt": "Abóbora cozida devagar em calda de rapadura com canela e cravo, servida no Dia de Todos os Santos.",
+    "en": "Squash slowly cooked in panela syrup with cinnamon and cloves, served on All Saints' Day."
+   },
+   "culturalContext": {
+    "pt": "O dulce de ayote é um doce tradicional da Guatemala e de El Salvador, feito no Dia de Todos os Santos e no Dia dos Mortos, quando famílias visitam os cemitérios.",
+    "en": "Dulce de ayote is a traditional sweet of Guatemala and El Salvador, made on All Saints' Day and the Day of the Dead, when families visit cemeteries."
+   },
+   "ingredients": [
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 1500
+    },
+    {
+     "id": "rapadura",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte a abóbora em pedaços com casca.",
+     "en": "Cut the squash into skin-on pieces."
+    },
+    {
+     "pt": "Coloque numa panela com a rapadura, a água, a canela e o cravo.",
+     "en": "Put in a pot with the panela, water, cinnamon and cloves."
+    },
+    {
+     "pt": "Cozinhe tampado em fogo baixo por 40 minutos.",
+     "en": "Cook covered over low heat for 40 minutes."
+    },
+    {
+     "pt": "Destampe e cozinhe por mais 20 minutos, regando com a calda, até engrossar.",
+     "en": "Uncover and cook 20 more minutes, basting with the syrup, until thick."
+    },
+    {
+     "pt": "Sirva morno ou frio.",
+     "en": "Serve warm or cold."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a casca: ela segura os pedaços inteiros.",
+     "en": "Leave the skin on: it keeps the pieces whole."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo até a abóbora ficar brilhante.",
+     "en": "Cook over low heat until the squash is glossy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Guatemalan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Guatemalan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-caldo-de-mariscos",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🦐",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Caldo de mariscos",
+    "en": "Caldo de mariscos (Guatemalan seafood soup)"
+   },
+   "description": {
+    "pt": "Sopa de frutos do mar com tomate, pimentão, cebola, coentro e um toque de pimenta, da costa guatemalteca.",
+    "en": "Seafood soup with tomato, pepper, onion, coriander and a touch of chilli, from the Guatemalan coast."
+   },
+   "culturalContext": {
+    "pt": "O caldo de mariscos é servido em Livingston, no Caribe, e em Puerto San José, no Pacífico da Guatemala. Na costa caribenha, de influência garífuna, leva leite de coco.",
+    "en": "Caldo de mariscos is served in Livingston on the Caribbean and Puerto San José on Guatemala's Pacific. On the Caribbean coast, with Garifuna influence, it includes coconut milk."
+   },
+   "ingredients": [
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "caldo-de-legumes",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "pimenta-dedo-de-moca",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "lula",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "camarao",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "mexilhao",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "caranguejo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata o tomate, a cebola, o pimentão e o alho e refogue no óleo.",
+     "en": "Blend the tomato, onion, pepper and garlic and fry in the oil."
+    },
+    {
+     "pt": "Junte o caldo e a pimenta e ferva por 10 minutos.",
+     "en": "Add the stock and chilli and boil for 10 minutes."
+    },
+    {
+     "pt": "Adicione o peixe e a lula e cozinhe por 5 minutos.",
+     "en": "Add the fish and squid and cook for 5 minutes."
+    },
+    {
+     "pt": "Junte o camarão, os mexilhões e o caranguejo e cozinhe até as conchas abrirem.",
+     "en": "Add the shrimp, mussels and crab and cook until the shells open."
+    },
+    {
+     "pt": "Finalize com coentro e sirva com limão.",
+     "en": "Finish with coriander and serve with lime."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte os frutos do mar por tempo de cozimento.",
+     "en": "Add the seafood in order of cooking time."
+    },
+    {
+     "pt": "Sirva com limão e tortillas.",
+     "en": "Serve with lime and tortillas."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Guatemalan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Guatemalan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-molletes",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍞",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Molletes guatemaltecos",
+    "en": "Molletes guatemaltecos (custard-filled bread in syrup)"
+   },
+   "description": {
+    "pt": "Pãezinhos recheados com creme, passados no ovo, fritos e servidos numa calda de rapadura com canela.",
+    "en": "Little breads filled with custard, dipped in egg, fried and served in a panela and cinnamon syrup."
+   },
+   "culturalContext": {
+    "pt": "Os molletes são uma sobremesa da Semana Santa na Guatemala, preparada com pão doce recheado de creme de leite ou manjar, frito e banhado em calda.",
+    "en": "Molletes are a Holy Week dessert in Guatemala, made with sweet bread filled with cream or custard, fried and soaked in syrup."
+   },
+   "ingredients": [
+    {
+     "id": "pao-de-sanduiche",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "pãezinhos doces",
+      "en": "sweet rolls"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "2 gemas no creme e 2 para empanar",
+      "en": "2 yolks in the custard and 2 for coating"
+     }
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "rapadura",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 3
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte uma tampa nos pãezinhos e retire parte do miolo.",
+     "en": "Cut a lid in the rolls and remove some crumb."
+    },
+    {
+     "pt": "Cozinhe o leite com o açúcar, as gemas, o amido e a canela até engrossar e recheie os pães.",
+     "en": "Cook the milk with the sugar, yolks, starch and cinnamon until thick and fill the rolls."
+    },
+    {
+     "pt": "Tampe, passe no ovo batido e frite até dourar.",
+     "en": "Cover, dip in beaten egg and fry until golden."
+    },
+    {
+     "pt": "Ferva a rapadura com a água, a canela e o cravo até virar calda.",
+     "en": "Boil the panela with the water, cinnamon and cloves into a syrup."
+    },
+    {
+     "pt": "Cozinhe os molletes na calda por 5 minutos e sirva.",
+     "en": "Simmer the molletes in the syrup for 5 minutes and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte uma tampa no pão e retire o miolo para rechear.",
+     "en": "Cut a lid in the bread and remove the crumb to fill."
+    },
+    {
+     "pt": "Sirva na calda morna.",
+     "en": "Serve in the warm syrup."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Guatemalan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Guatemalan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-arroz-guatemalteco",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Arroz guatemalteco",
+    "en": "Arroz guatemalteco (Guatemalan vegetable rice)"
+   },
+   "description": {
+    "pt": "Arroz refogado com cenoura, ervilha, pimentão e cebola, cozido no caldo de galinha.",
+    "en": "Rice sautéed with carrot, peas, pepper and onion, cooked in chicken broth."
+   },
+   "culturalContext": {
+    "pt": "O arroz com legumes é o acompanhamento diário da Guatemala, servido com frango, carnes, pepián e feijão.",
+    "en": "Rice with vegetables is the everyday side in Guatemala, served with chicken, meats, pepián and beans."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "ervilha",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "caldo-de-galinha",
+     "unit": "ML",
+     "qty": 800
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola e o pimentão no óleo.",
+     "en": "Sauté the onion and pepper in the oil."
+    },
+    {
+     "pt": "Junte o arroz e refogue por 2 minutos.",
+     "en": "Add the rice and sauté for 2 minutes."
+    },
+    {
+     "pt": "Adicione a cenoura em cubinhos e a ervilha.",
+     "en": "Add the diced carrot and peas."
+    },
+    {
+     "pt": "Junte o caldo e o sal, tampe e cozinhe em fogo baixo por 18 minutos.",
+     "en": "Add the stock and salt, cover and cook over low heat for 18 minutes."
+    },
+    {
+     "pt": "Solte com garfo e sirva.",
+     "en": "Fluff with a fork and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Refogue o arroz até ficar opaco antes de juntar o caldo.",
+     "en": "Sauté the rice until opaque before adding the broth."
+    },
+    {
+     "pt": "Não mexa depois de tampar.",
+     "en": "Don't stir after covering."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Guatemalan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Guatemalan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-chuchitos",
+   "category": "pratos-principais",
+   "servings": 12,
+   "prepMinutes": 60,
+   "cookMinutes": 50,
+   "difficulty": "HARD",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫔",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Chuchitos",
+    "en": "Chuchitos (Guatemalan small tamales)"
+   },
+   "description": {
+    "pt": "Pequenos tamales de massa de milho recheados com frango em molho de tomate e pimenta guajillo, embrulhados em palha.",
+    "en": "Small corn-dough tamales filled with chicken in tomato and guajillo sauce, wrapped in husks."
+   },
+   "culturalContext": {
+    "pt": "Os chuchitos são os tamales pequenos da Guatemala, vendidos em mercados e servidos com molho de tomate e queijo seco ralado. O nome vem de chucho, cachorrinho.",
+    "en": "Chuchitos are Guatemala's small tamales, sold in markets and served with tomato sauce and grated dry cheese. The name comes from chucho, little dog."
+   },
+   "ingredients": [
+    {
+     "id": "peito-de-frango",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "pimenta-guajillo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-milho-nixtamalizada",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 100,
+     "note": {
+      "pt": "ou banha",
+      "en": "or lard"
+     }
+    },
+    {
+     "id": "caldo-de-galinha",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "queijo-meia-cura",
+     "unit": "G",
+     "qty": 60
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o frango e desfie. Bata o tomate com a pimenta guajillo hidratada, o alho e a cebola e cozinhe até engrossar.",
+     "en": "Cook and shred the chicken. Blend the tomato with the soaked guajillo, garlic and onion and cook until thick."
+    },
+    {
+     "pt": "Bata a massa de milho com a banha ou óleo, o caldo e o sal até ficar macia.",
+     "en": "Beat the corn dough with the lard or oil, the stock and the salt until soft."
+    },
+    {
+     "pt": "Coloque massa sobre uma palha, recheie com frango e molho e feche, dobrando as pontas.",
+     "en": "Spread dough on a husk, fill with chicken and sauce and close, folding the ends."
+    },
+    {
+     "pt": "Amarre com tiras de palha e cozinhe no vapor por 50 minutos.",
+     "en": "Tie with husk strips and steam for 50 minutes."
+    },
+    {
+     "pt": "Sirva com molho de tomate e queijo ralado.",
+     "en": "Serve with tomato sauce and grated cheese."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Hidrate a palha de milho em água quente.",
+     "en": "Soak the corn husks in hot water."
+    },
+    {
+     "pt": "Amarre bem para não abrirem no vapor.",
+     "en": "Tie well so they don't open while steaming."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chuchito (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Chuchito",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-garnachas",
+   "category": "comidas-de-rua",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌮",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Garnachas",
+    "en": "Garnachas (Guatemalan fried tortillas)"
+   },
+   "description": {
+    "pt": "Tortilhas pequenas fritas cobertas com carne desfiada, repolho em conserva (curtido), molho de tomate e queijo seco.",
+    "en": "Small fried tortillas topped with shredded beef, pickled cabbage (curtido), tomato sauce and dry cheese."
+   },
+   "culturalContext": {
+    "pt": "As garnachas são vendidas em feiras e festas de rua da Guatemala, servidas em pilhas. O curtido, repolho em vinagre, é o mesmo que acompanha as pupusas em El Salvador.",
+    "en": "Garnachas are sold at fairs and street festivals in Guatemala, served in stacks. Curtido, cabbage in vinegar, is the same one that accompanies pupusas in El Salvador."
+   },
+   "ingredients": [
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "farinha-de-milho-nixtamalizada",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 350
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "queijo-meia-cura",
+     "unit": "G",
+     "qty": 60
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o repolho, a cenoura e a cebola fatiados finos com o vinagre, o orégano e o sal e deixe por 1 dia.",
+     "en": "Mix the thinly sliced cabbage, carrot and onion with the vinegar, oregano and salt and leave for 1 day."
+    },
+    {
+     "pt": "Cozinhe e desfie a carne e refogue com cebola e sal.",
+     "en": "Cook and shred the beef and sauté with onion and salt."
+    },
+    {
+     "pt": "Faça tortilhas pequenas com a massa de milho e frite levemente.",
+     "en": "Make small tortillas with the corn dough and fry lightly."
+    },
+    {
+     "pt": "Cubra com a carne, o molho de tomate e o curtido.",
+     "en": "Top with the beef, tomato sauce and curtido."
+    },
+    {
+     "pt": "Polvilhe queijo seco ralado e sirva.",
+     "en": "Sprinkle with grated dry cheese and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Faça o curtido um dia antes.",
+     "en": "Make the curtido a day ahead."
+    },
+    {
+     "pt": "Frite as tortilhas até ficarem levemente crocantes.",
+     "en": "Fry the tortillas until slightly crisp."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Garnacha (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Garnacha",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-enchiladas-guatemaltecas",
+   "category": "comidas-de-rua",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥗",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Enchiladas guatemaltecas",
+    "en": "Enchiladas guatemaltecas (Guatemalan tostada stacks)"
+   },
+   "description": {
+    "pt": "Tostadas cobertas com folha de alface, picadillo de carne e legumes, beterraba, ovo cozido, cebola e queijo seco.",
+    "en": "Tostadas topped with lettuce, beef and vegetable picadillo, beetroot, boiled egg, onion and dry cheese."
+   },
+   "culturalContext": {
+    "pt": "As enchiladas da Guatemala são bem diferentes das mexicanas: são tostadas montadas em camadas altas, vendidas em feiras, festas de bairro e na Semana Santa.",
+    "en": "Guatemalan enchiladas are very different from Mexican ones: they're tostadas built in tall layers, sold at fairs, neighbourhood festivals and during Holy Week."
+   },
+   "ingredients": [
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "feijao-vagem",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "beterraba",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "tortilla-de-milho",
+     "unit": "UNIT",
+     "qty": 12
+    },
+    {
+     "id": "alface",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "cozidos",
+      "en": "hard-boiled"
+     }
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "queijo-meia-cura",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a carne com os legumes picados e os temperos para o picadillo.",
+     "en": "Sauté the meat with the chopped vegetables and spices for the picadillo."
+    },
+    {
+     "pt": "Cozinhe a beterraba, corte em rodelas e tempere com vinagre e sal.",
+     "en": "Boil the beetroot, slice and dress with vinegar and salt."
+    },
+    {
+     "pt": "Frite as tortilhas até ficarem crocantes.",
+     "en": "Fry the tortillas until crisp."
+    },
+    {
+     "pt": "Monte: alface, picadillo, beterraba, cebola, ovo cozido em rodelas e molho de tomate.",
+     "en": "Assemble: lettuce, picadillo, beetroot, onion, sliced boiled egg and tomato sauce."
+    },
+    {
+     "pt": "Polvilhe queijo seco ralado e salsinha.",
+     "en": "Sprinkle with grated dry cheese and parsley."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Monte na hora de servir.",
+     "en": "Assemble at serving time."
+    },
+    {
+     "pt": "Faça o picadillo e a beterraba antes.",
+     "en": "Make the picadillo and beetroot ahead."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Guatemalan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Guatemalan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-tamales-colorados",
+   "category": "pratos-principais",
+   "servings": 12,
+   "prepMinutes": 90,
+   "cookMinutes": 90,
+   "difficulty": "HARD",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫔",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Tamales colorados",
+    "en": "Tamales colorados (Guatemalan red tamales)"
+   },
+   "description": {
+    "pt": "Tamales de massa de milho com recado vermelho de tomate e pimentas, recheados com porco ou frango, azeitona e pimentão.",
+    "en": "Corn masa tamales with a red tomato and chilli recado, filled with pork or chicken, olive and pepper."
+   },
+   "culturalContext": {
+    "pt": "Os tamales colorados são comidos na Guatemala aos sábados e na ceia de Natal. A massa é cozida antes de embrulhar, e o recheio leva o recado, molho vermelho de tomate e pimentas.",
+    "en": "Tamales colorados are eaten in Guatemala on Saturdays and at Christmas Eve dinner. The dough is cooked before wrapping, and the filling has recado, a red tomato and chilli sauce."
+   },
+   "ingredients": [
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "pimenta-guajillo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "paleta-suina",
+     "unit": "G",
+     "qty": 700,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "farinha-de-milho-nixtamalizada",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "caldo-de-galinha",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 150,
+     "note": {
+      "pt": "ou banha",
+      "en": "or lard"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "azeitona-verde",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata o tomate, a pimenta guajillo, o gergelim e a pimenta-da-jamaica e cozinhe com o porco até engrossar (recado).",
+     "en": "Blend the tomato, guajillo, sesame and allspice and cook with the pork until thick (recado)."
+    },
+    {
+     "pt": "Cozinhe a farinha de milho com o caldo, a banha e o sal, mexendo, até virar uma massa espessa.",
+     "en": "Cook the corn flour with the stock, lard and salt, stirring, into a thick dough."
+    },
+    {
+     "pt": "Sobre cada folha, coloque massa, porco com recado, uma azeitona e uma tira de pimentão.",
+     "en": "On each leaf, place dough, pork with recado, an olive and a strip of pepper."
+    },
+    {
+     "pt": "Feche bem e amarre.",
+     "en": "Close tightly and tie."
+    },
+    {
+     "pt": "Cozinhe no vapor por 1 hora e 30 minutos.",
+     "en": "Steam for 1 hour 30 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe a massa até ficar lisa e espessa.",
+     "en": "Cook the dough until smooth and thick."
+    },
+    {
+     "pt": "Sem folha de bananeira, use papel-manteiga e alumínio.",
+     "en": "Without banana leaves, use baking paper and foil."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Tamale (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Tamale",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-subanik",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 20,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌶️",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Subanik",
+    "en": "Subanik (Guatemalan steamed meats in chilli sauce)"
+   },
+   "description": {
+    "pt": "Carnes de porco, frango e boi cozidas no vapor num molho de pimentas, tomate e especiarias, embrulhadas em folhas.",
+    "en": "Pork, chicken and beef steamed in a sauce of chillies, tomato and spices, wrapped in leaves."
+   },
+   "culturalContext": {
+    "pt": "O subanik é um prato cerimonial maia kaqchikel da Guatemala, sobretudo de San Martín Jilotepeque. É feito em festas e cozido em panela de barro com folhas.",
+    "en": "Subanik is a ceremonial Kaqchikel Maya dish from Guatemala, especially San Martín Jilotepeque. It's made for festivals and cooked in a clay pot with leaves."
+   },
+   "ingredients": [
+    {
+     "id": "pimenta-guajillo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "pimenta-seca-inteira",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "paleta-suina",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Toste e bata as pimentas, o tomate, o alho e a cebola num molho.",
+     "en": "Toast and blend the chillies, tomato, garlic and onion into a sauce."
+    },
+    {
+     "pt": "Coloque as carnes em pedaços numa panela forrada com papel ou folhas.",
+     "en": "Put the meat pieces in a pot lined with paper or leaves."
+    },
+    {
+     "pt": "Cubra com o molho e feche bem, com papel-alumínio por cima.",
+     "en": "Cover with the sauce and seal well, with foil on top."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo ou no forno a 170 °C por 2 horas.",
+     "en": "Cook over low heat or in the oven at 170 °C for 2 hours."
+    },
+    {
+     "pt": "Sirva com tamalitos ou arroz.",
+     "en": "Serve with tamalitos or rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Embrulhe bem a panela para o vapor ficar dentro.",
+     "en": "Seal the pot well so the steam stays in."
+    },
+    {
+     "pt": "Sirva com tamalitos ou arroz.",
+     "en": "Serve with tamalitos or rice."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Guatemalan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Guatemalan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gt-tapado",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 25,
+   "cookMinutes": 40,
+   "difficulty": "MEDIUM",
+   "popularity": 20,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥥",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Tapado",
+    "en": "Tapado (Garifuna seafood coconut soup)"
+   },
+   "description": {
+    "pt": "Sopa garífuna de peixe, camarão e caranguejo em leite de coco com banana-da-terra verde, coentro e pimenta.",
+    "en": "Garifuna soup of fish, shrimp and crab in coconut milk with green plantain, coriander and chilli."
+   },
+   "culturalContext": {
+    "pt": "O tapado é o prato dos garífunas de Livingston, na costa caribenha da Guatemala. Os garífunas descendem de africanos e indígenas caribes, e o coco é central na sua cozinha.",
+    "en": "Tapado is the dish of the Garifuna of Livingston, on Guatemala's Caribbean coast. The Garifuna descend from Africans and Island Caribs, and coconut is central to their cooking."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 800
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "verdes",
+      "en": "green"
+     }
+    },
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "camarao",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola, o alho, o pimentão e o tomate no óleo.",
+     "en": "Sauté the onion, garlic, pepper and tomato in the oil."
+    },
+    {
+     "pt": "Junte o leite de coco, a água e a banana verde em pedaços e cozinhe por 20 minutos.",
+     "en": "Add the coconut milk, water and green plantain pieces and cook for 20 minutes."
+    },
+    {
+     "pt": "Adicione o peixe e cozinhe por 8 minutos.",
+     "en": "Add the fish and cook for 8 minutes."
+    },
+    {
+     "pt": "Junte o camarão e cozinhe por 3 minutos.",
+     "en": "Add the shrimp and cook for 3 minutes."
+    },
+    {
+     "pt": "Finalize com coentro e sirva com limão.",
+     "en": "Finish with coriander and serve with lime."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte os frutos do mar no fim.",
+     "en": "Add the seafood at the end."
+    },
+    {
+     "pt": "Use banana bem verde.",
+     "en": "Use very green plantain."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Garifuna cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Garifuna%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Livingston",
+    "en": "Livingston"
+   }
+  },
+  {
+   "id": "gt-chojin",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 15,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Chojín",
+    "en": "Chojín (Guatemalan radish salad)"
+   },
+   "description": {
+    "pt": "Salada guatemalteca de rabanete picado com hortelã, limão e torresmo esfarelado, servida com tostadas.",
+    "en": "Guatemalan salad of chopped radish with mint, lime and crumbled pork crackling, served on tostadas."
+   },
+   "culturalContext": {
+    "pt": "O chojín é uma salada fresca da Guatemala, servida como petisco ou acompanhamento e muito associada ao fiambre e às feiras.",
+    "en": "Chojín is a fresh Guatemalan salad, served as a snack or side and often associated with fiambre and fairs."
+   },
+   "ingredients": [
+    {
+     "id": "rabanete",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "frito crocante, no lugar do chicharrón",
+      "en": "fried crisp, instead of chicharrón"
+     }
+    },
+    {
+     "id": "tortilla-de-milho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "tostadas",
+      "en": "tostadas"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Pique fino o rabanete e a hortelã.",
+     "en": "Finely chop the radish and mint."
+    },
+    {
+     "pt": "Tempere com o suco de limão e o sal.",
+     "en": "Dress with the lime juice and salt."
+    },
+    {
+     "pt": "Deixe 10 minutos.",
+     "en": "Leave for 10 minutes."
+    },
+    {
+     "pt": "Junte o bacon crocante esfarelado.",
+     "en": "Add the crumbled crisp bacon."
+    },
+    {
+     "pt": "Sirva sobre tostadas.",
+     "en": "Serve on tostadas."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte o torresmo só na hora para ficar crocante.",
+     "en": "Add the crackling at the last moment so it stays crisp."
+    },
+    {
+     "pt": "Pique o rabanete bem miúdo.",
+     "en": "Chop the radish very finely."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Guatemalan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Guatemalan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

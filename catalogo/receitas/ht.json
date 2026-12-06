@@ -1,0 +1,3565 @@
+{
+ "country": "HT",
+ "recipes": [
+  {
+   "id": "ht-griot",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 90,
+   "difficulty": "MEDIUM",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐖",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Griot com pikliz",
+    "en": "Griot with pikliz"
+   },
+   "description": {
+    "pt": "Pedaços de porco marinados em cítricos e temperos, cozidos e depois fritos, com conserva picante de repolho.",
+    "en": "Pork pieces marinated in citrus and seasonings, simmered and then fried, with a spicy cabbage pickle."
+   },
+   "culturalContext": {
+    "pt": "O griot é um dos pratos mais populares do Haiti, presente em festas e reuniões de família. O porco é marinado em cítricos e epis, a base de temperos haitiana, cozido até amaciar e depois frito. Acompanha o pikliz, uma conserva picante de repolho, cenoura e pimenta, além de banana-da-terra frita.",
+    "en": "Griot is one of Haiti's most popular dishes, present at parties and family gatherings. The pork is marinated in citrus and epis, the Haitian seasoning base, cooked until tender and then fried. It comes with pikliz, a spicy pickle of cabbage, carrot and chili, and fried plantain."
+   },
+   "ingredients": [
+    {
+     "id": "paleta-suina",
+     "unit": "G",
+     "qty": 1200,
+     "note": {
+      "pt": "em cubos de 4 cm",
+      "en": "in 4 cm cubes"
+     }
+    },
+    {
+     "id": "laranja",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "tomilho",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "1 na marinada e 1 no pikliz",
+      "en": "1 in the marinade and 1 in the pikliz"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "fatiado fino",
+      "en": "thinly sliced"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "ralada",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 250
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Para o pikliz, misture o repolho, a cenoura e 1 pimenta picada num pote, cubra com o vinagre e uma pitada de sal e deixe na geladeira por pelo menos 24 horas.",
+     "en": "For the pikliz, mix the cabbage, carrot and 1 chopped chili in a jar, cover with the vinegar and a pinch of salt and refrigerate for at least 24 hours."
+    },
+    {
+     "pt": "Bata a cebola, o alho, a salsinha, o tomilho, 1 pimenta e um pouco do suco de laranja para fazer o epis. Misture com a carne, o restante dos sucos e o sal. Marine por 4 horas.",
+     "en": "Blend the onion, garlic, parsley, thyme, 1 chili and a little orange juice to make the epis. Mix with the pork, the rest of the juices and the salt. Marinate for 4 hours."
+    },
+    {
+     "pt": "Cozinhe a carne com a marinada e a água, tampada, por 1 hora, até ficar macia. Destampe e deixe o líquido secar.",
+     "en": "Cook the pork with the marinade and water, covered, for 1 hour, until tender. Uncover and let the liquid evaporate."
+    },
+    {
+     "pt": "Frite os pedaços no óleo quente até ficarem dourados e crocantes.",
+     "en": "Fry the pieces in hot oil until golden and crisp."
+    },
+    {
+     "pt": "Sirva com o pikliz e banana-da-terra frita.",
+     "en": "Serve with the pikliz and fried plantain."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Faça o pikliz com pelo menos um dia de antecedência.",
+     "en": "Make the pikliz at least a day ahead."
+    },
+    {
+     "pt": "Cozinhar antes de fritar deixa a carne macia por dentro e crocante por fora.",
+     "en": "Simmering before frying keeps the meat tender inside and crisp outside."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/ht-griot.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Haitian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Haitian_cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "ht-soup-joumou",
+   "category": "sopas",
+   "servings": 10,
+   "prepMinutes": 40,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🎃",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Soup joumou",
+    "en": "Soup joumou"
+   },
+   "description": {
+    "pt": "Sopa de abóbora com carne, legumes e macarrão, símbolo da independência do Haiti.",
+    "en": "Squash soup with beef, vegetables and pasta, a symbol of Haiti's independence."
+   },
+   "culturalContext": {
+    "pt": "A soup joumou é tomada no Haiti todo 1º de janeiro, dia da independência, conquistada em 1804. Durante a escravidão, a sopa de abóbora era reservada aos senhores; depois da revolução, todos passaram a tomá-la como símbolo de liberdade. Em 2021, a UNESCO a incluiu na lista de patrimônio cultural imaterial.",
+    "en": "Soup joumou is eaten in Haiti every January 1, independence day, won in 1804. During slavery, the squash soup was reserved for the masters; after the revolution, everyone began to eat it as a symbol of freedom. In 2021, UNESCO added it to its list of intangible cultural heritage."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes, amassados",
+      "en": "cloves, crushed"
+     }
+    },
+    {
+     "id": "tomilho",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3000
+    },
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in chunks"
+     }
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "em cubos",
+      "en": "cubed"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em rodelas",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em tiras",
+      "en": "in strips"
+     }
+    },
+    {
+     "id": "alho-poro",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "fatiado",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "salsao",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "talos",
+      "en": "stalks"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "inteira",
+      "en": "whole"
+     }
+    },
+    {
+     "id": "macarrao-curto",
+     "unit": "G",
+     "qty": 200
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere a carne com o alho, o tomilho, a salsinha, o suco de limão e o sal e cozinhe na água por 1 hora.",
+     "en": "Season the beef with the garlic, thyme, parsley, lime juice and salt and cook in the water for 1 hour."
+    },
+    {
+     "pt": "Cozinhe a abóbora em outra panela até ficar macia, bata com um pouco do caldo e junte à carne.",
+     "en": "Cook the squash in another pot until tender, blend with a little broth and add to the beef."
+    },
+    {
+     "pt": "Acrescente a batata, a cenoura, o repolho, o alho-poró, o salsão, a cebola e a pimenta inteira e cozinhe por 25 minutos.",
+     "en": "Add the potatoes, carrots, cabbage, leek, celery, onion and whole pepper and cook for 25 minutes."
+    },
+    {
+     "pt": "Junte o macarrão e cozinhe até ficar macio.",
+     "en": "Add the pasta and cook until tender."
+    },
+    {
+     "pt": "Retire a pimenta, acerte o sal e sirva quente.",
+     "en": "Remove the pepper, adjust the salt and serve hot."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata a abóbora com o caldo para a sopa ficar encorpada.",
+     "en": "Blend the squash with the broth so the soup is hearty."
+    },
+    {
+     "pt": "Coloque a pimenta inteira para perfumar sem deixar muito picante.",
+     "en": "Add the whole pepper to perfume it without making it too spicy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Soup joumou (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Soup%20joumou",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-pikliz",
+   "category": "acompanhamentos",
+   "servings": 10,
+   "prepMinutes": 20,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌶️",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Pikliz",
+    "en": "Pikliz"
+   },
+   "description": {
+    "pt": "Conserva picante de repolho, cenoura e pimentão no vinagre com pimenta scotch bonnet.",
+    "en": "Spicy pickle of cabbage, carrot and bell pepper in vinegar with scotch bonnet peppers."
+   },
+   "culturalContext": {
+    "pt": "O pikliz é a conserva picante que está em quase toda mesa haitiana. O repolho e os legumes em tiras ficam dias no vinagre com pimenta, e o resultado acompanha frituras como o griot, banana-da-terra frita e arroz com feijão, cortando a gordura com acidez e ardor.",
+    "en": "Pikliz is the spicy pickle found on almost every Haitian table. Shredded cabbage and vegetables sit for days in vinegar with chili, and the result accompanies fried foods such as griot, fried plantain and rice and beans, cutting the richness with acidity and heat."
+   },
+   "ingredients": [
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 2,
+     "note": {
+      "pt": "em grãos",
+      "en": "whole"
+     }
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte o repolho, a cenoura, o pimentão e a cebola em tiras finas.",
+     "en": "Cut the cabbage, carrot, bell pepper and onion into thin strips."
+    },
+    {
+     "pt": "Pique as pimentas e misture com os legumes, o sal, o cravo e a pimenta-do-reino em grãos.",
+     "en": "Chop the peppers and mix with the vegetables, salt, cloves and peppercorns."
+    },
+    {
+     "pt": "Acomode bem apertado num pote de vidro limpo.",
+     "en": "Pack tightly into a clean glass jar."
+    },
+    {
+     "pt": "Cubra com o vinagre e o suco de limão.",
+     "en": "Cover with the vinegar and lime juice."
+    },
+    {
+     "pt": "Feche e deixe na geladeira por pelo menos 2 dias antes de servir.",
+     "en": "Close and refrigerate for at least 2 days before serving."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use luvas para cortar as pimentas.",
+     "en": "Wear gloves when cutting the peppers."
+    },
+    {
+     "pt": "Espere pelo menos 2 dias antes de comer: o sabor apura.",
+     "en": "Wait at least 2 days before eating: the flavor matures."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pikliz (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pikliz",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-diri-kole-ak-pwa",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Diri kole ak pwa",
+    "en": "Diri kole ak pwa"
+   },
+   "description": {
+    "pt": "Arroz cozido com feijão e o tempero haitiano epis, com tomilho, cravo e pimenta.",
+    "en": "Rice cooked with beans and Haitian epis seasoning, with thyme, cloves and chili."
+   },
+   "culturalContext": {
+    "pt": "Diri kole ak pwa quer dizer arroz grudado com feijão, e é a base das refeições no Haiti, comido quase todos os dias. O arroz cozinha no caldo escuro do feijão com epis, a mistura de alho, ervas e pimentão que tempera boa parte da cozinha haitiana, além de tomilho, cravo e pimenta inteira.",
+    "en": "Diri kole ak pwa means rice stuck together with beans, and it is the base of meals in Haiti, eaten almost every day. The rice cooks in the dark bean broth with epis, the blend of garlic, herbs and bell pepper that seasons much of Haitian cooking, plus thyme, cloves and a whole chili."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-vermelho",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "seco, ou feijão-preto",
+      "en": "dried, or black beans"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 45
+    },
+    {
+     "id": "tomilho",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "inteira",
+      "en": "whole"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o feijão na água até ficar macio e reserve o caldo.",
+     "en": "Cook the beans in the water until tender and keep the liquid."
+    },
+    {
+     "pt": "Bata o alho, a cebolinha, a salsinha e o pimentão com um pouco de óleo para fazer o epis.",
+     "en": "Blend the garlic, scallions, parsley and bell pepper with a little oil to make the epis."
+    },
+    {
+     "pt": "Frite o feijão escorrido com o epis no óleo por 5 minutos.",
+     "en": "Fry the drained beans with the epis in the oil for 5 minutes."
+    },
+    {
+     "pt": "Junte 900 ml do caldo do feijão, o tomilho, o cravo, a pimenta inteira e o sal e deixe ferver. Acrescente o arroz.",
+     "en": "Add 900 ml of the bean liquid, thyme, cloves, whole pepper and salt and bring to a boil. Add the rice."
+    },
+    {
+     "pt": "Cozinhe até a água baixar, tampe e cozinhe em fogo baixo por 20 minutos.",
+     "en": "Cook until the liquid drops, cover and cook over low heat for 20 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Guarde o caldo do cozimento do feijão: é ele que dá cor e sabor ao arroz.",
+     "en": "Keep the bean cooking liquid: it gives the rice its color and flavor."
+    },
+    {
+     "pt": "Use a pimenta inteira e retire no fim.",
+     "en": "Use the whole pepper and remove it at the end."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Diri ak pwa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Diri%20ak%20pwa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-legim",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 75,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥘",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Legim",
+    "en": "Legim (Haitian vegetable stew)"
+   },
+   "description": {
+    "pt": "Ensopado haitiano de berinjela, repolho, chuchu e espinafre cozidos com carne até virar um creme grosso.",
+    "en": "Haitian stew of eggplant, cabbage, chayote and spinach cooked with meat into a thick mash."
+   },
+   "culturalContext": {
+    "pt": "Legim quer dizer legumes em crioulo haitiano. Os legumes cozinham com a carne até se desmancharem e são amassados no fim. É servido com arroz branco ou diri kole.",
+    "en": "Legim means vegetables in Haitian Creole. The vegetables cook with the meat until they break down and are mashed at the end. It is served with white rice or diri kole."
+   },
+   "ingredients": [
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomilho",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "o suco",
+      "en": "juice"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 800
+    },
+    {
+     "id": "berinjela",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "chuchu",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "espinafre",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a salsinha, a cebolinha, o alho, metade do pimentão e o tomilho com um pouco de óleo para fazer o epis.",
+     "en": "Blend the parsley, spring onions, garlic, half the pepper and the thyme with a little oil to make the epis."
+    },
+    {
+     "pt": "Tempere a carne com metade do epis, o suco de limão e sal e doure no óleo.",
+     "en": "Season the meat with half the epis, the lime juice and salt and brown in the oil."
+    },
+    {
+     "pt": "Junte a água e cozinhe por 40 minutos.",
+     "en": "Add the water and cook for 40 minutes."
+    },
+    {
+     "pt": "Adicione a berinjela, o repolho, o chuchu, a cenoura, o restante do pimentão e do epis, o extrato e a pimenta inteira. Cozinhe por 25 minutos.",
+     "en": "Add the eggplant, cabbage, chayote, carrot, the rest of the pepper and epis, the tomato paste and the whole chilli. Cook for 25 minutes."
+    },
+    {
+     "pt": "Junte o espinafre, cozinhe por 5 minutos e amasse os legumes até ficar grosso. Retire a pimenta e sirva com arroz.",
+     "en": "Add the spinach, cook for 5 minutes and mash the vegetables until thick. Remove the chilli and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Prepare o epis, o tempero verde haitiano, batendo salsinha, cebolinha, alho, pimentão e tomilho.",
+     "en": "Make epis, the Haitian green seasoning, by blending parsley, spring onions, garlic, pepper and thyme."
+    },
+    {
+     "pt": "Amasse os legumes com um socador no fim, deixando alguns pedaços.",
+     "en": "Mash the vegetables with a masher at the end, leaving some pieces."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haitian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haitian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-poul-ak-nwa",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 50,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Poul ak nwa",
+    "en": "Poul ak nwa (Haitian chicken with cashews)"
+   },
+   "description": {
+    "pt": "Frango ensopado com castanhas-de-caju, tempero verde haitiano e limão.",
+    "en": "Chicken stewed with cashews, Haitian green seasoning and lime."
+   },
+   "culturalContext": {
+    "pt": "O frango com castanha-de-caju é um prato do norte do Haiti, especialmente da região de Cap-Haïtien, onde o caju é cultivado. As castanhas cozinham no molho e ficam macias.",
+    "en": "Chicken with cashews is a dish from northern Haiti, especially the Cap-Haïtien region, where cashews are grown. The nuts cook in the sauce and turn tender."
+   },
+   "ingredients": [
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "tomilho",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "o suco",
+      "en": "juice"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "castanha-de-caju",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "crua",
+      "en": "raw"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a salsinha, a cebolinha, o alho, o pimentão e o tomilho com um pouco de óleo para fazer o epis.",
+     "en": "Blend the parsley, spring onions, garlic, pepper and thyme with a little oil to make the epis."
+    },
+    {
+     "pt": "Tempere o frango com o epis, o suco de limão e sal e deixe marinando por 2 horas.",
+     "en": "Season the chicken with the epis, lime juice and salt and marinate for 2 hours."
+    },
+    {
+     "pt": "Doure o frango no óleo, junte a cebola e o extrato e refogue.",
+     "en": "Brown the chicken in the oil, add the onion and tomato paste and sauté."
+    },
+    {
+     "pt": "Adicione as castanhas escorridas, a água e a pimenta inteira e cozinhe tampado por 35 minutos.",
+     "en": "Add the drained cashews, the water and the whole chilli and cook covered for 35 minutes."
+    },
+    {
+     "pt": "Retire a pimenta, acerte o sal e sirva com arroz.",
+     "en": "Remove the chilli, adjust the salt and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine o frango com o epis por pelo menos 2 horas.",
+     "en": "Marinate the chicken in the epis for at least 2 hours."
+    },
+    {
+     "pt": "Deixe as castanhas de molho em água por 1 hora para amaciarem.",
+     "en": "Soak the cashews in water for 1 hour to soften them."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haitian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haitian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-diri-djon-djon",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 35,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Diri djon djon",
+    "en": "Diri djon djon (Haitian black mushroom rice)"
+   },
+   "description": {
+    "pt": "Arroz escuro cozido no caldo de cogumelos secos haitianos, com alho, tomilho e cravo.",
+    "en": "Dark rice cooked in a broth of Haitian dried mushrooms, with garlic, thyme and cloves."
+   },
+   "culturalContext": {
+    "pt": "O diri djon djon é um arroz de festa do Haiti, especialmente do norte. O djon djon é um cogumelo pequeno e escuro, nativo da ilha, que tinge o arroz de cinza-escuro e dá um aroma forte.",
+    "en": "Diri djon djon is a festive rice from Haiti, especially the north. Djon djon is a small dark mushroom native to the island that turns the rice dark grey and gives a strong aroma."
+   },
+   "ingredients": [
+    {
+     "id": "cogumelo-seco",
+     "unit": "G",
+     "qty": 30,
+     "note": {
+      "pt": "djon djon ou outro cogumelo seco escuro",
+      "en": "djon djon or another dark dried mushroom"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 900
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "tomilho",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "feijao-manteiga",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "cozido",
+      "en": "cooked"
+     },
+     "optional": true
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva os cogumelos secos em 900 ml de água por 10 minutos. Coe e guarde o caldo escuro.",
+     "en": "Boil the dried mushrooms in 900 ml of water for 10 minutes. Strain and keep the dark broth."
+    },
+    {
+     "pt": "Refogue o alho, a cebolinha e o tomilho na manteiga e no óleo. Junte o arroz lavado e mexa por 2 minutos.",
+     "en": "Sauté the garlic, spring onions and thyme in the butter and oil. Add the rinsed rice and stir for 2 minutes."
+    },
+    {
+     "pt": "Adicione o caldo de cogumelos, os cravos, o feijão-manteiga, a pimenta inteira e sal.",
+     "en": "Add the mushroom broth, cloves, butter beans, whole chilli and salt."
+    },
+    {
+     "pt": "Cozinhe destampado até o líquido baixar ao nível do arroz, tampe e cozinhe em fogo mínimo por 20 minutos.",
+     "en": "Cook uncovered until the liquid drops to the level of the rice, cover and cook on the lowest heat for 20 minutes."
+    },
+    {
+     "pt": "Retire a pimenta e solte o arroz com um garfo.",
+     "en": "Remove the chilli and fluff the rice with a fork."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Sem djon djon, use cogumelos secos escuros: o sabor muda, mas a técnica é a mesma.",
+     "en": "Without djon djon, use dark dried mushrooms: the flavour changes, but the method is the same."
+    },
+    {
+     "pt": "Coe o caldo num pano para tirar areia dos cogumelos.",
+     "en": "Strain the broth through a cloth to remove grit from the mushrooms."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Diri ak djon djon (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Diri%20ak%20djon%20djon",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-pen-patat",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 20,
+   "cookMinutes": 75,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍠",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Pen patat",
+    "en": "Pen patat (Haitian sweet potato pudding)"
+   },
+   "description": {
+    "pt": "Pudim assado de batata-doce ralada com banana, leite de coco, gengibre e especiarias.",
+    "en": "Baked pudding of grated sweet potato with banana, coconut milk, ginger and spices."
+   },
+   "culturalContext": {
+    "pt": "O pen patat, pão de batata-doce em crioulo, é um doce caseiro do Haiti, firme por fora e cremoso por dentro. Pode ser feito no forno ou em panela sobre brasa.",
+    "en": "Pen patat, sweet potato bread in Creole, is a home-style Haitian dessert, firm outside and creamy inside. It can be baked in the oven or in a pot over coals."
+   },
+   "ingredients": [
+    {
+     "id": "batata-doce",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "banana",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "maduras",
+      "en": "ripe"
+     }
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "leite-evaporado",
+     "unit": "ML",
+     "qty": 350
+    },
+    {
+     "id": "acucar-mascavo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 60,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Rale a batata-doce e a banana e misture com o leite de coco, o leite evaporado e o açúcar mascavo.",
+     "en": "Grate the sweet potato and banana and mix with the coconut milk, evaporated milk and brown sugar."
+    },
+    {
+     "pt": "Junte o gengibre ralado, a canela, a noz-moscada, a baunilha, o sal, a manteiga derretida e as passas.",
+     "en": "Add the grated ginger, cinnamon, nutmeg, vanilla, salt, melted butter and raisins."
+    },
+    {
+     "pt": "Despeje numa forma untada.",
+     "en": "Pour into a greased dish."
+    },
+    {
+     "pt": "Asse a 180 °C por 1 hora e 15 minutos, até firmar e dourar por cima.",
+     "en": "Bake at 180 °C for 1 hour 15 minutes, until set and browned on top."
+    },
+    {
+     "pt": "Deixe esfriar e corte em quadrados.",
+     "en": "Let cool and cut into squares."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Rale a batata-doce fininho para o pudim ficar cremoso.",
+     "en": "Grate the sweet potato finely so the pudding is creamy."
+    },
+    {
+     "pt": "Deixe esfriar antes de cortar.",
+     "en": "Let it cool before cutting."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haitian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haitian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-akra",
+   "category": "comidas-de-rua",
+   "servings": 6,
+   "prepMinutes": 25,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧆",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Akra haitiano",
+    "en": "Haitian akra (malanga fritters)"
+   },
+   "description": {
+    "pt": "Bolinhos fritos de malanga ralada com tempero verde haitiano e pimenta.",
+    "en": "Fried fritters of grated malanga with Haitian green seasoning and chilli."
+   },
+   "culturalContext": {
+    "pt": "O akra é um dos petiscos fritos (fritay) vendidos nas ruas do Haiti, ao lado do griot e da banana frita. É feito com malanga, um tubérculo parecido com o inhame. O nome tem a mesma origem africana do acarajé e da accara.",
+    "en": "Akra is one of the fried snacks (fritay) sold on Haitian streets, alongside griot and fried plantain. It is made with malanga, a root similar to taro. The name shares the same African origin as acarajé and accara."
+   },
+   "ingredients": [
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomilho",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "inhame",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "ou malanga",
+      "en": "or malanga"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 750,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a salsinha, a cebolinha, o alho, a pimenta e o tomilho para fazer o epis.",
+     "en": "Blend the parsley, spring onions, garlic, chilli and thyme to make the epis."
+    },
+    {
+     "pt": "Rale o inhame no ralo fino e misture com o epis, o ovo e o sal.",
+     "en": "Finely grate the taro and mix with the epis, egg and salt."
+    },
+    {
+     "pt": "Bata com uma colher por 2 minutos até a massa ficar leve.",
+     "en": "Beat with a spoon for 2 minutes until the batter is light."
+    },
+    {
+     "pt": "Frite colheradas em óleo a 175 °C até dourarem e sirva com pikliz.",
+     "en": "Fry spoonfuls in oil at 175 °C until golden and serve with pikliz."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Rale o tubérculo na hora para a massa não escurecer.",
+     "en": "Grate the root just before frying so it doesn't darken."
+    },
+    {
+     "pt": "Bata bem a massa para os bolinhos ficarem leves.",
+     "en": "Beat the batter well so the fritters are light."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haitian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haitian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-mayi-moulen",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 35,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Mayi moulen",
+    "en": "Mayi moulen (Haitian cornmeal)"
+   },
+   "description": {
+    "pt": "Polenta haitiana de fubá cozida com feijão, leite de coco, epis e pimenta.",
+    "en": "Haitian cornmeal cooked with beans, coconut milk, epis and chilli."
+   },
+   "culturalContext": {
+    "pt": "O mayi moulen, milho moído, é uma das bases da cozinha do Haiti, servido com ensopados, peixe ou molho de feijão (sòs pwa). Pode levar feijão misturado na própria polenta.",
+    "en": "Mayi moulen, ground corn, is one of the staples of Haitian cooking, served with stews, fish or bean sauce (sòs pwa). Beans can be mixed right into the cornmeal."
+   },
+   "ingredients": [
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "para o epis, batida com cebolinha e alho",
+      "en": "for the epis, blended with spring onion and garlic"
+     }
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "feijao-vermelho",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "cozido",
+      "en": "cooked"
+     }
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "fuba",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue o epis e a cebola no óleo.",
+     "en": "Sauté the epis and onion in the oil."
+    },
+    {
+     "pt": "Junte a água, o leite de coco, o feijão cozido, o cravo, a pimenta inteira e sal e ferva.",
+     "en": "Add the water, coconut milk, cooked beans, cloves, whole chilli and salt and bring to a boil."
+    },
+    {
+     "pt": "Adicione o fubá em chuva, mexendo sem parar.",
+     "en": "Add the cornmeal in a stream, stirring constantly."
+    },
+    {
+     "pt": "Tampe e cozinhe em fogo baixo por 25 minutos, mexendo de vez em quando. Retire a pimenta e sirva.",
+     "en": "Cover and cook over low heat for 25 minutes, stirring now and then. Remove the chilli and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte o fubá em chuva, mexendo, para não empelotar.",
+     "en": "Add the cornmeal in a stream, stirring, so it doesn't lump."
+    },
+    {
+     "pt": "Cozinhe tampado em fogo baixo no fim.",
+     "en": "Cook covered over low heat at the end."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haitian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haitian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-bannann-peze",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍌",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Bannann peze",
+    "en": "Bannann peze (Haitian twice-fried plantain)"
+   },
+   "description": {
+    "pt": "Banana-da-terra verde frita duas vezes, achatada entre as frituras, servida com pikliz.",
+    "en": "Green plantain fried twice, flattened between fryings, served with pikliz."
+   },
+   "culturalContext": {
+    "pt": "O bannann peze, banana prensada em crioulo haitiano, é o acompanhamento obrigatório do griot e do tasso no Haiti. É a mesma técnica dos tostones e patacones de outros países.",
+    "en": "Bannann peze, pressed plantain in Haitian Creole, is the essential side for griot and tasso in Haiti. It is the same technique as tostones and patacones elsewhere."
+   },
+   "ingredients": [
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "verdes",
+      "en": "green"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 750,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Descasque a banana e corte em rodelas grossas.",
+     "en": "Peel the plantain and cut into thick rounds."
+    },
+    {
+     "pt": "Frite em óleo médio por 4 minutos, sem dourar. Escorra.",
+     "en": "Fry in medium-hot oil for 4 minutes, without browning. Drain."
+    },
+    {
+     "pt": "Achate cada pedaço com um copo ou prensa e mergulhe rapidamente em água com sal e alho.",
+     "en": "Flatten each piece with a glass or press and dip briefly in water with salt and garlic."
+    },
+    {
+     "pt": "Seque e frite de novo em óleo quente até dourar e ficar crocante.",
+     "en": "Pat dry and fry again in hot oil until golden and crisp."
+    },
+    {
+     "pt": "Sirva com pikliz.",
+     "en": "Serve with pikliz."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mergulhe na água com sal entre as frituras para ficar mais saboroso.",
+     "en": "Dip in salted water between fryings for more flavour."
+    },
+    {
+     "pt": "Use banana bem verde.",
+     "en": "Use very green plantain."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Tostones (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Tostones",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-tasso-kabrit",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 90,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐐",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Tasso kabrit",
+    "en": "Tasso kabrit (Haitian fried goat)"
+   },
+   "description": {
+    "pt": "Carne de cabrito marinada em epis e cítricos, cozida e depois frita até dourar.",
+    "en": "Goat meat marinated in epis and citrus, braised and then fried until golden."
+   },
+   "culturalContext": {
+    "pt": "O tasso kabrit é carne de cabrito frita, prato de festa no Haiti, servido com bannann peze, pikliz e arroz. A carne é cozida no tempero antes de fritar, como no griot.",
+    "en": "Tasso kabrit is fried goat, a festive dish in Haiti served with bannann peze, pikliz and rice. The meat is braised in its seasoning before frying, as with griot."
+   },
+   "ingredients": [
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomilho",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 530,
+     "note": {
+      "pt": "30 ml para o epis e 500 ml para fritar",
+      "en": "30 ml for the epis and 500 ml for frying"
+     }
+    },
+    {
+     "id": "carne-de-cabrito",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "laranja",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a salsinha, a cebolinha, o alho, o pimentão, a pimenta e o tomilho com o óleo para fazer o epis.",
+     "en": "Blend the parsley, spring onions, garlic, pepper, chilli and thyme with the oil to make the epis."
+    },
+    {
+     "pt": "Lave a carne com limão e laranja e marine no epis com o cravo e o sal por pelo menos 4 horas.",
+     "en": "Rinse the meat with lime and orange and marinate in the epis with the cloves and salt for at least 4 hours."
+    },
+    {
+     "pt": "Cozinhe a carne com a marinada e um pouco de água por 1 hora, até ficar macia e secar.",
+     "en": "Braise the meat with the marinade and a little water for 1 hour, until tender and dry."
+    },
+    {
+     "pt": "Frite os pedaços em óleo quente até dourar.",
+     "en": "Fry the pieces in hot oil until golden."
+    },
+    {
+     "pt": "Sirva com bannann peze e pikliz.",
+     "en": "Serve with bannann peze and pikliz."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine de véspera no epis, o tempero verde haitiano.",
+     "en": "Marinate overnight in epis, the Haitian green seasoning."
+    },
+    {
+     "pt": "Seque bem a carne antes de fritar.",
+     "en": "Dry the meat well before frying."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haitian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haitian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-pate-kode",
+   "category": "comidas-de-rua",
+   "servings": 12,
+   "prepMinutes": 30,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Pate kòde",
+    "en": "Pate kòde (Haitian fried patties)"
+   },
+   "description": {
+    "pt": "Pastéis fritos de massa crocante recheados com carne moída temperada com epis, vendidos nas ruas do Haiti.",
+    "en": "Fried patties of crisp dough filled with minced meat seasoned with epis, sold on Haitian streets."
+   },
+   "culturalContext": {
+    "pt": "O pate kòde é um lanche de rua haitiano, vendido de manhã com café ou suco. Os recheios mais comuns são carne, frango, arenque ou bacalhau.",
+    "en": "Pate kòde is a Haitian street snack, sold in the morning with coffee or juice. The most common fillings are beef, chicken, herring or salt cod."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "para o epis, com cebolinha",
+      "en": "for the epis, with spring onion"
+     }
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 180
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola e o alho, junte a carne, o epis, o extrato e a pimenta e cozinhe até secar. Esfrie.",
+     "en": "Sauté the onion and garlic, add the beef, epis, paste and chilli and cook until dry. Cool."
+    },
+    {
+     "pt": "Misture a farinha, o fermento, o sal e a manteiga e junte a água até formar uma massa.",
+     "en": "Mix the flour, baking powder, salt and butter and add the water to form a dough."
+    },
+    {
+     "pt": "Abra fina, corte círculos de 12 cm, recheie e dobre em meia-lua.",
+     "en": "Roll thin, cut 12 cm circles, fill and fold into half-moons."
+    },
+    {
+     "pt": "Feche com garfo.",
+     "en": "Seal with a fork."
+    },
+    {
+     "pt": "Frite em óleo a 180 °C até dourar e estufar.",
+     "en": "Fry in oil at 180 °C until golden and puffed."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Feche bem as bordas com garfo.",
+     "en": "Seal the edges well with a fork."
+    },
+    {
+     "pt": "Frite em óleo quente para estufar.",
+     "en": "Fry in hot oil so they puff."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haitian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haitian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-labouyi-bannann",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍌",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Labouyi bannann",
+    "en": "Labouyi bannann (Haitian plantain porridge)"
+   },
+   "description": {
+    "pt": "Mingau de banana-da-terra verde ralada cozida no leite com canela, anis, baunilha e leite condensado.",
+    "en": "Porridge of grated green plantain cooked in milk with cinnamon, anise, vanilla and condensed milk."
+   },
+   "culturalContext": {
+    "pt": "O labouyi bannann é um café da manhã haitiano, mingau doce e encorpado. Também se faz labouyi de farinha de trigo, de milho e de mandioca.",
+    "en": "Labouyi bannann is a Haitian breakfast, a sweet, hearty porridge. Labouyi is also made with wheat flour, cornmeal and cassava."
+   },
+   "ingredients": [
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "verdes",
+      "en": "green"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "anis-estrelado",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "leite-condensado",
+     "unit": "G",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a banana verde descascada com a água até ficar liso.",
+     "en": "Blend the peeled green plantain with the water until smooth."
+    },
+    {
+     "pt": "Ferva o leite com a canela, o anis-estrelado e o sal.",
+     "en": "Boil the milk with the cinnamon, star anise and salt."
+    },
+    {
+     "pt": "Junte a banana batida aos poucos, mexendo.",
+     "en": "Add the blended plantain gradually, stirring."
+    },
+    {
+     "pt": "Cozinhe por 10 minutos, mexendo, até engrossar. Junte a baunilha e o leite condensado.",
+     "en": "Cook for 10 minutes, stirring, until thick. Add the vanilla and condensed milk."
+    },
+    {
+     "pt": "Sirva quente.",
+     "en": "Serve hot."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata a banana com água para ficar liso.",
+     "en": "Blend the plantain with water so it's smooth."
+    },
+    {
+     "pt": "Mexa sem parar para não empelotar.",
+     "en": "Stir constantly so it doesn't go lumpy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haitian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haitian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-sos-pwa",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sòs pwa",
+    "en": "Sòs pwa (Haitian bean sauce)"
+   },
+   "description": {
+    "pt": "Molho cremoso de feijão batido com epis, cravo, tomilho e pimenta, servido sobre arroz branco.",
+    "en": "Creamy sauce of blended beans with epis, cloves, thyme and chilli, served over white rice."
+   },
+   "culturalContext": {
+    "pt": "O sòs pwa, molho de feijão, é servido sobre arroz branco (diri blan) na mesa haitiana do dia a dia, como alternativa ao diri kole, o arroz cozido junto com feijão.",
+    "en": "Sòs pwa, bean sauce, is served over white rice (diri blan) at the everyday Haitian table, as an alternative to diri kole, rice cooked with beans."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-preto",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "cozido, com o caldo",
+      "en": "cooked, with liquid"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "para o epis",
+      "en": "for the epis"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "tomilho",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "inteira",
+      "en": "whole"
+     }
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "arroz-cozido",
+     "unit": "G",
+     "qty": 600,
+     "optional": true
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata o feijão cozido com o caldo até ficar liso.",
+     "en": "Blend the cooked beans with their liquid until smooth."
+    },
+    {
+     "pt": "Refogue a cebola, o alho e o epis no óleo.",
+     "en": "Sauté the onion, garlic and epis in the oil."
+    },
+    {
+     "pt": "Junte o feijão batido, o cravo, o tomilho e a pimenta inteira.",
+     "en": "Add the blended beans, cloves, thyme and whole chilli."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo por 20 minutos, mexendo, até engrossar. Junte o leite de coco.",
+     "en": "Simmer for 20 minutes, stirring, until thick. Add the coconut milk."
+    },
+    {
+     "pt": "Retire a pimenta e sirva sobre arroz branco.",
+     "en": "Remove the chilli and serve over white rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata o feijão com o próprio caldo.",
+     "en": "Blend the beans with their own liquid."
+    },
+    {
+     "pt": "Cozinhe até ficar com textura de sopa espessa.",
+     "en": "Cook until it has the texture of a thick soup."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haitian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haitian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-tchaka",
+   "category": "sopas",
+   "servings": 8,
+   "prepMinutes": 20,
+   "cookMinutes": 150,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Tchaka",
+    "en": "Tchaka (Haitian hominy and bean stew)"
+   },
+   "description": {
+    "pt": "Ensopado de milho de canjica, feijão, abóbora e carne de porco, cozido devagar.",
+    "en": "Stew of hominy, beans, pumpkin and pork, slowly cooked."
+   },
+   "culturalContext": {
+    "pt": "O tchaka (chaka) é um prato tradicional haitiano, ligado a cerimônias do vodu e a encontros de comunidade. O milho e o feijão cozinham até ficar cremosos.",
+    "en": "Tchaka (chaka) is a traditional Haitian dish, linked to Vodou ceremonies and community gatherings. The corn and beans cook until creamy."
+   },
+   "ingredients": [
+    {
+     "id": "milho-de-canjica",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "feijao-vermelho",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3000
+    },
+    {
+     "id": "paleta-suina",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "tomilho",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "inteira",
+      "en": "whole"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o milho e o feijão demolhados na água por 1 hora e 30 minutos.",
+     "en": "Cook the soaked corn and beans in the water for 1 hour 30 minutes."
+    },
+    {
+     "pt": "Junte a carne de porco em cubos e cozinhe por 30 minutos.",
+     "en": "Add the cubed pork and cook for 30 minutes."
+    },
+    {
+     "pt": "Adicione a abóbora, a cebola, o alho, o tomilho e a pimenta inteira.",
+     "en": "Add the pumpkin, onion, garlic, thyme and whole chilli."
+    },
+    {
+     "pt": "Cozinhe por mais 30 minutos, mexendo, até engrossar.",
+     "en": "Cook 30 more minutes, stirring, until thick."
+    },
+    {
+     "pt": "Retire a pimenta, acerte o sal e sirva.",
+     "en": "Remove the chilli, season and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o milho e o feijão de molho de véspera.",
+     "en": "Soak the corn and beans overnight."
+    },
+    {
+     "pt": "Mexa no fim para não grudar.",
+     "en": "Stir at the end so it doesn't stick."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haitian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haitian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-pwason-gwo-sel",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Pwason gwo sèl",
+    "en": "Pwason gwo sèl (Haitian fish in lime sauce)"
+   },
+   "description": {
+    "pt": "Peixe inteiro marinado em limão e epis, cozido num molho leve de cebola, pimentão, tomate e limão.",
+    "en": "Whole fish marinated in lime and epis, cooked in a light sauce of onion, pepper, tomato and lime."
+   },
+   "culturalContext": {
+    "pt": "Pwason gwo sèl quer dizer peixe com sal grosso, que era usado para temperar e conservar o peixe. É um prato das cidades costeiras do Haiti.",
+    "en": "Pwason gwo sèl means fish with coarse salt, which was used to season and preserve fish. It is a dish of Haiti's coastal towns."
+   },
+   "ingredients": [
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "inteiro, limpo",
+      "en": "whole, cleaned"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 30,
+     "note": {
+      "pt": "para o epis e para finalizar",
+      "en": "for the epis and to finish"
+     }
+    },
+    {
+     "id": "sal-grosso",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "tomilho",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "inteira",
+      "en": "whole"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Lave o peixe com limão e marine com o epis, o sal e a pimenta por 30 minutos.",
+     "en": "Wash the fish with lime and marinate with the epis, salt and pepper for 30 minutes."
+    },
+    {
+     "pt": "Refogue a cebola, o pimentão e o alho no óleo.",
+     "en": "Sauté the onion, pepper and garlic in the oil."
+    },
+    {
+     "pt": "Junte o tomate, a água, o tomilho e a pimenta inteira.",
+     "en": "Add the tomato, water, thyme and whole chilli."
+    },
+    {
+     "pt": "Coloque o peixe e cozinhe tampado por 15 a 20 minutos.",
+     "en": "Add the fish and cook covered for 15 to 20 minutes."
+    },
+    {
+     "pt": "Finalize com suco de limão e salsinha e sirva com arroz.",
+     "en": "Finish with lime juice and parsley and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Lave o peixe com limão, como é costume.",
+     "en": "Wash the fish with lime, as is customary."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo para não desmanchar.",
+     "en": "Cook over low heat so it doesn't fall apart."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haitian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haitian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-blan-manje",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥥",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Blan manje",
+    "en": "Blan manje (Haitian coconut pudding)"
+   },
+   "description": {
+    "pt": "Pudim gelado de leite de coco, leite condensado e canela, firmado com gelatina.",
+    "en": "Chilled pudding of coconut milk, condensed milk and cinnamon, set with gelatine."
+   },
+   "culturalContext": {
+    "pt": "O blan manje, do francês blanc-manger, é uma sobremesa haitiana servida em festas, com coco e especiarias, às vezes com frutas por cima.",
+    "en": "Blan manje, from French blanc-manger, is a Haitian dessert served at celebrations, with coconut and spices, sometimes topped with fruit."
+   },
+   "ingredients": [
+    {
+     "id": "gelatina-em-po",
+     "unit": "G",
+     "qty": 12
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "leite-condensado",
+     "unit": "G",
+     "qty": 395
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Hidrate a gelatina na água fria.",
+     "en": "Bloom the gelatine in the cold water."
+    },
+    {
+     "pt": "Aqueça o leite de coco com o leite condensado, a canela, a noz-moscada e a baunilha, sem ferver.",
+     "en": "Heat the coconut milk with the condensed milk, cinnamon, nutmeg and vanilla, without boiling."
+    },
+    {
+     "pt": "Junte a gelatina e mexa até dissolver.",
+     "en": "Add the gelatine and stir until dissolved."
+    },
+    {
+     "pt": "Despeje numa forma untada.",
+     "en": "Pour into a greased mould."
+    },
+    {
+     "pt": "Leve à geladeira por 4 horas e desenforme.",
+     "en": "Chill for 4 hours and unmould."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Hidrate a gelatina antes de juntar.",
+     "en": "Bloom the gelatine before adding."
+    },
+    {
+     "pt": "Deixe firmar por 4 horas.",
+     "en": "Let it set for 4 hours."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Blancmange (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Blancmange",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-bouyon",
+   "category": "sopas",
+   "servings": 8,
+   "prepMinutes": 30,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bouyon",
+    "en": "Bouyon (Haitian hearty soup)"
+   },
+   "description": {
+    "pt": "Sopa farta haitiana de carne com inhame, banana-da-terra, chuchu, cenoura, folhas verdes e bolinhos de farinha.",
+    "en": "Hearty Haitian soup of meat with yam, plantain, chayote, carrot, greens and flour dumplings."
+   },
+   "culturalContext": {
+    "pt": "O bouyon é a sopa grossa do sábado no Haiti, feita em grandes panelas e servida à família. Leva os legumes da estação e bolinhos de farinha (doumbrey).",
+    "en": "Bouyon is Haiti's thick Saturday soup, made in large pots and served to the family. It uses the season's vegetables and flour dumplings (doumbrey)."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 700
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "tomilho",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3000
+    },
+    {
+     "id": "inhame",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "verde",
+      "en": "green"
+     }
+    },
+    {
+     "id": "chuchu",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "espinafre",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "inteira",
+      "en": "whole"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Marine a carne com limão, alho, tomilho e sal e cozinhe em água por 1 hora.",
+     "en": "Marinate the meat with lime, garlic, thyme and salt and simmer in water for 1 hour."
+    },
+    {
+     "pt": "Junte o inhame, a banana-da-terra, o chuchu e a cenoura em pedaços e cozinhe por 20 minutos.",
+     "en": "Add the yam, plantain, chayote and carrot in pieces and cook for 20 minutes."
+    },
+    {
+     "pt": "Faça bolinhos alongados com a farinha, a água e o sal.",
+     "en": "Make elongated dumplings with the flour, water and salt."
+    },
+    {
+     "pt": "Junte os bolinhos, o espinafre e a pimenta inteira e cozinhe por 15 minutos.",
+     "en": "Add the dumplings, spinach and whole chilli and cook for 15 minutes."
+    },
+    {
+     "pt": "Acerte o sal, retire a pimenta e sirva.",
+     "en": "Season, remove the chilli and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte os legumes em pedaços grandes.",
+     "en": "Cut the vegetables into large pieces."
+    },
+    {
+     "pt": "Os bolinhos vão no fim para não desmancharem.",
+     "en": "The dumplings go in at the end so they don't fall apart."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haitian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haitian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-pen-mayi",
+   "category": "sobremesas",
+   "servings": 10,
+   "prepMinutes": 10,
+   "cookMinutes": 50,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Pen mayi",
+    "en": "Pen mayi (Haitian cornmeal cake)"
+   },
+   "description": {
+    "pt": "Bolo de fubá com leite de coco, leite evaporado, especiarias, banana e passas.",
+    "en": "Cornmeal cake with coconut milk, evaporated milk, spices, banana and raisins."
+   },
+   "culturalContext": {
+    "pt": "O pen mayi, pão de milho, é um bolo doce caseiro do Haiti, perfumado com canela, noz-moscada e anis. Às vezes leva banana madura amassada.",
+    "en": "Pen mayi, corn bread, is a sweet Haitian home cake, fragrant with cinnamon, nutmeg and anise. It sometimes includes mashed ripe banana."
+   },
+   "ingredients": [
+    {
+     "id": "fuba",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 180
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "anis-estrelado",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "moído",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "leite-evaporado",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "banana",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "maduras",
+      "en": "ripe"
+     }
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 50
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o fubá, a farinha, o açúcar, o fermento, a canela, a noz-moscada, o anis e o sal.",
+     "en": "Mix the cornmeal, flour, sugar, baking powder, cinnamon, nutmeg, anise and salt."
+    },
+    {
+     "pt": "Junte o leite de coco, o leite evaporado, a manteiga derretida, os ovos e a baunilha.",
+     "en": "Add the coconut milk, evaporated milk, melted butter, eggs and vanilla."
+    },
+    {
+     "pt": "Adicione a banana amassada e as passas.",
+     "en": "Add the mashed banana and raisins."
+    },
+    {
+     "pt": "Despeje numa forma untada.",
+     "en": "Pour into a greased tin."
+    },
+    {
+     "pt": "Asse a 180 °C por 45 a 50 minutos.",
+     "en": "Bake at 180 °C for 45 to 50 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Asse até um palito sair limpo.",
+     "en": "Bake until a skewer comes out clean."
+    },
+    {
+     "pt": "Fica melhor no dia seguinte.",
+     "en": "It's better the next day."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haitian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haitian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-akasan",
+   "category": "bebidas",
+   "servings": 4,
+   "prepMinutes": 5,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥛",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Akasan",
+    "en": "Akasan (Haitian cornmeal drink)"
+   },
+   "description": {
+    "pt": "Bebida cremosa e espessa de fubá cozido com leite evaporado, canela, anis-estrelado e baunilha, servida quente ou gelada.",
+    "en": "Thick, creamy drink of cornmeal cooked with evaporated milk, cinnamon, star anise and vanilla, served hot or cold."
+   },
+   "culturalContext": {
+    "pt": "O akasan é uma bebida haitiana de milho tomada no café da manhã, quente ou gelada. É vendida em barracas de rua e feita em casa, às vezes com pão.",
+    "en": "Akasan is a Haitian corn drink taken at breakfast, hot or cold. It's sold at street stalls and made at home, sometimes with bread."
+   },
+   "ingredients": [
+    {
+     "id": "fuba",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 800,
+     "note": {
+      "pt": "200 ml fria e 600 ml para ferver",
+      "en": "200 ml cold and 600 ml to boil"
+     }
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "anis-estrelado",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "leite-evaporado",
+     "unit": "ML",
+     "qty": 350
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 80
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Dissolva o fubá em água fria.",
+     "en": "Dissolve the cornmeal in cold water."
+    },
+    {
+     "pt": "Ferva a água restante com a canela, o anis-estrelado e o sal.",
+     "en": "Boil the remaining water with the cinnamon, star anise and salt."
+    },
+    {
+     "pt": "Junte o fubá dissolvido, mexendo, e cozinhe por 15 minutos.",
+     "en": "Add the dissolved cornmeal, stirring, and cook for 15 minutes."
+    },
+    {
+     "pt": "Adicione o leite evaporado, a baunilha e o açúcar e cozinhe por mais 5 minutos.",
+     "en": "Add the evaporated milk, vanilla and sugar and cook 5 more minutes."
+    },
+    {
+     "pt": "Coe e sirva quente ou gelado.",
+     "en": "Strain and serve hot or cold."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa sempre para não empelotar.",
+     "en": "Stir constantly so it doesn't go lumpy."
+    },
+    {
+     "pt": "Afine com mais leite se ficar grosso demais.",
+     "en": "Thin with more milk if too thick."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haitian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haitian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-bonbon-siwo",
+   "category": "sobremesas",
+   "servings": 10,
+   "prepMinutes": 15,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍰",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Bonbon siwo",
+    "en": "Bonbon siwo (Haitian molasses cake)"
+   },
+   "description": {
+    "pt": "Bolo escuro e úmido de melado de cana com gengibre, canela, noz-moscada e anis.",
+    "en": "Dark, moist cake of cane molasses with ginger, cinnamon, nutmeg and anise."
+   },
+   "culturalContext": {
+    "pt": "O bonbon siwo, bolo de xarope, é um bolo caseiro do Haiti feito com melado de cana, produto ligado à história açucareira da ilha. É servido com café ou chá.",
+    "en": "Bonbon siwo, syrup cake, is a Haitian home cake made with cane molasses, a product tied to the island's sugar history. It's served with coffee or tea."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "gengibre-em-po",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "anis-estrelado",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "moído",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "acucar-mascavo",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "melado-de-cana",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o fermento, o gengibre, a canela, a noz-moscada, o anis e o sal.",
+     "en": "Mix the flour, baking powder, ginger, cinnamon, nutmeg, anise and salt."
+    },
+    {
+     "pt": "Bata a manteiga com o açúcar mascavo e junte os ovos.",
+     "en": "Beat the butter with the brown sugar and add the eggs."
+    },
+    {
+     "pt": "Adicione o melado e o leite.",
+     "en": "Add the molasses and milk."
+    },
+    {
+     "pt": "Junte os secos e misture.",
+     "en": "Add the dry ingredients and mix."
+    },
+    {
+     "pt": "Asse numa forma untada a 175 °C por 35 a 40 minutos.",
+     "en": "Bake in a greased tin at 175 °C for 35 to 40 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "O melado deixa o bolo bem escuro e úmido.",
+     "en": "The molasses makes the cake very dark and moist."
+    },
+    {
+     "pt": "Não asse demais.",
+     "en": "Don't overbake."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haitian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haitian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-sos-ti-malis",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌶️",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sòs ti malis",
+    "en": "Sòs ti malis (Haitian spicy onion sauce)"
+   },
+   "description": {
+    "pt": "Molho picante haitiano de cebola, pimentão, pimenta, alho e limão, cozido rapidamente, servido com griot e carnes.",
+    "en": "Spicy Haitian sauce of onion, pepper, chilli, garlic and lime, briefly cooked, served with griot and meats."
+   },
+   "culturalContext": {
+    "pt": "O sòs ti malis acompanha o griot e as carnes fritas no Haiti. A lenda conta que Ti Malis, personagem do folclore haitiano, usou o molho picante para enganar o glutão Bouki.",
+    "en": "Sòs ti malis accompanies griot and fried meats in Haiti. The legend tells that Ti Malis, a Haitian folk character, used the spicy sauce to trick the glutton Bouki."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "tomilho",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola e o pimentão em tiras no óleo por 3 minutos.",
+     "en": "Sauté the sliced onion and pepper in the oil for 3 minutes."
+    },
+    {
+     "pt": "Junte o alho, a pimenta e o tomate.",
+     "en": "Add the garlic, chilli and tomato."
+    },
+    {
+     "pt": "Adicione o suco de limão, o vinagre, o tomilho e o sal.",
+     "en": "Add the lime juice, vinegar, thyme and salt."
+    },
+    {
+     "pt": "Cozinhe por 5 minutos.",
+     "en": "Cook for 5 minutes."
+    },
+    {
+     "pt": "Sirva morno com carnes fritas, peixe ou arroz.",
+     "en": "Serve warm with fried meats, fish or rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não cozinhe demais: os legumes devem ficar firmes.",
+     "en": "Don't overcook: the vegetables should stay firm."
+    },
+    {
+     "pt": "Regule a pimenta ao gosto.",
+     "en": "Adjust the chilli to taste."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haitian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haitian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-marinad",
+   "category": "comidas-de-rua",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🟠",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Marinad",
+    "en": "Marinad (Haitian fritters)"
+   },
+   "description": {
+    "pt": "Bolinhos fritos de massa de farinha temperada com epis (tempero verde), cebolinha, pimenta e frango desfiado.",
+    "en": "Fried fritters of flour batter seasoned with epis (green seasoning), spring onion, chilli and shredded chicken."
+   },
+   "culturalContext": {
+    "pt": "Os marinad são frituras vendidas nas ruas do Haiti e servidas em festas, com pikliz. A massa leva epis, o tempero verde base da cozinha haitiana.",
+    "en": "Marinad are fritters sold on Haiti's streets and served at parties, with pikliz. The batter has epis, the green seasoning base of Haitian cooking."
+   },
+   "ingredients": [
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "tomilho",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 220
+    },
+    {
+     "id": "peito-de-frango",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "cozido e desfiado",
+      "en": "cooked and shredded"
+     },
+     "optional": true
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a salsinha, a cebolinha, o alho, o pimentão e o tomilho para o epis.",
+     "en": "Blend the parsley, spring onion, garlic, pepper and thyme for the epis."
+    },
+    {
+     "pt": "Misture a farinha, o fermento, o sal, o epis, a pimenta e a água numa massa mole.",
+     "en": "Mix the flour, baking powder, salt, epis, chilli and water into a soft batter."
+    },
+    {
+     "pt": "Junte o frango desfiado.",
+     "en": "Add the shredded chicken."
+    },
+    {
+     "pt": "Frite colheradas em óleo médio até dourar.",
+     "en": "Fry spoonfuls in medium-hot oil until golden."
+    },
+    {
+     "pt": "Escorra e sirva com pikliz.",
+     "en": "Drain and serve with pikliz."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Massa mole, de colher.",
+     "en": "Soft, spoonable batter."
+    },
+    {
+     "pt": "Sirva com pikliz.",
+     "en": "Serve with pikliz."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haitian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haitian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ht-dous-kokoye",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 10,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 20,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥥",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Dous kokoye",
+    "en": "Dous kokoye (Haitian coconut fudge)"
+   },
+   "description": {
+    "pt": "Doce de coco ralado cozido com açúcar, leite condensado, canela e baunilha até dar ponto de cortar.",
+    "en": "Grated coconut cooked with sugar, condensed milk, cinnamon and vanilla until firm enough to cut."
+   },
+   "culturalContext": {
+    "pt": "O dous kokoye é um doce caseiro haitiano vendido em barrinhas nas ruas e mercados, parecido com a cocada brasileira.",
+    "en": "Dous kokoye is a homemade Haitian sweet sold in bars on streets and in markets, similar to Brazilian cocada."
+   },
+   "ingredients": [
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "leite-condensado",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 3,
+     "note": {
+      "pt": "essência",
+      "en": "extract"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Coloque o coco, o açúcar, o leite condensado, a água e a canela numa panela.",
+     "en": "Put the coconut, sugar, condensed milk, water and cinnamon in a pan."
+    },
+    {
+     "pt": "Cozinhe em fogo médio, mexendo, por 25 a 30 minutos.",
+     "en": "Cook over medium heat, stirring, for 25 to 30 minutes."
+    },
+    {
+     "pt": "Quando soltar do fundo, junte a baunilha.",
+     "en": "When it pulls from the bottom, add the vanilla."
+    },
+    {
+     "pt": "Espalhe numa forma untada.",
+     "en": "Spread in a greased tin."
+    },
+    {
+     "pt": "Corte em quadrados ainda morno.",
+     "en": "Cut into squares while still warm."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa sem parar no fim.",
+     "en": "Stir constantly at the end."
+    },
+    {
+     "pt": "Corte ainda morno.",
+     "en": "Cut while still warm."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Haitian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Haitian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

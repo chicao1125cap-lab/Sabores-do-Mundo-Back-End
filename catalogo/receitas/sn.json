@@ -1,0 +1,3448 @@
+{
+ "country": "SN",
+ "recipes": [
+  {
+   "id": "sn-thieboudienne",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 40,
+   "cookMinutes": 90,
+   "difficulty": "HARD",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Thieboudienne (ceebu jën)",
+    "en": "Thieboudienne (ceebu jën)"
+   },
+   "description": {
+    "pt": "Arroz cozido em molho de tomate com peixe recheado de ervas e legumes variados.",
+    "en": "Rice cooked in tomato sauce with herb-stuffed fish and assorted vegetables."
+   },
+   "culturalContext": {
+    "pt": "O thieboudienne, em uólofe ceebu jën (arroz com peixe), é o prato nacional do Senegal, associado à cidade de Saint-Louis. O peixe é recheado com uma pasta de salsinha, alho e pimenta, cozido com legumes num molho de tomate, e o arroz absorve esse caldo. A arte culinária do ceebu jën foi reconhecida pela UNESCO como patrimônio imaterial em 2021.",
+    "en": "Thieboudienne, in Wolof ceebu jën (rice with fish), is Senegal's national dish, associated with the city of Saint-Louis. The fish is stuffed with a paste of parsley, garlic and chili, cooked with vegetables in a tomato sauce, and the rice absorbs that broth. The culinary art of ceebu jën was recognized by UNESCO as intangible heritage in 2021."
+   },
+   "ingredients": [
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 1200,
+     "note": {
+      "pt": "em postas grossas",
+      "en": "in thick steaks"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 12
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 140
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "mandioca",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em cunhas",
+      "en": "in wedges"
+     }
+    },
+    {
+     "id": "berinjela",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "quiabo",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "lavado",
+      "en": "rinsed"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em gomos",
+      "en": "in wedges"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a salsinha, o alho, a pimenta e parte do sal até formar uma pasta. Faça cortes nas postas de peixe e recheie com a pasta.",
+     "en": "Blend the parsley, garlic, chili and part of the salt into a paste. Cut slits in the fish steaks and stuff them with the paste."
+    },
+    {
+     "pt": "Doure o peixe no óleo e reserve. Na mesma panela, refogue a cebola, junte o extrato e cozinhe por 5 minutos.",
+     "en": "Brown the fish in the oil and set aside. In the same pot, sauté the onion, add the tomato paste and cook for 5 minutes."
+    },
+    {
+     "pt": "Adicione a água e o restante do sal, deixe ferver e junte os legumes e o peixe. Cozinhe por 30 a 40 minutos, retirando cada legume quando estiver macio e o peixe quando estiver cozido.",
+     "en": "Add the water and the rest of the salt, bring to a boil and add the vegetables and fish. Cook for 30 to 40 minutes, removing each vegetable when tender and the fish when cooked."
+    },
+    {
+     "pt": "Coe parte do caldo e cozinhe o arroz nele, tampado, em fogo baixo, por 25 a 30 minutos. Deixe tostar um pouco no fundo.",
+     "en": "Strain part of the broth and cook the rice in it, covered, over low heat, for 25 to 30 minutes. Let it toast a little at the bottom."
+    },
+    {
+     "pt": "Sirva o arroz numa travessa com o peixe e os legumes por cima e gomos de limão.",
+     "en": "Serve the rice on a platter with the fish and vegetables on top and lime wedges."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A crosta do fundo da panela, o xoon, é disputada à mesa: deixe o arroz tostar um pouco no final.",
+     "en": "The crust at the bottom of the pot, the xoon, is fought over at the table: let the rice toast a little at the end."
+    },
+    {
+     "pt": "Retire os legumes conforme ficarem macios para não desmancharem.",
+     "en": "Remove the vegetables as they become tender so they don't fall apart."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Thieboudienne (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Thieboudienne",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-yassa-poulet",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍋",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Yassa poulet",
+    "en": "Chicken yassa"
+   },
+   "description": {
+    "pt": "Frango marinado em limão, mostarda e muita cebola, grelhado e cozido no molho de cebola caramelizada.",
+    "en": "Chicken marinated in lemon, mustard and lots of onion, grilled and simmered in caramelized onion sauce."
+   },
+   "culturalContext": {
+    "pt": "O yassa é originário da Casamança, no sul do Senegal, e se espalhou pela África Ocidental. O frango (ou peixe) é marinado em limão e cebola, grelhado e depois cozido num molho espesso de cebolas caramelizadas, ácido e levemente picante. É servido com arroz branco.",
+    "en": "Yassa comes from Casamance, in southern Senegal, and spread across West Africa. The chicken (or fish) is marinated in lemon and onion, grilled and then simmered in a thick sauce of caramelized onions, tangy and slightly spicy. It is served with white rice."
+   },
+   "ingredients": [
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "em fatias",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "inteira, furada",
+      "en": "whole, pierced"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "azeitona-verde",
+     "unit": "G",
+     "qty": 50,
+     "note": {
+      "pt": "opcional",
+      "en": "optional"
+     },
+     "optional": true
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "arroz-cozido",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "para servir",
+      "en": "to serve"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o frango com a cebola, o suco de limão, a mostarda, o alho e o sal. Marine por pelo menos 4 horas.",
+     "en": "Mix the chicken with the onion, lemon juice, mustard, garlic and salt. Marinate for at least 4 hours."
+    },
+    {
+     "pt": "Retire o frango da marinada e grelhe ou doure em 20 ml de óleo até dourar.",
+     "en": "Remove the chicken from the marinade and grill or brown it in 20 ml of oil until golden."
+    },
+    {
+     "pt": "Escorra a cebola da marinada e refogue no restante do óleo por 20 minutos, até dourar.",
+     "en": "Drain the onion from the marinade and sauté in the rest of the oil for 20 minutes, until golden."
+    },
+    {
+     "pt": "Junte o líquido da marinada, a água, o louro, a pimenta e o frango e cozinhe tampado por 25 minutos.",
+     "en": "Add the marinade liquid, water, bay leaves, chili and chicken and cook covered for 25 minutes."
+    },
+    {
+     "pt": "Acrescente a azeitona, se usar, e sirva com arroz.",
+     "en": "Add the olives, if using, and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine de um dia para o outro: o limão amacia e perfuma o frango.",
+     "en": "Marinate overnight: the lemon tenderizes and perfumes the chicken."
+    },
+    {
+     "pt": "Cozinhe a cebola devagar até dourar: é ela que faz o molho.",
+     "en": "Cook the onion slowly until golden: it's what makes the sauce."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Yassa (food) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Yassa_(food)",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Casamança",
+    "en": "Casamance"
+   }
+  },
+  {
+   "id": "sn-mafe",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 90,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥜",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Mafé",
+    "en": "Mafé"
+   },
+   "description": {
+    "pt": "Ensopado de carne num molho de amendoim e tomate com legumes, servido com arroz.",
+    "en": "Meat stew in a peanut and tomato sauce with vegetables, served with rice."
+   },
+   "culturalContext": {
+    "pt": "O mafé é um ensopado de molho de amendoim originário dos povos mandinga e bambara do Mali e muito popular no Senegal, na Gâmbia e em toda a África Ocidental. Carne de cordeiro, boi ou frango cozinha com tomate, pasta de amendoim e legumes como batata-doce, cenoura e repolho.",
+    "en": "Mafé is a peanut sauce stew originating with the Mandinka and Bambara peoples of Mali and very popular in Senegal, the Gambia and across West Africa. Lamb, beef or chicken cooks with tomato, peanut paste and vegetables such as sweet potato, carrot and cabbage."
+   },
+   "ingredients": [
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "ou acém, em pedaços",
+      "en": "or beef chuck, in pieces"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 70
+    },
+    {
+     "id": "pasta-de-amendoim",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1200,
+     "note": {
+      "pt": "quente",
+      "en": "hot"
+     }
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "inteira",
+      "en": "whole"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "batata-doce",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in chunks"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in chunks"
+     }
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em gomos",
+      "en": "in wedges"
+     }
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "cozido, para servir",
+      "en": "cooked, to serve"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a carne no óleo, junte a cebola e o alho e refogue.",
+     "en": "Brown the meat in the oil, add the onion and garlic and sauté."
+    },
+    {
+     "pt": "Acrescente o extrato de tomate e cozinhe por 2 minutos.",
+     "en": "Add the tomato paste and cook for 2 minutes."
+    },
+    {
+     "pt": "Dissolva a pasta de amendoim na água quente e junte à panela com a pimenta e o sal. Cozinhe tampado por 45 minutos.",
+     "en": "Dissolve the peanut butter in the hot water and add to the pot with the chili and salt. Cook covered for 45 minutes."
+    },
+    {
+     "pt": "Junte a batata-doce, a cenoura e o repolho e cozinhe por mais 30 minutos.",
+     "en": "Add the sweet potato, carrot and cabbage and cook for 30 more minutes."
+    },
+    {
+     "pt": "Sirva com arroz branco.",
+     "en": "Serve with white rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe devagar até o óleo do amendoim se separar e subir.",
+     "en": "Cook slowly until the peanut oil separates and rises."
+    },
+    {
+     "pt": "Mexa de vez em quando: o molho de amendoim gruda no fundo.",
+     "en": "Stir occasionally: peanut sauce sticks to the bottom."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Maafe (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Maafe",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-accara",
+   "category": "comidas-de-rua",
+   "servings": 6,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Accara",
+    "en": "Accara"
+   },
+   "description": {
+    "pt": "Bolinhos fritos de feijão-fradinho batido com cebola, servidos com molho de pimenta e cebola.",
+    "en": "Fried black-eyed pea fritters blended with onion, served with chili and onion sauce."
+   },
+   "culturalContext": {
+    "pt": "O accara é um bolinho de feijão-fradinho frito vendido nas ruas do Senegal, servido com um molho de cebola e pimenta e às vezes dentro do pão. Faz parte da mesma família do akara nigeriano e do acarajé baiano, um dos laços entre a culinária da África Ocidental e a do Brasil.",
+    "en": "Accara is a fried black-eyed pea fritter sold on the streets of Senegal, served with an onion and chili sauce and sometimes inside bread. It belongs to the same family as Nigerian akara and Bahian acarajé, one of the ties between West African and Brazilian cooking."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-fradinho",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "uma para a massa, uma para o molho",
+      "en": "one for the batter, one for the sauce"
+     }
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "para o molho",
+      "en": "for the sauce"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Deixe o feijão de molho por 12 horas e retire as cascas esfregando entre as mãos.",
+     "en": "Soak the beans for 12 hours and remove the skins by rubbing them between your hands."
+    },
+    {
+     "pt": "Bata o feijão com a cebola, a pimenta, o sal e um pouco de água até virar uma pasta lisa.",
+     "en": "Blend the beans with the onion, chili, salt and a little water into a smooth paste."
+    },
+    {
+     "pt": "Bata a massa com uma colher de pau por 5 minutos, até ficar aerada.",
+     "en": "Beat the batter with a wooden spoon for 5 minutes, until airy."
+    },
+    {
+     "pt": "Frite colheradas em óleo quente por 4 a 5 minutos, até dourar.",
+     "en": "Fry spoonfuls in hot oil for 4 to 5 minutes, until golden."
+    },
+    {
+     "pt": "Para o molho, refogue a cebola em fatias com a pimenta e o tomate e sirva com os bolinhos.",
+     "en": "For the sauce, sauté the sliced onion with the chili and tomato and serve with the fritters."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata bem a massa até ficar aerada: é o que deixa o accara leve.",
+     "en": "Beat the batter well until airy: that's what makes accara light."
+    },
+    {
+     "pt": "Frite colheradas pequenas para cozinharem por dentro.",
+     "en": "Fry small spoonfuls so they cook through."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Akara (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Akara",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-thiakry",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Thiakry",
+    "en": "Thiakry (couscous yogurt pudding)"
+   },
+   "description": {
+    "pt": "Sobremesa cremosa de cuscuz de painço ou trigo com iogurte, leite condensado, baunilha e passas.",
+    "en": "Creamy dessert of millet or wheat couscous with yogurt, condensed milk, vanilla and raisins."
+   },
+   "culturalContext": {
+    "pt": "O thiakry, também chamado dégué, é servido gelado no Senegal e em outros países da África Ocidental, muitas vezes no fim do jejum do Ramadã e em festas. O tradicional é feito com painço.",
+    "en": "Thiakry, also called dégué, is served chilled in Senegal and other West African countries, often at the end of the Ramadan fast and at celebrations. The traditional version uses millet."
+   },
+   "ingredients": [
+    {
+     "id": "cuscuz-marroquino",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "ou cuscuz de painço",
+      "en": "or millet couscous"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200,
+     "note": {
+      "pt": "fervente",
+      "en": "boiling"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "leite-condensado",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 60
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Hidrate o cuscuz com a água fervente e a manteiga, tampe por 5 minutos e solte com um garfo. Deixe esfriar.",
+     "en": "Soak the couscous with the boiling water and butter, cover for 5 minutes and fluff with a fork. Let cool."
+    },
+    {
+     "pt": "Bata o iogurte com o leite, o leite condensado, a baunilha e a noz-moscada.",
+     "en": "Whisk the yogurt with the milk, condensed milk, vanilla and nutmeg."
+    },
+    {
+     "pt": "Misture o cuscuz frio ao creme e junte as passas.",
+     "en": "Mix the cold couscous into the cream and add the raisins."
+    },
+    {
+     "pt": "Leve à geladeira por pelo menos 2 horas e sirva gelado.",
+     "en": "Chill for at least 2 hours and serve cold."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe gelar pelo menos 2 horas: o cuscuz absorve o iogurte e fica cremoso.",
+     "en": "Chill for at least 2 hours: the couscous absorbs the yogurt and turns creamy."
+    },
+    {
+     "pt": "Ajuste o doce com mais leite condensado se quiser.",
+     "en": "Adjust the sweetness with more condensed milk if you like."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Thiakry (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Thiakry",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-pastels",
+   "category": "comidas-de-rua",
+   "servings": 20,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Pastels senegaleses",
+    "en": "Senegalese pastels (fish turnovers)"
+   },
+   "description": {
+    "pt": "Pasteizinhos fritos recheados com peixe temperado, servidos com molho picante de tomate e cebola.",
+    "en": "Small fried turnovers filled with seasoned fish, served with a spicy tomato and onion sauce."
+   },
+   "culturalContext": {
+    "pt": "Os pastels são um petisco de festa e de rua no Senegal, provavelmente herdados do contato com portugueses na costa. São servidos com um molho de tomate e cebola apimentado.",
+    "en": "Pastels are a party and street snack in Senegal, probably inherited from contact with the Portuguese on the coast. They are served with a peppery tomato and onion sauce."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 180
+    },
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 750,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o fermento, o sal, a manteiga e a água até formar uma massa macia. Descanse por 20 minutos.",
+     "en": "Mix the flour, baking powder, salt, butter and water into a soft dough. Rest for 20 minutes."
+    },
+    {
+     "pt": "Cozinhe o peixe em água com sal por 10 minutos, escorra e esfarele. Misture com metade da cebola, o alho, a salsinha, a pimenta e sal.",
+     "en": "Cook the fish in salted water for 10 minutes, drain and flake. Mix with half the onion, the garlic, parsley, chilli and salt."
+    },
+    {
+     "pt": "Abra a massa fina, corte círculos de 8 cm, recheie e feche em meia-lua.",
+     "en": "Roll the dough thin, cut 8 cm circles, fill and fold into half-moons."
+    },
+    {
+     "pt": "Frite em óleo quente até dourarem.",
+     "en": "Fry in hot oil until golden."
+    },
+    {
+     "pt": "Refogue o restante da cebola no óleo, junte o extrato, o tomate e a pimenta e cozinhe por 10 minutos. Sirva com os pastels.",
+     "en": "Sauté the rest of the onion in oil, add the tomato paste, tomato and chilli and cook for 10 minutes. Serve with the pastels."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esfarele bem o peixe e tire todas as espinhas.",
+     "en": "Flake the fish well and remove every bone."
+    },
+    {
+     "pt": "Feche os pastéis apertando a borda com um garfo.",
+     "en": "Seal the turnovers by pressing the edge with a fork."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pastel (food) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pastel%20%28food%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-ndambe",
+   "category": "cafe-da-manha",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Ndambé",
+    "en": "Ndambé (Senegalese bean sandwich)"
+   },
+   "description": {
+    "pt": "Feijão-fradinho cozido num molho de tomate e cebola apimentado, servido na baguete.",
+    "en": "Black-eyed peas simmered in a spicy tomato and onion sauce, served in a baguette."
+   },
+   "culturalContext": {
+    "pt": "O ndambé é o café da manhã de rua de Dakar, vendido em barracas logo cedo, dentro de um pedaço de baguete. Os pães franceses chegaram ao Senegal no período colonial e entraram na rotina do país.",
+    "en": "Ndambé is Dakar's street breakfast, sold at stalls early in the morning inside a piece of baguette. French bread came to Senegal in the colonial period and became part of daily life."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-fradinho",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "baguete",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o feijão demolhado em água com o louro por 45 minutos, até ficar macio. Escorra, guardando um pouco da água.",
+     "en": "Cook the soaked beans in water with the bay leaf for 45 minutes, until tender. Drain, keeping some of the water."
+    },
+    {
+     "pt": "Refogue a cebola no óleo até dourar, junte o alho, o extrato e o tomate e cozinhe por 10 minutos.",
+     "en": "Sauté the onion in the oil until golden, add the garlic, tomato paste and tomato and cook for 10 minutes."
+    },
+    {
+     "pt": "Junte o feijão, a pimenta, um pouco da água do cozimento e sal e cozinhe por 15 minutos, amassando parte do feijão.",
+     "en": "Add the beans, chilli, a little cooking water and salt and cook for 15 minutes, mashing some of the beans."
+    },
+    {
+     "pt": "Sirva quente dentro da baguete.",
+     "en": "Serve hot inside the baguette."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o feijão até ficar bem macio, quase desmanchando.",
+     "en": "Cook the beans until very soft, almost falling apart."
+    },
+    {
+     "pt": "Deixe o molho grosso para não molhar demais o pão.",
+     "en": "Keep the sauce thick so the bread doesn't get soggy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ndambé (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ndamb%C3%A9",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-bissap",
+   "category": "bebidas",
+   "servings": 8,
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌺",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Bissap",
+    "en": "Bissap (Senegalese hibiscus drink)"
+   },
+   "description": {
+    "pt": "Bebida gelada de flor de hibisco com açúcar, hortelã e um toque de água de flor ou baunilha.",
+    "en": "Chilled hibiscus flower drink with sugar, mint and a touch of orange blossom or vanilla."
+   },
+   "culturalContext": {
+    "pt": "O bissap é a bebida nacional do Senegal, vendida em saquinhos gelados nas ruas e servida em festas. Bebidas de hibisco existem em toda a África Ocidental e no Caribe, com nomes diferentes.",
+    "en": "Bissap is Senegal's national drink, sold in chilled bags on the street and served at parties. Hibiscus drinks exist throughout West Africa and the Caribbean under different names."
+   },
+   "ingredients": [
+    {
+     "id": "flor-de-hibisco",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5,
+     "note": {
+      "pt": "ou água de flor de laranjeira",
+      "en": "or orange blossom water"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Lave as flores de hibisco rapidamente.",
+     "en": "Rinse the hibiscus flowers quickly."
+    },
+    {
+     "pt": "Ferva a água, junte as flores e a hortelã, desligue e deixe em infusão por 15 minutos.",
+     "en": "Boil the water, add the flowers and mint, turn off the heat and steep for 15 minutes."
+    },
+    {
+     "pt": "Coe, junte o açúcar e mexa até dissolver.",
+     "en": "Strain, add the sugar and stir until dissolved."
+    },
+    {
+     "pt": "Junte a baunilha ou a água de flor e leve à geladeira. Sirva bem gelado.",
+     "en": "Add the vanilla or orange blossom water and refrigerate. Serve very cold."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe em infusão bastante tempo para a cor ficar bem escura.",
+     "en": "Steep for a good while so the colour is very dark."
+    },
+    {
+     "pt": "Adoce depois de coar, a gosto.",
+     "en": "Sweeten after straining, to taste."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bissap (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bissap",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-dibi",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍖",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Dibi",
+    "en": "Dibi (Senegalese grilled lamb)"
+   },
+   "description": {
+    "pt": "Cordeiro grelhado na brasa servido com cebola crua, mostarda e pimenta, comido com as mãos.",
+    "en": "Lamb grilled over embers, served with raw onion, mustard and chilli, eaten by hand."
+   },
+   "culturalContext": {
+    "pt": "O dibi é vendido nas dibiteries do Senegal, churrascarias de rua abertas à noite, muitas mantidas por imigrantes da Mauritânia e da Guiné. A carne vem embrulhada em papel, com cebola e mostarda.",
+    "en": "Dibi is sold at Senegal's dibiteries, street grills open at night, many run by immigrants from Mauritania and Guinea. The meat comes wrapped in paper with onion and mustard."
+   },
+   "ingredients": [
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "costeletas ou pedaços com osso",
+      "en": "chops or bone-in pieces"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "baguete",
+     "unit": "UNIT",
+     "qty": 1,
+     "optional": true
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o cordeiro com sal, pimenta-do-reino e um pouco de óleo.",
+     "en": "Season the lamb with salt, black pepper and a little oil."
+    },
+    {
+     "pt": "Grelhe na brasa por 20 a 25 minutos, virando, até dourar e ficar macio.",
+     "en": "Grill over embers for 20 to 25 minutes, turning, until browned and tender."
+    },
+    {
+     "pt": "Misture a cebola em rodelas finas com a mostarda, o vinagre, a pimenta e sal.",
+     "en": "Mix the thinly sliced onion with the mustard, vinegar, chilli and salt."
+    },
+    {
+     "pt": "Sirva a carne com a cebola e pão, para comer com as mãos.",
+     "en": "Serve the meat with the onion and bread, to eat by hand."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte a carne em pedaços com osso, como nas dibiteries.",
+     "en": "Cut the meat into bone-in pieces, as in the dibiteries."
+    },
+    {
+     "pt": "A cebola com mostarda é o acompanhamento obrigatório.",
+     "en": "The onion with mustard is the must-have side."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Dibi (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Dibi",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-soupou-kandja",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 25,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥘",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Soupou kandja",
+    "en": "Soupou kandja (Senegalese okra stew)"
+   },
+   "description": {
+    "pt": "Ensopado senegalês de quiabo no dendê com peixe, carne e camarão, servido com arroz branco.",
+    "en": "Senegalese okra stew in palm oil with fish, meat and shrimp, served with white rice."
+   },
+   "culturalContext": {
+    "pt": "Kandja é quiabo em uolofe. O soupou kandja é um prato de festa do Senegal, espesso e escuro de dendê, com várias carnes e frutos do mar, sempre sobre arroz branco.",
+    "en": "Kandja means okra in Wolof. Soupou kandja is a Senegalese festive dish, thick and dark with palm oil, with several meats and seafood, always over white rice."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 800
+    },
+    {
+     "id": "azeite-de-dende",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "quiabo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "de preferência defumado",
+      "en": "ideally smoked"
+     }
+    },
+    {
+     "id": "camarao",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "pasta-de-camarao",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "cozido",
+      "en": "cooked"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne com a cebola, o alho e sal em água por 30 minutos.",
+     "en": "Simmer the meat with the onion, garlic and salt in water for 30 minutes."
+    },
+    {
+     "pt": "Junte o dendê, a pimenta inteira e o quiabo picado e cozinhe por 20 minutos, mexendo, até o quiabo desmanchar.",
+     "en": "Add the palm oil, the whole chilli and the chopped okra and cook for 20 minutes, stirring, until the okra breaks down."
+    },
+    {
+     "pt": "Adicione o peixe, o camarão e a pasta de camarão e cozinhe por 10 minutos.",
+     "en": "Add the fish, shrimp and shrimp paste and cook for 10 minutes."
+    },
+    {
+     "pt": "Retire a pimenta e sirva sobre arroz branco.",
+     "en": "Remove the chilli and serve over white rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "O quiabo deve se desfazer e engrossar o molho.",
+     "en": "The okra should break down and thicken the sauce."
+    },
+    {
+     "pt": "Peixe defumado dá o sabor tradicional.",
+     "en": "Smoked fish gives the traditional flavour."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Senegalese cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Senegalese%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-caldou",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Caldou",
+    "en": "Caldou (Senegalese lemon fish stew)"
+   },
+   "description": {
+    "pt": "Peixe cozido num caldo leve de cebola, limão e pimenta, servido com arroz branco.",
+    "en": "Fish poached in a light broth of onion, lime and chilli, served with white rice."
+   },
+   "culturalContext": {
+    "pt": "O caldou é um prato da Casamansa, no sul do Senegal, mais leve que outros pratos senegaleses. O limão e a cebola são as estrelas.",
+    "en": "Caldou is a dish from Casamance in southern Senegal, lighter than other Senegalese dishes. Lime and onion are the stars."
+   },
+   "ingredients": [
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "em postas",
+      "en": "in steaks"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 800
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "inteira",
+      "en": "whole"
+     }
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "caldo-de-legumes",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o peixe com alho, sal e pimenta.",
+     "en": "Season the fish with garlic, salt and pepper."
+    },
+    {
+     "pt": "Refogue a cebola em rodelas no óleo até amaciar.",
+     "en": "Sauté the onion rings in the oil until soft."
+    },
+    {
+     "pt": "Junte a água, a pimenta inteira, o louro e o caldo e ferva por 10 minutos.",
+     "en": "Add the water, whole chilli, bay leaf and stock and boil for 10 minutes."
+    },
+    {
+     "pt": "Adicione o peixe e cozinhe em fogo baixo por 12 minutos. Junte o suco de limão no fim.",
+     "en": "Add the fish and simmer for 12 minutes. Add the lime juice at the end."
+    },
+    {
+     "pt": "Sirva com arroz branco.",
+     "en": "Serve with white rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não deixe o caldo ferver forte depois de pôr o peixe.",
+     "en": "Don't let the broth boil hard after adding the fish."
+    },
+    {
+     "pt": "Sirva o caldo à parte sobre o arroz.",
+     "en": "Serve the broth separately over the rice."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Senegalese cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Senegalese%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-ceebu-yapp",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 75,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍖",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Ceebu yapp",
+    "en": "Ceebu yapp (Senegalese rice and meat)"
+   },
+   "description": {
+    "pt": "Arroz cozido no caldo de carne com cebola, alho e pimenta, servido com a carne e molho de cebola.",
+    "en": "Rice cooked in meat broth with onion, garlic and chilli, served with the meat and onion sauce."
+   },
+   "culturalContext": {
+    "pt": "Ceebu yapp quer dizer arroz com carne em wolof. É a versão de carne do thieboudienne, o arroz com peixe, e aparece em festas e no Tabaski (Eid al-Adha).",
+    "en": "Ceebu yapp means rice with meat in Wolof. It is the meat version of thieboudienne, rice with fish, and appears at celebrations and Tabaski (Eid al-Adha)."
+   },
+   "ingredients": [
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "ou carne bovina",
+      "en": "or beef"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "inteira",
+      "en": "whole"
+     }
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "de preferência quebrado",
+      "en": "ideally broken rice"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere a carne com alho, pimenta e sal e doure no óleo.",
+     "en": "Season the meat with garlic, pepper and salt and brown in the oil."
+    },
+    {
+     "pt": "Junte a cebola, o extrato de tomate e a mostarda e refogue.",
+     "en": "Add the onion, tomato paste and mustard and sauté."
+    },
+    {
+     "pt": "Adicione a água, o louro e a pimenta inteira e cozinhe por 50 minutos. Retire a carne.",
+     "en": "Add the water, bay leaf and whole chilli and cook for 50 minutes. Remove the meat."
+    },
+    {
+     "pt": "Junte o arroz ao caldo e cozinhe tampado em fogo baixo por 20 minutos.",
+     "en": "Add the rice to the broth and cook covered over low heat for 20 minutes."
+    },
+    {
+     "pt": "Sirva o arroz com a carne e o molho de cebola por cima.",
+     "en": "Serve the rice with the meat and the onion sauce on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Frite bem a carne antes para o caldo ganhar cor.",
+     "en": "Brown the meat well first so the broth gains colour."
+    },
+    {
+     "pt": "Cozinhe o arroz no próprio caldo.",
+     "en": "Cook the rice in the broth itself."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Thieboudienne (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Thieboudienne",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-sombi",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 5,
+   "cookMinutes": 35,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sombi",
+    "en": "Sombi (Senegalese coconut rice pudding)"
+   },
+   "description": {
+    "pt": "Arroz-doce senegalês cozido no leite de coco com açúcar, baunilha e noz-moscada.",
+    "en": "Senegalese rice pudding cooked in coconut milk with sugar, vanilla and nutmeg."
+   },
+   "culturalContext": {
+    "pt": "O sombi é uma sobremesa e café da manhã do Senegal, servido em festas religiosas e no Ramadã. Leva arroz quebrado, o mesmo do thieboudienne.",
+    "en": "Sombi is a dessert and breakfast of Senegal, served at religious celebrations and during Ramadan. It uses broken rice, the same as in thieboudienne."
+   },
+   "ingredients": [
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "de preferência quebrado",
+      "en": "ideally broken"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 20,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o arroz na água por 15 minutos.",
+     "en": "Cook the rice in the water for 15 minutes."
+    },
+    {
+     "pt": "Junte o leite de coco, o açúcar e o sal e cozinhe por 15 minutos, mexendo.",
+     "en": "Add the coconut milk, sugar and salt and cook for 15 minutes, stirring."
+    },
+    {
+     "pt": "Adicione a baunilha e a noz-moscada.",
+     "en": "Add the vanilla and nutmeg."
+    },
+    {
+     "pt": "Cozinhe até ficar cremoso.",
+     "en": "Cook until creamy."
+    },
+    {
+     "pt": "Sirva morno ou frio, com coco ralado.",
+     "en": "Serve warm or cold, with grated coconut."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa no fim para não grudar.",
+     "en": "Stir at the end so it doesn't stick."
+    },
+    {
+     "pt": "Sirva morno ou frio.",
+     "en": "Serve warm or cold."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Senegalese cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Senegalese%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-salade-niebe",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Salade de niébé",
+    "en": "Salade de niébé (black-eyed pea salad)"
+   },
+   "description": {
+    "pt": "Salada de feijão-fradinho com tomate, pepino, cebola, pimenta e molho de limão e mostarda.",
+    "en": "Black-eyed pea salad with tomato, cucumber, onion, chilli and a lime mustard dressing."
+   },
+   "culturalContext": {
+    "pt": "O niébé, feijão-fradinho, é cultivado em toda a África Ocidental e muito consumido no Senegal, em pratos como o accara e saladas frescas.",
+    "en": "Niébé, black-eyed peas, are grown throughout West Africa and widely eaten in Senegal, in dishes such as accara and fresh salads."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-fradinho",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "cozido",
+      "en": "cooked"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o feijão com o tomate, o pepino, a cebola e a pimenta picados.",
+     "en": "Mix the peas with the chopped tomato, cucumber, onion and chilli."
+    },
+    {
+     "pt": "Bata o suco de limão, a mostarda, o óleo, o sal e a pimenta-do-reino.",
+     "en": "Whisk the lime juice, mustard, oil, salt and black pepper."
+    },
+    {
+     "pt": "Tempere a salada.",
+     "en": "Dress the salad."
+    },
+    {
+     "pt": "Deixe descansar por 20 minutos.",
+     "en": "Rest for 20 minutes."
+    },
+    {
+     "pt": "Finalize com salsinha e sirva.",
+     "en": "Finish with parsley and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use feijão cozido e bem escorrido.",
+     "en": "Use cooked, well-drained peas."
+    },
+    {
+     "pt": "Deixe marinar 20 minutos antes de servir.",
+     "en": "Let it marinate 20 minutes before serving."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Black-eyed pea (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Black-eyed%20pea",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-jus-de-gingembre",
+   "category": "bebidas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫚",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Jus de gingembre",
+    "en": "Jus de gingembre (Senegalese ginger juice)"
+   },
+   "description": {
+    "pt": "Suco de gengibre fresco batido com limão, açúcar, abacaxi e hortelã, servido bem gelado.",
+    "en": "Fresh ginger juice blended with lime, sugar, pineapple and mint, served ice-cold."
+   },
+   "culturalContext": {
+    "pt": "O suco de gengibre é uma das bebidas mais populares do Senegal, servido em festas e no Ramadã, ao lado do bissap. É bem forte e picante.",
+    "en": "Ginger juice is one of Senegal's most popular drinks, served at celebrations and during Ramadan, alongside bissap. It is very strong and spicy."
+   },
+   "ingredients": [
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "abacaxi",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Descasque e pique o gengibre.",
+     "en": "Peel and chop the ginger."
+    },
+    {
+     "pt": "Bata com a água e o abacaxi.",
+     "en": "Blend with the water and pineapple."
+    },
+    {
+     "pt": "Coe num pano fino, espremendo bem.",
+     "en": "Strain through a fine cloth, squeezing well."
+    },
+    {
+     "pt": "Junte o suco de limão, o açúcar, a baunilha e a hortelã e misture.",
+     "en": "Add the lime juice, sugar, vanilla and mint and stir."
+    },
+    {
+     "pt": "Leve à geladeira e sirva bem gelado.",
+     "en": "Chill and serve ice-cold."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe descansar algumas horas para ficar mais forte.",
+     "en": "Let it rest a few hours to get stronger."
+    },
+    {
+     "pt": "Dilua mais se achar picante demais.",
+     "en": "Dilute more if it's too spicy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ginger beer (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ginger%20beer",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-boulettes-de-poisson",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 35,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Boulettes de poisson",
+    "en": "Boulettes de poisson (Senegalese fish balls)"
+   },
+   "description": {
+    "pt": "Bolinhos de peixe temperados com salsinha e alho, cozidos num molho de tomate e cebola, servidos com arroz.",
+    "en": "Fish balls seasoned with parsley and garlic, simmered in a tomato and onion sauce, served with rice."
+   },
+   "culturalContext": {
+    "pt": "Os boulettes de peixe são um prato caseiro de Dakar, servido com arroz ou pão. O Senegal tem uma longa costa e uma forte tradição de pesca artesanal.",
+    "en": "Fish boulettes are a home dish of Dakar, served with rice or bread. Senegal has a long coastline and a strong tradition of artisanal fishing."
+   },
+   "ingredients": [
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pao-amanhecido",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "arroz-cozido",
+     "unit": "G",
+     "qty": 600,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Processe o peixe com a salsinha, o alho, a cebola, o pão e o ovo e tempere.",
+     "en": "Process the fish with the parsley, garlic, onion, bread and egg and season."
+    },
+    {
+     "pt": "Modele bolinhos e frite até dourar.",
+     "en": "Shape balls and fry until golden."
+    },
+    {
+     "pt": "Refogue a cebola, junte o tomate, o extrato e a pimenta e cozinhe por 10 minutos.",
+     "en": "Sauté the onion, add the tomato, paste and chilli and cook for 10 minutes."
+    },
+    {
+     "pt": "Adicione a água e os bolinhos e cozinhe por 15 minutos.",
+     "en": "Add the water and the balls and simmer for 15 minutes."
+    },
+    {
+     "pt": "Sirva com arroz.",
+     "en": "Serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Gele os bolinhos antes de fritar para firmar.",
+     "en": "Chill the balls before frying so they firm up."
+    },
+    {
+     "pt": "Cozinhe no molho em fogo baixo.",
+     "en": "Simmer in the sauce over low heat."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Senegalese cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Senegalese%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-ceebu-ganaar",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 25,
+   "cookMinutes": 75,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Ceebu ganaar",
+    "en": "Ceebu ganaar (Senegalese chicken and rice)"
+   },
+   "description": {
+    "pt": "Arroz cozido no caldo de frango com legumes, cebola, tomate e pimenta, servido com o frango e os legumes.",
+    "en": "Rice cooked in chicken broth with vegetables, onion, tomato and chilli, served with the chicken and vegetables."
+   },
+   "culturalContext": {
+    "pt": "Ceebu ganaar quer dizer arroz com frango em wolof. É a versão de frango do thieboudienne, com os mesmos legumes e o arroz cozido no caldo.",
+    "en": "Ceebu ganaar means rice with chicken in Wolof. It is the chicken version of thieboudienne, with the same vegetables and rice cooked in the broth."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "mandioca",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "berinjela",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "de preferência quebrado",
+      "en": "ideally broken"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o frango com alho, pimenta e sal e doure no óleo.",
+     "en": "Season the chicken with garlic, pepper and salt and brown in the oil."
+    },
+    {
+     "pt": "Junte a cebola, o extrato de tomate e o tomate e refogue.",
+     "en": "Add the onion, tomato paste and tomato and sauté."
+    },
+    {
+     "pt": "Adicione a água, a cenoura, o repolho, a mandioca e a berinjela e cozinhe por 30 minutos. Retire o frango e os legumes.",
+     "en": "Add the water, carrot, cabbage, cassava and eggplant and cook for 30 minutes. Remove the chicken and vegetables."
+    },
+    {
+     "pt": "Junte o arroz ao caldo e cozinhe tampado em fogo baixo por 20 minutos.",
+     "en": "Add the rice to the broth and cook covered over low heat for 20 minutes."
+    },
+    {
+     "pt": "Sirva o arroz com o frango e os legumes por cima.",
+     "en": "Serve the rice with the chicken and vegetables on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Doure bem o frango antes.",
+     "en": "Brown the chicken well first."
+    },
+    {
+     "pt": "Retire os legumes antes de juntar o arroz.",
+     "en": "Remove the vegetables before adding the rice."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Thieboudienne (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Thieboudienne",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-niebe-a-la-sauce",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 45,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Niébé à la sauce",
+    "en": "Niébé à la sauce (black-eyed peas in tomato sauce)"
+   },
+   "description": {
+    "pt": "Feijão-fradinho cozido num molho de tomate e cebola com óleo de palma e pimenta.",
+    "en": "Black-eyed peas cooked in a tomato and onion sauce with palm oil and chilli."
+   },
+   "culturalContext": {
+    "pt": "O niébé à la sauce é comida simples e nutritiva no Senegal e em toda a África Ocidental, servida com pão ou arroz no café da manhã ou no almoço.",
+    "en": "Niébé à la sauce is simple, nourishing food in Senegal and throughout West Africa, served with bread or rice at breakfast or lunch."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-fradinho",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "azeite-de-dende",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "baguete",
+     "unit": "UNIT",
+     "qty": 1,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o feijão demolhado em água por 30 minutos.",
+     "en": "Boil the soaked peas in water for 30 minutes."
+    },
+    {
+     "pt": "Refogue a cebola no óleo de palma, junte o tomate, o extrato, o alho e a pimenta.",
+     "en": "Sauté the onion in the palm oil, add the tomato, paste, garlic and chilli."
+    },
+    {
+     "pt": "Junte o feijão e um pouco da água do cozimento.",
+     "en": "Add the peas and some cooking water."
+    },
+    {
+     "pt": "Cozinhe por 15 minutos, até engrossar.",
+     "en": "Cook for 15 minutes, until thick."
+    },
+    {
+     "pt": "Acerte o sal e sirva com pão.",
+     "en": "Season and serve with bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o feijão até ficar macio, mas inteiro.",
+     "en": "Cook the peas until tender but whole."
+    },
+    {
+     "pt": "Óleo de palma dá cor e sabor.",
+     "en": "Palm oil gives colour and flavour."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Black-eyed pea (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Black-eyed%20pea",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-dakhine",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥜",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Dakhine",
+    "en": "Dakhine (Senegalese peanut rice)"
+   },
+   "description": {
+    "pt": "Arroz cozido com carne, pasta de amendoim, tomate e pimenta até ficar cremoso, servido com molho de cebola e limão.",
+    "en": "Rice cooked with meat, peanut butter, tomato and chilli until creamy, served with onion and lime sauce."
+   },
+   "culturalContext": {
+    "pt": "O dakhine é um prato senegalês de arroz com amendoim, menos conhecido que o mafé. O arroz cozinha junto com a carne no molho de amendoim.",
+    "en": "Dakhine is a Senegalese rice and peanut dish, less known than mafé. The rice cooks together with the meat in the peanut sauce."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "pasta-de-amendoim",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a carne em cubos no óleo com a cebola.",
+     "en": "Brown the cubed meat in the oil with the onion."
+    },
+    {
+     "pt": "Junte o tomate, a pasta de tomate, o alho e a pimenta.",
+     "en": "Add the tomato, tomato paste, garlic and chilli."
+    },
+    {
+     "pt": "Adicione a água e cozinhe por 30 minutos.",
+     "en": "Add the water and simmer for 30 minutes."
+    },
+    {
+     "pt": "Dissolva a pasta de amendoim num pouco de caldo e junte com o arroz.",
+     "en": "Dissolve the peanut butter in some broth and add with the rice."
+    },
+    {
+     "pt": "Cozinhe tampado em fogo baixo por 25 minutos e sirva com cebola temperada com limão.",
+     "en": "Cook covered over low heat for 25 minutes and serve with onion dressed with lime."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa no fim para o arroz não grudar.",
+     "en": "Stir at the end so the rice doesn't stick."
+    },
+    {
+     "pt": "Sirva com molho de cebola, limão e pimenta.",
+     "en": "Serve with onion, lime and chilli sauce."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Senegalese cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Senegalese%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-fataya",
+   "category": "comidas-de-rua",
+   "servings": 20,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Fataya",
+    "en": "Fataya (Senegalese fried pastries)"
+   },
+   "description": {
+    "pt": "Pastéis fritos de massa recheados com peixe ou carne temperados com cebola, salsinha e pimenta, servidos com molho de tomate.",
+    "en": "Fried pastries filled with fish or meat seasoned with onion, parsley and chilli, served with tomato sauce."
+   },
+   "culturalContext": {
+    "pt": "Os fataya são pastéis vendidos nas ruas do Senegal e da Gâmbia, de origem libanesa, trazidos pelos imigrantes do Líbano que vivem em Dakar há mais de um século.",
+    "en": "Fataya are pastries sold on the streets of Senegal and the Gambia, of Lebanese origin, brought by Lebanese immigrants who have lived in Dakar for over a century."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 180
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "ou peixe",
+      "en": "or fish"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 600,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, o fermento, a manteiga, o sal e a água e descanse por 30 minutos.",
+     "en": "Make the dough with the flour, baking powder, butter, salt and water and rest for 30 minutes."
+    },
+    {
+     "pt": "Refogue a carne ou o peixe com a cebola, o alho, a salsinha, a pimenta e o sal. Esfrie.",
+     "en": "Sauté the meat or fish with the onion, garlic, parsley, chilli and salt. Cool."
+    },
+    {
+     "pt": "Abra a massa, corte círculos, recheie e feche em meia-lua.",
+     "en": "Roll out the dough, cut circles, fill and fold into half-moons."
+    },
+    {
+     "pt": "Frite em óleo quente até dourar.",
+     "en": "Fry in hot oil until golden."
+    },
+    {
+     "pt": "Sirva com molho de tomate com cebola e pimenta.",
+     "en": "Serve with tomato sauce with onion and chilli."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Feche bem as bordas com um garfo.",
+     "en": "Seal the edges well with a fork."
+    },
+    {
+     "pt": "Esfrie o recheio antes de montar.",
+     "en": "Cool the filling before assembling."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Fatayer (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Fatayer",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-thiou",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 45,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Thiou",
+    "en": "Thiou (Senegalese fish stew)"
+   },
+   "description": {
+    "pt": "Ensopado senegalês de peixe em molho de tomate com cebola, alho, pimenta, cenoura e mandioca, servido com arroz.",
+    "en": "Senegalese fish stew in tomato sauce with onion, garlic, chilli, carrot and cassava, served with rice."
+   },
+   "culturalContext": {
+    "pt": "O thiou é um ensopado de molho de tomate do Senegal, feito com peixe, frango ou carne e servido com arroz branco. É mais simples e rápido que o thieboudienne.",
+    "en": "Thiou is a tomato-sauce stew from Senegal, made with fish, chicken or meat and served with white rice. It's simpler and quicker than thieboudienne."
+   },
+   "ingredients": [
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "em postas",
+      "en": "in steaks"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "mandioca",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a salsinha, o alho, a pimenta e o sal (rof) e recheie cortes no peixe.",
+     "en": "Blend the parsley, garlic, chilli and salt (rof) and stuff slits in the fish."
+    },
+    {
+     "pt": "Doure o peixe no óleo e reserve.",
+     "en": "Brown the fish in the oil and set aside."
+    },
+    {
+     "pt": "Refogue a cebola, junte a pasta de tomate, o tomate e a água.",
+     "en": "Sauté the onion, add the tomato paste, tomato and water."
+    },
+    {
+     "pt": "Junte a cenoura e a mandioca em pedaços e cozinhe por 20 minutos.",
+     "en": "Add the carrot and cassava in pieces and cook for 20 minutes."
+    },
+    {
+     "pt": "Volte o peixe, cozinhe por 10 minutos e sirva com arroz.",
+     "en": "Return the fish, cook for 10 minutes and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Recheie o peixe com o rof, a pasta de salsinha e alho.",
+     "en": "Stuff the fish with rof, the parsley and garlic paste."
+    },
+    {
+     "pt": "Não mexa muito depois do peixe.",
+     "en": "Don't stir much after adding the fish."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Senegalese cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Senegalese%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-nems",
+   "category": "comidas-de-rua",
+   "servings": 20,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌯",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Nems sénégalais",
+    "en": "Nems sénégalais (Senegalese spring rolls)"
+   },
+   "description": {
+    "pt": "Rolinhos fritos de massa fina recheados com carne, macarrão de arroz, cenoura e cebola, vendidos nas ruas de Dakar.",
+    "en": "Fried rolls of thin pastry filled with meat, rice noodles, carrot and onion, sold on the streets of Dakar."
+   },
+   "culturalContext": {
+    "pt": "Os nems chegaram ao Senegal com os soldados senegaleses que serviram na Indochina francesa e voltaram casados com vietnamitas. Hoje são um salgado de rua e de festa em Dakar.",
+    "en": "Nems came to Senegal with Senegalese soldiers who served in French Indochina and returned married to Vietnamese women. Today they're a street and party snack in Dakar."
+   },
+   "ingredients": [
+    {
+     "id": "macarrao-de-arroz",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "massa-de-rolinho-primavera",
+     "unit": "UNIT",
+     "qty": 20
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 600,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "molho-de-pimenta-doce",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "alface",
+     "unit": "G",
+     "qty": 60
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Hidrate o macarrão de arroz e pique.",
+     "en": "Soak the rice noodles and chop."
+    },
+    {
+     "pt": "Refogue a carne com a cebola, o alho, a cenoura ralada, o molho de peixe e a pimenta. Junte o macarrão e esfrie.",
+     "en": "Sauté the meat with the onion, garlic, grated carrot, fish sauce and pepper. Add the noodles and cool."
+    },
+    {
+     "pt": "Coloque o recheio na massa, dobre as laterais e enrole apertado.",
+     "en": "Put the filling on the wrapper, fold in the sides and roll tightly."
+    },
+    {
+     "pt": "Frite em óleo médio até dourar.",
+     "en": "Fry in medium-hot oil until golden."
+    },
+    {
+     "pt": "Sirva com molho de pimenta e alface.",
+     "en": "Serve with chilli sauce and lettuce."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esfrie o recheio antes de enrolar.",
+     "en": "Cool the filling before rolling."
+    },
+    {
+     "pt": "Enrole bem apertado para não abrir na fritura.",
+     "en": "Roll tightly so they don't open while frying."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Senegalese cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Senegalese%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Dakar",
+    "en": "Dakar"
+   }
+  },
+  {
+   "id": "sn-poisson-braise",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Poisson braisé",
+    "en": "Poisson braisé (Senegalese grilled fish)"
+   },
+   "description": {
+    "pt": "Peixe inteiro grelhado na brasa com marinada de alho, pimenta e limão, servido com molho de cebola e mostarda e batata frita.",
+    "en": "Whole fish grilled over embers with a garlic, chilli and lemon marinade, served with onion mustard sauce and fries."
+   },
+   "culturalContext": {
+    "pt": "O poisson braisé é servido em restaurantes de praia e nas noites de Dakar, com o peixe grelhado na hora. O molho de cebola com mostarda lembra o do yassa.",
+    "en": "Poisson braisé is served at beach restaurants and on Dakar nights, with the fish grilled to order. The onion and mustard sauce recalls yassa's."
+   },
+   "ingredients": [
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 1200,
+     "note": {
+      "pt": "inteiro",
+      "en": "whole"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 600
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata o alho, a pimenta, a salsinha, o sal e o limão e esfregue no peixe com cortes. Marine por 30 minutos.",
+     "en": "Blend the garlic, chilli, parsley, salt and lemon and rub into the scored fish. Marinate for 30 minutes."
+    },
+    {
+     "pt": "Grelhe na brasa ou no forno a 220 °C por 20 a 25 minutos, virando.",
+     "en": "Grill over embers or in the oven at 220 °C for 20 to 25 minutes, turning."
+    },
+    {
+     "pt": "Refogue a cebola fatiada no óleo até amaciar.",
+     "en": "Sauté the sliced onion in the oil until soft."
+    },
+    {
+     "pt": "Junte a mostarda, o limão, o sal e um pouco de água e cozinhe por 5 minutos.",
+     "en": "Add the mustard, lemon, salt and a little water and cook for 5 minutes."
+    },
+    {
+     "pt": "Sirva o peixe com o molho de cebola e batata frita.",
+     "en": "Serve the fish with the onion sauce and fries."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Faça cortes no peixe para a marinada penetrar.",
+     "en": "Score the fish so the marinade penetrates."
+    },
+    {
+     "pt": "Grelhe em brasa média.",
+     "en": "Grill over medium embers."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Senegalese cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Senegalese%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Dakar",
+    "en": "Dakar"
+   }
+  },
+  {
+   "id": "sn-mbaxal-saloum",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 20,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥜",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Mbaxal saloum",
+    "en": "Mbaxal saloum (Senegalese peanut rice)"
+   },
+   "description": {
+    "pt": "Arroz cozido com pasta de amendoim, feijão-fradinho, peixe seco, carne e pimenta, da região do Saloum.",
+    "en": "Rice cooked with peanut butter, black-eyed peas, dried fish, meat and chilli, from the Saloum region."
+   },
+   "culturalContext": {
+    "pt": "O mbaxal é um prato de arroz da região do Sine-Saloum, no centro do Senegal, feito com amendoim e feijão, culturas principais da região.",
+    "en": "Mbaxal is a rice dish from the Sine-Saloum region in central Senegal, made with peanuts and beans, the region's main crops."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "bacalhau",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "ou peixe seco",
+      "en": "or dried fish"
+     }
+    },
+    {
+     "id": "feijao-fradinho",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "cozido",
+      "en": "cooked"
+     }
+    },
+    {
+     "id": "pasta-de-amendoim",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a carne com a cebola no óleo e junte o tomate e o alho.",
+     "en": "Brown the meat with the onion in oil and add the tomato and garlic."
+    },
+    {
+     "pt": "Adicione a água, o peixe seco desfiado e o feijão-fradinho cozido e cozinhe por 25 minutos.",
+     "en": "Add the water, flaked dried fish and cooked black-eyed peas and cook for 25 minutes."
+    },
+    {
+     "pt": "Dissolva a pasta de amendoim num pouco de caldo e junte.",
+     "en": "Dissolve the peanut butter in a little broth and add."
+    },
+    {
+     "pt": "Adicione o arroz, a pimenta e o sal e cozinhe tampado por 25 minutos.",
+     "en": "Add the rice, chilli and salt and cook covered for 25 minutes."
+    },
+    {
+     "pt": "Sirva com limão.",
+     "en": "Serve with lime."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa no fim para o arroz não grudar.",
+     "en": "Stir at the end so the rice doesn't stick."
+    },
+    {
+     "pt": "Ajuste a pimenta.",
+     "en": "Adjust the chilli."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Senegalese cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Senegalese%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "sn-cafe-touba",
+   "category": "bebidas",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "☕",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Café Touba",
+    "en": "Café Touba (Senegalese spiced coffee)"
+   },
+   "description": {
+    "pt": "Café torrado com grãos de selim (pimenta-da-guiné) e cravo, coado e servido doce, muito vendido nas ruas do Senegal.",
+    "en": "Coffee roasted with grains of selim (Guinea pepper) and cloves, filtered and served sweet, widely sold on Senegal's streets."
+   },
+   "culturalContext": {
+    "pt": "O café Touba leva o nome da cidade santa de Touba e está ligado à confraria muçulmana mouride, cujo fundador teria trazido o costume. É vendido em carrinhos por todo o Senegal.",
+    "en": "Café Touba is named after the holy city of Touba and linked to the Mouride Muslim brotherhood, whose founder is said to have brought the custom. It's sold from carts all over Senegal."
+   },
+   "ingredients": [
+    {
+     "id": "cafe-moido",
+     "unit": "G",
+     "qty": 40,
+     "note": {
+      "pt": "ou em grãos",
+      "en": "or beans"
+     }
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 5,
+     "note": {
+      "pt": "ou grãos de selim",
+      "en": "or grains of selim"
+     }
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 60
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Torre o café em grãos com a pimenta-do-reino e o cravo numa frigideira até escurecer.",
+     "en": "Roast the coffee beans with the black pepper and cloves in a pan until dark."
+    },
+    {
+     "pt": "Moa tudo.",
+     "en": "Grind everything."
+    },
+    {
+     "pt": "Coe com a água quente num coador de pano.",
+     "en": "Filter with the hot water through a cloth filter."
+    },
+    {
+     "pt": "Adoce com açúcar.",
+     "en": "Sweeten with sugar."
+    },
+    {
+     "pt": "Sirva despejando de um copo para outro para fazer espuma.",
+     "en": "Serve pouring from one glass to another to froth."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Torre o café com as especiarias.",
+     "en": "Roast the coffee with the spices."
+    },
+    {
+     "pt": "Sirva bem doce, em copinhos.",
+     "en": "Serve very sweet, in small glasses."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Café Touba (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Caf%C3%A9%20Touba",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Touba",
+    "en": "Touba"
+   }
+  }
+ ]
+}

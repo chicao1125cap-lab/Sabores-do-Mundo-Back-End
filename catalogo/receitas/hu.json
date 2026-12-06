@@ -1,0 +1,3403 @@
+{
+ "country": "HU",
+ "recipes": [
+  {
+   "id": "hu-gulyas",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 25,
+   "cookMinutes": 135,
+   "difficulty": "MEDIUM",
+   "popularity": 65,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Gulyásleves (gulyás húngaro)",
+    "en": "Gulyásleves (Hungarian goulash)"
+   },
+   "description": {
+    "pt": "Sopa-ensopado de carne bovina, cebola, páprica e batata, cozida lentamente na panela.",
+    "en": "Soup-stew of beef, onion, paprika and potato, slowly cooked in the pot."
+   },
+   "culturalContext": {
+    "pt": "Gulyás vem de gulyás, o vaqueiro húngaro, e o prato descende dos ensopados de pastores, que relatos históricos situam possivelmente por volta do século X. A páprica só chegou à Europa no século XVI, e a batata também é posterior; versões mais antigas não tinham nenhuma das duas. Na Hungria o gulyás é uma sopa substanciosa e se distingue do pörkölt (ensopado mais espesso); o que muita gente fora do país chama de goulash está mais próximo do pörkölt. É um dos pratos nacionais húngaros.",
+    "en": "Gulyás comes from gulyás, the Hungarian herdsman, and the dish descends from herders' stews that historical accounts place possibly around the 10th century. Paprika only reached Europe in the 16th century, and potatoes came even later; older versions had neither. In Hungary gulyás is a hearty soup, distinct from pörkölt (a thicker stew); what many people outside the country call goulash is closer to pörkölt. It is one of Hungary's national dishes."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 700
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "grandes, picadas",
+      "en": "large, chopped"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "alcaravia",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em tiras",
+      "en": "in strips"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em rodelas",
+      "en": "sliced into rounds"
+     }
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "em cubos grandes",
+      "en": "in large cubes"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola no óleo, em fogo baixo, por 10 minutos, até ficar macia e translúcida, sem dourar demais.",
+     "en": "Sauté the onion in the oil over low heat for 10 minutes, until soft and translucent, without browning too much."
+    },
+    {
+     "pt": "Tire a panela do fogo, junte a páprica e mexa por 30 segundos.",
+     "en": "Take the pot off the heat, add the paprika and stir for 30 seconds."
+    },
+    {
+     "pt": "Volte ao fogo, acrescente a carne, o alho, a alcaravia e o sal. Tampe e cozinhe em fogo baixo por 15 minutos, até a carne soltar o próprio caldo.",
+     "en": "Return to the heat, add the beef, garlic, caraway and salt. Cover and cook over low heat for 15 minutes, until the beef releases its juices."
+    },
+    {
+     "pt": "Junte a água quente, tampe e cozinhe por 1 hora em fogo baixo.",
+     "en": "Add the hot water, cover and cook for 1 hour over low heat."
+    },
+    {
+     "pt": "Acrescente a cenoura, o pimentão e o tomate e cozinhe por mais 30 minutos.",
+     "en": "Add the carrot, bell pepper and tomato and cook for 30 more minutes."
+    },
+    {
+     "pt": "Junte a batata e cozinhe por 20 minutos, até a carne e os legumes ficarem macios. Acerte o sal. Sirva quente, com pão.",
+     "en": "Add the potato and cook for 20 minutes, until the beef and vegetables are tender. Adjust the salt. Serve hot, with bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Tire a panela do fogo antes de colocar a páprica: ela queima rápido e fica amarga.",
+     "en": "Take the pot off the heat before adding the paprika: it burns quickly and turns bitter."
+    },
+    {
+     "pt": "Páprica doce, não picante, é a tradicional. Uma pitada de alcaravia é típica do tempero.",
+     "en": "Sweet, not hot, paprika is traditional. A pinch of caraway is typical of the seasoning."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/hu-gulyas.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Goulash (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Goulash",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Wikibooks Cookbook — Goulash",
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Goulash",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "hu-paprikas-csirke",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 50,
+   "difficulty": "EASY",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Paprikás csirke",
+    "en": "Chicken paprikash (paprikás csirke)"
+   },
+   "description": {
+    "pt": "Frango cozido em molho de páprica e cebola, finalizado com creme azedo.",
+    "en": "Chicken cooked in a paprika and onion sauce, finished with sour cream."
+   },
+   "culturalContext": {
+    "pt": "O paprikás csirke, frango à páprica, é um dos pratos mais conhecidos da Hungria, país onde a páprica é ingrediente de identidade. Diferente do gulyás, que é uma sopa, o paprikás tem molho espesso finalizado com creme azedo. É servido com nokedli, pequenos bolinhos de massa parecidos com o spätzle.",
+    "en": "Paprikás csirke, paprika chicken, is one of Hungary's best-known dishes, a country where paprika is an ingredient of identity. Unlike gulyás, which is a soup, paprikás has a thick sauce finished with sour cream. It is served with nokedli, small dumplings similar to spätzle."
+   },
+   "ingredients": [
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 1200,
+     "note": {
+      "pt": "com pele",
+      "en": "skin-on"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure o frango temperado com sal no óleo e reserve.",
+     "en": "Brown the chicken seasoned with salt in the oil and set aside."
+    },
+    {
+     "pt": "Refogue a cebola na mesma gordura por 10 minutos, até ficar macia e dourada.",
+     "en": "Sauté the onion in the same fat for 10 minutes, until soft and golden."
+    },
+    {
+     "pt": "Tire do fogo, junte a páprica e mexa. Volte ao fogo com o tomate, o pimentão, a água e o frango.",
+     "en": "Take off the heat, add the paprika and stir. Return to the heat with the tomato, bell pepper, water and chicken."
+    },
+    {
+     "pt": "Tampe e cozinhe em fogo baixo por 35 minutos.",
+     "en": "Cover and cook over low heat for 35 minutes."
+    },
+    {
+     "pt": "Misture o creme azedo com a farinha, junte ao molho e cozinhe por 3 minutos, sem ferver. Sirva com nokedli ou macarrão.",
+     "en": "Mix the sour cream with the flour, stir into the sauce and cook for 3 minutes, without boiling. Serve with nokedli or pasta."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Tire a panela do fogo antes de juntar a páprica: ela queima e amarga fácil.",
+     "en": "Take the pot off the heat before adding the paprika: it burns and turns bitter easily."
+    },
+    {
+     "pt": "Misture o creme azedo com a farinha antes de juntar, para não talhar.",
+     "en": "Mix the sour cream with the flour before adding, so it doesn't curdle."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/hu-paprikas-csirke.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Chicken paprikash (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Chicken_paprikash",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "hu-langos",
+   "category": "comidas-de-rua",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫓",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Lángos",
+    "en": "Lángos"
+   },
+   "description": {
+    "pt": "Massa frita, fofa e crocante, coberta com alho, creme azedo e queijo ralado.",
+    "en": "Fried dough, fluffy and crisp, topped with garlic, sour cream and grated cheese."
+   },
+   "culturalContext": {
+    "pt": "O lángos é a comida de rua mais popular da Hungria, vendido em feiras, mercados e nas praias do lago Balaton. O nome vem de láng, chama, porque antigamente era assado na beira do forno a lenha. Hoje é frito e coberto com água de alho, creme azedo e queijo ralado.",
+    "en": "Lángos is Hungary's most popular street food, sold at fairs, markets and on the beaches of Lake Balaton. The name comes from láng, flame, because it used to be baked at the edge of the wood-fired oven. Today it is fried and topped with garlic water, sour cream and grated cheese."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "cozida e amassada",
+      "en": "boiled and mashed"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "morno",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes, amassados",
+      "en": "cloves, crushed"
+     }
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "queijo-mussarela",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o fermento, o açúcar, o sal, a batata amassada e o leite morno e sove até a massa ficar macia e elástica.",
+     "en": "Mix the flour, yeast, sugar, salt, mashed potato and warm milk and knead until the dough is soft and elastic."
+    },
+    {
+     "pt": "Cubra e deixe crescer por 1 hora, até dobrar.",
+     "en": "Cover and let rise for 1 hour, until doubled."
+    },
+    {
+     "pt": "Divida em 6 bolinhas e abra cada uma com as mãos untadas, em discos finos no centro.",
+     "en": "Divide into 6 balls and stretch each one with oiled hands into rounds that are thin in the center."
+    },
+    {
+     "pt": "Frite em óleo quente por 1 a 2 minutos de cada lado, até dourar. Escorra.",
+     "en": "Fry in hot oil for 1 to 2 minutes per side, until golden. Drain."
+    },
+    {
+     "pt": "Pincele com o alho amassado misturado com um pouco de água e sal, espalhe o creme azedo e cubra com o queijo ralado.",
+     "en": "Brush with the crushed garlic mixed with a little water and salt, spread the sour cream and top with the grated cheese."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Unte as mãos com óleo para abrir a massa, sem rolo.",
+     "en": "Oil your hands to stretch the dough, without a rolling pin."
+    },
+    {
+     "pt": "Deixe o centro mais fino e a borda mais grossa.",
+     "en": "Keep the center thinner and the edge thicker."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Lángos (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=L%C3%A1ngos",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Lago Balaton",
+    "en": "Lake Balaton"
+   }
+  },
+  {
+   "id": "hu-lecso",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫑",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Lecsó",
+    "en": "Lecsó"
+   },
+   "description": {
+    "pt": "Refogado de pimentões, tomate e cebola com páprica, cozido até ficar macio.",
+    "en": "Stew of peppers, tomato and onion with paprika, cooked until soft."
+   },
+   "culturalContext": {
+    "pt": "O lecsó é um prato húngaro de verão, feito quando os pimentões claros e os tomates estão no auge. A base é cebola refogada na banha com páprica, pimentões em tiras e tomate. Pode ser comido sozinho, com pão, ou incrementado com linguiça defumada, ovos mexidos ou arroz.",
+    "en": "Lecsó is a Hungarian summer dish, made when light-colored peppers and tomatoes are at their peak. The base is onion sautéed in lard with paprika, pepper strips and tomato. It can be eaten on its own, with bread, or enriched with smoked sausage, scrambled eggs or rice."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em fatias",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40,
+     "note": {
+      "pt": "ou banha",
+      "en": "or lard"
+     }
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "pimentao-amarelo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "em tiras",
+      "en": "in strips"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "picados",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "opcional",
+      "en": "optional"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola em fatias no óleo até ficar macia.",
+     "en": "Sauté the sliced onion in the oil until soft."
+    },
+    {
+     "pt": "Tire do fogo, junte a páprica e mexa.",
+     "en": "Remove from the heat, add the paprika and stir."
+    },
+    {
+     "pt": "Volte ao fogo, acrescente os pimentões em tiras e cozinhe por 10 minutos.",
+     "en": "Return to the heat, add the pepper strips and cook for 10 minutes."
+    },
+    {
+     "pt": "Junte o tomate picado e o sal e cozinhe em fogo baixo por 15 minutos, até tudo ficar macio.",
+     "en": "Add the chopped tomatoes and the salt and cook over low heat for 15 minutes, until everything is soft."
+    },
+    {
+     "pt": "Se quiser, junte os ovos batidos no final e mexa até cozinharem. Sirva com pão.",
+     "en": "If you like, add the beaten eggs at the end and stir until cooked. Serve with bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use pimentões claros de casca fina, como os húngaros, se encontrar.",
+     "en": "Use thin-skinned light peppers, like Hungarian ones, if you can find them."
+    },
+    {
+     "pt": "Junte a páprica fora do fogo, para não queimar e amargar.",
+     "en": "Add the paprika off the heat, so it doesn't burn and turn bitter."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Lecsó (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Lecs%C3%B3",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "hu-rakott-krumpli",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 45,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Rakott krumpli",
+    "en": "Rakott krumpli"
+   },
+   "description": {
+    "pt": "Camadas de batata, ovo cozido e linguiça defumada com creme azedo, assadas no forno.",
+    "en": "Layers of potato, boiled egg and smoked sausage with sour cream, baked in the oven."
+   },
+   "culturalContext": {
+    "pt": "Rakott krumpli quer dizer batata em camadas. É um prato caseiro húngaro, simples e farto, montado com batata cozida, ovos cozidos, linguiça defumada (kolbász) e creme azedo, e assado até dourar. É comum no almoço de família e em encontros de inverno.",
+    "en": "Rakott krumpli means layered potatoes. It is a simple, hearty Hungarian home dish, assembled with boiled potatoes, boiled eggs, smoked sausage (kolbász) and sour cream, and baked until golden. It is common at family lunches and winter gatherings."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "linguica-calabresa",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "em rodelas finas, ou kolbász",
+      "en": "thinly sliced, or kolbász"
+     }
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a batata com casca até ficar macia, descasque e fatie. Cozinhe os ovos por 10 minutos e fatie.",
+     "en": "Boil the potatoes in their skins until tender, peel and slice. Boil the eggs for 10 minutes and slice."
+    },
+    {
+     "pt": "Unte um refratário com manteiga e faça uma camada de batata, salgando levemente.",
+     "en": "Grease a baking dish with butter and make a layer of potatoes, salting lightly."
+    },
+    {
+     "pt": "Distribua ovos e rodelas de linguiça e cubra com creme azedo. Repita as camadas, terminando com batata.",
+     "en": "Spread eggs and sausage slices and cover with sour cream. Repeat the layers, finishing with potatoes."
+    },
+    {
+     "pt": "Espalhe o restante do creme azedo, polvilhe a páprica e distribua pedacinhos de manteiga.",
+     "en": "Spread the rest of the sour cream, sprinkle with paprika and dot with butter."
+    },
+    {
+     "pt": "Asse a 190 °C por 30 a 35 minutos, até dourar.",
+     "en": "Bake at 190 °C for 30 to 35 minutes, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe a batata com casca para não desmanchar ao fatiar.",
+     "en": "Boil the potatoes in their skins so they don't fall apart when sliced."
+    },
+    {
+     "pt": "Use uma linguiça bem defumada: ela tempera o prato todo.",
+     "en": "Use a well-smoked sausage: it seasons the whole dish."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Rakott krumpli (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Rakott%20krumpli",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "hu-halaszle",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 25,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Halászlé",
+    "en": "Halászlé (Hungarian fisherman's soup)"
+   },
+   "description": {
+    "pt": "Sopa vermelha e picante de peixe de rio com muita páprica, cebola e pimentão.",
+    "en": "Red, spicy river fish soup with lots of paprika, onion and pepper."
+   },
+   "culturalContext": {
+    "pt": "A sopa do pescador é tradicional às margens do Danúbio e do Tisza, e as cidades de Baja e Szeged disputam a melhor versão. Na Hungria é um dos pratos da ceia de Natal.",
+    "en": "Fisherman's soup is traditional on the banks of the Danube and the Tisza, and the towns of Baja and Szeged argue over the best version. In Hungary it is one of the Christmas Eve dishes."
+   },
+   "ingredients": [
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "de preferência carpa ou outro peixe de água doce, com as cabeças e espinhas",
+      "en": "ideally carp or another freshwater fish, with heads and bones"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "paprica-picante",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-dedo-de-moca",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "para servir",
+      "en": "for serving"
+     },
+     "optional": true
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe as cabeças e espinhas do peixe (se tiver) com as cebolas picadas em 1,5 litro de água por 40 minutos. Bata e coe.",
+     "en": "Simmer the fish heads and bones (if you have them) with the chopped onions in 1.5 litres of water for 40 minutes. Blend and strain."
+    },
+    {
+     "pt": "Leve o caldo de volta ao fogo, desligue, junte a páprica doce e a picante e mexa.",
+     "en": "Return the broth to the stove, turn off the heat, add the sweet and hot paprika and stir."
+    },
+    {
+     "pt": "Volte ao fogo e junte o pimentão e o tomate em pedaços. Cozinhe por 10 minutos.",
+     "en": "Put back on the heat and add the pepper and tomato in chunks. Cook for 10 minutes."
+    },
+    {
+     "pt": "Adicione os filés em pedaços grandes, tempere com sal e cozinhe por 8 a 10 minutos, sem mexer, só balançando a panela.",
+     "en": "Add the fillets in large pieces, season with salt and cook for 8 to 10 minutes without stirring, just swirling the pot."
+    },
+    {
+     "pt": "Sirva com pão e pimenta fresca à parte.",
+     "en": "Serve with bread and fresh chilli on the side."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte a páprica com o fogo desligado: queimada, ela amarga.",
+     "en": "Add the paprika off the heat: burnt, it turns bitter."
+    },
+    {
+     "pt": "Ferva os filés só no fim, para ficarem inteiros.",
+     "en": "Add the fillets only at the end so they stay whole."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Fisherman's soup (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Fisherman%27s%20soup",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "hu-palacsinta",
+   "category": "sobremesas",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥞",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Palacsinta",
+    "en": "Palacsinta (Hungarian crêpes)"
+   },
+   "description": {
+    "pt": "Panquecas finas húngaras enroladas com geleia de damasco e polvilhadas com açúcar.",
+    "en": "Thin Hungarian pancakes rolled up with apricot jam and dusted with sugar."
+   },
+   "culturalContext": {
+    "pt": "A palacsinta é parente do crepe francês e da Palatschinke austríaca. Na Hungria pode ser doce, com geleia, nozes ou queijo fresco, ou salgada, como a famosa versão de Hortobágy recheada com carne.",
+    "en": "Palacsinta is a relative of the French crêpe and the Austrian Palatschinke. In Hungary it can be sweet, with jam, walnuts or fresh cheese, or savoury, like the famous Hortobágy version filled with meat."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200,
+     "note": {
+      "pt": "com gás",
+      "en": "sparkling"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "geleia-de-damasco",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 15
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata os ovos com o leite, a farinha, o açúcar e o sal até ficar liso. Junte a água com gás e o óleo e deixe descansar.",
+     "en": "Whisk the eggs with the milk, flour, sugar and salt until smooth. Add the sparkling water and oil and let rest."
+    },
+    {
+     "pt": "Aqueça uma frigideira untada e espalhe uma concha fina de massa, girando a frigideira.",
+     "en": "Heat a greased pan and spread a thin ladle of batter, swirling the pan."
+    },
+    {
+     "pt": "Doure por 1 minuto, vire e cozinhe mais 30 segundos. Repita com o resto da massa.",
+     "en": "Cook for 1 minute, flip and cook 30 seconds more. Repeat with the rest of the batter."
+    },
+    {
+     "pt": "Espalhe a geleia em cada panqueca, enrole e polvilhe açúcar de confeiteiro.",
+     "en": "Spread jam on each pancake, roll up and dust with icing sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A água com gás deixa a massa mais leve.",
+     "en": "Sparkling water makes the batter lighter."
+    },
+    {
+     "pt": "Deixe a massa descansar 30 minutos para as panquecas não rasgarem.",
+     "en": "Rest the batter for 30 minutes so the pancakes don't tear."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Palatschinke (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Palatschinke",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "hu-turos-csusza",
+   "category": "massas",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍝",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Túrós csusza",
+    "en": "Túrós csusza (pasta with curd cheese)"
+   },
+   "description": {
+    "pt": "Massa com queijo fresco, creme azedo e torresmo de bacon por cima.",
+    "en": "Pasta with fresh curd cheese, sour cream and crispy bacon on top."
+   },
+   "culturalContext": {
+    "pt": "A túrós csusza é um prato simples do interior da Hungria, muito servido após a halászlé, a sopa de peixe. A massa tradicional é cortada em quadrados irregulares.",
+    "en": "Túrós csusza is a simple dish from the Hungarian countryside, often served after halászlé, the fish soup. The traditional pasta is cut into irregular squares."
+   },
+   "ingredients": [
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "macarrao-curto",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "ou massa larga cortada em quadrados",
+      "en": "or wide pasta cut in squares"
+     }
+    },
+    {
+     "id": "twarog-ou-ricota",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte o bacon em cubinhos e frite até ficar crocante. Reserve a gordura.",
+     "en": "Dice the bacon and fry until crisp. Keep the fat."
+    },
+    {
+     "pt": "Cozinhe a massa em água com sal e escorra.",
+     "en": "Cook the pasta in salted water and drain."
+    },
+    {
+     "pt": "Misture a massa quente com a gordura do bacon.",
+     "en": "Toss the hot pasta with the bacon fat."
+    },
+    {
+     "pt": "Sirva coberta com o queijo esfarelado, o creme azedo e o bacon crocante, com pimenta-do-reino.",
+     "en": "Serve topped with the crumbled cheese, sour cream and crispy bacon, with black pepper."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use a gordura do bacon para temperar a massa.",
+     "en": "Use the bacon fat to coat the pasta."
+    },
+    {
+     "pt": "Sirva bem quente, misturando o queijo na hora.",
+     "en": "Serve very hot, mixing in the cheese at the table."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Túrós csusza (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=T%C3%BAr%C3%B3s%20csusza",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "hu-tokfozelek",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥒",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Tökfőzelék",
+    "en": "Tökfőzelék (Hungarian squash stew)"
+   },
+   "description": {
+    "pt": "Ensopado cremoso de abobrinha ralada com endro, creme azedo e um toque de vinagre.",
+    "en": "Creamy stew of grated zucchini with dill, sour cream and a dash of vinegar."
+   },
+   "culturalContext": {
+    "pt": "Főzelék é uma categoria de pratos húngaros de legumes engrossados, entre a sopa e o purê. O de abobrinha com endro é comida de verão, de casa e de cantina.",
+    "en": "Főzelék is a category of Hungarian thickened vegetable dishes, between soup and mash. The zucchini and dill one is summer food, made at home and in canteens."
+   },
+   "ingredients": [
+    {
+     "id": "abobrinha",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "caldo-de-legumes",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 10
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Rale a abobrinha em tiras, salgue e esprema depois de 10 minutos.",
+     "en": "Grate the zucchini into strips, salt and squeeze after 10 minutes."
+    },
+    {
+     "pt": "Refogue a cebola na manteiga, junte a abobrinha e a páprica e cozinhe por 5 minutos.",
+     "en": "Sauté the onion in the butter, add the zucchini and paprika and cook for 5 minutes."
+    },
+    {
+     "pt": "Adicione o caldo e cozinhe por 10 minutos.",
+     "en": "Add the stock and cook for 10 minutes."
+    },
+    {
+     "pt": "Misture o creme azedo com a farinha, junte à panela e cozinhe por 3 minutos, até engrossar.",
+     "en": "Mix the sour cream with the flour, stir into the pot and cook for 3 minutes, until thick."
+    },
+    {
+     "pt": "Tempere com o vinagre, o endro e sal.",
+     "en": "Season with the vinegar, dill and salt."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Salgue a abobrinha ralada e esprema antes de cozinhar.",
+     "en": "Salt the grated zucchini and squeeze it before cooking."
+    },
+    {
+     "pt": "Junte o creme azedo misturado com a farinha para não talhar.",
+     "en": "Add the sour cream mixed with the flour so it doesn't curdle."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Főzelék (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=F%C5%91zel%C3%A9k",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "hu-somloi-galuska",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 40,
+   "cookMinutes": 25,
+   "difficulty": "HARD",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍰",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Somlói galuska",
+    "en": "Somlói galuska (Hungarian trifle)"
+   },
+   "description": {
+    "pt": "Pedaços de pão de ló com nozes e cacau, em calda de rum, creme de baunilha, chocolate e chantili.",
+    "en": "Pieces of walnut and cocoa sponge in rum syrup with vanilla cream, chocolate and whipped cream."
+   },
+   "culturalContext": {
+    "pt": "A somlói galuska foi criada nos anos 1950 no restaurante Gundel, de Budapeste, e leva o nome da colina de Somló. É servida em colheradas, como bolinhos (galuska), daí o nome.",
+    "en": "Somlói galuska was created in the 1950s at Gundel restaurant in Budapest and is named after Somló hill. It is served in spoonfuls, like dumplings (galuska), hence the name."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 9,
+     "note": {
+      "pt": "6 inteiros para o bolo e 3 gemas para o creme",
+      "en": "6 whole for the sponge and 3 yolks for the cream"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 330
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "cacau-em-po",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "laranja",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só as raspas",
+      "en": "zest only"
+     }
+    },
+    {
+     "id": "aguardente",
+     "unit": "ML",
+     "qty": 50,
+     "note": {
+      "pt": "rum",
+      "en": "rum"
+     }
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "chocolate-amargo",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "derretido com creme",
+      "en": "melted with cream"
+     }
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça três pães de ló: bata os ovos com o açúcar e incorpore a farinha. Divida em três, junte as nozes a um e o cacau a outro, e asse cada um a 180 °C por 12 minutos.",
+     "en": "Make three sponges: whisk the eggs with the sugar and fold in the flour. Divide in three, add the walnuts to one and the cocoa to another, and bake each at 180 °C for 12 minutes."
+    },
+    {
+     "pt": "Creme: aqueça o leite com a baunilha, bata as gemas com o açúcar e o amido, junte o leite e cozinhe até engrossar.",
+     "en": "Cream: heat the milk with the vanilla, whisk the yolks with the sugar and cornstarch, add the milk and cook until thick."
+    },
+    {
+     "pt": "Calda: ferva a água com o açúcar e as raspas de laranja e junte a aguardente.",
+     "en": "Syrup: boil the water with the sugar and orange zest and add the brandy."
+    },
+    {
+     "pt": "Numa travessa, faça camadas de pão de ló regado com calda, creme, passas e nozes. Leve à geladeira de um dia para o outro.",
+     "en": "In a dish, layer sponge soaked with syrup, cream, raisins and walnuts. Refrigerate overnight."
+    },
+    {
+     "pt": "Sirva em colheradas, com calda de chocolate e chantili.",
+     "en": "Serve in spoonfuls with chocolate sauce and whipped cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Monte de véspera para o bolo absorver bem a calda.",
+     "en": "Assemble the day before so the sponge absorbs the syrup well."
+    },
+    {
+     "pt": "Sirva com uma colher grande, em porções irregulares.",
+     "en": "Serve with a large spoon, in irregular portions."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Somlói galuska (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Soml%C3%B3i%20galuska",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Somló",
+    "en": "Somló"
+   }
+  },
+  {
+   "id": "hu-meggyleves",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍒",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Meggyleves",
+    "en": "Meggyleves (Hungarian cold sour cherry soup)"
+   },
+   "description": {
+    "pt": "Sopa fria e doce de cerejas ácidas com creme azedo, canela e cravo, servida no verão.",
+    "en": "Chilled sweet soup of sour cherries with sour cream, cinnamon and cloves, served in summer."
+   },
+   "culturalContext": {
+    "pt": "A sopa fria de cereja é um prato de verão na Hungria, servido como entrada, apesar de doce. É feita com ginjas, cerejas ácidas muito cultivadas no país.",
+    "en": "Cold cherry soup is a summer dish in Hungary, served as a starter despite being sweet. It is made with sour cherries, widely grown in the country."
+   },
+   "ingredients": [
+    {
+     "id": "cerejas-em-calda",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "de preferência ginjas (cerejas ácidas)",
+      "en": "ideally sour cherries"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 15
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva as cerejas com a água, o açúcar, a canela e o cravo por 10 minutos.",
+     "en": "Boil the cherries with the water, sugar, cinnamon and cloves for 10 minutes."
+    },
+    {
+     "pt": "Misture o creme azedo com a farinha e um pouco da sopa quente.",
+     "en": "Mix the sour cream with the flour and a little hot soup."
+    },
+    {
+     "pt": "Junte à panela e cozinhe por mais 3 minutos, mexendo.",
+     "en": "Stir into the pot and cook 3 more minutes."
+    },
+    {
+     "pt": "Retire a canela e o cravo, deixe esfriar e leve à geladeira por 3 horas.",
+     "en": "Remove the cinnamon and cloves, let cool and chill for 3 hours."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Sirva bem gelada.",
+     "en": "Serve very cold."
+    },
+    {
+     "pt": "Junte o creme temperado com um pouco da sopa quente antes, para não talhar.",
+     "en": "Temper the cream with a little hot soup first so it doesn't curdle."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cold cherry soup (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cold%20cherry%20soup",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "hu-porkolt",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 120,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Pörkölt",
+    "en": "Pörkölt (Hungarian beef stew)"
+   },
+   "description": {
+    "pt": "Ensopado húngaro grosso de carne com cebola, páprica e pimentão, servido com nokedli.",
+    "en": "Thick Hungarian stew of beef with onion, paprika and pepper, served with nokedli."
+   },
+   "culturalContext": {
+    "pt": "O pörkölt é o que fora da Hungria se chama de goulash: um ensopado grosso, sem caldo. Na Hungria, gulyás é uma sopa. É servido com nokedli, pequenos nhoques de massa.",
+    "en": "Pörkölt is what is called goulash outside Hungary: a thick stew with no broth. In Hungary, gulyás is a soup. It is served with nokedli, small dough dumplings."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alcaravia",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a cebola picada no óleo em fogo médio até ficar dourada.",
+     "en": "Brown the chopped onion in the oil over medium heat until golden."
+    },
+    {
+     "pt": "Fora do fogo, junte a páprica e mexa.",
+     "en": "Off the heat, add the paprika and stir."
+    },
+    {
+     "pt": "Adicione a carne, o alho, o pimentão, o tomate, a alcaravia e sal e um pouco de água.",
+     "en": "Add the beef, garlic, pepper, tomato, caraway, salt and a little water."
+    },
+    {
+     "pt": "Cozinhe tampado em fogo baixo por 1 hora e 45 minutos, juntando água aos poucos só se precisar.",
+     "en": "Cook covered over low heat for 1 hour 45 minutes, adding water gradually only if needed."
+    },
+    {
+     "pt": "Sirva com nokedli ou batatas e pepino em conserva.",
+     "en": "Serve with nokedli or potatoes and pickled cucumber."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não junte água demais: a carne cozinha no próprio suco e no da cebola.",
+     "en": "Don't add too much water: the meat cooks in its own and the onion's juices."
+    },
+    {
+     "pt": "Junte a páprica fora do fogo.",
+     "en": "Add the paprika off the heat."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pörkölt (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=P%C3%B6rk%C3%B6lt",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "hu-hortobagyi-palacsinta",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 50,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥞",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Hortobágyi palacsinta",
+    "en": "Hortobágyi palacsinta (meat-filled crêpes)"
+   },
+   "description": {
+    "pt": "Panquecas recheadas com carne cozida na páprica, cobertas com molho de creme azedo e gratinadas.",
+    "en": "Crêpes filled with paprika-braised meat, covered in sour cream sauce and baked."
+   },
+   "culturalContext": {
+    "pt": "A panqueca à moda de Hortobágy leva o nome da grande planície do leste da Hungria, terra de pastores. Teria sido criada para a Exposição Universal de Bruxelas, em 1958.",
+    "en": "Hortobágy-style pancakes are named after the great plain of eastern Hungary, land of herdsmen. They were supposedly created for the 1958 Brussels World's Fair."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "vitela-em-bifes",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "ou frango, em cubos",
+      "en": "or chicken, cubed"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 350
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 250
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça um pörkölt pequeno: doure a cebola, junte a páprica fora do fogo, depois a carne, e cozinhe tampado por 40 minutos.",
+     "en": "Make a small pörkölt: brown the onion, add the paprika off the heat, then the meat, and cook covered for 40 minutes."
+    },
+    {
+     "pt": "Bata a farinha, o leite, os ovos e o sal e faça panquecas finas.",
+     "en": "Whisk the flour, milk, eggs and salt and make thin crêpes."
+    },
+    {
+     "pt": "Retire a carne, pique bem e misture com um pouco do creme azedo.",
+     "en": "Remove the meat, chop finely and mix with a little of the sour cream."
+    },
+    {
+     "pt": "Recheie as panquecas, dobre como envelopes e arrume numa travessa.",
+     "en": "Fill the crêpes, fold like envelopes and arrange in a dish."
+    },
+    {
+     "pt": "Misture o molho do cozimento com o restante do creme azedo, cubra as panquecas e asse a 200 °C por 10 minutos.",
+     "en": "Mix the cooking sauce with the rest of the sour cream, cover the crêpes and bake at 200 °C for 10 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pique a carne bem miúda para rechear.",
+     "en": "Chop the meat finely for the filling."
+    },
+    {
+     "pt": "Feche as panquecas como envelopes.",
+     "en": "Fold the crêpes like envelopes."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Hortobágyi palacsinta (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Hortob%C3%A1gyi%20palacsinta",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Hortobágy",
+    "en": "Hortobágy"
+   }
+  },
+  {
+   "id": "hu-rakott-kaposzta",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 75,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥬",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Rakott káposzta",
+    "en": "Rakott káposzta (Hungarian layered cabbage)"
+   },
+   "description": {
+    "pt": "Camadas de chucrute, arroz, carne de porco moída com páprica, linguiça e creme azedo, assadas no forno.",
+    "en": "Layers of sauerkraut, rice, paprika-spiced minced pork, sausage and sour cream, baked in the oven."
+   },
+   "culturalContext": {
+    "pt": "O rakott káposzta, repolho em camadas, é um prato de inverno da Hungria, muito associado a Kolozsvár (hoje Cluj, na Romênia), onde há uma versão famosa.",
+    "en": "Rakott káposzta, layered cabbage, is a Hungarian winter dish, closely associated with Kolozsvár (today Cluj in Romania), home of a famous version."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "carne-suina-moida",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "chucrute",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "linguica-calabresa",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola na banha ou óleo, junte a carne e a páprica e doure.",
+     "en": "Sauté the onion in lard or oil, add the pork and paprika and brown."
+    },
+    {
+     "pt": "Cozinhe o arroz até ficar al dente e misture à carne.",
+     "en": "Cook the rice until al dente and mix into the meat."
+    },
+    {
+     "pt": "Num refratário, faça camadas de chucrute, carne com arroz e linguiça em rodelas, terminando com chucrute.",
+     "en": "In a baking dish, layer sauerkraut, meat with rice and sliced sausage, ending with sauerkraut."
+    },
+    {
+     "pt": "Cubra com o creme azedo misturado ao caldo.",
+     "en": "Top with the sour cream mixed with the stock."
+    },
+    {
+     "pt": "Asse a 180 °C por 1 hora, tampado nos primeiros 40 minutos.",
+     "en": "Bake at 180 °C for 1 hour, covered for the first 40 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Lave o chucrute se estiver muito azedo.",
+     "en": "Rinse the sauerkraut if it's very sour."
+    },
+    {
+     "pt": "Deixe descansar 15 minutos antes de cortar.",
+     "en": "Rest 15 minutes before cutting."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Rakott krumpli (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Rakott%20krumpli",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "hu-zserbo",
+   "category": "sobremesas",
+   "servings": 20,
+   "prepMinutes": 40,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍫",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Zserbó",
+    "en": "Zserbó (Hungarian walnut and apricot slice)"
+   },
+   "description": {
+    "pt": "Camadas finas de massa fermentada recheadas com nozes e geleia de damasco, cobertas com chocolate.",
+    "en": "Thin layers of yeast pastry filled with walnuts and apricot jam, topped with chocolate."
+   },
+   "culturalContext": {
+    "pt": "O zserbó leva o nome de Émile Gerbeaud, confeiteiro suíço que comandou uma confeitaria famosa em Budapeste no fim do século 19. É um doce clássico do Natal húngaro.",
+    "en": "Zserbó is named after Émile Gerbeaud, a Swiss confectioner who ran a famous pastry shop in Budapest in the late 19th century. It is a classic of Hungarian Christmas."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 230,
+     "note": {
+      "pt": "200 g na massa e 30 g na cobertura",
+      "en": "200 g in the dough and 30 g in the topping"
+     }
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 5,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 130,
+     "note": {
+      "pt": "30 g na massa e 100 g no recheio",
+      "en": "30 g in the dough and 100 g in the filling"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só a gema",
+      "en": "yolk only"
+     }
+    },
+    {
+     "id": "geleia-de-damasco",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "moídas",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "chocolate-amargo",
+     "unit": "G",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, a manteiga, o fermento dissolvido no leite morno, o açúcar e a gema e divida em 4.",
+     "en": "Make the dough with the flour, butter, yeast dissolved in warm milk, sugar and yolk and divide into 4."
+    },
+    {
+     "pt": "Abra a primeira camada numa forma de 20 x 30 cm, espalhe geleia e nozes com açúcar.",
+     "en": "Roll out the first layer into a 20 x 30 cm tin and spread with jam and sugared walnuts."
+    },
+    {
+     "pt": "Repita com as outras camadas, terminando com massa.",
+     "en": "Repeat with the other layers, ending with dough."
+    },
+    {
+     "pt": "Fure e asse a 180 °C por 30 minutos. Esfrie.",
+     "en": "Prick and bake at 180 °C for 30 minutes. Cool."
+    },
+    {
+     "pt": "Cubra com o chocolate derretido com a manteiga e corte em losangos no dia seguinte.",
+     "en": "Cover with chocolate melted with butter and cut into diamonds the next day."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Abra as camadas bem finas.",
+     "en": "Roll the layers very thin."
+    },
+    {
+     "pt": "Corte só no dia seguinte, com faca quente.",
+     "en": "Cut only the next day, with a hot knife."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Zserbó (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Zserb%C3%B3",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "hu-kakaos-csiga",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 40,
+   "cookMinutes": 25,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Kakaós csiga",
+    "en": "Kakaós csiga (Hungarian cocoa rolls)"
+   },
+   "description": {
+    "pt": "Caracóis de massa fermentada enrolada com manteiga, cacau e açúcar, pincelados com leite adoçado.",
+    "en": "Snails of yeast dough rolled with butter, cocoa and sugar, brushed with sweetened milk."
+   },
+   "culturalContext": {
+    "pt": "O kakaós csiga, caracol de cacau, é um doce de padaria muito popular na Hungria, comido no café da manhã e no lanche escolar.",
+    "en": "Kakaós csiga, cocoa snail, is a very popular bakery sweet in Hungary, eaten at breakfast and as a school snack."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "250 ml na massa e 50 ml para pincelar",
+      "en": "250 ml in the dough and 50 ml for brushing"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 120,
+     "note": {
+      "pt": "60 g na massa e 60 g no recheio",
+      "en": "60 g in the dough and 60 g in the filling"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 170,
+     "note": {
+      "pt": "50 g na massa, 100 g no recheio e 20 g no leite",
+      "en": "50 g in the dough, 100 g in the filling and 20 g in the milk"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "cacau-em-po",
+     "unit": "G",
+     "qty": 40
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, o fermento, o leite morno, a manteiga, o açúcar, o ovo e o sal. Deixe crescer por 1 hora.",
+     "en": "Make the dough with the flour, yeast, warm milk, butter, sugar, egg and salt. Let rise for 1 hour."
+    },
+    {
+     "pt": "Abra num retângulo, pincele manteiga derretida e espalhe o cacau misturado ao açúcar.",
+     "en": "Roll into a rectangle, brush with melted butter and spread the cocoa mixed with sugar."
+    },
+    {
+     "pt": "Enrole e corte em fatias de 3 cm.",
+     "en": "Roll up and cut into 3 cm slices."
+    },
+    {
+     "pt": "Arrume numa forma, deixe crescer por 30 minutos.",
+     "en": "Arrange in a tin and let rise for 30 minutes."
+    },
+    {
+     "pt": "Asse a 180 °C por 20 a 25 minutos e pincele com leite adoçado.",
+     "en": "Bake at 180 °C for 20 to 25 minutes and brush with sweetened milk."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Enrole bem apertado.",
+     "en": "Roll up tightly."
+    },
+    {
+     "pt": "Pincele o leite doce logo ao sair do forno.",
+     "en": "Brush with sweet milk as soon as they come out of the oven."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Hungarian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Hungarian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "hu-babgulyas",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 120,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Babgulyás",
+    "en": "Babgulyás (Hungarian bean goulash soup)"
+   },
+   "description": {
+    "pt": "Sopa de feijão no estilo gulyás, com carne de porco defumada, páprica, cenoura e pequenos nhoques.",
+    "en": "Goulash-style bean soup with smoked pork, paprika, carrot and little pinched noodles."
+   },
+   "culturalContext": {
+    "pt": "O babgulyás, gulyás de feijão, é uma sopa farta da Hungria, servida no inverno. Leva csipetke, pedacinhos de massa beliscados com os dedos.",
+    "en": "Babgulyás, bean goulash, is a hearty Hungarian soup served in winter. It includes csipetke, bits of dough pinched off with the fingers."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-carioca",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "seco, demolhado",
+      "en": "dried, soaked"
+     }
+    },
+    {
+     "id": "costelinha-suina-salgada",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "defumada",
+      "en": "smoked"
+     }
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o feijão demolhado com a carne defumada e o louro por 1 hora e 15 minutos.",
+     "en": "Cook the soaked beans with the smoked pork and bay leaf for 1 hour 15 minutes."
+    },
+    {
+     "pt": "Refogue a cebola, tire do fogo, junte a páprica e volte ao fogo com o alho e a cenoura.",
+     "en": "Sauté the onion, take off the heat, add the paprika and return to the heat with the garlic and carrot."
+    },
+    {
+     "pt": "Junte à panela e cozinhe por mais 30 minutos.",
+     "en": "Add to the pot and cook 30 more minutes."
+    },
+    {
+     "pt": "Faça uma massa firme com a farinha, o ovo e o sal e belisque pedacinhos direto na sopa (csipetke).",
+     "en": "Make a firm dough with the flour, egg and salt and pinch small pieces straight into the soup (csipetke)."
+    },
+    {
+     "pt": "Cozinhe por 5 minutos e sirva com creme azedo.",
+     "en": "Cook for 5 minutes and serve with sour cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o feijão de molho de véspera.",
+     "en": "Soak the beans overnight."
+    },
+    {
+     "pt": "Junte a páprica fora do fogo.",
+     "en": "Add the paprika off the heat."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bean soup (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bean%20soup",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "hu-tojasos-nokedli",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥚",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Tojásos nokedli",
+    "en": "Tojásos nokedli (Hungarian egg dumplings)"
+   },
+   "description": {
+    "pt": "Nhoquezinhos húngaros de farinha e ovo salteados com ovos mexidos, servidos com salada de alface.",
+    "en": "Little Hungarian flour and egg dumplings tossed with scrambled eggs, served with lettuce salad."
+   },
+   "culturalContext": {
+    "pt": "O tojásos nokedli é comida rápida e barata da Hungria, servida com salada de alface temperada com vinagre e açúcar. Os nokedli também acompanham o paprikás.",
+    "en": "Tojásos nokedli is quick, cheap Hungarian food, served with lettuce salad dressed with vinegar and sugar. Nokedli also accompany paprikás."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "2 na massa e 4 mexidos",
+      "en": "2 in the batter and 4 scrambled"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "alface",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a farinha, os ovos, a água e o sal até formar uma massa mole.",
+     "en": "Beat the flour, eggs, water and salt into a soft batter."
+    },
+    {
+     "pt": "Passe a massa por um ralador de furos grandes direto em água fervente salgada.",
+     "en": "Push the batter through a coarse grater straight into boiling salted water."
+    },
+    {
+     "pt": "Cozinhe até subirem, escorra.",
+     "en": "Cook until they float, drain."
+    },
+    {
+     "pt": "Salteie na manteiga e junte os ovos batidos, mexendo até firmar.",
+     "en": "Toss in butter and add the beaten eggs, stirring until set."
+    },
+    {
+     "pt": "Sirva com salada de alface com vinagre.",
+     "en": "Serve with lettuce salad with vinegar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A massa deve ser mole, quase líquida.",
+     "en": "The batter should be soft, almost runny."
+    },
+    {
+     "pt": "Use um ralador de furos grandes ou uma peneira.",
+     "en": "Use a coarse grater or colander."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Nokedli (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Nokedli",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "hu-toltott-paprika",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫑",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Töltött paprika",
+    "en": "Töltött paprika (Hungarian stuffed peppers)"
+   },
+   "description": {
+    "pt": "Pimentões recheados com carne de porco moída e arroz, cozidos num molho de tomate adocicado.",
+    "en": "Peppers stuffed with minced pork and rice, cooked in a sweetish tomato sauce."
+   },
+   "culturalContext": {
+    "pt": "A töltött paprika é comida de fim de verão na Hungria, quando os pimentões claros e de casca fina estão na época. O molho de tomate é levemente doce.",
+    "en": "Töltött paprika is late-summer food in Hungary, when pale, thin-skinned peppers are in season. The tomato sauce is slightly sweet."
+   },
+   "ingredients": [
+    {
+     "id": "pimentao-amarelo",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "carne-suina-moida",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 20
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte a tampa dos pimentões e tire as sementes.",
+     "en": "Cut the tops off the peppers and remove the seeds."
+    },
+    {
+     "pt": "Misture a carne com o arroz cru, a cebola, o ovo, a páprica, o sal e a pimenta.",
+     "en": "Mix the meat with the raw rice, onion, egg, paprika, salt and pepper."
+    },
+    {
+     "pt": "Recheie os pimentões sem apertar.",
+     "en": "Stuff the peppers loosely."
+    },
+    {
+     "pt": "Faça o molho com o tomate, a água, o açúcar e o sal e cozinhe os pimentões nele, tampado, por 50 minutos.",
+     "en": "Make the sauce with the tomato, water, sugar and salt and cook the peppers in it, covered, for 50 minutes."
+    },
+    {
+     "pt": "Engrosse o molho com farinha dissolvida e sirva com purê.",
+     "en": "Thicken the sauce with dissolved flour and serve with mash."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use pimentões de casca fina, claros.",
+     "en": "Use thin-skinned, pale peppers."
+    },
+    {
+     "pt": "Sirva com purê de batata.",
+     "en": "Serve with mashed potatoes."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Stuffed peppers (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Stuffed%20peppers",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "hu-kurtoskalacs",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 40,
+   "cookMinutes": 25,
+   "difficulty": "HARD",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Kürtőskalács",
+    "en": "Kürtőskalács (Hungarian chimney cake)"
+   },
+   "description": {
+    "pt": "Tiras de massa fermentada doce enroladas num rolo, assadas até caramelizar e passadas em açúcar com canela ou nozes.",
+    "en": "Strips of sweet yeast dough wrapped around a roller, baked until caramelised and rolled in cinnamon sugar or walnuts."
+   },
+   "culturalContext": {
+    "pt": "O kürtőskalács, bolo-chaminé, vem da Transilvânia, região húngara que hoje fica na Romênia. É vendido em feiras e mercados de Natal, assado em rolos giratórios.",
+    "en": "Kürtőskalács, chimney cake, comes from Transylvania, a Hungarian region now in Romania. It is sold at fairs and Christmas markets, baked on rotating rollers."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "50 g na massa e 150 g para cobrir",
+      "en": "50 g in the dough and 150 g for coating"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 50,
+     "note": {
+      "pt": "moídas",
+      "en": "ground"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, o fermento, o leite morno, o açúcar, os ovos, a manteiga e o sal e deixe crescer por 1 hora.",
+     "en": "Make the dough with the flour, yeast, warm milk, sugar, eggs, butter and salt and let rise for 1 hour."
+    },
+    {
+     "pt": "Abra a massa fina e corte numa tira longa de 1,5 cm.",
+     "en": "Roll the dough thin and cut into a long 1.5 cm strip."
+    },
+    {
+     "pt": "Enrole a tira em espiral em rolos untados, apertando.",
+     "en": "Wind the strip in a spiral around greased rollers, pressing."
+    },
+    {
+     "pt": "Pincele manteiga e passe no açúcar.",
+     "en": "Brush with butter and roll in sugar."
+    },
+    {
+     "pt": "Asse a 200 °C por 20 a 25 minutos, girando, até caramelizar, e passe no açúcar com canela.",
+     "en": "Bake at 200 °C for 20 to 25 minutes, turning, until caramelised, and roll in cinnamon sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Enrole a massa bem fina em volta do rolo.",
+     "en": "Wrap the dough very thinly around the roller."
+    },
+    {
+     "pt": "Sem rolo próprio, use rolos de papel-alumínio grossos.",
+     "en": "Without a proper roller, use thick rolls of foil."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kürtőskalács (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=K%C3%BCrt%C5%91skal%C3%A1cs",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Transilvânia",
+    "en": "Transylvania"
+   }
+  },
+  {
+   "id": "hu-pogacsa",
+   "category": "paes-e-salgados",
+   "servings": 20,
+   "prepMinutes": 30,
+   "cookMinutes": 25,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Pogácsa",
+    "en": "Pogácsa (Hungarian cheese scones)"
+   },
+   "description": {
+    "pt": "Bolinhos salgados e folhados de massa amanteigada com queijo, marcados em xadrez por cima.",
+    "en": "Flaky savoury rolls of buttery dough with cheese, scored in a grid on top."
+   },
+   "culturalContext": {
+    "pt": "A pogácsa é o salgado mais comum da Hungria, servido com vinho, em festas e vendido nas padarias. Há versões com torresmo (tepertős), batata e queijo.",
+    "en": "Pogácsa is Hungary's most common savoury snack, served with wine, at parties and sold in bakeries. There are versions with crackling (tepertős), potato and cheese."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "1 gema na massa e 1 para pincelar",
+      "en": "1 yolk in the dough and 1 for brushing"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "queijo-meia-cura",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, o fermento, o creme azedo, a manteiga, a gema, o sal e metade do queijo.",
+     "en": "Make the dough with the flour, yeast, sour cream, butter, yolk, salt and half the cheese."
+    },
+    {
+     "pt": "Abra, dobre em três e repita duas vezes, descansando 15 minutos entre as dobras.",
+     "en": "Roll out, fold in three and repeat twice, resting 15 minutes between folds."
+    },
+    {
+     "pt": "Abra com 2 cm de altura, marque um xadrez com faca e corte círculos.",
+     "en": "Roll to 2 cm thick, score a grid with a knife and cut circles."
+    },
+    {
+     "pt": "Pincele ovo e cubra com o resto do queijo.",
+     "en": "Brush with egg and top with the rest of the cheese."
+    },
+    {
+     "pt": "Asse a 200 °C por 20 a 25 minutos.",
+     "en": "Bake at 200 °C for 20 to 25 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Dobre a massa algumas vezes para ficar folhada.",
+     "en": "Fold the dough a few times so it's flaky."
+    },
+    {
+     "pt": "Marque o topo com faca antes de pincelar.",
+     "en": "Score the top with a knife before brushing."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pogácsa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pog%C3%A1csa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "hu-dobos-torta",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 90,
+   "cookMinutes": 40,
+   "difficulty": "HARD",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍰",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Dobos torta",
+    "en": "Dobos torta (Hungarian caramel layer cake)"
+   },
+   "description": {
+    "pt": "Torta de seis camadas finas de pão de ló com creme de manteiga e chocolate, coberta com um disco de caramelo duro.",
+    "en": "Cake of six thin sponge layers with chocolate buttercream, topped with a disc of hard caramel."
+   },
+   "culturalContext": {
+    "pt": "A Dobos torta foi criada pelo confeiteiro József C. Dobos e apresentada na Exposição Nacional de Budapeste de 1885. O caramelo por cima ajudava a conservá-la.",
+    "en": "Dobos torta was created by confectioner József C. Dobos and presented at the 1885 National Exhibition in Budapest. The caramel top helped keep it fresh."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "separados",
+      "en": "separated"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "150 g no pão de ló e 150 g no caramelo",
+      "en": "150 g in the sponge and 150 g in the caramel"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "chocolate-amargo",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "cacau-em-po",
+     "unit": "G",
+     "qty": 15
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata as gemas com metade do açúcar, junte as claras em neve com o resto do açúcar e a farinha. Asse seis discos finos a 200 °C por 6 minutos cada.",
+     "en": "Beat the yolks with half the sugar, fold in the whites whipped with the rest of the sugar and the flour. Bake six thin discs at 200 °C for 6 minutes each."
+    },
+    {
+     "pt": "Derreta o chocolate. Bata a manteiga com o açúcar de confeiteiro, o chocolate e o cacau.",
+     "en": "Melt the chocolate. Beat the butter with the icing sugar, chocolate and cocoa."
+    },
+    {
+     "pt": "Monte cinco discos com o creme entre eles e cubra as laterais.",
+     "en": "Stack five discs with cream between them and cover the sides."
+    },
+    {
+     "pt": "Derreta o açúcar até virar caramelo, espalhe sobre o sexto disco e corte em 12 fatias com faca untada.",
+     "en": "Melt the sugar into caramel, spread over the sixth disc and cut into 12 wedges with an oiled knife."
+    },
+    {
+     "pt": "Arrume as fatias de caramelo inclinadas sobre a torta.",
+     "en": "Arrange the caramel wedges at an angle on top of the cake."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Asse os discos bem finos em papel-manteiga.",
+     "en": "Bake the discs very thin on baking paper."
+    },
+    {
+     "pt": "Corte o caramelo em fatias antes de endurecer.",
+     "en": "Cut the caramel into wedges before it sets."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Dobos torte (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Dobos%20torte",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Budapeste",
+    "en": "Budapeste"
+   }
+  },
+  {
+   "id": "hu-rantott-gomba",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍄",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Rántott gomba",
+    "en": "Rántott gomba (Hungarian fried mushrooms)"
+   },
+   "description": {
+    "pt": "Cogumelos inteiros empanados e fritos, servidos com molho tártaro e batata.",
+    "en": "Whole mushrooms breaded and fried, served with tartare sauce and potatoes."
+   },
+   "culturalContext": {
+    "pt": "A rántott gomba é um prato comum em restaurantes húngaros, servido como opção sem carne com molho tártaro e arroz ou batata.",
+    "en": "Rántott gomba is a common dish in Hungarian restaurants, served as a meat-free option with tartare sauce and rice or potatoes."
+   },
+   "ingredients": [
+    {
+     "id": "champignon",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "maionese",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "pepino-em-conserva",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 600
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Limpe os cogumelos e tempere com sal.",
+     "en": "Clean the mushrooms and season with salt."
+    },
+    {
+     "pt": "Passe na farinha, no ovo batido e na farinha de rosca.",
+     "en": "Coat in flour, beaten egg and breadcrumbs."
+    },
+    {
+     "pt": "Frite em óleo quente por 3 a 4 minutos, até dourar.",
+     "en": "Fry in hot oil for 3 to 4 minutes, until golden."
+    },
+    {
+     "pt": "Misture a maionese com os picles picados, a mostarda e o suco de limão.",
+     "en": "Mix the mayonnaise with the chopped pickles, mustard and lemon juice."
+    },
+    {
+     "pt": "Sirva os cogumelos com o molho e batata cozida.",
+     "en": "Serve the mushrooms with the sauce and boiled potatoes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Seque bem os cogumelos antes de empanar.",
+     "en": "Dry the mushrooms well before breading."
+    },
+    {
+     "pt": "Óleo bem quente para não encharcar.",
+     "en": "Very hot oil so they don't get soggy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Hungarian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Hungarian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "hu-gundel-palacsinta",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍫",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Gundel palacsinta",
+    "en": "Gundel palacsinta (Hungarian walnut crêpes)"
+   },
+   "description": {
+    "pt": "Panquecas finas recheadas com nozes moídas, passas e raspas de laranja, flambadas e cobertas com calda de chocolate.",
+    "en": "Thin crêpes filled with ground walnuts, raisins and orange zest, topped with chocolate sauce."
+   },
+   "culturalContext": {
+    "pt": "A Gundel palacsinta leva o nome de Károly Gundel, dono do famoso restaurante Gundel de Budapeste, que a popularizou no século 20. É servida em restaurantes de toda a Hungria.",
+    "en": "Gundel palacsinta is named after Károly Gundel, owner of Budapest's famous Gundel restaurant, who popularised it in the 20th century. It's served in restaurants across Hungary."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 400,
+     "note": {
+      "pt": "300 ml na massa e 100 ml no recheio",
+      "en": "300 ml in the batter and 100 ml in the filling"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 100,
+     "note": {
+      "pt": "com gás",
+      "en": "sparkling"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 110,
+     "note": {
+      "pt": "10 g na massa e 100 g no recheio",
+      "en": "10 g in the batter and 100 g in the filling"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "moídas",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "laranja",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "raspas",
+      "en": "zest"
+     }
+    },
+    {
+     "id": "chocolate-amargo",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "cacau-em-po",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a farinha, os ovos, o leite, a água com gás, o açúcar e o sal e faça panquecas finas.",
+     "en": "Whisk the flour, eggs, milk, sparkling water, sugar and salt and make thin crêpes."
+    },
+    {
+     "pt": "Misture as nozes moídas com o açúcar, as passas, as raspas de laranja e o leite e aqueça até virar uma pasta.",
+     "en": "Mix the ground walnuts with the sugar, raisins, orange zest and milk and heat into a paste."
+    },
+    {
+     "pt": "Recheie as panquecas e dobre em triângulos.",
+     "en": "Fill the crêpes and fold into triangles."
+    },
+    {
+     "pt": "Derreta o chocolate com o creme e o cacau.",
+     "en": "Melt the chocolate with the cream and cocoa."
+    },
+    {
+     "pt": "Aqueça as panquecas e sirva cobertas com a calda de chocolate.",
+     "en": "Warm the crêpes and serve covered with the chocolate sauce."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Faça as panquecas bem finas.",
+     "en": "Make the crêpes very thin."
+    },
+    {
+     "pt": "Sirva com a calda quente.",
+     "en": "Serve with the sauce hot."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Gundel pancake (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Gundel%20pancake",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Budapeste",
+    "en": "Budapest"
+   }
+  },
+  {
+   "id": "hu-kremes",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 40,
+   "cookMinutes": 25,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍰",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Krémes",
+    "en": "Krémes (Hungarian custard slice)"
+   },
+   "description": {
+    "pt": "Fatias de massa folhada recheadas com uma camada alta de creme de baunilha leve, polvilhadas com açúcar.",
+    "en": "Squares of puff pastry filled with a tall layer of light vanilla custard, dusted with sugar."
+   },
+   "culturalContext": {
+    "pt": "O krémes é um dos doces mais vendidos nas confeitarias da Hungria, parente do kremšnita de Bled e do mille-feuille. O creme leva merengue para ficar leve.",
+    "en": "Krémes is one of the best-selling pastries in Hungarian cake shops, related to Bled's kremšnita and to mille-feuille. The custard contains meringue to keep it light."
+   },
+   "ingredients": [
+    {
+     "id": "massa-folhada",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 750
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "separados",
+      "en": "separated"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "120 g no creme e 80 g no merengue",
+      "en": "120 g in the custard and 80 g in the meringue"
+     }
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 70
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "gelatina-em-po",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 20
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Asse duas placas de massa folhada furada a 200 °C por 15 a 20 minutos e esfrie.",
+     "en": "Bake two sheets of pricked puff pastry at 200 °C for 15 to 20 minutes and cool."
+    },
+    {
+     "pt": "Cozinhe o leite com as gemas, o açúcar, o amido e a baunilha até engrossar.",
+     "en": "Cook the milk with the yolks, sugar, starch and vanilla until thick."
+    },
+    {
+     "pt": "Junte a gelatina hidratada ao creme quente.",
+     "en": "Add the bloomed gelatine to the hot custard."
+    },
+    {
+     "pt": "Bata as claras em neve com açúcar e incorpore ao creme morno.",
+     "en": "Whip the whites with sugar and fold into the warm custard."
+    },
+    {
+     "pt": "Monte sobre uma placa, cubra com a outra, gele por 4 horas e corte em quadrados.",
+     "en": "Assemble on one sheet, top with the other, chill for 4 hours and cut into squares."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Gele bem antes de cortar.",
+     "en": "Chill well before cutting."
+    },
+    {
+     "pt": "Corte com faca serrilhada.",
+     "en": "Cut with a serrated knife."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Krémes (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kr%C3%A9mes",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "hu-gombapaprikas",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍄",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Gombapaprikás",
+    "en": "Gombapaprikás (Hungarian mushroom paprikash)"
+   },
+   "description": {
+    "pt": "Cogumelos cozidos em molho de páprica com cebola e creme azedo, servidos com nokedli.",
+    "en": "Mushrooms cooked in a paprika sauce with onion and sour cream, served with nokedli."
+   },
+   "culturalContext": {
+    "pt": "O gombapaprikás é a versão sem carne do paprikás húngaro, comum nos dias de jejum e para quem não come carne. É servido com nokedli, os nhoquinhos húngaros.",
+    "en": "Gombapaprikás is the meat-free version of Hungarian paprikás, common on fasting days and for those who don't eat meat. It's served with nokedli, Hungarian dumplings."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "champignon",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "pimentao-amarelo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "macarrao-curto",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "ou nokedli",
+      "en": "or nokedli"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola na banha ou óleo até amaciar.",
+     "en": "Sauté the onion in lard or oil until soft."
+    },
+    {
+     "pt": "Fora do fogo, junte a páprica e mexa.",
+     "en": "Off the heat, add the paprika and stir."
+    },
+    {
+     "pt": "Adicione os cogumelos, o pimentão e o tomate e cozinhe por 15 minutos.",
+     "en": "Add the mushrooms, pepper and tomato and cook for 15 minutes."
+    },
+    {
+     "pt": "Misture o creme azedo com a farinha e junte ao molho.",
+     "en": "Mix the sour cream with the flour and add to the sauce."
+    },
+    {
+     "pt": "Cozinhe por 3 minutos e sirva com nokedli ou macarrão.",
+     "en": "Cook for 3 minutes and serve with nokedli or pasta."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte a páprica fora do fogo para não queimar.",
+     "en": "Add the paprika off the heat so it doesn't burn."
+    },
+    {
+     "pt": "Tempere o creme azedo antes de juntar.",
+     "en": "Temper the sour cream before adding."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Paprikash (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Paprikash",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

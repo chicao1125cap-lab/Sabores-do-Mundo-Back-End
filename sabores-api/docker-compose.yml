@@ -1,0 +1,71 @@
+# Ambiente local completo: PostgreSQL + MinIO (fotos) + API.
+#   docker compose up --build                     -> API em http://localhost:8080
+#   docker compose --profile importar run --rm importar   -> importa ../catalogo para o banco
+# Senhas abaixo são só para a sua máquina (portas presas em 127.0.0.1). Produção usa variáveis próprias.
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: sabores
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_SENHA:-postgres-local}
+      SENHA_DONO: ${SENHA_DONO:-dono-local}
+      SENHA_APP: ${SENHA_APP:-app-local}
+    volumes:
+      - dados-db:/var/lib/postgresql/data
+      - ./db/usuarios.sql:/sql/usuarios.sql:ro
+      - ./db/iniciar.sh:/docker-entrypoint-initdb.d/10-usuarios.sh:ro
+    ports:
+      - "127.0.0.1:5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d sabores"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  minio:
+    image: quay.io/minio/minio:RELEASE.2025-09-07T16-13-09Z
+    command: server /data --console-address :9001
+    environment:
+      MINIO_ROOT_USER: ${S3_CHAVE_ACESSO:-minio-local}
+      MINIO_ROOT_PASSWORD: ${S3_CHAVE_SECRETA:-minio-local-senha}
+    volumes:
+      - dados-minio:/data
+    ports:
+      - "127.0.0.1:9000:9000"
+      - "127.0.0.1:9001:9001"
+
+  api:
+    build: .
+    environment: &ambiente
+      SPRING_PROFILES_ACTIVE: dev,docker
+      SPRING_DATASOURCE_USERNAME: sabores_app
+      SPRING_DATASOURCE_PASSWORD: ${SENHA_APP:-app-local}
+      FLYWAY_PASSWORD: ${SENHA_DONO:-dono-local}
+      S3_CHAVE_ACESSO: ${S3_CHAVE_ACESSO:-minio-local}
+      S3_CHAVE_SECRETA: ${S3_CHAVE_SECRETA:-minio-local-senha}
+      SABORES_CORS_ORIGENS: ${SABORES_CORS_ORIGENS:-http://localhost:5173}
+    depends_on:
+      db:
+        condition: service_healthy
+      minio:
+        condition: service_started
+    ports:
+      - "127.0.0.1:8080:8080"
+
+  importar:
+    build: .
+    profiles: ["importar"]
+    environment:
+      <<: *ambiente
+      SPRING_PROFILES_ACTIVE: dev,docker,importar
+    command: ["--catalogo=/catalogo"]
+    volumes:
+      - ../catalogo:/catalogo:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  dados-db:
+  dados-minio:

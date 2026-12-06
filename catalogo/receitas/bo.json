@@ -1,0 +1,3354 @@
+{
+ "country": "BO",
+ "recipes": [
+  {
+   "id": "bo-saltenas",
+   "category": "paes-e-salgados",
+   "servings": 12,
+   "prepMinutes": 60,
+   "cookMinutes": 25,
+   "difficulty": "HARD",
+   "popularity": 55,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Salteñas",
+    "en": "Salteñas"
+   },
+   "description": {
+    "pt": "Empanadas assadas de massa adocicada com recheio suculento de carne, batata e ervilha.",
+    "en": "Baked empanadas of slightly sweet dough with a juicy filling of meat, potato and peas."
+   },
+   "culturalContext": {
+    "pt": "As salteñas são o lanche da manhã mais famoso da Bolívia. O recheio, chamado jigote, é tão suculento que se come com cuidado para não derramar o caldo. O nome remete à cidade de Salta, na Argentina; a história mais contada atribui o prato à escritora argentina Juana Manuela Gorriti, exilada na Bolívia no século XIX.",
+    "en": "Salteñas are Bolivia's most famous mid-morning snack. The filling, called jigote, is so juicy that you eat it carefully so as not to spill the broth. The name refers to the city of Salta, in Argentina; the most common story credits the dish to Argentine writer Juana Manuela Gorriti, exiled in Bolivia in the 19th century."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "derretida",
+      "en": "melted"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "pasta-de-urucum",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200,
+     "note": {
+      "pt": "morna",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "1 na massa, 2 cozidos no recheio e 1 para pincelar",
+      "en": "1 in the dough, 2 boiled in the filling and 1 for brushing"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em cubinhos, cozida",
+      "en": "diced, cooked"
+     }
+    },
+    {
+     "id": "ervilha",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "gelatina-em-po",
+     "unit": "G",
+     "qty": 12
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "azeitona-preta",
+     "unit": "G",
+     "qty": 40
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola, junte a carne, o cominho, o orégano e sal e frite. Adicione o caldo e cozinhe por 15 minutos. Desligue, junte a gelatina dissolvida, a batata e a ervilha. Leve à geladeira até firmar.",
+     "en": "Sauté the onion, add the beef, cumin, oregano and salt and fry. Add the stock and cook for 15 minutes. Turn off the heat, add the dissolved gelatin, potato and peas. Refrigerate until set."
+    },
+    {
+     "pt": "Misture a farinha, o açúcar e o sal, junte a manteiga com o urucum, 1 ovo e a água e sove até ficar lisa. Descanse 30 minutos.",
+     "en": "Mix the flour, sugar and salt, add the butter with the annatto, 1 egg and the water and knead until smooth. Rest 30 minutes."
+    },
+    {
+     "pt": "Abra discos de 14 cm. Coloque o recheio firme, uma fatia de ovo cozido, uma passa e uma azeitona.",
+     "en": "Roll out 14 cm discs. Add the set filling, a slice of boiled egg, a raisin and an olive."
+    },
+    {
+     "pt": "Dobre e feche com a borda para cima, fazendo uma trança. Pincele com ovo.",
+     "en": "Fold and seal with the edge on top, making a braid. Brush with egg."
+    },
+    {
+     "pt": "Asse a 220 °C por 20 a 25 minutos, até dourar.",
+     "en": "Bake at 220 °C for 20 to 25 minutes, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Faça o recheio na véspera: a gelatina firma na geladeira e facilita fechar.",
+     "en": "Make the filling the day before: the gelatin sets in the fridge and makes sealing easier."
+    },
+    {
+     "pt": "Feche com a costura para cima, em trança, como é tradicional.",
+     "en": "Seal with the seam on top, braided, as is traditional."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/bo-saltenas.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Salteña (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Salte%C3%B1a",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "bo-sopa-de-mani",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 90,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥜",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Sopa de maní",
+    "en": "Sopa de maní"
+   },
+   "description": {
+    "pt": "Sopa cremosa de amendoim com carne, legumes e macarrão, coberta com batata palha.",
+    "en": "Creamy peanut soup with beef, vegetables and pasta, topped with fried potato sticks."
+   },
+   "culturalContext": {
+    "pt": "A sopa de maní, sopa de amendoim, é uma das sopas mais típicas da Bolívia, associada a Cochabamba. O amendoim cru, moído com água, dá um caldo cremoso e branco, que cozinha com carne, legumes e macarrão. Por cima vão batata frita em palitos finos e salsinha.",
+    "en": "Sopa de maní, peanut soup, is one of Bolivia's most typical soups, associated with Cochabamba. Raw peanuts, ground with water, make a creamy white broth that cooks with beef, vegetables and pasta. Thin fried potato sticks and parsley go on top."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 12
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "amendoim-torrado",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "de preferência cru, sem casca",
+      "en": "ideally raw, skinless"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em cubinhos",
+      "en": "diced"
+     }
+    },
+    {
+     "id": "ervilha",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "macarrao-curto",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em palitos finos, fritos",
+      "en": "in thin sticks, fried"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne na água com o sal e a cebola por 1 hora.",
+     "en": "Cook the beef in the water with the salt and onion for 1 hour."
+    },
+    {
+     "pt": "Bata o amendoim com 500 ml do caldo até ficar bem liso.",
+     "en": "Blend the peanuts with 500 ml of the broth until very smooth."
+    },
+    {
+     "pt": "Junte à panela com a cenoura, a ervilha, o pimentão e o orégano e cozinhe por 15 minutos, mexendo.",
+     "en": "Add to the pot with the carrot, peas, bell pepper and oregano and cook for 15 minutes, stirring."
+    },
+    {
+     "pt": "Acrescente o macarrão e cozinhe por mais 10 minutos.",
+     "en": "Add the pasta and cook for 10 more minutes."
+    },
+    {
+     "pt": "Sirva com batata palha e salsinha por cima.",
+     "en": "Serve with potato sticks and parsley on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Coe o amendoim batido para um caldo mais liso.",
+     "en": "Strain the blended peanuts for a smoother broth."
+    },
+    {
+     "pt": "Mexa sempre depois de juntar o amendoim, para não grudar.",
+     "en": "Stir constantly once the peanuts are in, so it doesn't stick."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sopa de maní (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sopa%20de%20man%C3%AD",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Cochabamba",
+    "en": "Cochabamba"
+   }
+  },
+  {
+   "id": "bo-silpancho",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍳",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Silpancho",
+    "en": "Silpancho"
+   },
+   "description": {
+    "pt": "Bife bem fino empanado sobre arroz e batata, coberto com ovo frito e salada de tomate.",
+    "en": "Very thin breaded steak over rice and potatoes, topped with fried egg and tomato salad."
+   },
+   "culturalContext": {
+    "pt": "O silpancho é um prato típico de Cochabamba, na Bolívia. Uma camada de arroz e outra de batata cozida em rodelas são cobertas com um bife batido até ficar finíssimo e empanado, um ovo frito e uma salada de tomate, cebola e locoto, a pimenta boliviana.",
+    "en": "Silpancho is a typical dish of Cochabamba, Bolivia. A layer of rice and one of sliced boiled potatoes are topped with a steak pounded very thin and breaded, a fried egg and a salad of tomato, onion and locoto, the Bolivian chili."
+   },
+   "ingredients": [
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "alcatra",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "em 4 bifes",
+      "en": "in 4 steaks"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-dedo-de-moca",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "ou locoto",
+      "en": "or locoto"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o arroz e as batatas. Corte as batatas em rodelas e doure no óleo.",
+     "en": "Cook the rice and potatoes. Slice the potatoes and brown them in oil."
+    },
+    {
+     "pt": "Bata os bifes até ficarem finíssimos, tempere com sal e pimenta e cubra com a farinha de rosca, pressionando.",
+     "en": "Pound the steaks very thin, season with salt and pepper and cover with the breadcrumbs, pressing."
+    },
+    {
+     "pt": "Frite os bifes no óleo por 1 a 2 minutos de cada lado.",
+     "en": "Fry the steaks in the oil for 1 to 2 minutes per side."
+    },
+    {
+     "pt": "Frite os ovos. Misture o tomate, a cebola e a pimenta picados com sal e limão.",
+     "en": "Fry the eggs. Mix the chopped tomato, onion and chili with salt and lime."
+    },
+    {
+     "pt": "Monte com arroz, batata, bife, ovo e a salada por cima.",
+     "en": "Assemble with rice, potatoes, steak, egg and the salad on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata a carne entre dois plásticos até ficar quase transparente.",
+     "en": "Pound the meat between two sheets of plastic until almost translucent."
+    },
+    {
+     "pt": "Pressione a farinha de rosca com a mão para aderir bem.",
+     "en": "Press the breadcrumbs on by hand so they stick well."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Silpancho (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Silpancho",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Cochabamba",
+    "en": "Cochabamba"
+   }
+  },
+  {
+   "id": "bo-pique-macho",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 25,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Pique macho",
+    "en": "Pique macho"
+   },
+   "description": {
+    "pt": "Montanha de batata frita com carne em tiras, salsicha, cebola, tomate, pimenta e ovo cozido.",
+    "en": "Pile of fries with beef strips, sausage, onion, tomato, chili and boiled egg."
+   },
+   "culturalContext": {
+    "pt": "O pique macho é um prato de Cochabamba, na Bolívia, servido numa travessa grande para dividir. Segundo a história mais contada, foi criado nos anos 1970 num restaurante da cidade. A carne e a salsicha cozidas num molho com cerveja ou molho inglês vão sobre a batata frita, com tomate, cebola, locoto e ovo cozido.",
+    "en": "Pique macho is a dish from Cochabamba, Bolivia, served on a large platter to share. According to the most told story, it was created in the 1970s at a restaurant in the city. Beef and sausage cooked in a sauce with beer or Worcestershire go over the fries, with tomato, onion, locoto chili and boiled egg."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "em palitos",
+      "en": "in sticks"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 800,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "alcatra",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "em tiras",
+      "en": "in strips"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "salsicha-viena",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em gomos",
+      "en": "in wedges"
+     }
+    },
+    {
+     "id": "molho-ingles",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em gomos",
+      "en": "in wedges"
+     }
+    },
+    {
+     "id": "pimenta-dedo-de-moca",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "ou locoto, em tiras",
+      "en": "or locoto, in strips"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "cozidos",
+      "en": "boiled"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Frite as batatas em palitos até dourar.",
+     "en": "Fry the potato sticks until golden."
+    },
+    {
+     "pt": "Salteie a carne em tiras no óleo com o alho, junte a salsicha em rodelas e doure.",
+     "en": "Sauté the beef strips in the oil with the garlic, add the sliced sausage and brown."
+    },
+    {
+     "pt": "Junte a cebola em gomos, o molho inglês, a mostarda e um pouco de água e cozinhe por 5 minutos.",
+     "en": "Add the onion wedges, Worcestershire sauce, mustard and a little water and cook for 5 minutes."
+    },
+    {
+     "pt": "Acrescente o tomate em gomos e a pimenta e aqueça por 1 minuto.",
+     "en": "Add the tomato wedges and chili and heat for 1 minute."
+    },
+    {
+     "pt": "Monte uma travessa com as batatas, cubra com a carne e decore com o ovo cozido.",
+     "en": "Arrange a platter with the fries, cover with the meat and garnish with the boiled egg."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte a pimenta locoto crua por cima: ela é a marca do prato.",
+     "en": "Add the raw locoto chili on top: it's the dish's signature."
+    },
+    {
+     "pt": "Sirva na hora, para a batata não amolecer.",
+     "en": "Serve right away so the fries don't go soft."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pique macho (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pique%20macho",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Cochabamba",
+    "en": "Cochabamba"
+   }
+  },
+  {
+   "id": "bo-api-morado",
+   "category": "bebidas",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🟣",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Api morado",
+    "en": "Api morado"
+   },
+   "description": {
+    "pt": "Bebida quente e espessa de milho roxo com canela, cravo e açúcar.",
+    "en": "Hot, thick purple corn drink with cinnamon, cloves and sugar."
+   },
+   "culturalContext": {
+    "pt": "O api é uma bebida quente e cremosa feita com farinha de milho roxo, tradicional no café da manhã da Bolívia, especialmente em La Paz e no altiplano, onde as manhãs são frias. É temperado com canela e cravo e servido com pastéis fritos polvilhados com açúcar ou com buñuelos.",
+    "en": "Api is a hot, creamy drink made with purple corn flour, traditional at breakfast in Bolivia, especially in La Paz and the highlands, where mornings are cold. It is spiced with cinnamon and cloves and served with fried pastries dusted with sugar or with buñuelos."
+   },
+   "ingredients": [
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 5
+    },
+    {
+     "id": "laranja",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só a casca",
+      "en": "peel only"
+     }
+    },
+    {
+     "id": "farinha-de-milho-roxo",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 120
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva a água com a canela, o cravo e a casca de laranja por 5 minutos.",
+     "en": "Boil the water with the cinnamon, cloves and orange peel for 5 minutes."
+    },
+    {
+     "pt": "Dissolva a farinha de milho roxo em 300 ml de água fria.",
+     "en": "Dissolve the purple corn flour in 300 ml of cold water."
+    },
+    {
+     "pt": "Junte à panela mexendo sem parar.",
+     "en": "Add to the pot while stirring nonstop."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo por 15 minutos, mexendo, até engrossar. Adoce com o açúcar.",
+     "en": "Simmer for 15 minutes, stirring, until thick. Sweeten with the sugar."
+    },
+    {
+     "pt": "Coe e sirva bem quente.",
+     "en": "Strain and serve piping hot."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Dissolva a farinha em água fria antes de juntar, para não empelotar.",
+     "en": "Dissolve the flour in cold water before adding it, so it doesn't lump."
+    },
+    {
+     "pt": "Mexa sempre: o api engrossa rápido.",
+     "en": "Stir constantly: api thickens quickly."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Api (drink) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Api%20%28drink%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "La Paz",
+    "en": "La Paz"
+   }
+  },
+  {
+   "id": "bo-majadito",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Majadito",
+    "en": "Majadito (Bolivian dried beef rice)"
+   },
+   "description": {
+    "pt": "Arroz cozido com carne-seca desfiada, tomate, pimentão e urucum, servido com ovo e banana fritos.",
+    "en": "Rice cooked with shredded dried beef, tomato, pepper and annatto, served with fried egg and plantain."
+   },
+   "culturalContext": {
+    "pt": "O majadito é um prato típico de Santa Cruz e das terras baixas do oriente da Bolívia. O tradicional é feito com charque, a carne-seca, e servido com ovo frito e banana-da-terra frita.",
+    "en": "Majadito is a typical dish of Santa Cruz and the eastern lowlands of Bolivia. The traditional version uses charque, dried beef, and is served with a fried egg and fried plantain."
+   },
+   "ingredients": [
+    {
+     "id": "carne-seca",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "dessalgada",
+      "en": "desalted"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "pasta-de-urucum",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 800,
+     "note": {
+      "pt": "quente",
+      "en": "hot"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "madura",
+      "en": "ripe"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne-seca dessalgada por 20 minutos, escorra e desfie.",
+     "en": "Boil the desalted dried beef for 20 minutes, drain and shred."
+    },
+    {
+     "pt": "Refogue a cebola, o pimentão, o tomate e o alho no óleo com a pasta de urucum e o cominho.",
+     "en": "Sauté the onion, pepper, tomato and garlic in the oil with the annatto paste and cumin."
+    },
+    {
+     "pt": "Junte a carne, o arroz e a água quente e cozinhe por 18 minutos, até o arroz ficar macio e úmido.",
+     "en": "Add the beef, rice and hot water and cook for 18 minutes, until the rice is tender and moist."
+    },
+    {
+     "pt": "Frite os ovos e as fatias de banana-da-terra.",
+     "en": "Fry the eggs and the plantain slices."
+    },
+    {
+     "pt": "Sirva o arroz com o ovo e a banana por cima.",
+     "en": "Serve the rice topped with the egg and plantain."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Dessalgue a carne-seca de véspera, trocando a água algumas vezes.",
+     "en": "Desalt the dried beef the day before, changing the water a few times."
+    },
+    {
+     "pt": "O arroz deve ficar úmido, quase cremoso.",
+     "en": "The rice should be moist, almost creamy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Majadito (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Majadito",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Santa Cruz",
+    "en": "Santa Cruz"
+   }
+  },
+  {
+   "id": "bo-cunape",
+   "category": "paes-e-salgados",
+   "servings": 20,
+   "prepMinutes": 15,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Cuñapé",
+    "en": "Cuñapé (Bolivian cheese bread)"
+   },
+   "description": {
+    "pt": "Pãezinhos de queijo de polvilho azedo, crocantes por fora e elásticos por dentro.",
+    "en": "Cheese rolls made with sour cassava starch, crisp outside and chewy inside."
+   },
+   "culturalContext": {
+    "pt": "O cuñapé é o pão de queijo do oriente boliviano, de Santa Cruz e do Beni, servido no café da tarde com café ou chá. É parente próximo do pão de queijo brasileiro e da chipa paraguaia.",
+    "en": "Cuñapé is the cheese bread of eastern Bolivia, from Santa Cruz and Beni, served in the afternoon with coffee or tea. It is a close relative of Brazilian pão de queijo and Paraguayan chipa."
+   },
+   "ingredients": [
+    {
+     "id": "polvilho-azedo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "queijo-meia-cura",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 80
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o polvilho com o queijo ralado e o sal.",
+     "en": "Mix the starch with the grated cheese and salt."
+    },
+    {
+     "pt": "Junte os ovos e a manteiga e amasse.",
+     "en": "Add the eggs and butter and knead."
+    },
+    {
+     "pt": "Adicione o leite aos poucos até formar uma massa macia e lisa.",
+     "en": "Add the milk gradually until the dough is soft and smooth."
+    },
+    {
+     "pt": "Faça bolinhas de 3 cm e arrume numa assadeira untada.",
+     "en": "Shape 3 cm balls and place on a greased tray."
+    },
+    {
+     "pt": "Asse a 200 °C por 18 a 20 minutos, até dourarem.",
+     "en": "Bake at 200 °C for 18 to 20 minutes, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte o leite aos poucos: a massa deve ficar macia e não grudar nas mãos.",
+     "en": "Add the milk gradually: the dough should be soft and not stick to your hands."
+    },
+    {
+     "pt": "Asse em forno bem quente para crescerem rápido.",
+     "en": "Bake in a very hot oven so they rise quickly."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cuñapé (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cu%C3%B1ap%C3%A9",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Santa Cruz",
+    "en": "Santa Cruz"
+   }
+  },
+  {
+   "id": "bo-sonso",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sonso de yuca",
+    "en": "Sonso de yuca (Bolivian cassava and cheese)"
+   },
+   "description": {
+    "pt": "Massa de mandioca com queijo e manteiga, grelhada no espeto ou assada até dourar.",
+    "en": "Cassava dough with cheese and butter, grilled on skewers or baked until golden."
+   },
+   "culturalContext": {
+    "pt": "O sonso é um prato das terras baixas da Bolívia, de Santa Cruz e do Beni, onde a mandioca e o queijo são base da cozinha. Tradicionalmente é enrolado em espetos de madeira e assado na brasa.",
+    "en": "Sonso is a dish of Bolivia's lowlands, Santa Cruz and Beni, where cassava and cheese are the base of cooking. It is traditionally wrapped around wooden skewers and grilled over embers."
+   },
+   "ingredients": [
+    {
+     "id": "mandioca",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "queijo-meia-cura",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 4
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a mandioca até ficar bem macia, tire os fios e amasse ainda quente.",
+     "en": "Boil the cassava until very soft, remove the fibres and mash while hot."
+    },
+    {
+     "pt": "Misture o queijo ralado, a manteiga, o leite e o sal até formar uma massa.",
+     "en": "Mix in the grated cheese, butter, milk and salt into a dough."
+    },
+    {
+     "pt": "Enrole em espetos ou espalhe numa assadeira untada.",
+     "en": "Wrap around skewers or spread in a greased dish."
+    },
+    {
+     "pt": "Asse na brasa ou no forno a 200 °C por 20 a 25 minutos, até dourar.",
+     "en": "Grill over embers or bake at 200 °C for 20 to 25 minutes, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Amasse a mandioca ainda quente, sem fios.",
+     "en": "Mash the cassava while hot, removing the fibres."
+    },
+    {
+     "pt": "Asse até formar casca dourada.",
+     "en": "Bake until a golden crust forms."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sonso (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sonso",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Santa Cruz",
+    "en": "Santa Cruz"
+   }
+  },
+  {
+   "id": "bo-masaco",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍌",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Masaco",
+    "en": "Masaco (Bolivian plantain mash with dried beef)"
+   },
+   "description": {
+    "pt": "Banana verde cozida e socada com carne-seca desfiada e frita na manteiga.",
+    "en": "Boiled green plantain pounded with shredded dried beef and fried in butter."
+   },
+   "culturalContext": {
+    "pt": "O masaco é um prato do oriente boliviano, das regiões de Santa Cruz e do Beni, socado no pilão. Pode ser feito com banana verde ou mandioca, e com charque ou queijo. É servido no café da manhã com café.",
+    "en": "Masaco is a dish of eastern Bolivia, from Santa Cruz and Beni, pounded in a mortar. It can be made with green plantain or cassava, and with charque or cheese. It is served at breakfast with coffee."
+   },
+   "ingredients": [
+    {
+     "id": "carne-seca",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "dessalgada",
+      "en": "desalted"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "verdes",
+      "en": "green"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne-seca dessalgada, desfie e frite na manteiga até dourar.",
+     "en": "Boil the desalted dried beef, shred and fry in the butter until golden."
+    },
+    {
+     "pt": "Cozinhe as bananas verdes em água até amaciarem.",
+     "en": "Boil the green plantains in water until soft."
+    },
+    {
+     "pt": "Soque as bananas ainda quentes no pilão ou amasse com a carne frita e a manteiga.",
+     "en": "Pound the hot plantains in a mortar or mash with the fried beef and butter."
+    },
+    {
+     "pt": "Modele bolinhos e sirva com café.",
+     "en": "Shape into balls and serve with coffee."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Dessalgue a carne-seca de véspera.",
+     "en": "Desalt the dried beef the day before."
+    },
+    {
+     "pt": "Soque bem até a banana ficar homogênea.",
+     "en": "Pound well until the plantain is even."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Masaco (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Masaco",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "bo-chicharron",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 90,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐖",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Chicharrón boliviano",
+    "en": "Bolivian chicharrón"
+   },
+   "description": {
+    "pt": "Pedaços de porco cozidos na própria gordura até dourarem, servidos com mote e llajua.",
+    "en": "Pork pieces cooked in their own fat until golden, served with mote and llajua."
+   },
+   "culturalContext": {
+    "pt": "O chicharrón é o prato de domingo de muitas famílias bolivianas, sobretudo em Cochabamba. A carne cozinha em água até a água secar e depois frita na própria gordura. Vai à mesa com mote (milho cozido) e llajua, o molho picante de tomate e locoto.",
+    "en": "Chicharrón is Sunday lunch for many Bolivian families, especially in Cochabamba. The meat cooks in water until it evaporates and then fries in its own fat. It comes with mote (boiled corn) and llajua, a spicy tomato and locoto sauce."
+   },
+   "ingredients": [
+    {
+     "id": "costela-suina-fresca",
+     "unit": "G",
+     "qty": 1500,
+     "note": {
+      "pt": "ou barriga, em pedaços",
+      "en": "or belly, in pieces"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-dedo-de-moca",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "ou locoto",
+      "en": "or locoto"
+     }
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "milho-de-canjica",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "cozido (mote)",
+      "en": "cooked (mote)"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Coloque a carne em pedaços numa panela com a água, o alho, o cominho e o sal.",
+     "en": "Put the meat pieces in a pot with the water, garlic, cumin and salt."
+    },
+    {
+     "pt": "Cozinhe destampado até a água evaporar, cerca de 1 hora.",
+     "en": "Cook uncovered until the water evaporates, about 1 hour."
+    },
+    {
+     "pt": "Deixe a carne fritar na própria gordura por 20 a 30 minutos, mexendo, até dourar.",
+     "en": "Let the meat fry in its own fat for 20 to 30 minutes, stirring, until golden."
+    },
+    {
+     "pt": "Para a llajua, bata o tomate com a pimenta, a cebolinha e sal.",
+     "en": "For the llajua, blend the tomato with the chilli, spring onion and salt."
+    },
+    {
+     "pt": "Sirva com o milho cozido e a llajua.",
+     "en": "Serve with the boiled corn and llajua."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a água secar por completo antes de a carne começar a fritar.",
+     "en": "Let the water evaporate completely before the meat starts frying."
+    },
+    {
+     "pt": "Mexa no fim para dourar por igual.",
+     "en": "Stir at the end so it browns evenly."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chicharrón (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Chicharr%C3%B3n",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "bo-sajta-de-pollo",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sajta de pollo",
+    "en": "Sajta de pollo (Bolivian chicken in ají)"
+   },
+   "description": {
+    "pt": "Frango cozido num molho picante de ají amarillo com cebola, ervilha e batata, servido com chuño ou batata.",
+    "en": "Chicken simmered in a spicy ají amarillo sauce with onion, peas and potato, served with chuño or potato."
+   },
+   "culturalContext": {
+    "pt": "A sajta de pollo é um prato de La Paz, comum em festas e almoços de domingo. O ají amarillo dá a cor e o picante, e a salsa de tomate e cebola, a sarsa, acompanha.",
+    "en": "Sajta de pollo is a dish from La Paz, common at celebrations and Sunday lunches. Ají amarillo gives the colour and heat, and a tomato and onion salsa, sarsa, goes alongside."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "aji-amarillo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "em pasta",
+      "en": "as paste"
+     }
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "ervilha",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o frango com a água, o alho e o sal por 30 minutos e reserve o caldo.",
+     "en": "Simmer the chicken with the water, garlic and salt for 30 minutes and keep the broth."
+    },
+    {
+     "pt": "Refogue a cebola no óleo, junte a pasta de ají, o cominho e o orégano.",
+     "en": "Sauté the onion in the oil, add the ají paste, cumin and oregano."
+    },
+    {
+     "pt": "Junte o frango e o caldo e cozinhe por 20 minutos.",
+     "en": "Add the chicken and broth and cook for 20 minutes."
+    },
+    {
+     "pt": "Adicione a ervilha e cozinhe por mais 5 minutos.",
+     "en": "Add the peas and cook 5 more minutes."
+    },
+    {
+     "pt": "Sirva com batata cozida e uma salada de tomate e cebola.",
+     "en": "Serve with boiled potatoes and a tomato and onion salad."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Ajuste a quantidade de ají ao picante desejado.",
+     "en": "Adjust the amount of ají to the heat you like."
+    },
+    {
+     "pt": "Sirva com a sarsa de tomate, cebola e locoto.",
+     "en": "Serve with the tomato, onion and locoto salsa."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sajta (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sajta",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "bo-tawa-tawa",
+   "category": "sobremesas",
+   "servings": 20,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍩",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Tawa tawa",
+    "en": "Tawa tawa (Bolivian fried pastries)"
+   },
+   "description": {
+    "pt": "Massinhas fritas e fofas, servidas com calda de mel ou açúcar, típicas do Carnaval.",
+    "en": "Puffy fried dough pieces served with honey syrup or sugar, typical of Carnival."
+   },
+   "culturalContext": {
+    "pt": "As tawa tawa são frituras doces da Bolívia, muito feitas no Carnaval e na Semana Santa. São servidas com calda de mel, chancaca ou açúcar de confeiteiro.",
+    "en": "Tawa tawa are sweet fritters from Bolivia, often made at Carnival and Holy Week. They are served with honey syrup, chancaca or icing sugar."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 750,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "mel",
+     "unit": "ML",
+     "qty": 100
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o fermento, o sal e o açúcar.",
+     "en": "Mix the flour, baking powder, salt and sugar."
+    },
+    {
+     "pt": "Junte o ovo, a manteiga derretida e o leite e amasse até ficar lisa. Descanse por 15 minutos.",
+     "en": "Add the egg, melted butter and milk and knead until smooth. Rest for 15 minutes."
+    },
+    {
+     "pt": "Abra fina e corte em losangos.",
+     "en": "Roll thin and cut into diamonds."
+    },
+    {
+     "pt": "Frite em óleo quente até inflar e dourar.",
+     "en": "Fry in hot oil until puffed and golden."
+    },
+    {
+     "pt": "Sirva com mel ou açúcar de confeiteiro.",
+     "en": "Serve with honey or icing sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Abra a massa bem fina para inflar no óleo.",
+     "en": "Roll the dough very thin so it puffs in the oil."
+    },
+    {
+     "pt": "Sirva logo, enquanto crocantes.",
+     "en": "Serve right away, while crisp."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bolivian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bolivian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "bo-fricase-paceno",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Fricasé paceño",
+    "en": "Fricasé paceño (La Paz spicy pork stew)"
+   },
+   "description": {
+    "pt": "Ensopado picante de carne de porco num caldo de ají amarillo com cominho e orégano, servido com milho e batata.",
+    "en": "Spicy pork stew in an ají amarillo broth with cumin and oregano, served with corn and potato."
+   },
+   "culturalContext": {
+    "pt": "O fricasé é o prato de La Paz para o domingo de manhã e para curar a ressaca. É tradicionalmente servido com chuño (batata desidratada) e mote (milho cozido).",
+    "en": "Fricasé is La Paz's dish for Sunday morning and to cure hangovers. It is traditionally served with chuño (freeze-dried potato) and mote (boiled corn)."
+   },
+   "ingredients": [
+    {
+     "id": "costela-suina-fresca",
+     "unit": "G",
+     "qty": 1200,
+     "note": {
+      "pt": "ou paleta",
+      "en": "or shoulder"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "aji-amarillo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "em pasta",
+      "en": "as paste"
+     }
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "espiga-de-milho",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne de porco em água por 1 hora, tirando a espuma.",
+     "en": "Simmer the pork in water for 1 hour, skimming."
+    },
+    {
+     "pt": "Refogue a cebola, o alho e a pasta de ají com o cominho e o orégano.",
+     "en": "Sauté the onion, garlic and ají paste with the cumin and oregano."
+    },
+    {
+     "pt": "Junte ao caldo e cozinhe por mais 45 minutos.",
+     "en": "Add to the broth and cook 45 more minutes."
+    },
+    {
+     "pt": "Engrosse com a farinha de rosca e acerte o sal.",
+     "en": "Thicken with the breadcrumbs and season."
+    },
+    {
+     "pt": "Sirva com milho cozido e batata.",
+     "en": "Serve with boiled corn and potatoes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Engrosse com farinha de rosca ou pão moído no fim.",
+     "en": "Thicken with breadcrumbs or ground bread at the end."
+    },
+    {
+     "pt": "Sirva bem quente.",
+     "en": "Serve very hot."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Fricasé (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Fricas%C3%A9",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "La Paz",
+    "en": "La Paz"
+   }
+  },
+  {
+   "id": "bo-sopa-de-quinua",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 35,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sopa de quinua",
+    "en": "Sopa de quinua (Bolivian quinoa soup)"
+   },
+   "description": {
+    "pt": "Sopa de quinoa com carne, batata, cenoura, ervilha e ervas, comum no Altiplano.",
+    "en": "Quinoa soup with beef, potato, carrot, peas and herbs, common on the Altiplano."
+   },
+   "culturalContext": {
+    "pt": "A quinoa é cultivada no Altiplano boliviano há milhares de anos e é base da alimentação andina. A sopa de quinoa é servida no almoço como primeiro prato.",
+    "en": "Quinoa has been grown on the Bolivian Altiplano for thousands of years and is a staple of Andean food. Quinoa soup is served at lunch as a first course."
+   },
+   "ingredients": [
+    {
+     "id": "quinoa",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "ervilha",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Lave a quinoa várias vezes até a água sair limpa.",
+     "en": "Rinse the quinoa several times until the water runs clear."
+    },
+    {
+     "pt": "Doure a carne em cubos com a cebola e o alho.",
+     "en": "Brown the cubed beef with the onion and garlic."
+    },
+    {
+     "pt": "Junte a água, a quinoa, a cenoura e cozinhe por 20 minutos.",
+     "en": "Add the water, quinoa and carrot and cook for 20 minutes."
+    },
+    {
+     "pt": "Adicione a batata e a ervilha e cozinhe por mais 15 minutos.",
+     "en": "Add the potato and peas and cook 15 more minutes."
+    },
+    {
+     "pt": "Finalize com salsinha e orégano e acerte o sal.",
+     "en": "Finish with parsley and oregano and season."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Lave bem a quinoa para tirar o amargor (saponina).",
+     "en": "Rinse the quinoa well to remove bitterness (saponin)."
+    },
+    {
+     "pt": "Junte a batata frita por cima, como em algumas casas.",
+     "en": "Top with fried potato, as some homes do."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Quinoa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Quinoa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "bo-llajua",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌶️",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Llajua",
+    "en": "Llajua (Bolivian chilli salsa)"
+   },
+   "description": {
+    "pt": "Molho picante boliviano de tomate e pimenta locoto moídos na pedra, com quirquiña ou coentro.",
+    "en": "Spicy Bolivian sauce of tomato and locoto chilli ground on stone, with quirquiña or coriander."
+   },
+   "culturalContext": {
+    "pt": "A llajua é o molho de mesa da Bolívia, presente em quase todas as refeições, das salteñas ao churrasco. É moída tradicionalmente no batán, uma pedra plana.",
+    "en": "Llajua is Bolivia's table sauce, present at almost every meal, from salteñas to barbecue. It is traditionally ground on a batán, a flat stone."
+   },
+   "ingredients": [
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-habanero",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "ou locoto",
+      "en": "or locoto"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "ou quirquiña",
+      "en": "or quirquiña"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Pique o tomate sem sementes e a pimenta.",
+     "en": "Chop the seeded tomato and the chilli."
+    },
+    {
+     "pt": "Moa a pimenta com o sal no pilão.",
+     "en": "Grind the chilli with the salt in a mortar."
+    },
+    {
+     "pt": "Junte o tomate e moa até formar um molho grosso.",
+     "en": "Add the tomato and grind into a coarse sauce."
+    },
+    {
+     "pt": "Misture o coentro picado.",
+     "en": "Mix in the chopped coriander."
+    },
+    {
+     "pt": "Sirva com carnes, salteñas e batatas.",
+     "en": "Serve with meats, salteñas and potatoes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Moa no pilão para manter a textura.",
+     "en": "Grind in a mortar to keep the texture."
+    },
+    {
+     "pt": "Use no mesmo dia.",
+     "en": "Use the same day."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Llajwa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Llajwa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "bo-humintas-al-horno",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 25,
+   "cookMinutes": 40,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Humintas al horno",
+    "en": "Humintas al horno (Bolivian baked corn cakes)"
+   },
+   "description": {
+    "pt": "Bolinhos assados de milho verde ralado com queijo, manteiga, anis e açúcar.",
+    "en": "Baked cakes of grated fresh corn with cheese, butter, anise and sugar."
+   },
+   "culturalContext": {
+    "pt": "As humintas são preparadas na Bolívia na época da colheita do milho, cozidas em palha ou assadas no forno. São servidas com café ou api.",
+    "en": "Humintas are made in Bolivia at corn harvest time, cooked in husks or baked in the oven. They are served with coffee or api."
+   },
+   "ingredients": [
+    {
+     "id": "milho-cozido",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "verde",
+      "en": "fresh corn kernels"
+     }
+    },
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "erva-doce",
+     "unit": "G",
+     "qty": 3,
+     "note": {
+      "pt": "anis",
+      "en": "anise"
+     }
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Rale ou bata o milho verde.",
+     "en": "Grate or blend the fresh corn."
+    },
+    {
+     "pt": "Misture com o queijo ralado, a manteiga derretida, o açúcar, o anis, o fermento e o sal.",
+     "en": "Mix with the grated cheese, melted butter, sugar, anise, baking powder and salt."
+    },
+    {
+     "pt": "Distribua em forminhas ou numa forma untada.",
+     "en": "Divide into moulds or a greased tin."
+    },
+    {
+     "pt": "Polvilhe açúcar e canela.",
+     "en": "Sprinkle with sugar and cinnamon."
+    },
+    {
+     "pt": "Asse a 190 °C por 35 a 40 minutos.",
+     "en": "Bake at 190 °C for 35 to 40 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use milho bem fresco.",
+     "en": "Use very fresh corn."
+    },
+    {
+     "pt": "Asse até dourar por cima.",
+     "en": "Bake until golden on top."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Humita (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Humita",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "bo-picante-de-pollo",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌶️",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Picante de pollo",
+    "en": "Picante de pollo (Bolivian spicy chicken)"
+   },
+   "description": {
+    "pt": "Frango cozido num molho vermelho e picante de ají colorado, com batata, chuño e salsa crua.",
+    "en": "Chicken cooked in a red, spicy ají colorado sauce, with potato, chuño and raw salsa."
+   },
+   "culturalContext": {
+    "pt": "O picante de pollo é um prato boliviano servido em festas e almoços de domingo, especialmente em La Paz e Cochabamba. Vem acompanhado de arroz, batata e salsa de tomate e cebola.",
+    "en": "Picante de pollo is a Bolivian dish served at celebrations and Sunday lunches, especially in La Paz and Cochabamba. It comes with rice, potato and a tomato and onion salsa."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pasta-de-aji-panca",
+     "unit": "G",
+     "qty": 50,
+     "note": {
+      "pt": "ou ají colorado",
+      "en": "or ají colorado"
+     }
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 800
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure o frango no óleo.",
+     "en": "Brown the chicken in the oil."
+    },
+    {
+     "pt": "Junte a cebola, o alho, a pasta de pimenta, o cominho e o orégano.",
+     "en": "Add the onion, garlic, chilli paste, cumin and oregano."
+    },
+    {
+     "pt": "Adicione a água e cozinhe por 45 minutos, até o molho reduzir.",
+     "en": "Add the water and cook for 45 minutes, until the sauce reduces."
+    },
+    {
+     "pt": "Misture o tomate e a cebola picados com salsinha e sal para a salsa.",
+     "en": "Mix the chopped tomato and onion with parsley and salt for the salsa."
+    },
+    {
+     "pt": "Sirva com batata cozida, arroz e a salsa.",
+     "en": "Serve with boiled potatoes, rice and the salsa."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe até o molho reduzir e ficar espesso.",
+     "en": "Cook until the sauce reduces and thickens."
+    },
+    {
+     "pt": "Sirva com a salsa crua por cima.",
+     "en": "Serve with the raw salsa on top."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bolivian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bolivian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "bo-tucumanas",
+   "category": "comidas-de-rua",
+   "servings": 12,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Tucumanas",
+    "en": "Tucumanas (Bolivian fried empanadas)"
+   },
+   "description": {
+    "pt": "Pastéis fritos recheados com um ensopado suculento de carne, batata, ervilha, ovo e azeitona.",
+    "en": "Fried pastries filled with a juicy stew of meat, potato, peas, egg and olive."
+   },
+   "culturalContext": {
+    "pt": "As tucumanas são vendidas de manhã nas ruas de La Paz, parentes fritas das salteñas. O recheio suculento exige cuidado na primeira mordida.",
+    "en": "Tucumanas are sold in the morning on the streets of La Paz, fried cousins of salteñas. The juicy filling demands care on the first bite."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "pasta-de-aji-panca",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "cozida em cubos",
+      "en": "boiled, diced"
+     }
+    },
+    {
+     "id": "ervilha",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "1 na massa e 2 cozidos",
+      "en": "1 in the dough and 2 hard-boiled"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 180
+    },
+    {
+     "id": "azeitona-preta",
+     "unit": "UNIT",
+     "qty": 12
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola, junte a carne, a pasta de pimenta, o cominho e o caldo e cozinhe. Junte a batata e a ervilha cozidas e esfrie.",
+     "en": "Sauté the onion, add the meat, chilli paste, cumin and stock and cook. Add the cooked potato and peas and cool."
+    },
+    {
+     "pt": "Faça a massa com a farinha, a manteiga, o ovo, o açúcar, o sal e a água.",
+     "en": "Make the dough with the flour, butter, egg, sugar, salt and water."
+    },
+    {
+     "pt": "Abra discos, recheie com a carne, um pedaço de ovo e uma azeitona.",
+     "en": "Roll out discs, fill with the meat, a piece of egg and an olive."
+    },
+    {
+     "pt": "Feche com borda trançada.",
+     "en": "Seal with a braided edge."
+    },
+    {
+     "pt": "Frite em óleo a 170 °C até dourar e sirva com salsas.",
+     "en": "Fry in oil at 170 °C until golden and serve with salsas."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o recheio esfriar ou gelar para fechar com facilidade.",
+     "en": "Let the filling cool or chill so it's easy to seal."
+    },
+    {
+     "pt": "Faça a borda trançada para não abrir.",
+     "en": "Make a braided edge so it doesn't open."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bolivian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bolivian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "bo-pasteles-de-queso",
+   "category": "paes-e-salgados",
+   "servings": 12,
+   "prepMinutes": 30,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Pasteles de queso",
+    "en": "Pasteles de queso (Bolivian cheese pastries)"
+   },
+   "description": {
+    "pt": "Pastéis fritos e estufados recheados com queijo, polvilhados com açúcar de confeiteiro, servidos com api.",
+    "en": "Puffy fried pastries filled with cheese, dusted with icing sugar, served with api."
+   },
+   "culturalContext": {
+    "pt": "Os pasteles de queso são o lanche da manhã boliviano, comidos com api, a bebida quente de milho roxo, em mercados de La Paz e Cochabamba.",
+    "en": "Pasteles de queso are the Bolivian morning snack, eaten with api, the hot purple corn drink, in the markets of La Paz and Cochabamba."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 180
+    },
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 600,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 40
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, o fermento, a manteiga, o sal e a água morna e descanse por 30 minutos.",
+     "en": "Make the dough with the flour, baking powder, butter, salt and warm water and rest for 30 minutes."
+    },
+    {
+     "pt": "Abra a massa bem fina e corte círculos.",
+     "en": "Roll the dough very thin and cut circles."
+    },
+    {
+     "pt": "Recheie com o queijo e feche, fazendo um repulgue na borda.",
+     "en": "Fill with the cheese and close, crimping the edge."
+    },
+    {
+     "pt": "Frite em óleo quente, regando com o óleo para estufarem.",
+     "en": "Fry in hot oil, basting with the oil so they puff."
+    },
+    {
+     "pt": "Polvilhe com açúcar de confeiteiro e sirva quentes.",
+     "en": "Dust with icing sugar and serve hot."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Abra a massa bem fina para estufar.",
+     "en": "Roll the dough very thin so it puffs."
+    },
+    {
+     "pt": "Polvilhe o açúcar ainda quentes.",
+     "en": "Dust with sugar while hot."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bolivian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bolivian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "bo-arroz-con-queso",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Arroz con queso",
+    "en": "Arroz con queso (Bolivian cheesy rice)"
+   },
+   "description": {
+    "pt": "Arroz cremoso cozido com leite, cebola, alho e muito queijo derretido, das terras baixas da Bolívia.",
+    "en": "Creamy rice cooked with milk, onion, garlic and lots of melted cheese, from Bolivia's lowlands."
+   },
+   "culturalContext": {
+    "pt": "O arroz con queso é típico de Santa Cruz e do oriente boliviano, servido com carne assada, frango ou sozinho. Leva queijo menonita ou queijo fresco local.",
+    "en": "Arroz con queso is typical of Santa Cruz and eastern Bolivia, served with roast meat, chicken or on its own. It uses Mennonite cheese or local fresh cheese."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "queijo-meia-cura",
+     "unit": "G",
+     "qty": 250
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola e o alho na manteiga.",
+     "en": "Sauté the onion and garlic in the butter."
+    },
+    {
+     "pt": "Junte o arroz e refogue por 1 minuto.",
+     "en": "Add the rice and sauté for 1 minute."
+    },
+    {
+     "pt": "Adicione a água e o sal e cozinhe por 15 minutos.",
+     "en": "Add the water and salt and cook for 15 minutes."
+    },
+    {
+     "pt": "Junte o leite e o queijo ralado e cozinhe, mexendo, por 5 minutos, até ficar cremoso.",
+     "en": "Add the milk and grated cheese and cook, stirring, for 5 minutes, until creamy."
+    },
+    {
+     "pt": "Sirva quente.",
+     "en": "Serve hot."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa no fim para o queijo ficar cremoso.",
+     "en": "Stir at the end so the cheese gets creamy."
+    },
+    {
+     "pt": "Sirva logo.",
+     "en": "Serve right away."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bolivian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bolivian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Santa Cruz",
+    "en": "Santa Cruz"
+   }
+  },
+  {
+   "id": "bo-picana",
+   "category": "sopas",
+   "servings": 8,
+   "prepMinutes": 30,
+   "cookMinutes": 150,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Picana",
+    "en": "Picana (Bolivian Christmas soup)"
+   },
+   "description": {
+    "pt": "Sopa de Natal boliviana com frango, carne e cordeiro cozidos em vinho e caldo com milho, batata, cenoura e passas.",
+    "en": "Bolivian Christmas soup of chicken, beef and lamb simmered in wine and broth with corn, potato, carrot and raisins."
+   },
+   "culturalContext": {
+    "pt": "A picana é a sopa da ceia de Natal na Bolívia, servida depois da Missa do Galo. Leva várias carnes e vinho tinto, e cada família tem a sua versão.",
+    "en": "Picana is the Christmas Eve soup in Bolivia, served after Midnight Mass. It has several meats and red wine, and every family has its version."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "pernil-de-cordeiro",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3000
+    },
+    {
+     "id": "vinho-tinto-seco",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "espiga-de-milho",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne bovina e o cordeiro em água com o vinho, a cebola, o cominho, o louro e a pimenta por 1 hora e 30 minutos.",
+     "en": "Simmer the beef and lamb in water with the wine, onion, cumin, bay leaf and pepper for 1 hour 30 minutes."
+    },
+    {
+     "pt": "Junte o frango e cozinhe por 30 minutos.",
+     "en": "Add the chicken and cook for 30 minutes."
+    },
+    {
+     "pt": "Adicione o milho em pedaços, a batata, a cenoura e as passas e cozinhe por 25 minutos.",
+     "en": "Add the corn pieces, potato, carrot and raisins and cook for 25 minutes."
+    },
+    {
+     "pt": "Acerte o sal.",
+     "en": "Season with salt."
+    },
+    {
+     "pt": "Sirva com um pedaço de cada carne e legumes.",
+     "en": "Serve with a piece of each meat and vegetables."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe as carnes em etapas, pelo tempo de cada uma.",
+     "en": "Cook the meats in stages, according to their time."
+    },
+    {
+     "pt": "Sirva bem quente na madrugada de Natal.",
+     "en": "Serve piping hot in the small hours of Christmas."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bolivian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bolivian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "bo-charquekan",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥩",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Charquekan",
+    "en": "Charquekan (Bolivian fried jerky platter)"
+   },
+   "description": {
+    "pt": "Carne seca desfiada e frita servida com milho cozido, batata, ovo cozido, queijo e llajua.",
+    "en": "Shredded fried dried beef served with boiled corn, potato, boiled egg, cheese and llajua."
+   },
+   "culturalContext": {
+    "pt": "O charquekan é típico de Oruro, no altiplano boliviano, feito com charque de lhama ou de vaca. A carne seca é cozida, desfiada e frita até ficar crocante.",
+    "en": "Charquekan is typical of Oruro on the Bolivian altiplano, made with llama or beef jerky. The dried meat is boiled, shredded and fried until crisp."
+   },
+   "ingredients": [
+    {
+     "id": "carne-seca",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "espiga-de-milho",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Dessalgue a carne seca, cozinhe por 40 minutos e desfie.",
+     "en": "Desalt the dried meat, boil for 40 minutes and shred."
+    },
+    {
+     "pt": "Frite a carne desfiada no óleo até ficar crocante.",
+     "en": "Fry the shredded meat in the oil until crisp."
+    },
+    {
+     "pt": "Cozinhe o milho, as batatas e os ovos.",
+     "en": "Boil the corn, potatoes and eggs."
+    },
+    {
+     "pt": "Monte o prato com a carne, o milho, as batatas, os ovos e o queijo.",
+     "en": "Plate the meat with the corn, potatoes, eggs and cheese."
+    },
+    {
+     "pt": "Sirva com llajua (molho de tomate e pimenta).",
+     "en": "Serve with llajua (tomato and chilli sauce)."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Dessalgue bem a carne seca.",
+     "en": "Desalt the dried meat well."
+    },
+    {
+     "pt": "Frite até ficar crocante.",
+     "en": "Fry until crisp."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bolivian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bolivian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Oruro",
+    "en": "Oruro"
+   }
+  },
+  {
+   "id": "bo-aji-de-fideo",
+   "category": "massas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍝",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Ají de fideo",
+    "en": "Ají de fideo (Bolivian spicy noodles)"
+   },
+   "description": {
+    "pt": "Macarrão cozido num molho picante de pimenta vermelha, cebola, tomate e cominho, com carne moída ou frango.",
+    "en": "Pasta cooked in a spicy sauce of red chilli, onion, tomato and cumin, with minced beef or chicken."
+   },
+   "culturalContext": {
+    "pt": "O ají de fideo é comida de casa e de mercado na Bolívia, sobretudo em La Paz e Cochabamba. O ají colorado, pimenta vermelha seca moída, dá a cor e o picante.",
+    "en": "Ají de fideo is home and market food in Bolivia, especially in La Paz and Cochabamba. Ají colorado, ground dried red chilli, gives colour and heat."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "ají colorado",
+      "en": "ají colorado"
+     }
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "espaguete",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola, o alho e o tomate no óleo.",
+     "en": "Sauté the onion, garlic and tomato in the oil."
+    },
+    {
+     "pt": "Junte a pimenta vermelha em pó, o cominho e a carne e doure.",
+     "en": "Add the red chilli powder, cumin and meat and brown."
+    },
+    {
+     "pt": "Adicione o caldo e ferva.",
+     "en": "Add the stock and bring to the boil."
+    },
+    {
+     "pt": "Junte o macarrão quebrado e cozinhe no molho até ficar macio.",
+     "en": "Add the broken pasta and cook in the sauce until tender."
+    },
+    {
+     "pt": "Sirva com salsinha e batata cozida.",
+     "en": "Serve with parsley and boiled potato."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o macarrão no próprio molho.",
+     "en": "Cook the pasta in the sauce itself."
+    },
+    {
+     "pt": "Regule a pimenta ao gosto.",
+     "en": "Adjust the chilli to taste."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bolivian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bolivian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "La Paz",
+    "en": "La Paz"
+   }
+  },
+  {
+   "id": "bo-pukacapas",
+   "category": "paes-e-salgados",
+   "servings": 12,
+   "prepMinutes": 40,
+   "cookMinutes": 25,
+   "difficulty": "MEDIUM",
+   "popularity": 20,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Pukacapas",
+    "en": "Pukacapas (Bolivian spicy cheese empanadas)"
+   },
+   "description": {
+    "pt": "Empanadas assadas com recheio de queijo, cebola e ají colorado picante, com a borda pincelada de vermelho.",
+    "en": "Baked empanadas filled with cheese, onion and spicy red ají, with the edge brushed red."
+   },
+   "culturalContext": {
+    "pt": "As pukacapas, 'capa vermelha' em quíchua, são empanadas picantes de Cochabamba e de outras cidades bolivianas, pinceladas com pasta de pimenta vermelha antes de assar.",
+    "en": "Pukacapas, 'red cover' in Quechua, are spicy empanadas from Cochabamba and other Bolivian cities, brushed with red chilli paste before baking."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 6,
+     "note": {
+      "pt": "ají colorado; 3 g no recheio e 3 g na cobertura",
+      "en": "ají colorado; 3 g in the filling and 3 g on top"
+     }
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, a manteiga, o sal, o fermento e o leite morno e deixe descansar.",
+     "en": "Make the dough with the flour, butter, salt, baking powder and warm milk and rest."
+    },
+    {
+     "pt": "Misture o queijo ralado com a cebola refogada, a pimenta e o orégano.",
+     "en": "Mix the grated cheese with the sautéed onion, chilli and oregano."
+    },
+    {
+     "pt": "Abra discos, recheie e feche em meia-lua.",
+     "en": "Roll out discs, fill and close into half-moons."
+    },
+    {
+     "pt": "Pincele com a páprica misturada ao óleo e à pimenta.",
+     "en": "Brush with the paprika mixed with oil and chilli."
+    },
+    {
+     "pt": "Asse a 200 °C por 20 a 25 minutos.",
+     "en": "Bake at 200 °C for 20 to 25 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pincele a pasta vermelha antes de assar.",
+     "en": "Brush on the red paste before baking."
+    },
+    {
+     "pt": "Feche bem para o queijo não vazar.",
+     "en": "Seal well so the cheese doesn't leak."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bolivian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bolivian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Cochabamba",
+    "en": "Cochabamba"
+   }
+  },
+  {
+   "id": "bo-chairo",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 25,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 20,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Chairo",
+    "en": "Chairo (La Paz beef and chuño soup)"
+   },
+   "description": {
+    "pt": "Sopa paceña de carne com batata, chuño (batata desidratada), trigo partido, cenoura, fava e hortelã.",
+    "en": "La Paz soup of beef with potato, chuño (freeze-dried potato), cracked wheat, carrot, broad beans and mint."
+   },
+   "culturalContext": {
+    "pt": "O chairo é uma sopa do altiplano de La Paz, de origem aimará. Leva chuño, a batata congelada e desidratada ao ar livre, técnica andina antiga.",
+    "en": "Chairo is a soup from the La Paz highlands, of Aymara origin. It contains chuño, potato frozen and dried outdoors, an ancient Andean technique."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3000
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "trigo-partido-grosso",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "200 g como chuño (desidratada), se achar",
+      "en": "200 g as chuño (dried), if available"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "fava-cozida",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne na água com sal por 1 hora.",
+     "en": "Cook the beef in the water with salt for 1 hour."
+    },
+    {
+     "pt": "Junte o trigo partido e o chuño picado e cozinhe por 30 minutos.",
+     "en": "Add the cracked wheat and chopped chuño and cook for 30 minutes."
+    },
+    {
+     "pt": "Adicione a batata, a cenoura e a fava e cozinhe por 20 minutos.",
+     "en": "Add the potato, carrot and broad beans and cook for 20 minutes."
+    },
+    {
+     "pt": "Junte o orégano e a hortelã.",
+     "en": "Add the oregano and mint."
+    },
+    {
+     "pt": "Sirva com llajua.",
+     "en": "Serve with llajua."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Demolhe o chuño de véspera.",
+     "en": "Soak the chuño the night before."
+    },
+    {
+     "pt": "Hortelã só no fim.",
+     "en": "Mint only at the end."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chairo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Chairo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "La Paz",
+    "en": "La Paz"
+   }
+  }
+ ]
+}

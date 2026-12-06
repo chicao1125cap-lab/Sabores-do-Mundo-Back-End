@@ -1,0 +1,3780 @@
+{
+ "country": "MY",
+ "recipes": [
+  {
+   "id": "my-nasi-lemak",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 25,
+   "cookMinutes": 40,
+   "difficulty": "MEDIUM",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍛",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Nasi lemak",
+    "en": "Nasi lemak"
+   },
+   "description": {
+    "pt": "Arroz cozido no leite de coco com sambal picante, amendoim, pepino e ovo.",
+    "en": "Rice cooked in coconut milk with spicy sambal, peanuts, cucumber and egg."
+   },
+   "culturalContext": {
+    "pt": "O nasi lemak é tido como o prato nacional da Malásia. O nome quer dizer arroz cremoso, por ser cozido no leite de coco com folha de pandan. É servido com sambal, amendoim, anchovas fritas, pepino e ovo, muitas vezes embrulhado em folha de bananeira, no café da manhã.",
+    "en": "Nasi lemak is considered Malaysia's national dish. The name means creamy rice, because it is cooked in coconut milk with pandan leaf. It is served with sambal, peanuts, fried anchovies, cucumber and egg, often wrapped in banana leaf, at breakfast."
+   },
+   "ingredients": [
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "lavado",
+      "en": "rinsed"
+     }
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "folha-de-pandan",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "com nó, opcional",
+      "en": "knotted, optional"
+     },
+     "optional": true
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "em fatias",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "pimenta-seca-inteira",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "hidratada",
+      "en": "soaked"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "tamarindo",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "polpa dissolvida em 100 ml de água",
+      "en": "pulp dissolved in 100 ml of water"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "camarao-seco",
+     "unit": "G",
+     "qty": 40,
+     "note": {
+      "pt": "no lugar das anchovas",
+      "en": "instead of anchovies"
+     }
+    },
+    {
+     "id": "amendoim-torrado",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em fatias",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "cozidos",
+      "en": "boiled"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o arroz com o leite de coco, a água, o pandan, o gengibre e o sal em fogo baixo por 20 minutos, tampado.",
+     "en": "Cook the rice with the coconut milk, water, pandan, ginger and salt over low heat for 20 minutes, covered."
+    },
+    {
+     "pt": "Bata a pimenta hidratada, a cebola e o alho até formar uma pasta.",
+     "en": "Blend the soaked chilies, onion and garlic into a paste."
+    },
+    {
+     "pt": "Frite o camarão seco em 20 ml de óleo até ficar crocante e reserve.",
+     "en": "Fry the dried shrimp in 20 ml of oil until crisp and set aside."
+    },
+    {
+     "pt": "Frite a pasta no restante do óleo por 15 minutos em fogo baixo, junte o tamarindo e o açúcar e cozinhe até encorpar. Esse é o sambal.",
+     "en": "Fry the paste in the rest of the oil for 15 minutes over low heat, add the tamarind and sugar and cook until thick. This is the sambal."
+    },
+    {
+     "pt": "Sirva o arroz com o sambal, o camarão crocante, o amendoim, o pepino e o ovo.",
+     "en": "Serve the rice with the sambal, crispy shrimp, peanuts, cucumber and egg."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o sambal em fogo baixo até o óleo se separar: o sabor fica concentrado.",
+     "en": "Cook the sambal over low heat until the oil separates: the flavor concentrates."
+    },
+    {
+     "pt": "Sem pandan, o arroz ainda fica bom só com coco e gengibre.",
+     "en": "Without pandan, the rice is still good with just coconut and ginger."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Nasi lemak (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Nasi_lemak",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-curry-laksa",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 40,
+   "cookMinutes": 40,
+   "difficulty": "MEDIUM",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍜",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Curry laksa",
+    "en": "Curry laksa"
+   },
+   "description": {
+    "pt": "Sopa picante de curry com leite de coco, macarrão, frango, camarão e tofu.",
+    "en": "Spicy coconut curry noodle soup with chicken, shrimp and tofu."
+   },
+   "culturalContext": {
+    "pt": "O laksa é uma sopa de macarrão da cozinha peranakan, que mistura tradições chinesas e malaias, e tem muitas versões na Malásia e em Singapura. O curry laksa leva um caldo de leite de coco com pasta de pimenta e especiarias; já o asam laksa, de Penang, é azedo, à base de peixe e tamarindo.",
+    "en": "Laksa is a noodle soup from Peranakan cuisine, which blends Chinese and Malay traditions, and has many versions in Malaysia and Singapore. Curry laksa has a coconut milk broth with chili and spice paste; asam laksa, from Penang, is sour, based on fish and tamarind."
+   },
+   "ingredients": [
+    {
+     "id": "pimenta-seca-inteira",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "hidratada",
+      "en": "soaked"
+     }
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "galanga",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "capim-limao",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "talos",
+      "en": "stalks"
+     }
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "camarao-seco",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "caldo-de-galinha",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "peito-de-frango",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "tofu-firme",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "em cubos",
+      "en": "cubed"
+     }
+    },
+    {
+     "id": "camarao",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "limpo",
+      "en": "cleaned"
+     }
+    },
+    {
+     "id": "macarrao-de-arroz",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "broto-de-feijao",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "cozidos",
+      "en": "boiled"
+     }
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a pimenta seca hidratada, a cebola-roxa, o alho, o gengibre, a galanga, o capim-limão, a cúrcuma, o coentro em pó e o camarão seco até virar uma pasta.",
+     "en": "Blend the soaked dried chilies, shallots, garlic, ginger, galangal, lemongrass, turmeric, ground coriander and dried shrimp into a paste."
+    },
+    {
+     "pt": "Frite a pasta no óleo em fogo médio por 8 minutos.",
+     "en": "Fry the paste in the oil over medium heat for 8 minutes."
+    },
+    {
+     "pt": "Junte o caldo e o frango e cozinhe por 15 minutos. Retire o frango e desfie.",
+     "en": "Add the stock and chicken and simmer for 15 minutes. Remove the chicken and shred it."
+    },
+    {
+     "pt": "Acrescente o leite de coco, o açúcar, o sal, o tofu e o camarão e cozinhe por 5 minutos.",
+     "en": "Add the coconut milk, sugar, salt, tofu and shrimp and cook for 5 minutes."
+    },
+    {
+     "pt": "Coloque o macarrão cozido, o broto de feijão, o frango e o ovo nas tigelas, cubra com o caldo e finalize com hortelã.",
+     "en": "Place the cooked noodles, bean sprouts, chicken and egg in the bowls, cover with the broth and finish with mint."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Frite a pasta de temperos até o óleo se separar: é o que dá profundidade.",
+     "en": "Fry the spice paste until the oil separates: that's what gives depth."
+    },
+    {
+     "pt": "Monte as tigelas na hora, com o caldo fervendo.",
+     "en": "Assemble the bowls at the last minute, with boiling broth."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Laksa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Laksa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-roti-canai",
+   "category": "cafe-da-manha",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 20,
+   "difficulty": "HARD",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫓",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Roti canai com dhal",
+    "en": "Roti canai with dhal"
+   },
+   "description": {
+    "pt": "Pão achatado em camadas, esticado bem fino e dobrado, servido com curry de lentilha.",
+    "en": "Layered flatbread stretched very thin and folded, served with lentil curry."
+   },
+   "culturalContext": {
+    "pt": "O roti canai é o café da manhã das mamak, as barracas de comerciantes de origem indiana muçulmana na Malásia. A massa oleosa é girada no ar até ficar transparente, dobrada em camadas e assada na chapa, depois amassada com as mãos para soltar as folhas. Vem com dhal, um curry de lentilha.",
+    "en": "Roti canai is the breakfast of mamak, the stalls run by traders of Indian Muslim origin in Malaysia. The oily dough is spun in the air until translucent, folded into layers and cooked on a griddle, then scrunched by hand to release the layers. It comes with dhal, a lentil curry."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "leite-condensado",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "manteiga-de-garrafa",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "lentilha-vermelha",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 800,
+     "note": {
+      "pt": "para o dhal",
+      "en": "for the dhal"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "semente-de-mostarda",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o sal, o açúcar, o leite condensado e a água e sove por 10 minutos. Divida em 6 bolinhas, cubra com bastante manteiga clarificada e descanse por pelo menos 3 horas.",
+     "en": "Mix the flour, salt, sugar, condensed milk and water and knead for 10 minutes. Divide into 6 balls, coat with plenty of ghee and rest for at least 3 hours."
+    },
+    {
+     "pt": "Para o dhal, cozinhe a lentilha com a cúrcuma na água por 20 minutos. Frite a cebola, o alho, as sementes de mostarda e o cominho no óleo e junte à lentilha com o sal.",
+     "en": "For the dhal, cook the lentils with the turmeric in the water for 20 minutes. Fry the onion, garlic, mustard seeds and cumin in the oil and add to the lentils with the salt."
+    },
+    {
+     "pt": "Estique cada bolinha na bancada untada até ficar bem fina e transparente.",
+     "en": "Stretch each ball on the oiled counter until very thin and translucent."
+    },
+    {
+     "pt": "Dobre as bordas para o centro formando um quadrado e asse na chapa quente por 2 minutos de cada lado, até dourar.",
+     "en": "Fold the edges to the center to make a square and cook on a hot griddle for 2 minutes per side, until golden."
+    },
+    {
+     "pt": "Amasse o roti entre as mãos para soltar as camadas e sirva com o dhal.",
+     "en": "Scrunch the roti between your hands to release the layers and serve with the dhal."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a massa descansar bem untada por algumas horas: ela estica sem rasgar.",
+     "en": "Let the dough rest well oiled for a few hours: it stretches without tearing."
+    },
+    {
+     "pt": "Bata o roti com as mãos logo após sair da chapa para soltar as camadas.",
+     "en": "Scrunch the roti with your hands right off the griddle to release the layers."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Roti canai (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Roti%20canai",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-char-kway-teow",
+   "category": "comidas-de-rua",
+   "servings": 2,
+   "prepMinutes": 20,
+   "cookMinutes": 10,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍳",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Char kway teow",
+    "en": "Char kway teow"
+   },
+   "description": {
+    "pt": "Macarrão de arroz largo salteado em fogo altíssimo com camarão, linguiça chinesa, ovo e broto de feijão.",
+    "en": "Wide rice noodles stir-fried over blazing heat with shrimp, Chinese sausage, egg and bean sprouts."
+   },
+   "culturalContext": {
+    "pt": "O char kway teow é uma das comidas de rua mais famosas da Malásia, e a versão de Penang é a mais célebre. O macarrão de arroz largo é salteado no wok em fogo altíssimo, o que dá o sabor tostado chamado wok hei, o sopro do wok. Leva camarão, linguiça chinesa, ovo, broto de feijão e cebolinha.",
+    "en": "Char kway teow is one of Malaysia's most famous street foods, and the Penang version is the most celebrated. The wide rice noodles are stir-fried in a wok over blazing heat, which gives the smoky flavor called wok hei, the breath of the wok. It has shrimp, Chinese sausage, egg, bean sprouts and chives."
+   },
+   "ingredients": [
+    {
+     "id": "shoyu",
+     "unit": "ML",
+     "qty": 30,
+     "note": {
+      "pt": "15 ml claro e 15 ml escuro",
+      "en": "15 ml light and 15 ml dark"
+     }
+    },
+    {
+     "id": "molho-de-ostra",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "pimenta-dedo-de-moca",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "amassadas em pasta",
+      "en": "pounded into a paste"
+     }
+    },
+    {
+     "id": "camarao",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "limpo",
+      "en": "cleaned"
+     }
+    },
+    {
+     "id": "linguica-chinesa",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "fatiada",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "macarrao-de-arroz-largo",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "fresco ou hidratado",
+      "en": "fresh or soaked"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "broto-de-feijao",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture os dois shoyus com o molho de ostra e o açúcar.",
+     "en": "Mix both soy sauces with the oyster sauce and sugar."
+    },
+    {
+     "pt": "Aqueça bem o wok com o óleo, frite o alho e a pasta de pimenta por 30 segundos.",
+     "en": "Heat the wok well with the oil and fry the garlic and chili paste for 30 seconds."
+    },
+    {
+     "pt": "Junte o camarão e a linguiça fatiada e salteie por 1 minuto.",
+     "en": "Add the shrimp and sliced sausage and stir-fry for 1 minute."
+    },
+    {
+     "pt": "Acrescente o macarrão e o molho e salteie em fogo altíssimo por 2 minutos. Empurre para o lado, quebre os ovos e mexa até firmarem.",
+     "en": "Add the noodles and sauce and stir-fry over very high heat for 2 minutes. Push to one side, crack in the eggs and stir until set."
+    },
+    {
+     "pt": "Junte o broto de feijão e a cebolinha, salteie por 30 segundos e sirva.",
+     "en": "Add the bean sprouts and chives, stir-fry for 30 seconds and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Faça duas porções por vez, no máximo: o wok precisa ficar muito quente.",
+     "en": "Make two servings at a time at most: the wok must stay very hot."
+    },
+    {
+     "pt": "Solte o macarrão antes de saltear para não quebrar.",
+     "en": "Loosen the noodles before stir-frying so they don't break."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Char kway teow (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Char%20kway%20teow",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Penang",
+    "en": "Penang"
+   }
+  },
+  {
+   "id": "my-teh-tarik",
+   "category": "bebidas",
+   "servings": 2,
+   "prepMinutes": 5,
+   "cookMinutes": 5,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍵",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Teh tarik",
+    "en": "Teh tarik"
+   },
+   "description": {
+    "pt": "Chá preto forte com leite condensado, puxado de um copo para outro até formar espuma.",
+    "en": "Strong black tea with condensed milk, pulled from one cup to another until frothy."
+   },
+   "culturalContext": {
+    "pt": "Teh tarik quer dizer chá puxado. O chá forte com leite condensado é despejado de uma caneca para outra, de longe, várias vezes, o que esfria a bebida e forma uma espuma cremosa. É a bebida nacional informal da Malásia, servida nas barracas mamak, e há até competições de quem puxa o chá com mais estilo.",
+    "en": "Teh tarik means pulled tea. The strong tea with condensed milk is poured from one mug to another, from a height, several times, which cools the drink and creates a creamy froth. It is Malaysia's informal national drink, served at mamak stalls, and there are even competitions for pulling tea with the most style."
+   },
+   "ingredients": [
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "cha-preto",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "ou 4 sachês",
+      "en": "or 4 bags"
+     }
+    },
+    {
+     "id": "leite-condensado",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "leite-evaporado",
+     "unit": "ML",
+     "qty": 60
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva a água, junte o chá e deixe em infusão por 5 minutos, até ficar bem forte. Coe.",
+     "en": "Boil the water, add the tea and steep for 5 minutes, until very strong. Strain."
+    },
+    {
+     "pt": "Coloque o leite condensado e o leite evaporado numa caneca grande.",
+     "en": "Put the condensed milk and evaporated milk in a large mug."
+    },
+    {
+     "pt": "Despeje o chá quente sobre o leite.",
+     "en": "Pour the hot tea over the milk."
+    },
+    {
+     "pt": "Passe a bebida de uma caneca para outra, de uma altura cada vez maior, umas 6 vezes, até formar espuma.",
+     "en": "Pour the drink from one mug to another, from an increasing height, about 6 times, until frothy."
+    },
+    {
+     "pt": "Sirva em copos, com a espuma por cima.",
+     "en": "Serve in glasses, with the froth on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Comece puxando de perto e vá afastando as canecas aos poucos.",
+     "en": "Start pulling close and gradually move the mugs apart."
+    },
+    {
+     "pt": "Faça sobre a pia nas primeiras tentativas.",
+     "en": "Do it over the sink for your first attempts."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Teh tarik (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Teh%20tarik",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-ayam-percik",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 25,
+   "cookMinutes": 45,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Ayam percik",
+    "en": "Ayam percik (spiced coconut grilled chicken)"
+   },
+   "description": {
+    "pt": "Frango grelhado regado várias vezes com um molho espesso de leite de coco e especiarias.",
+    "en": "Grilled chicken basted many times with a thick spiced coconut sauce."
+   },
+   "culturalContext": {
+    "pt": "O ayam percik é associado ao estado de Kelantan, no nordeste da Malásia. Percik quer dizer respingar, pelo jeito de regar o frango com o molho enquanto ele grelha.",
+    "en": "Ayam percik is linked to the state of Kelantan in northeastern Malaysia. Percik means to splash, for the way the chicken is basted with sauce as it grills."
+   },
+   "ingredients": [
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "pimenta-seca-inteira",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "hidratadas",
+      "en": "soaked"
+     }
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "capim-limao",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "tamarindo",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "polpa",
+      "en": "pulp"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 1,
+     "optional": true
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a cebola roxa, o alho, o gengibre, a pimenta seca hidratada e a cúrcuma até virar uma pasta.",
+     "en": "Blend the shallots, garlic, ginger, soaked dried chillies and turmeric into a paste."
+    },
+    {
+     "pt": "Refogue a pasta no óleo por 5 minutos. Junte o leite de coco, o capim-limão amassado, o tamarindo, o açúcar e sal e cozinhe até engrossar, cerca de 15 minutos.",
+     "en": "Fry the paste in the oil for 5 minutes. Add the coconut milk, bruised lemongrass, tamarind, sugar and salt and cook until thick, about 15 minutes."
+    },
+    {
+     "pt": "Misture metade do molho ao frango e deixe marinando por 1 hora.",
+     "en": "Mix half the sauce with the chicken and marinate for 1 hour."
+    },
+    {
+     "pt": "Grelhe o frango por 25 a 30 minutos, virando e pincelando com o molho restante várias vezes.",
+     "en": "Grill the chicken for 25 to 30 minutes, turning and basting with the rest of the sauce several times."
+    },
+    {
+     "pt": "Sirva com arroz e pepino.",
+     "en": "Serve with rice and cucumber."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Reduza bem o molho antes de grelhar, para ele grudar no frango.",
+     "en": "Reduce the sauce well before grilling so it clings to the chicken."
+    },
+    {
+     "pt": "Grelhe em fogo médio: o molho com açúcar queima rápido.",
+     "en": "Grill over medium heat: the sugary sauce burns quickly."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ayam percik (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ayam%20percik",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Kelantan",
+    "en": "Kelantan"
+   }
+  },
+  {
+   "id": "my-apam-balik",
+   "category": "comidas-de-rua",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥞",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Apam balik",
+    "en": "Apam balik (peanut turnover pancake)"
+   },
+   "description": {
+    "pt": "Panqueca grossa e fofa dobrada ao meio com amendoim moído, açúcar e milho.",
+    "en": "Thick, fluffy pancake folded over ground peanuts, sugar and sweetcorn."
+   },
+   "culturalContext": {
+    "pt": "O apam balik é vendido em barracas de rua e nos mercados noturnos da Malásia, de Singapura e da Indonésia, onde é chamado de martabak manis. Pode ser grossa e macia ou fina e crocante.",
+    "en": "Apam balik is sold at street stalls and night markets in Malaysia, Singapore and Indonesia, where it is called martabak manis. It can be thick and soft or thin and crisp."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "40 g para a massa e 60 g para o recheio",
+      "en": "40 g for the batter and 60 g for the filling"
+     }
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "bicarbonato",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "amendoim-torrado",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "moído grosso",
+      "en": "coarsely ground"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "milho-cozido",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "em grãos",
+      "en": "kernels"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o açúcar, o fermento, o bicarbonato, o ovo e o leite até ficar liso. Descanse por 1 hora.",
+     "en": "Mix the flour, sugar, baking powder, baking soda, egg and milk until smooth. Rest for 1 hour."
+    },
+    {
+     "pt": "Misture o amendoim moído com o açúcar do recheio.",
+     "en": "Mix the ground peanuts with the filling sugar."
+    },
+    {
+     "pt": "Aqueça uma frigideira untada em fogo médio-baixo, despeje uma camada de massa e tampe até formar bolhas na superfície.",
+     "en": "Heat a greased pan over medium-low heat, pour in a layer of batter and cover until bubbles form on the surface."
+    },
+    {
+     "pt": "Espalhe manteiga, a mistura de amendoim e o milho, dobre ao meio e doure por mais 1 minuto.",
+     "en": "Spread with butter, the peanut mixture and the sweetcorn, fold in half and cook 1 more minute."
+    },
+    {
+     "pt": "Corte em fatias e sirva morna.",
+     "en": "Cut into slices and serve warm."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a massa descansar 1 hora: ela fica cheia de bolhas.",
+     "en": "Rest the batter for 1 hour: it fills with bubbles."
+    },
+    {
+     "pt": "Tampe a frigideira para o topo cozinhar com o vapor.",
+     "en": "Cover the pan so the top cooks in the steam."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Apam balik (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Apam%20balik",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-sambal-udang",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🦐",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sambal udang",
+    "en": "Sambal udang (prawn sambal)"
+   },
+   "description": {
+    "pt": "Camarões cozidos num sambal vermelho de pimenta seca, cebola, pasta de camarão e tamarindo.",
+    "en": "Prawns cooked in a red sambal of dried chilli, shallot, shrimp paste and tamarind."
+   },
+   "culturalContext": {
+    "pt": "O sambal, pasta de pimenta, é base da cozinha malaia, e o de camarão é um dos acompanhamentos clássicos do nasi lemak. O belacan, a pasta de camarão fermentada, dá profundidade ao molho.",
+    "en": "Sambal, chilli paste, is a foundation of Malay cooking, and prawn sambal is one of the classic sides for nasi lemak. Belacan, fermented shrimp paste, gives depth to the sauce."
+   },
+   "ingredients": [
+    {
+     "id": "pimenta-seca-inteira",
+     "unit": "UNIT",
+     "qty": 12
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pasta-de-camarao",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "tostada",
+      "en": "toasted"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "tamarindo",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "polpa",
+      "en": "pulp"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "camarao",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "limpos",
+      "en": "peeled"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Hidrate as pimentas secas em água quente e bata com a cebola roxa, o alho e a pasta de camarão tostada.",
+     "en": "Soak the dried chillies in hot water and blend with the shallots, garlic and toasted shrimp paste."
+    },
+    {
+     "pt": "Cozinhe a pasta no óleo em fogo médio por 10 a 12 minutos, mexendo, até escurecer e o óleo se separar.",
+     "en": "Fry the paste in the oil over medium heat for 10 to 12 minutes, stirring, until it darkens and the oil separates."
+    },
+    {
+     "pt": "Junte o tamarindo dissolvido na água, o açúcar e sal e cozinhe por 3 minutos.",
+     "en": "Add the tamarind dissolved in the water, the sugar and salt and cook for 3 minutes."
+    },
+    {
+     "pt": "Adicione os camarões e cozinhe por 3 a 4 minutos, até ficarem rosados. Sirva com arroz.",
+     "en": "Add the prawns and cook for 3 to 4 minutes, until pink. Serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe a pasta de pimenta até o óleo se separar: é o sinal de que está pronta.",
+     "en": "Cook the chilli paste until the oil separates: that's the sign it is ready."
+    },
+    {
+     "pt": "Toste o belacan antes para suavizar o cheiro forte.",
+     "en": "Toast the belacan first to mellow its strong smell."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sambal (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sambal",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-asam-pedas",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Asam pedas",
+    "en": "Asam pedas (sour and spicy fish)"
+   },
+   "description": {
+    "pt": "Peixe cozido num caldo vermelho, azedo e picante de tamarindo e pasta de pimenta, com quiabo e tomate.",
+    "en": "Fish cooked in a red, sour and spicy broth of tamarind and chilli paste, with okra and tomato."
+   },
+   "culturalContext": {
+    "pt": "O asam pedas, azedo e picante, é um prato malaio associado aos estados de Malaca e Johor, no sul da península. É servido com arroz branco.",
+    "en": "Asam pedas, sour and spicy, is a Malay dish linked to the states of Malacca and Johor in the south of the peninsula. It is served with white rice."
+   },
+   "ingredients": [
+    {
+     "id": "pimenta-seca-inteira",
+     "unit": "UNIT",
+     "qty": 10,
+     "note": {
+      "pt": "hidratadas",
+      "en": "soaked"
+     }
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "galanga",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "capim-limao",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "tamarindo",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 800
+    },
+    {
+     "id": "rapadura",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "quiabo",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "folha-de-limao-kaffir",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "em postas",
+      "en": "in steaks"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a pimenta seca hidratada, a cebola roxa, o alho, a galanga, a cúrcuma e o capim-limão até virar pasta.",
+     "en": "Blend the soaked dried chillies, shallots, garlic, galangal, turmeric and lemongrass into a paste."
+    },
+    {
+     "pt": "Frite a pasta no óleo por 10 minutos, até o óleo se separar.",
+     "en": "Fry the paste in the oil for 10 minutes, until the oil separates."
+    },
+    {
+     "pt": "Junte o tamarindo dissolvido na água, a rapadura e sal e ferva.",
+     "en": "Add the tamarind dissolved in the water, the palm sugar and salt and bring to a boil."
+    },
+    {
+     "pt": "Adicione o quiabo, o tomate e as folhas de kaffir e cozinhe por 5 minutos.",
+     "en": "Add the okra, tomato and kaffir lime leaves and cook for 5 minutes."
+    },
+    {
+     "pt": "Junte o peixe em postas e cozinhe por 8 minutos em fogo baixo. Sirva com arroz.",
+     "en": "Add the fish steaks and simmer for 8 minutes. Serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe a pasta de pimenta até o óleo se separar antes de juntar o líquido.",
+     "en": "Cook the chilli paste until the oil separates before adding liquid."
+    },
+    {
+     "pt": "Junte o peixe no fim para não desmanchar.",
+     "en": "Add the fish last so it doesn't fall apart."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Asam pedas (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Asam%20pedas",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Malaca e Johor",
+    "en": "Malacca and Johor"
+   }
+  },
+  {
+   "id": "my-cendol",
+   "category": "sobremesas",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍧",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Cendol",
+    "en": "Cendol (pandan coconut dessert)"
+   },
+   "description": {
+    "pt": "Sobremesa gelada de fiozinhos verdes de pandan, leite de coco, calda de açúcar de palmeira e feijão vermelho.",
+    "en": "Iced dessert of green pandan jelly strands, coconut milk, palm sugar syrup and red beans."
+   },
+   "culturalContext": {
+    "pt": "O cendol é a sobremesa do calor na Malásia, em Singapura e na Indonésia, vendida em barracas sobre gelo raspado. A calda escura é feita com gula melaka, o açúcar de palmeira de coqueiro de Malaca.",
+    "en": "Cendol is the hot-weather dessert of Malaysia, Singapore and Indonesia, sold from stalls over shaved ice. The dark syrup is made with gula melaka, coconut palm sugar from Malacca."
+   },
+   "ingredients": [
+    {
+     "id": "folha-de-pandan",
+     "unit": "UNIT",
+     "qty": 10
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 450
+    },
+    {
+     "id": "farinha-de-arroz",
+     "unit": "G",
+     "qty": 70
+    },
+    {
+     "id": "polvilho-doce",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 2
+    },
+    {
+     "id": "rapadura",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "ou gula melaka",
+      "en": "or gula melaka"
+     }
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "feijao-vermelho",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "cozido e adoçado",
+      "en": "cooked and sweetened"
+     }
+    },
+    {
+     "id": "gelo",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "raspado",
+      "en": "shaved"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata as folhas de pandan com a água e coe. Misture com a farinha de arroz, o polvilho e uma pitada de sal e cozinhe, mexendo, até virar uma massa translúcida.",
+     "en": "Blend the pandan leaves with the water and strain. Mix with the rice flour, tapioca starch and a pinch of salt and cook, stirring, until translucent."
+    },
+    {
+     "pt": "Pressione a massa quente por uma escumadeira ou peneira de furos grandes sobre uma tigela com água e gelo, formando fios.",
+     "en": "Press the hot batter through a skimmer or large-holed sieve into a bowl of ice water, forming strands."
+    },
+    {
+     "pt": "Ferva a rapadura com um pouco de água até virar calda.",
+     "en": "Boil the palm sugar with a little water into a syrup."
+    },
+    {
+     "pt": "Aqueça o leite de coco com o sal, sem ferver, e deixe esfriar.",
+     "en": "Warm the coconut milk with the salt, without boiling, and let cool."
+    },
+    {
+     "pt": "Monte com gelo raspado, os fios de cendol, o feijão vermelho, o leite de coco e a calda por cima.",
+     "en": "Assemble with shaved ice, cendol strands, red beans, coconut milk and syrup on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Passe a massa quente por uma escumadeira de furos grandes direto na água gelada.",
+     "en": "Push the hot batter through a large-holed skimmer straight into ice water."
+    },
+    {
+     "pt": "Sirva na hora, com muito gelo.",
+     "en": "Serve immediately, with plenty of ice."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cendol (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cendol",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-asam-laksa",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 40,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍜",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Asam laksa",
+    "en": "Asam laksa (Penang sour fish noodle soup)"
+   },
+   "description": {
+    "pt": "Sopa azeda e picante de peixe com tamarindo, servida com macarrão de arroz, abacaxi, pepino e hortelã.",
+    "en": "Sour, spicy fish soup with tamarind, served with rice noodles, pineapple, cucumber and mint."
+   },
+   "culturalContext": {
+    "pt": "O asam laksa é a laksa de Penang, no norte da Malásia, diferente da curry laksa com leite de coco. O caldo azedo é feito com peixe desfiado e tamarindo, e é finalizado com pasta de camarão adocicada.",
+    "en": "Asam laksa is the laksa of Penang in northern Malaysia, different from coconut-milk curry laksa. The sour broth is made with flaked fish and tamarind and finished with sweet shrimp paste."
+   },
+   "ingredients": [
+    {
+     "id": "sardinha",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "ou cavala",
+      "en": "or mackerel"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "pimenta-seca-inteira",
+     "unit": "UNIT",
+     "qty": 8
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "capim-limao",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "galanga",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "pasta-de-camarao",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "tamarindo",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "macarrao-de-arroz",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "grosso",
+      "en": "thick"
+     }
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "abacaxi",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o peixe na água por 10 minutos, retire, desfie e guarde o caldo.",
+     "en": "Poach the fish in the water for 10 minutes, remove, flake and keep the broth."
+    },
+    {
+     "pt": "Bata as pimentas secas, a cebola roxa, o capim-limão, a galanga e a pasta de camarão.",
+     "en": "Blend the dried chillies, shallots, lemongrass, galangal and shrimp paste."
+    },
+    {
+     "pt": "Junte a pasta ao caldo com o tamarindo dissolvido e o açúcar e cozinhe por 25 minutos. Volte o peixe.",
+     "en": "Add the paste to the broth with the dissolved tamarind and sugar and simmer for 25 minutes. Return the fish."
+    },
+    {
+     "pt": "Cozinhe o macarrão.",
+     "en": "Cook the noodles."
+    },
+    {
+     "pt": "Monte as tigelas com macarrão, caldo, pepino, abacaxi, cebola roxa, hortelã e pimenta.",
+     "en": "Assemble bowls with noodles, broth, cucumber, pineapple, shallot, mint and chilli."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Desfie bem o peixe e devolva ao caldo.",
+     "en": "Flake the fish well and return it to the broth."
+    },
+    {
+     "pt": "Os acompanhamentos crus são essenciais: não pule.",
+     "en": "The raw garnishes are essential: don't skip them."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Laksa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Laksa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Penang",
+    "en": "Penang"
+   }
+  },
+  {
+   "id": "my-roti-jala",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🕸️",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Roti jala",
+    "en": "Roti jala (Malaysian net pancakes)"
+   },
+   "description": {
+    "pt": "Panquecas rendadas de farinha, leite de coco e cúrcuma, dobradas e servidas com curry.",
+    "en": "Lacy pancakes of flour, coconut milk and turmeric, folded and served with curry."
+   },
+   "culturalContext": {
+    "pt": "Roti jala quer dizer pão de rede: a massa é despejada em fios cruzados, formando uma renda que lembra uma rede de pesca. É servida com curry de frango em festas malaias, como o Hari Raya.",
+    "en": "Roti jala means net bread: the batter is poured in crossing threads, forming a lace that recalls a fishing net. It is served with chicken curry at Malay celebrations such as Hari Raya."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a farinha, o leite de coco, a água, o ovo, a cúrcuma e o sal até ficar liso e coe.",
+     "en": "Whisk the flour, coconut milk, water, egg, turmeric and salt until smooth and strain."
+    },
+    {
+     "pt": "Aqueça uma frigideira levemente untada em fogo médio.",
+     "en": "Heat a lightly greased pan over medium heat."
+    },
+    {
+     "pt": "Coloque a massa num bico de furinhos e faça movimentos circulares formando uma renda.",
+     "en": "Put the batter into a holed nozzle and move in circles to form a lace."
+    },
+    {
+     "pt": "Cozinhe por 1 minuto, sem virar, até firmar.",
+     "en": "Cook for 1 minute, without flipping, until set."
+    },
+    {
+     "pt": "Dobre em triângulos ou enrole e sirva com curry.",
+     "en": "Fold into triangles or roll up and serve with curry."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use um bico de confeiteiro fino ou uma garrafa com furinhos.",
+     "en": "Use a fine piping tip or a bottle with small holes."
+    },
+    {
+     "pt": "Não deixe dourar: a roti jala fica clara e macia.",
+     "en": "Don't let it brown: roti jala stays pale and soft."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Roti jala (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Roti%20jala",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-mee-rebus",
+   "category": "massas",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍜",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Mee rebus",
+    "en": "Mee rebus (noodles in sweet potato gravy)"
+   },
+   "description": {
+    "pt": "Macarrão amarelo num molho espesso e adocicado de batata-doce, camarão e especiarias, com ovo e limão.",
+    "en": "Yellow noodles in a thick, sweetish gravy of sweet potato, shrimp and spices, with egg and lime."
+   },
+   "culturalContext": {
+    "pt": "O mee rebus, macarrão cozido, é vendido em barracas na Malásia e em Singapura. O molho grosso é engrossado com batata-doce amassada e coberto com ovo cozido, tofu frito e limão.",
+    "en": "Mee rebus, boiled noodles, is sold at stalls in Malaysia and Singapore. The thick gravy is thickened with mashed sweet potato and topped with boiled egg, fried tofu and lime."
+   },
+   "ingredients": [
+    {
+     "id": "batata-doce",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-seca-inteira",
+     "unit": "UNIT",
+     "qty": 5
+    },
+    {
+     "id": "camarao-seco",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "caldo-de-galinha",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "curry-em-po",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "shoyu",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "macarrao-de-trigo-com-ovo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "broto-de-feijao",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "cozidos",
+      "en": "hard-boiled"
+     }
+    },
+    {
+     "id": "tofu-firme",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "frito",
+      "en": "fried"
+     }
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a batata-doce e amasse.",
+     "en": "Boil the sweet potato and mash."
+    },
+    {
+     "pt": "Bata a cebola roxa, o alho, a pimenta seca, o camarão seco e o gengibre e frite no óleo até perfumar.",
+     "en": "Blend the shallots, garlic, dried chillies, dried shrimp and ginger and fry in oil until fragrant."
+    },
+    {
+     "pt": "Junte o caldo, a batata-doce, o curry, o açúcar e o shoyu e cozinhe por 15 minutos, até engrossar.",
+     "en": "Add the stock, sweet potato, curry powder, sugar and soy sauce and cook for 15 minutes, until thick."
+    },
+    {
+     "pt": "Cozinhe o macarrão e o broto de feijão rapidamente.",
+     "en": "Briefly cook the noodles and bean sprouts."
+    },
+    {
+     "pt": "Sirva o macarrão coberto com o molho, ovo cozido, tofu frito, cebolinha e limão.",
+     "en": "Serve the noodles topped with the gravy, boiled egg, fried tofu, spring onions and lime."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Amasse bem a batata-doce para o molho ficar liso.",
+     "en": "Mash the sweet potato well so the gravy is smooth."
+    },
+    {
+     "pt": "Os acompanhamentos dão frescor: não economize no limão.",
+     "en": "The garnishes add freshness: don't skimp on the lime."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Mee rebus (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Mee%20rebus",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-ayam-masak-merah",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 40,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Ayam masak merah",
+    "en": "Ayam masak merah (Malay red chicken)"
+   },
+   "description": {
+    "pt": "Frango frito e depois cozido num molho vermelho de pimenta seca, tomate e especiarias.",
+    "en": "Chicken fried and then simmered in a red sauce of dried chilli, tomato and spices."
+   },
+   "culturalContext": {
+    "pt": "Ayam masak merah quer dizer frango cozido em vermelho. É um prato malaio de festas, servido em casamentos e no Hari Raya, muitas vezes com nasi minyak.",
+    "en": "Ayam masak merah means chicken cooked red. It is a festive Malay dish, served at weddings and Hari Raya, often with nasi minyak."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "pimenta-seca-inteira",
+     "unit": "UNIT",
+     "qty": 10
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "anis-estrelado",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o frango com cúrcuma e sal e frite até dourar. Reserve.",
+     "en": "Season the chicken with turmeric and salt and fry until golden. Set aside."
+    },
+    {
+     "pt": "Bata as pimentas secas hidratadas, a cebola, o alho e o gengibre.",
+     "en": "Blend the soaked dried chillies, onion, garlic and ginger."
+    },
+    {
+     "pt": "Frite a canela, o cravo e o anis-estrelado, junte a pasta e frite até o óleo se separar.",
+     "en": "Fry the cinnamon, cloves and star anise, add the paste and fry until the oil separates."
+    },
+    {
+     "pt": "Adicione o tomate, o extrato, o açúcar e a água e cozinhe por 10 minutos. Junte o frango e o leite de coco.",
+     "en": "Add the tomato, paste, sugar and water and cook for 10 minutes. Add the chicken and coconut milk."
+    },
+    {
+     "pt": "Cozinhe por 15 minutos, até o molho engrossar, e sirva com arroz.",
+     "en": "Cook for 15 minutes, until the sauce thickens, and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Frite o frango antes para ganhar cor e firmeza.",
+     "en": "Fry the chicken first so it gains colour and firmness."
+    },
+    {
+     "pt": "Cozinhe a pasta de pimenta até o óleo se separar.",
+     "en": "Cook the chilli paste until the oil separates."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ayam masak merah (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ayam%20masak%20merah",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-bubur-cha-cha",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍠",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Bubur cha cha",
+    "en": "Bubur cha cha (coconut milk with sweet potato and taro)"
+   },
+   "description": {
+    "pt": "Sobremesa de leite de coco com cubos de batata-doce, inhame e pérolas de sagu, perfumada com pandan.",
+    "en": "Coconut milk dessert with cubes of sweet potato, taro and sago pearls, scented with pandan."
+   },
+   "culturalContext": {
+    "pt": "O bubur cha cha é uma sobremesa da comunidade peranakan, servida quente ou fria na Malásia e em Singapura, e muito feita no 15.º dia do Ano-Novo chinês.",
+    "en": "Bubur cha cha is a dessert of the Peranakan community, served hot or cold in Malaysia and Singapore, often made on the 15th day of Chinese New Year."
+   },
+   "ingredients": [
+    {
+     "id": "batata-doce",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "inhame",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "ou taro",
+      "en": "or taro"
+     }
+    },
+    {
+     "id": "sagu",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "folha-de-pandan",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a batata-doce e o inhame em cubos no vapor por 15 minutos.",
+     "en": "Steam the cubed sweet potato and taro for 15 minutes."
+    },
+    {
+     "pt": "Cozinhe o sagu em água fervendo até ficar transparente, escorra e lave.",
+     "en": "Cook the sago in boiling water until translucent, drain and rinse."
+    },
+    {
+     "pt": "Aqueça o leite de coco com a água, o açúcar, o pandan e o sal, sem ferver.",
+     "en": "Heat the coconut milk with the water, sugar, pandan and salt, without boiling."
+    },
+    {
+     "pt": "Junte a batata-doce, o inhame e o sagu.",
+     "en": "Add the sweet potato, taro and sago."
+    },
+    {
+     "pt": "Sirva quente ou gelado.",
+     "en": "Serve hot or chilled."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o sagu à parte e lave para tirar o amido.",
+     "en": "Cook the sago separately and rinse to remove starch."
+    },
+    {
+     "pt": "Cozinhe a batata-doce e o inhame só até ficarem macios.",
+     "en": "Cook the sweet potato and taro only until tender."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bubur cha cha (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bubur%20cha%20cha",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-sup-kambing",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 120,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Sup kambing",
+    "en": "Sup kambing (Malaysian mutton soup)"
+   },
+   "description": {
+    "pt": "Sopa de carneiro com especiarias, batata, cenoura e coentro, de influência indiana e malaia.",
+    "en": "Spiced mutton soup with potato, carrot and coriander, of Indian and Malay influence."
+   },
+   "culturalContext": {
+    "pt": "A sup kambing é vendida em barracas mamak, de muçulmanos de origem indiana, na Malásia, e comida à noite com pão.",
+    "en": "Sup kambing is sold at mamak stalls, run by Indian Muslims, in Malaysia, and eaten at night with bread."
+   },
+   "ingredients": [
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "anis-estrelado",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cardamomo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "com osso",
+      "en": "bone-in"
+     }
+    },
+    {
+     "id": "curry-em-po",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Frite a canela, o cravo, o anis-estrelado e o cardamomo no óleo com a cebola, o alho e o gengibre.",
+     "en": "Fry the cinnamon, cloves, star anise and cardamom in the oil with the onion, garlic and ginger."
+    },
+    {
+     "pt": "Junte a carne e o curry em pó e doure.",
+     "en": "Add the meat and curry powder and brown."
+    },
+    {
+     "pt": "Adicione a água e cozinhe por 1 hora e 30 minutos.",
+     "en": "Add the water and simmer for 1 hour 30 minutes."
+    },
+    {
+     "pt": "Junte a batata, a cenoura e o tomate e cozinhe por 20 minutos.",
+     "en": "Add the potato, carrot and tomato and cook for 20 minutes."
+    },
+    {
+     "pt": "Finalize com coentro e cebola frita.",
+     "en": "Finish with coriander and fried shallots."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe a carne até soltar do osso.",
+     "en": "Cook the meat until it falls off the bone."
+    },
+    {
+     "pt": "Sirva com pão e limão.",
+     "en": "Serve with bread and lime."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sup kambing (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sup%20kambing",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-murtabak",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥙",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Murtabak",
+    "en": "Murtabak (Malaysian stuffed pancake)"
+   },
+   "description": {
+    "pt": "Massa fininha esticada recheada com carne moída temperada, ovo e cebola, dobrada e frita na chapa.",
+    "en": "Thin stretched dough filled with spiced minced meat, egg and onion, folded and fried on a griddle."
+   },
+   "culturalContext": {
+    "pt": "O murtabak salgado é vendido nas barracas mamak e nos bazares de Ramadã da Malásia e de Singapura. É diferente do martabak manis, a panqueca doce indonésia.",
+    "en": "Savoury murtabak is sold at mamak stalls and Ramadan bazaars in Malaysia and Singapore. It differs from martabak manis, the Indonesian sweet pancake."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 170
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "ou cordeiro moído",
+      "en": "or minced lamb"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "curry-em-po",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça uma massa com a farinha, a água, o sal e o óleo e descanse por 1 hora.",
+     "en": "Make a dough with the flour, water, salt and oil and rest for 1 hour."
+    },
+    {
+     "pt": "Refogue a carne com a cebola, o alho e o curry até secar. Esfrie e misture com os ovos.",
+     "en": "Fry the meat with the onion, garlic and curry powder until dry. Cool and mix with the eggs."
+    },
+    {
+     "pt": "Estique uma bola de massa até ficar fina e coloque na chapa untada.",
+     "en": "Stretch a ball of dough thin and place on an oiled griddle."
+    },
+    {
+     "pt": "Espalhe o recheio no centro, dobre as bordas formando um quadrado e frite dos dois lados.",
+     "en": "Spread the filling in the centre, fold the edges into a square and fry both sides."
+    },
+    {
+     "pt": "Corte em quadrados e sirva com curry e cebola em conserva.",
+     "en": "Cut into squares and serve with curry and pickled onion."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Unte bem as mãos para esticar a massa.",
+     "en": "Oil your hands well to stretch the dough."
+    },
+    {
+     "pt": "Sirva com picles de cebola e curry.",
+     "en": "Serve with pickled onion and curry."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Murtabak (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Murtabak",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-ikan-bakar",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Ikan bakar",
+    "en": "Ikan bakar (Malaysian grilled fish)"
+   },
+   "description": {
+    "pt": "Peixe grelhado na brasa coberto com pasta de pimenta, cúrcuma e tamarindo, servido com molho de soja e limão.",
+    "en": "Fish grilled over coals covered in a paste of chilli, turmeric and tamarind, served with soy sauce and lime."
+   },
+   "culturalContext": {
+    "pt": "O ikan bakar, peixe grelhado, é vendido em barracas noturnas na Malásia e na Indonésia. O peixe é coberto com sambal e grelhado em folha de bananeira.",
+    "en": "Ikan bakar, grilled fish, is sold at night stalls in Malaysia and Indonesia. The fish is covered with sambal and grilled on banana leaf."
+   },
+   "ingredients": [
+    {
+     "id": "pimenta-seca-inteira",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "capim-limao",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tamarindo",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "inteiro ou em postas",
+      "en": "whole or steaks"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "shoyu",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata as pimentas, a cebola roxa, o alho, a cúrcuma, o capim-limão, o tamarindo, o açúcar e o sal.",
+     "en": "Blend the chillies, shallots, garlic, turmeric, lemongrass, tamarind, sugar and salt."
+    },
+    {
+     "pt": "Faça cortes no peixe e cubra com a pasta.",
+     "en": "Score the fish and cover with the paste."
+    },
+    {
+     "pt": "Coloque sobre folha de bananeira ou papel-alumínio untado.",
+     "en": "Place on banana leaf or oiled foil."
+    },
+    {
+     "pt": "Grelhe por 8 a 10 minutos de cada lado.",
+     "en": "Grill for 8 to 10 minutes per side."
+    },
+    {
+     "pt": "Sirva com shoyu misturado com pimenta, cebola roxa e limão.",
+     "en": "Serve with soy sauce mixed with chilli, shallot and lime."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Grelhe sobre folha de bananeira ou papel-alumínio untado para não grudar.",
+     "en": "Grill on banana leaf or oiled foil so it doesn't stick."
+    },
+    {
+     "pt": "Sirva com molho de soja com pimenta e cebola.",
+     "en": "Serve with soy sauce with chilli and onion."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ikan bakar (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ikan%20bakar",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-ayam-goreng-berempah",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Ayam goreng berempah",
+    "en": "Ayam goreng berempah (Malaysian spiced fried chicken)"
+   },
+   "description": {
+    "pt": "Frango marinado em especiarias, capim-limão, gengibre, cúrcuma e alho, frito com o tempero crocante por cima.",
+    "en": "Chicken marinated in spices, lemongrass, ginger, turmeric and garlic, fried with the crispy spice topping."
+   },
+   "culturalContext": {
+    "pt": "O ayam goreng berempah, frango frito com especiarias, é vendido nas barracas de nasi campur e nos bazares de Ramadã da Malásia. O tempero frito é servido por cima.",
+    "en": "Ayam goreng berempah, spiced fried chicken, is sold at Malaysia's nasi campur stalls and Ramadan bazaars. The fried spice paste is served on top."
+   },
+   "ingredients": [
+    {
+     "id": "capim-limao",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "talos",
+      "en": "stalks"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "galanga",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "cominho-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 800,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "folha-de-curry",
+     "unit": "G",
+     "qty": 3
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata o capim-limão, o gengibre, a galanga, o alho, a cebola, a cúrcuma, o coentro em pó, o cominho e o sal.",
+     "en": "Blend the lemongrass, ginger, galangal, garlic, onion, turmeric, ground coriander, cumin and salt."
+    },
+    {
+     "pt": "Marine o frango na pasta por 2 horas.",
+     "en": "Marinate the chicken in the paste for 2 hours."
+    },
+    {
+     "pt": "Frite o frango em óleo quente por 15 a 18 minutos, até dourar.",
+     "en": "Fry the chicken in hot oil for 15 to 18 minutes, until golden."
+    },
+    {
+     "pt": "Frite a pasta que sobrou com folhas de curry até ficar crocante.",
+     "en": "Fry the leftover paste with curry leaves until crisp."
+    },
+    {
+     "pt": "Sirva o frango coberto com o tempero crocante.",
+     "en": "Serve the chicken topped with the crispy spices."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine pelo menos 2 horas.",
+     "en": "Marinate for at least 2 hours."
+    },
+    {
+     "pt": "Frite o tempero que sobra até crocante.",
+     "en": "Fry the leftover paste until crisp."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Malaysian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Malaysian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-mee-goreng-mamak",
+   "category": "comidas-de-rua",
+   "servings": 2,
+   "prepMinutes": 15,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍜",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Mee goreng mamak",
+    "en": "Mee goreng mamak (Malaysian mamak fried noodles)"
+   },
+   "description": {
+    "pt": "Macarrão amarelo salteado com tofu, batata, camarão, ovo, acelga e molho de tomate picante, no estilo dos restaurantes mamak.",
+    "en": "Yellow noodles stir-fried with tofu, potato, prawns, egg, greens and spicy tomato sauce, in mamak restaurant style."
+   },
+   "culturalContext": {
+    "pt": "O mee goreng mamak é feito nos restaurantes mamak, de muçulmanos de origem indiana, abertos dia e noite na Malásia. A batata cozida esmagada engrossa o molho.",
+    "en": "Mee goreng mamak is made at mamak restaurants, run by Muslims of Indian origin, open day and night in Malaysia. Mashed boiled potato thickens the sauce."
+   },
+   "ingredients": [
+    {
+     "id": "ketchup",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "molho-de-pimenta-doce",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "shoyu",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "kecap-manis",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "camarao",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "tofu-firme",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "cozida",
+      "en": "boiled"
+     }
+    },
+    {
+     "id": "macarrao-de-trigo-com-ovo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "acelga",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "broto-de-feijao",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o ketchup, o molho de pimenta, o shoyu e o kecap manis.",
+     "en": "Mix the ketchup, chilli sauce, soy sauce and kecap manis."
+    },
+    {
+     "pt": "Salteie o alho, o camarão e o tofu no óleo.",
+     "en": "Stir-fry the garlic, prawns and tofu in the oil."
+    },
+    {
+     "pt": "Junte a batata cozida em cubos, amassando um pouco, e o macarrão.",
+     "en": "Add the cubed boiled potato, mashing slightly, and the noodles."
+    },
+    {
+     "pt": "Adicione o molho e a acelga e salteie; abra espaço e mexa o ovo.",
+     "en": "Add the sauce and the greens and stir-fry; push aside and scramble the egg."
+    },
+    {
+     "pt": "Misture tudo, junte o broto de feijão e sirva com limão.",
+     "en": "Toss everything, add the bean sprouts and serve with lime."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Wok bem quente e tudo cortado antes.",
+     "en": "Very hot wok and everything cut beforehand."
+    },
+    {
+     "pt": "Esprema limão na hora.",
+     "en": "Squeeze lime at the last moment."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Mee goreng (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Mee%20goreng",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-kuih-seri-muka",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 30,
+   "cookMinutes": 50,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🟩",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Kuih seri muka",
+    "en": "Kuih seri muka (Malaysian pandan custard on glutinous rice)"
+   },
+   "description": {
+    "pt": "Doce em duas camadas: arroz glutinoso cozido no leite de coco embaixo e creme verde de pandan com ovos por cima.",
+    "en": "Two-layer sweet: glutinous rice cooked in coconut milk on the bottom and green pandan egg custard on top."
+   },
+   "culturalContext": {
+    "pt": "O kuih seri muka é um dos kuih mais conhecidos da Malásia, de tradição nyonya e malaia. Seri muka quer dizer rosto radiante, pela superfície lisa e brilhante do creme.",
+    "en": "Kuih seri muka is one of Malaysia's best-known kuih, of Nyonya and Malay tradition. Seri muka means radiant face, for the custard's smooth, shiny surface."
+   },
+   "ingredients": [
+    {
+     "id": "arroz-glutinoso",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 600,
+     "note": {
+      "pt": "200 ml no arroz e 400 ml no creme",
+      "en": "200 ml in the rice and 400 ml in the custard"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 2
+    },
+    {
+     "id": "folha-de-pandan",
+     "unit": "UNIT",
+     "qty": 8
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 40
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Deixe o arroz de molho por 4 horas e cozinhe no vapor com o leite de coco e o sal por 20 minutos.",
+     "en": "Soak the rice for 4 hours and steam with the coconut milk and salt for 20 minutes."
+    },
+    {
+     "pt": "Aperte o arroz numa forma e cozinhe no vapor por mais 10 minutos.",
+     "en": "Press the rice into a tin and steam 10 more minutes."
+    },
+    {
+     "pt": "Bata a folha de pandan com o leite de coco e coe. Misture com os ovos, o açúcar e a farinha.",
+     "en": "Blend the pandan leaf with the coconut milk and strain. Mix with the eggs, sugar and flour."
+    },
+    {
+     "pt": "Aqueça o creme mexendo até engrossar levemente e despeje sobre o arroz.",
+     "en": "Heat the custard, stirring, until slightly thick and pour over the rice."
+    },
+    {
+     "pt": "Cozinhe no vapor em fogo baixo por 25 minutos, esfrie bem e corte.",
+     "en": "Steam on low heat for 25 minutes, cool well and cut."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Aperte bem o arroz para a camada ficar firme.",
+     "en": "Press the rice well so the layer is firm."
+    },
+    {
+     "pt": "Cozinhe o creme em fogo baixo para não fazer bolhas.",
+     "en": "Cook the custard on low heat so it doesn't bubble."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Seri muka (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Seri%20muka",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-otak-otak",
+   "category": "entradas",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Otak-otak",
+    "en": "Otak-otak (Malaysian grilled fish cake)"
+   },
+   "description": {
+    "pt": "Pasta de peixe com leite de coco, ovo e especiarias, embrulhada em folha e grelhada.",
+    "en": "Fish paste with coconut milk, egg and spices, wrapped in a leaf and grilled."
+   },
+   "culturalContext": {
+    "pt": "O otak-otak é um petisco da Malásia, de Singapura e da Indonésia. A versão de Muar, no sul da Malásia, é picante e alaranjada, embrulhada em folha de coqueiro ou bananeira.",
+    "en": "Otak-otak is a snack of Malaysia, Singapore and Indonesia. The Muar version, in southern Malaysia, is spicy and orange, wrapped in coconut or banana leaf."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "capim-limao",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "talo",
+      "en": "stalk"
+     }
+    },
+    {
+     "id": "galanga",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "pimenta-seca-inteira",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "curry-em-po",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a cebola, o alho, o capim-limão, a galanga, a pimenta, a cúrcuma e o curry.",
+     "en": "Blend the onion, garlic, lemongrass, galangal, chilli, turmeric and curry."
+    },
+    {
+     "pt": "Bata o peixe com a pasta, o leite de coco, o ovo, o açúcar e o sal até ficar elástico.",
+     "en": "Blend the fish with the paste, coconut milk, egg, sugar and salt until springy."
+    },
+    {
+     "pt": "Coloque porções em retângulos de papel-alumínio ou folha e feche.",
+     "en": "Put portions on rectangles of foil or leaf and close."
+    },
+    {
+     "pt": "Grelhe numa frigideira ou chapa por 6 a 8 minutos de cada lado.",
+     "en": "Grill in a pan or griddle for 6 to 8 minutes per side."
+    },
+    {
+     "pt": "Sirva quente.",
+     "en": "Serve hot."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Sem folha de bananeira, use papel-alumínio.",
+     "en": "Without banana leaf, use foil."
+    },
+    {
+     "pt": "Bata o peixe até ficar elástico.",
+     "en": "Blend the fish until springy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Otak-otak (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Otak-otak",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-sayur-lodeh",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥥",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sayur lodeh",
+    "en": "Sayur lodeh (vegetables in coconut curry)"
+   },
+   "description": {
+    "pt": "Legumes variados cozidos num curry leve de leite de coco com cúrcuma, capim-limão e tofu.",
+    "en": "Mixed vegetables cooked in a light coconut milk curry with turmeric, lemongrass and tofu."
+   },
+   "culturalContext": {
+    "pt": "O sayur lodeh é comido na Malásia, em Singapura e na Indonésia, de origem javanesa. Na Malásia é servido com lontong, bolinhos de arroz prensado, no Hari Raya.",
+    "en": "Sayur lodeh is eaten in Malaysia, Singapore and Indonesia, of Javanese origin. In Malaysia it's served with lontong, pressed rice cakes, at Hari Raya."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "galanga",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "camarao-seco",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "capim-limao",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "talo",
+      "en": "stalk"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "feijao-vagem",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "berinjela",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tofu-firme",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a cebola, o alho, a pimenta, a cúrcuma, a galanga e o camarão seco.",
+     "en": "Blend the onion, garlic, chilli, turmeric, galangal and dried shrimp."
+    },
+    {
+     "pt": "Refogue a pasta no óleo com o capim-limão.",
+     "en": "Fry the paste in the oil with the lemongrass."
+    },
+    {
+     "pt": "Junte a água e a cenoura e cozinhe por 5 minutos.",
+     "en": "Add the water and carrot and cook for 5 minutes."
+    },
+    {
+     "pt": "Adicione o repolho, a vagem, a berinjela, o tofu e o leite de coco e cozinhe por 10 minutos.",
+     "en": "Add the cabbage, green beans, eggplant, tofu and coconut milk and cook for 10 minutes."
+    },
+    {
+     "pt": "Acerte o sal e sirva com arroz.",
+     "en": "Season and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte os legumes mais duros primeiro.",
+     "en": "Add the harder vegetables first."
+    },
+    {
+     "pt": "Não deixe o leite de coco ferver forte.",
+     "en": "Don't let the coconut milk boil hard."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sayur lodeh (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sayur%20lodeh",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-ais-kacang",
+   "category": "sobremesas",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍧",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Ais kacang",
+    "en": "Ais kacang (Malaysian shaved ice dessert)"
+   },
+   "description": {
+    "pt": "Gelo raspado coberto com feijão-vermelho, milho, gelatina, xarope de rosas, leite condensado e açúcar de palma.",
+    "en": "Shaved ice topped with red beans, sweetcorn, jelly, rose syrup, condensed milk and palm sugar."
+   },
+   "culturalContext": {
+    "pt": "O ais kacang, ou ABC (air batu campur), é a sobremesa gelada dos hawkers da Malásia e de Singapura. Kacang quer dizer feijão, o ingrediente que vai embaixo.",
+    "en": "Ais kacang, or ABC (air batu campur), is the iced dessert of Malaysian and Singaporean hawkers. Kacang means bean, the ingredient at the bottom."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-vermelho",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "50 g no feijão e 100 g no xarope",
+      "en": "50 g in the beans and 100 g in the syrup"
+     }
+    },
+    {
+     "id": "gelatina-em-po",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "milho-cozido",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "gelo",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "raspado",
+      "en": "shaved"
+     }
+    },
+    {
+     "id": "agua-de-rosas",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "acucar-mascavo",
+     "unit": "G",
+     "qty": 60,
+     "note": {
+      "pt": "ou açúcar de palma",
+      "en": "or palm sugar"
+     }
+    },
+    {
+     "id": "leite-condensado",
+     "unit": "ML",
+     "qty": 100
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o feijão-vermelho com açúcar até ficar macio e esfrie.",
+     "en": "Cook the red beans with sugar until soft and cool."
+    },
+    {
+     "pt": "Faça uma gelatina, corte em cubinhos.",
+     "en": "Make a jelly and cut into small cubes."
+    },
+    {
+     "pt": "Coloque o feijão, o milho e a gelatina no fundo de tigelas.",
+     "en": "Put the beans, corn and jelly in the bottom of bowls."
+    },
+    {
+     "pt": "Cubra com gelo raspado em monte.",
+     "en": "Cover with a mound of shaved ice."
+    },
+    {
+     "pt": "Regue com xarope de rosas, açúcar de palma derretido e leite condensado.",
+     "en": "Drizzle with rose syrup, melted palm sugar and condensed milk."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Monte rápido para o gelo não derreter.",
+     "en": "Assemble fast so the ice doesn't melt."
+    },
+    {
+     "pt": "Sirva na hora.",
+     "en": "Serve at once."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ais kacang (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ais%20kacang",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-ayam-masak-kicap",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 35,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Ayam masak kicap",
+    "en": "Ayam masak kicap (Malaysian soy sauce chicken)"
+   },
+   "description": {
+    "pt": "Frango frito cozido num molho de shoyu doce com cebola, alho, gengibre, canela e anis-estrelado.",
+    "en": "Fried chicken simmered in a sweet soy sauce with onion, garlic, ginger, cinnamon and star anise."
+   },
+   "culturalContext": {
+    "pt": "O ayam masak kicap, frango no shoyu, é comida de casa malaia, muito servida a crianças por não ser picante. É servido com arroz branco.",
+    "en": "Ayam masak kicap, soy sauce chicken, is Malay home food, often served to children as it isn't spicy. It's served with white rice."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "anis-estrelado",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "kecap-manis",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "shoyu",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o frango com cúrcuma e sal e frite até dourar.",
+     "en": "Season the chicken with turmeric and salt and fry until golden."
+    },
+    {
+     "pt": "Refogue a cebola, o alho e o gengibre com a canela e o anis-estrelado.",
+     "en": "Sauté the onion, garlic and ginger with the cinnamon and star anise."
+    },
+    {
+     "pt": "Junte o kecap manis, o shoyu e a água.",
+     "en": "Add the kecap manis, soy sauce and water."
+    },
+    {
+     "pt": "Adicione o frango e cozinhe por 20 minutos, até o molho reduzir.",
+     "en": "Add the chicken and cook for 20 minutes, until the sauce reduces."
+    },
+    {
+     "pt": "Junte a cebola em rodelas e o tomate e sirva com arroz.",
+     "en": "Add the onion rings and tomato and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Frite o frango antes para dourar.",
+     "en": "Fry the chicken first to brown it."
+    },
+    {
+     "pt": "Reduza o molho até ficar brilhante.",
+     "en": "Reduce the sauce until glossy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Malaysian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Malaysian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "my-kerabu-mangga",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥭",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kerabu mangga",
+    "en": "Kerabu mangga (Malaysian green mango salad)"
+   },
+   "description": {
+    "pt": "Salada de manga verde em tiras com cebola roxa, pimenta, camarão seco, limão, molho de peixe e amendoim.",
+    "en": "Salad of green mango strips with red onion, chilli, dried shrimp, lime, fish sauce and peanuts."
+   },
+   "culturalContext": {
+    "pt": "O kerabu mangga é uma salada malaia azeda, doce e picante, servida como acompanhamento de peixe frito e arroz. Kerabu é a família de saladas malaias.",
+    "en": "Kerabu mangga is a sour, sweet and spicy Malay salad, served alongside fried fish and rice. Kerabu is the family of Malay salads."
+   },
+   "ingredients": [
+    {
+     "id": "manga",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "verdes",
+      "en": "green"
+     }
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "camarao-seco",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "amendoim-torrado",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Descasque a manga verde e corte em tiras finas.",
+     "en": "Peel the green mango and cut into thin strips."
+    },
+    {
+     "pt": "Junte a cebola roxa fatiada, a pimenta e o camarão seco tostado e picado.",
+     "en": "Add the sliced red onion, chilli and toasted chopped dried shrimp."
+    },
+    {
+     "pt": "Misture o suco de limão, o molho de peixe e o açúcar.",
+     "en": "Mix the lime juice, fish sauce and sugar."
+    },
+    {
+     "pt": "Tempere a salada.",
+     "en": "Dress the salad."
+    },
+    {
+     "pt": "Cubra com amendoim torrado e coentro.",
+     "en": "Top with roasted peanuts and coriander."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use manga bem verde e firme.",
+     "en": "Use very green, firm mango."
+    },
+    {
+     "pt": "Tempere na hora de servir.",
+     "en": "Dress at serving time."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kerabu (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kerabu",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

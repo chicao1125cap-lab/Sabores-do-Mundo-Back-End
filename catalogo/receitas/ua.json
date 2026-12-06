@@ -1,0 +1,3346 @@
+{
+ "country": "UA",
+ "recipes": [
+  {
+   "id": "ua-borscht",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 100,
+   "difficulty": "MEDIUM",
+   "popularity": 80,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Borscht ucraniano (борщ)",
+    "en": "Ukrainian borscht (борщ)"
+   },
+   "description": {
+    "pt": "Sopa vermelha de beterraba com carne, repolho e batata, servida com creme azedo e endro.",
+    "en": "Red beet soup with beef, cabbage and potato, served with sour cream and dill."
+   },
+   "culturalContext": {
+    "pt": "O borscht descende de uma sopa antiga feita com a planta conhecida como hogweed em conserva, que deu nome ao prato. A versão vermelha, de beterraba, provavelmente surgiu no território da atual Ucrânia: a primeira menção conhecida a uma sopa chamada borscht está no diário de um viajante que passou por Kiev em 1584. A posse do prato é disputada: Rússia, Polônia, Lituânia e comunidades judaicas askenazitas também o reivindicam. Em 2022, a UNESCO incluiu a cultura de preparo do borscht ucraniano na lista de patrimônio imaterial que precisa de salvaguarda urgente e declarou que a inscrição não implica exclusividade nem propriedade.",
+    "en": "Borscht descends from an old soup made with pickled hogweed, the plant that gave the dish its name. The red beet version probably arose in what is now Ukraine: the first known mention of a soup called borscht is in the diary of a traveler who passed through Kyiv in 1584. Ownership of the dish is disputed: Russia, Poland, Lithuania and Ashkenazi Jewish communities also claim it. In 2022 UNESCO added the culture of Ukrainian borscht cooking to its list of intangible heritage in need of urgent safeguarding and stated that the inscription implies neither exclusivity nor ownership."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "beterraba",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "médias, ralada grossa",
+      "en": "medium, coarsely grated"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "ralada grossa",
+      "en": "coarsely grated"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "em cubos",
+      "en": "diced"
+     }
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "fatiado fino",
+      "en": "thinly sliced"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes, amassados",
+      "en": "cloves, crushed"
+     }
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "para servir",
+      "en": "to serve"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "PINCH",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cubra a carne com a água, junte o louro e cozinhe em fogo baixo por 1 hora, retirando a espuma que subir.",
+     "en": "Cover the beef with the water, add the bay leaf and simmer over low heat for 1 hour, skimming off any foam."
+    },
+    {
+     "pt": "Refogue a cebola no óleo por 3 minutos. Junte a cenoura e a beterraba ralada e refogue por 5 minutos.",
+     "en": "Sauté the onion in the oil for 3 minutes. Add the carrot and grated beet and sauté for 5 minutes."
+    },
+    {
+     "pt": "Acrescente o extrato de tomate e o vinagre e cozinhe por mais 5 minutos, até o refogado ficar bem vermelho.",
+     "en": "Add the tomato paste and vinegar and cook for 5 more minutes, until the sauté is deep red."
+    },
+    {
+     "pt": "Junte a batata ao caldo com a carne e cozinhe por 10 minutos. Acrescente o repolho e cozinhe por mais 10.",
+     "en": "Add the potato to the broth with the beef and cook for 10 minutes. Add the cabbage and cook for 10 more."
+    },
+    {
+     "pt": "Junte o refogado de beterraba à panela, tempere com sal e pimenta e cozinhe por 10 a 15 minutos.",
+     "en": "Add the beet sauté to the pot, season with salt and pepper and cook for 10 to 15 minutes."
+    },
+    {
+     "pt": "Desligue, acrescente o alho e metade do endro e deixe descansar por 15 minutos, tampada.",
+     "en": "Turn off the heat, add the garlic and half the dill and let rest covered for 15 minutes."
+    },
+    {
+     "pt": "Sirva com uma colherada de creme azedo e o restante do endro.",
+     "en": "Serve with a spoonful of sour cream and the rest of the dill."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "O vinagre no refogado de beterraba mantém a cor vermelha viva.",
+     "en": "The vinegar in the beet sauté keeps the red color bright."
+    },
+    {
+     "pt": "O borscht fica melhor no dia seguinte, depois de descansar na geladeira.",
+     "en": "Borscht is better the next day, after resting in the fridge."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/ua-borscht.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Borscht (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Borscht",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "ua-syrnyky",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥞",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Syrnyky (сирники)",
+    "en": "Syrnyky (сирники)"
+   },
+   "description": {
+    "pt": "Panquequinhas grossas de queijo fresco tipo ricota, douradas e servidas com creme azedo.",
+    "en": "Thick little pancakes of ricotta-style fresh cheese, browned and served with sour cream."
+   },
+   "culturalContext": {
+    "pt": "Os syrnyky são panquecas de queijo fresco (syr) comuns no café da manhã na Ucrânia e em países vizinhos. A massa é quase só queijo, com um pouco de ovo, farinha e açúcar. São servidos com smetana, geleia, mel ou frutas.",
+    "en": "Syrnyky are fresh cheese (syr) pancakes common at breakfast in Ukraine and neighboring countries. The batter is almost all cheese, with a little egg, flour and sugar. They are served with smetana, jam, honey or fruit."
+   },
+   "ingredients": [
+    {
+     "id": "twarog-ou-ricota",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "bem escorrida",
+      "en": "well drained"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 3
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 80,
+     "note": {
+      "pt": "mais um pouco para empanar",
+      "en": "plus a little for dusting"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "para servir",
+      "en": "to serve"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Amasse o queijo com um garfo até ficar homogêneo.",
+     "en": "Mash the cheese with a fork until even."
+    },
+    {
+     "pt": "Junte os ovos, o açúcar, o sal, a baunilha e a farinha e misture até formar uma massa macia.",
+     "en": "Add the eggs, sugar, salt, vanilla and flour and mix into a soft dough."
+    },
+    {
+     "pt": "Modele discos de 6 cm e 1,5 cm de altura e passe-os levemente na farinha.",
+     "en": "Shape 6 cm discs 1.5 cm thick and dust them lightly with flour."
+    },
+    {
+     "pt": "Doure no óleo em fogo médio-baixo por 3 a 4 minutos de cada lado.",
+     "en": "Brown in the oil over medium-low heat for 3 to 4 minutes per side."
+    },
+    {
+     "pt": "Sirva quentes com creme azedo.",
+     "en": "Serve hot with sour cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esprema bem o queijo num pano: massa úmida demais desmancha.",
+     "en": "Squeeze the cheese well in a cloth: too-wet batter falls apart."
+    },
+    {
+     "pt": "Doure em fogo médio-baixo para cozinharem por dentro.",
+     "en": "Brown over medium-low heat so they cook through."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/ua-syrnyky.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Syrniki (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Syrniki",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "ua-varenyky",
+   "category": "massas",
+   "servings": 6,
+   "prepMinutes": 60,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Varenyky",
+    "en": "Varenyky"
+   },
+   "description": {
+    "pt": "Pastéis cozidos de massa fina recheados com purê de batata e cebola, servidos com creme azedo.",
+    "en": "Boiled dumplings of thin dough filled with mashed potato and onion, served with sour cream."
+   },
+   "culturalContext": {
+    "pt": "Os varenyky são um dos pratos nacionais da Ucrânia: pastéis de massa cozidos em água, com recheios que vão de batata e queijo fresco a cereja e repolho. Fazem parte da Sviata Vecheria, a ceia da véspera de Natal, e são servidos com creme azedo e cebola dourada.",
+    "en": "Varenyky are one of Ukraine's national dishes: dough dumplings boiled in water, with fillings ranging from potato and farmer's cheese to cherries and cabbage. They are part of Sviata Vecheria, the Christmas Eve supper, and are served with sour cream and golden onions."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 180,
+     "note": {
+      "pt": "morna",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "para servir",
+      "en": "to serve"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o ovo, a água morna, o óleo e o sal e sove até ficar lisa. Descanse coberta por 30 minutos.",
+     "en": "Mix the flour, egg, warm water, oil and salt and knead until smooth. Rest covered for 30 minutes."
+    },
+    {
+     "pt": "Cozinhe e amasse a batata. Doure a cebola na manteiga e misture metade ao purê, com sal e pimenta.",
+     "en": "Boil and mash the potatoes. Brown the onion in the butter and mix half into the mash, with salt and pepper."
+    },
+    {
+     "pt": "Abra a massa fina, corte discos de 7 cm, coloque uma colherada de recheio e feche em meia-lua, apertando bem as bordas.",
+     "en": "Roll the dough thin, cut 7 cm rounds, add a spoonful of filling and fold into half-moons, pressing the edges well."
+    },
+    {
+     "pt": "Cozinhe em água fervente salgada até subirem à superfície e mais 2 minutos.",
+     "en": "Cook in salted boiling water until they float, plus 2 more minutes."
+    },
+    {
+     "pt": "Escorra e sirva com o resto da cebola dourada e o creme azedo.",
+     "en": "Drain and serve with the rest of the golden onions and the sour cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Feche bem as bordas, apertando para tirar o ar: assim não abrem na fervura.",
+     "en": "Seal the edges well, pressing out the air: that way they don't open while boiling."
+    },
+    {
+     "pt": "Cozinhe poucos de cada vez e mexa para não grudarem no fundo.",
+     "en": "Cook a few at a time and stir so they don't stick to the bottom."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Varenyky (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Varenyky",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ua-chicken-kyiv",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 40,
+   "cookMinutes": 25,
+   "difficulty": "HARD",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kotleta po-kyivsky (frango à Kiev)",
+    "en": "Kotleta po-kyivsky (chicken Kyiv)"
+   },
+   "description": {
+    "pt": "Peito de frango empanado e frito, recheado com manteiga de ervas que escorre ao cortar.",
+    "en": "Breaded fried chicken breast filled with herb butter that flows out when cut."
+   },
+   "culturalContext": {
+    "pt": "O frango à Kiev ficou famoso como prato de restaurante na antiga União Soviética e no exterior, e é associado à capital ucraniana, mas sua origem exata é disputada: há versões que a ligam à cozinha francesa do século XIX e a restaurantes de Kiev no começo do século XX. A manteiga de ervas no centro é a marca do prato.",
+    "en": "Chicken Kyiv became famous as a restaurant dish in the former Soviet Union and abroad and is associated with the Ukrainian capital, but its exact origin is disputed: some accounts link it to 19th-century French cuisine and others to Kyiv restaurants in the early 20th century. The herb butter in the center is the dish's hallmark."
+   },
+   "ingredients": [
+    {
+     "id": "peito-de-frango",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "4 peitos",
+      "en": "4 breasts"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "amolecida",
+      "en": "softened"
+     }
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes, amassados",
+      "en": "cloves, crushed"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 800,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a manteiga amolecida com o endro, o alho e uma pitada de sal, forme 4 cilindros e congele por 30 minutos.",
+     "en": "Mix the softened butter with the dill, garlic and a pinch of salt, shape 4 logs and freeze for 30 minutes."
+    },
+    {
+     "pt": "Abra os peitos em borboleta e bata até ficarem finos, sem rasgar. Tempere com sal e pimenta.",
+     "en": "Butterfly the breasts and pound them thin without tearing. Season with salt and pepper."
+    },
+    {
+     "pt": "Coloque um cilindro de manteiga em cada peito e enrole bem, dobrando as pontas para dentro.",
+     "en": "Place a butter log on each breast and roll tightly, tucking in the ends."
+    },
+    {
+     "pt": "Passe na farinha, no ovo e na farinha de rosca e repita ovo e farinha de rosca. Leve à geladeira por 20 minutos.",
+     "en": "Dredge in flour, egg and breadcrumbs and repeat egg and breadcrumbs. Refrigerate for 20 minutes."
+    },
+    {
+     "pt": "Frite em óleo a 170 °C por 5 minutos e termine no forno a 190 °C por 12 a 15 minutos.",
+     "en": "Fry in oil at 170 °C for 5 minutes and finish in the oven at 190 °C for 12 to 15 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Congele os cilindros de manteiga: eles derretem devagar e não vazam na fritura.",
+     "en": "Freeze the butter logs: they melt slowly and don't leak when frying."
+    },
+    {
+     "pt": "Feche bem o frango em volta da manteiga e empane duas vezes.",
+     "en": "Seal the chicken well around the butter and bread it twice."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chicken Kiev (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Chicken%20Kiev",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Kiev",
+    "en": "Kyiv"
+   }
+  },
+  {
+   "id": "ua-uzvar",
+   "category": "bebidas",
+   "servings": 8,
+   "prepMinutes": 5,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍵",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Uzvar",
+    "en": "Uzvar"
+   },
+   "description": {
+    "pt": "Bebida de frutas secas defumadas fervidas em água e adoçadas com mel.",
+    "en": "Drink of smoked dried fruit simmered in water and sweetened with honey."
+   },
+   "culturalContext": {
+    "pt": "O uzvar é uma bebida tradicional ucraniana feita com frutas secas, como maçã, pera e ameixa, muitas vezes defumadas. É um dos doze pratos da Sviata Vecheria, a ceia da véspera de Natal, mas também é bebido no dia a dia, quente ou frio.",
+    "en": "Uzvar is a traditional Ukrainian drink made with dried fruit, such as apples, pears and prunes, often smoked. It is one of the twelve dishes of Sviata Vecheria, the Christmas Eve supper, but it is also drunk every day, hot or cold."
+   },
+   "ingredients": [
+    {
+     "id": "frutas-secas-mistas",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "de preferência defumadas",
+      "en": "preferably smoked"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "mel",
+     "unit": "G",
+     "qty": 60
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Lave bem as frutas secas.",
+     "en": "Rinse the dried fruit well."
+    },
+    {
+     "pt": "Coloque as frutas na água fria e leve ao fogo até ferver.",
+     "en": "Put the fruit in cold water and bring to a boil."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo por 15 a 20 minutos.",
+     "en": "Simmer for 15 to 20 minutes."
+    },
+    {
+     "pt": "Desligue, tampe e deixe descansar por pelo menos 3 horas.",
+     "en": "Turn off the heat, cover and let rest for at least 3 hours."
+    },
+    {
+     "pt": "Adoce com o mel a gosto e sirva frio ou morno.",
+     "en": "Sweeten with honey to taste and serve cold or warm."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte o mel só depois de a bebida amornar, para preservar o sabor.",
+     "en": "Add the honey only once the drink has cooled slightly, to preserve its flavor."
+    },
+    {
+     "pt": "Deixe descansar algumas horas: o sabor fica mais intenso.",
+     "en": "Let it rest a few hours: the flavor gets more intense."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Uzvar (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Uzvar",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ua-deruny",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Deruny",
+    "en": "Deruny (Ukrainian potato pancakes)"
+   },
+   "description": {
+    "pt": "Panquecas de batata crua ralada com cebola, fritas até dourar e servidas com smetana.",
+    "en": "Pancakes of grated raw potato and onion, fried golden and served with smetana."
+   },
+   "culturalContext": {
+    "pt": "As deruny são um prato do dia a dia na Ucrânia, especialmente no norte, na região da Polésia. O nome vem do verbo que significa raspar, pela batata ralada. São servidas com creme azedo (smetana).",
+    "en": "Deruny are everyday food in Ukraine, especially in the north, in the Polissia region. The name comes from a verb meaning to scrape, for the grated potato. They are served with sour cream (smetana)."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Rale a batata e a cebola no ralo fino e escorra o excesso de líquido.",
+     "en": "Finely grate the potato and onion and drain off the excess liquid."
+    },
+    {
+     "pt": "Misture o ovo, a farinha, sal e pimenta.",
+     "en": "Mix in the egg, flour, salt and pepper."
+    },
+    {
+     "pt": "Aqueça o óleo e coloque colheradas da massa, achatando um pouco.",
+     "en": "Heat the oil and drop in spoonfuls of the mixture, flattening slightly."
+    },
+    {
+     "pt": "Frite por 3 a 4 minutos de cada lado, até dourarem, e escorra em papel.",
+     "en": "Fry for 3 to 4 minutes per side, until golden, and drain on paper."
+    },
+    {
+     "pt": "Sirva quentes com creme azedo e endro.",
+     "en": "Serve hot with sour cream and dill."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Rale a cebola junto com a batata: ela impede que a batata escureça.",
+     "en": "Grate the onion together with the potato: it keeps the potato from darkening."
+    },
+    {
+     "pt": "Frite em óleo bem quente e não mexa até a borda dourar.",
+     "en": "Fry in very hot oil and don't move them until the edge turns golden."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Deruny (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Deruny",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ua-banosh",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Banosh",
+    "en": "Banosh (Hutsul cornmeal)"
+   },
+   "description": {
+    "pt": "Polenta cremosa cozida em creme azedo e servida com queijo de ovelha e torresmo.",
+    "en": "Creamy cornmeal cooked in sour cream and served with sheep's cheese and crispy bacon."
+   },
+   "culturalContext": {
+    "pt": "O banosh é o prato dos hutsuls, povo das montanhas dos Cárpatos ucranianos. Tradicionalmente é cozido no fogo a lenha e mexido sempre na mesma direção com colher de madeira.",
+    "en": "Banosh is the dish of the Hutsuls, a people of the Ukrainian Carpathian mountains. It is traditionally cooked over a wood fire and stirred always in the same direction with a wooden spoon."
+   },
+   "ingredients": [
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "fuba",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "grosso",
+      "en": "coarse"
+     }
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "queijo-feta",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "ou bryndza (queijo de ovelha)",
+      "en": "or bryndza (sheep's cheese)"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva o creme azedo com o leite e uma pitada de sal.",
+     "en": "Bring the sour cream to a boil with the milk and a pinch of salt."
+    },
+    {
+     "pt": "Junte o fubá em chuva, mexendo sempre, e cozinhe em fogo baixo por 15 a 20 minutos.",
+     "en": "Add the cornmeal in a stream, stirring constantly, and cook over low heat for 15 to 20 minutes."
+    },
+    {
+     "pt": "Frite o bacon em cubinhos até ficar crocante.",
+     "en": "Fry the diced bacon until crisp."
+    },
+    {
+     "pt": "Sirva o banosh coberto com o queijo esfarelado e o bacon com a gordura.",
+     "en": "Serve the banosh topped with the crumbled cheese and the bacon with its fat."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte o fubá em chuva, mexendo sem parar, para não empelotar.",
+     "en": "Add the cornmeal in a stream, stirring constantly, so it doesn't lump."
+    },
+    {
+     "pt": "Está pronto quando gotas de manteiga começam a se soltar na superfície.",
+     "en": "It is ready when drops of butterfat begin to appear on the surface."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Banosh (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Banosh",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Cárpatos ucranianos",
+    "en": "Ukrainian Carpathians"
+   }
+  },
+  {
+   "id": "ua-pampushky",
+   "category": "paes-e-salgados",
+   "servings": 12,
+   "prepMinutes": 30,
+   "cookMinutes": 25,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧄",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Pampushky",
+    "en": "Pampushky (Ukrainian garlic rolls)"
+   },
+   "description": {
+    "pt": "Pãezinhos macios e fofos pincelados com óleo de alho e endro, servidos com borscht.",
+    "en": "Soft, fluffy rolls brushed with garlic and dill oil, served with borscht."
+   },
+   "culturalContext": {
+    "pt": "As pampushky com alho são o acompanhamento clássico do borscht na Ucrânia. Existem também versões doces, fritas e recheadas com geleia.",
+    "en": "Garlic pampushky are the classic side for borscht in Ukraine. There are also sweet versions, fried and filled with jam."
+   },
+   "ingredients": [
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 250,
+     "note": {
+      "pt": "morno",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 450
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "1 para a massa e 1 para pincelar",
+      "en": "1 for the dough and 1 for brushing"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 70
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Dissolva o fermento no leite morno com o açúcar. Junte a farinha, o ovo, o sal e 2 colheres do óleo e sove até ficar macia.",
+     "en": "Dissolve the yeast in the warm milk with the sugar. Add the flour, egg, salt and 2 spoonfuls of the oil and knead until soft."
+    },
+    {
+     "pt": "Deixe crescer coberta por 1 hora.",
+     "en": "Let rise covered for 1 hour."
+    },
+    {
+     "pt": "Divida em 12 bolinhas, arrume juntas numa forma untada e deixe crescer por mais 30 minutos.",
+     "en": "Divide into 12 balls, place them close together in a greased pan and let rise for another 30 minutes."
+    },
+    {
+     "pt": "Pincele com ovo e asse a 190 °C por 20 a 25 minutos.",
+     "en": "Brush with egg and bake at 190 °C for 20 to 25 minutes."
+    },
+    {
+     "pt": "Amasse o alho com o sal, junte o óleo restante, a água e o endro picado e pincele os pães quentes.",
+     "en": "Crush the garlic with the salt, add the remaining oil, the water and chopped dill and brush the hot rolls."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pincele o alho logo que sair do forno, com os pães ainda quentes.",
+     "en": "Brush on the garlic as soon as they come out of the oven, while still hot."
+    },
+    {
+     "pt": "Asse os pães encostados uns nos outros, para ficarem macios nas laterais.",
+     "en": "Bake the rolls touching each other so the sides stay soft."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pampushka (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pampushka",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ua-kapusniak",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 75,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥬",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Kapusniak",
+    "en": "Kapusniak (sauerkraut soup)"
+   },
+   "description": {
+    "pt": "Sopa de chucrute com carne de porco, batata e cenoura, servida com creme azedo.",
+    "en": "Sauerkraut soup with pork, potato and carrot, served with sour cream."
+   },
+   "culturalContext": {
+    "pt": "O kapusniak é uma sopa camponesa da Ucrânia e da Polônia, feita no inverno com o chucrute fermentado no outono. O azedo do repolho dá o sabor.",
+    "en": "Kapusniak is a peasant soup of Ukraine and Poland, made in winter with sauerkraut fermented in autumn. The sour cabbage gives the flavour."
+   },
+   "ingredients": [
+    {
+     "id": "costelinha-suina-salgada",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "ou costela fresca",
+      "en": "or fresh ribs"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "chucrute",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a costelinha na água com o louro por 40 minutos.",
+     "en": "Simmer the ribs in the water with the bay leaf for 40 minutes."
+    },
+    {
+     "pt": "Junte a batata em cubos e cozinhe por 10 minutos.",
+     "en": "Add the diced potato and cook for 10 minutes."
+    },
+    {
+     "pt": "Refogue a cebola e a cenoura no óleo e junte o chucrute por 5 minutos.",
+     "en": "Sauté the onion and carrot in the oil and add the sauerkraut for 5 minutes."
+    },
+    {
+     "pt": "Adicione o refogado à sopa e cozinhe por mais 20 minutos.",
+     "en": "Add the sauté to the soup and cook for 20 more minutes."
+    },
+    {
+     "pt": "Acerte o sal, finalize com endro e sirva com creme azedo.",
+     "en": "Adjust the salt, finish with dill and serve with sour cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Lave o chucrute se estiver muito ácido.",
+     "en": "Rinse the sauerkraut if it is very sour."
+    },
+    {
+     "pt": "Sirva com creme azedo e pão de centeio.",
+     "en": "Serve with sour cream and rye bread."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kapustnyak (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kapustnyak",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ua-nalysnyky",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥞",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Nalysnyky",
+    "en": "Nalysnyky (Ukrainian filled crêpes)"
+   },
+   "description": {
+    "pt": "Panquecas finas recheadas com queijo fresco, passas e açúcar, assadas com creme azedo.",
+    "en": "Thin crêpes filled with farmer's cheese, raisins and sugar, baked with sour cream."
+   },
+   "culturalContext": {
+    "pt": "Os nalysnyky são as panquecas recheadas da Ucrânia, feitas no dia a dia e na Maslenytsia, a semana festiva antes da Quaresma. Podem ter recheio doce ou salgado.",
+    "en": "Nalysnyky are Ukraine's filled pancakes, made every day and during Maslenytsia, the festive week before Lent. They can have sweet or savoury fillings."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "2 para as panquecas e 1 gema para o recheio",
+      "en": "2 for the crêpes and 1 yolk for the filling"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 180
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 70
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "twarog-ou-ricota",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata os ovos com o leite, a farinha, 1 colher de açúcar e o sal. Faça panquecas finas.",
+     "en": "Whisk the eggs with the milk, flour, 1 spoonful of sugar and the salt. Make thin crêpes."
+    },
+    {
+     "pt": "Misture o queijo com a gema, o açúcar, a baunilha e as passas.",
+     "en": "Mix the cheese with the yolk, sugar, vanilla and raisins."
+    },
+    {
+     "pt": "Recheie cada panqueca e enrole como um envelope.",
+     "en": "Fill each crêpe and fold like an envelope."
+    },
+    {
+     "pt": "Arrume numa travessa untada, cubra com o creme azedo e asse a 180 °C por 20 minutos.",
+     "en": "Arrange in a greased dish, cover with the sour cream and bake at 180 °C for 20 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esprema bem o queijo fresco para o recheio ficar firme.",
+     "en": "Squeeze the cheese well so the filling is firm."
+    },
+    {
+     "pt": "Doure no forno até as bordas ficarem crocantes.",
+     "en": "Bake until the edges turn crisp."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Nalysnyky (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Nalysnyky",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ua-kutia",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 15,
+   "cookMinutes": 90,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Kutia",
+    "en": "Kutia (Ukrainian Christmas wheat)"
+   },
+   "description": {
+    "pt": "Trigo cozido com sementes de papoula, mel, nozes e passas, primeiro prato da ceia de Natal ucraniana.",
+    "en": "Cooked wheat with poppy seeds, honey, walnuts and raisins, the first dish of the Ukrainian Christmas Eve supper."
+   },
+   "culturalContext": {
+    "pt": "A kutia é o primeiro dos doze pratos da Sviata Vecheria, a ceia da véspera de Natal na Ucrânia. Os grãos de trigo simbolizam a fartura e a lembrança dos antepassados.",
+    "en": "Kutia is the first of the twelve dishes of Sviata Vecheria, the Christmas Eve supper in Ukraine. The wheat grains symbolise plenty and remembrance of ancestors."
+   },
+   "ingredients": [
+    {
+     "id": "trigo-partido-grosso",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "ou trigo em grão",
+      "en": "or whole wheat berries"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1600
+    },
+    {
+     "id": "semente-de-papoula",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "mel",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 80
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Deixe o trigo de molho de um dia para o outro e cozinhe em água por 1 hora e 30 minutos, até ficar macio. Escorra.",
+     "en": "Soak the wheat overnight and cook in water for 1 hour 30 minutes, until tender. Drain."
+    },
+    {
+     "pt": "Cubra as sementes de papoula com água fervente por 30 minutos, escorra e moa ou bata.",
+     "en": "Cover the poppy seeds with boiling water for 30 minutes, drain and grind or blend."
+    },
+    {
+     "pt": "Dissolva o mel em água morna.",
+     "en": "Dissolve the honey in warm water."
+    },
+    {
+     "pt": "Misture o trigo com a papoula, o mel, as nozes picadas e as passas.",
+     "en": "Mix the wheat with the poppy seeds, honey, chopped walnuts and raisins."
+    },
+    {
+     "pt": "Sirva frio ou em temperatura ambiente.",
+     "en": "Serve cold or at room temperature."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o trigo de molho na véspera.",
+     "en": "Soak the wheat the day before."
+    },
+    {
+     "pt": "Moa as sementes de papoula hidratadas para soltar o sabor.",
+     "en": "Grind the soaked poppy seeds to release their flavour."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kutia (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kutia",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ua-kruchenyky",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 50,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥩",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kruchenyky",
+    "en": "Kruchenyky (Ukrainian stuffed meat rolls)"
+   },
+   "description": {
+    "pt": "Rolinhos de carne recheados com cogumelos e cebola, dourados e cozidos em creme azedo.",
+    "en": "Meat rolls filled with mushrooms and onion, browned and braised in sour cream."
+   },
+   "culturalContext": {
+    "pt": "Os kruchenyky, enrolados, são um prato de festa na Ucrânia, com recheios variados: cogumelos, ameixa seca, ovo ou toucinho. São cozidos devagar em creme azedo.",
+    "en": "Kruchenyky, rolled ones, are a festive dish in Ukraine with various fillings: mushrooms, prunes, egg or salt pork. They are slowly braised in sour cream."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "champignon",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "lombo-suino",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "em bifes",
+      "en": "in steaks"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola e os cogumelos picados na manteiga até secarem. Tempere com sal, pimenta e endro.",
+     "en": "Sauté the chopped onion and mushrooms in the butter until dry. Season with salt, pepper and dill."
+    },
+    {
+     "pt": "Bata os bifes até ficarem finos e tempere.",
+     "en": "Pound the steaks thin and season."
+    },
+    {
+     "pt": "Coloque o recheio, enrole e prenda.",
+     "en": "Add the filling, roll up and secure."
+    },
+    {
+     "pt": "Passe na farinha e doure no óleo por todos os lados.",
+     "en": "Dust in flour and brown in the oil on all sides."
+    },
+    {
+     "pt": "Junte o creme azedo com a água, tampe e cozinhe em fogo baixo por 35 minutos. Sirva com purê.",
+     "en": "Add the sour cream with the water, cover and cook over low heat for 35 minutes. Serve with mash."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata bem a carne para enrolar sem rasgar.",
+     "en": "Pound the meat well so it rolls without tearing."
+    },
+    {
+     "pt": "Prenda com palitos ou barbante.",
+     "en": "Secure with toothpicks or string."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kruchenyky (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kruchenyky",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ua-zrazy",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Zrazy",
+    "en": "Zrazy (stuffed potato cakes)"
+   },
+   "description": {
+    "pt": "Croquetes de purê de batata recheados com carne moída e cebola, dourados na frigideira.",
+    "en": "Mashed potato cakes filled with minced meat and onion, pan-fried until golden."
+   },
+   "culturalContext": {
+    "pt": "Os zrazy são comuns na Ucrânia, na Polônia e na Lituânia, com versões de carne recheada e de batata recheada. Esta é a de batata, uma forma de aproveitar purê do dia anterior.",
+    "en": "Zrazy are common in Ukraine, Poland and Lithuania, with versions of stuffed meat and stuffed potato. This is the potato one, a way to use up the previous day's mash."
+   },
+   "ingredients": [
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "em purê frio",
+      "en": "cold mash"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a carne com a cebola e tempere com sal, pimenta e endro. Deixe esfriar.",
+     "en": "Brown the meat with the onion and season with salt, pepper and dill. Let cool."
+    },
+    {
+     "pt": "Misture o purê frio com o ovo e a farinha.",
+     "en": "Mix the cold mash with the egg and flour."
+    },
+    {
+     "pt": "Pegue uma porção de purê, achate na mão, coloque o recheio e feche em forma oval.",
+     "en": "Take a portion of mash, flatten in your hand, add the filling and close into an oval."
+    },
+    {
+     "pt": "Passe na farinha de rosca e doure no óleo dos dois lados.",
+     "en": "Coat in breadcrumbs and fry in oil on both sides until golden."
+    },
+    {
+     "pt": "Sirva com creme azedo.",
+     "en": "Serve with sour cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use purê frio e firme.",
+     "en": "Use cold, firm mash."
+    },
+    {
+     "pt": "Molhe as mãos para modelar.",
+     "en": "Wet your hands to shape."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Zrazy (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Zrazy",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ua-zelenyi-borshch",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥬",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Zelenyi borshch",
+    "en": "Zelenyi borshch (Ukrainian green borscht)"
+   },
+   "description": {
+    "pt": "Borscht verde de azedinha (ou espinafre com limão) com batata, ovo cozido e creme azedo.",
+    "en": "Green borscht of sorrel (or spinach with lemon) with potato, boiled egg and sour cream."
+   },
+   "culturalContext": {
+    "pt": "O borscht verde é a versão de primavera da Ucrânia, feita quando surgem as primeiras folhas de azedinha (shchavel), que dão o sabor ácido.",
+    "en": "Green borscht is Ukraine's spring version, made when the first sorrel leaves (shchavel) appear, giving the sour flavour."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "caldo-de-galinha",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "espinafre",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "ou azedinha",
+      "en": "or sorrel"
+     }
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "cozidos",
+      "en": "hard-boiled"
+     }
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a batata em cubos no caldo por 15 minutos.",
+     "en": "Cook the cubed potato in the stock for 15 minutes."
+    },
+    {
+     "pt": "Refogue a cebola e a cenoura na manteiga e junte à sopa.",
+     "en": "Sauté the onion and carrot in the butter and add to the soup."
+    },
+    {
+     "pt": "Adicione as folhas picadas e cozinhe por 5 minutos.",
+     "en": "Add the chopped leaves and cook for 5 minutes."
+    },
+    {
+     "pt": "Junte o suco de limão, o endro e a cebolinha e acerte o sal.",
+     "en": "Add the lemon juice, dill and spring onions and season."
+    },
+    {
+     "pt": "Sirva com meio ovo cozido e creme azedo.",
+     "en": "Serve with half a boiled egg and sour cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Sem azedinha, use espinafre e limão para o toque ácido.",
+     "en": "Without sorrel, use spinach and lemon for the sour note."
+    },
+    {
+     "pt": "Sirva com ovo cozido e creme azedo.",
+     "en": "Serve with boiled egg and sour cream."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Green borscht (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Green%20borscht",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ua-kartoplianyky",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kartoplianyky",
+    "en": "Kartoplianyky (Ukrainian stuffed potato cakes)"
+   },
+   "description": {
+    "pt": "Bolinhos de purê de batata recheados com carne moída e cebola, empanados e fritos, servidos com creme azedo.",
+    "en": "Mashed potato cakes filled with minced meat and onion, breaded and fried, served with sour cream."
+   },
+   "culturalContext": {
+    "pt": "Os kartoplianyky são bolinhos de batata da cozinha caseira ucraniana, recheados com carne, cogumelos ou repolho. Aproveitam purê do dia anterior.",
+    "en": "Kartoplianyky are potato cakes from Ukrainian home cooking, filled with meat, mushrooms or cabbage. They use up the previous day's mash."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe e amasse as batatas, junte o ovo e a farinha e deixe esfriar.",
+     "en": "Boil and mash the potatoes, add the egg and flour and let cool."
+    },
+    {
+     "pt": "Refogue a cebola, junte a carne e cozinhe até secar. Tempere.",
+     "en": "Sauté the onion, add the meat and cook until dry. Season."
+    },
+    {
+     "pt": "Abra porções de purê, recheie com a carne e feche em bolinhos achatados.",
+     "en": "Flatten portions of mash, fill with the meat and close into flat cakes."
+    },
+    {
+     "pt": "Passe na farinha de rosca.",
+     "en": "Coat in breadcrumbs."
+    },
+    {
+     "pt": "Frite no óleo até dourar dos dois lados e sirva com creme azedo.",
+     "en": "Fry in the oil until golden on both sides and serve with sour cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "O purê deve estar frio e firme para modelar.",
+     "en": "The mash should be cold and firm for shaping."
+    },
+    {
+     "pt": "Frite em fogo médio para dourar sem queimar.",
+     "en": "Fry over medium heat to brown without burning."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ukrainian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ukrainian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ua-hrechanyky",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍔",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Hrechanyky",
+    "en": "Hrechanyky (Ukrainian buckwheat patties)"
+   },
+   "description": {
+    "pt": "Bolinhos de carne moída e trigo-sarraceno cozido, fritos e depois cozidos num molho de tomate e creme azedo.",
+    "en": "Patties of minced meat and cooked buckwheat, fried and then simmered in a tomato and sour cream sauce."
+   },
+   "culturalContext": {
+    "pt": "Os hrechanyky, de hrechka (trigo-sarraceno), são comida caseira ucraniana e uma forma de aproveitar sobras de kasha. Lembram almôndegas, mas o grão dá textura própria.",
+    "en": "Hrechanyky, from hrechka (buckwheat), are Ukrainian home food and a way to use up leftover kasha. They resemble meatballs, but the grain gives its own texture."
+   },
+   "ingredients": [
+    {
+     "id": "carne-suina-moida",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "trigo-sarraceno-grao",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "cozido",
+      "en": "cooked"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a carne com o trigo-sarraceno cozido, a cebola ralada, o ovo, o sal e a pimenta.",
+     "en": "Mix the meat with the cooked buckwheat, grated onion, egg, salt and pepper."
+    },
+    {
+     "pt": "Modele bolinhos achatados e passe na farinha.",
+     "en": "Shape flat patties and dust in flour."
+    },
+    {
+     "pt": "Frite no óleo até dourar dos dois lados.",
+     "en": "Fry in the oil until golden on both sides."
+    },
+    {
+     "pt": "Misture o creme azedo, o extrato de tomate e a água.",
+     "en": "Mix the sour cream, tomato paste and water."
+    },
+    {
+     "pt": "Despeje sobre os bolinhos e cozinhe tampado por 10 minutos.",
+     "en": "Pour over the patties and simmer covered for 10 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use trigo-sarraceno já cozido e frio.",
+     "en": "Use cooked, cold buckwheat."
+    },
+    {
+     "pt": "Molhe as mãos para modelar.",
+     "en": "Wet your hands to shape them."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ukrainian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ukrainian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ua-shuliky",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍯",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Shuliky",
+    "en": "Shuliky (Ukrainian poppy seed and honey bread)"
+   },
+   "description": {
+    "pt": "Pedaços de pão chato assado mergulhados numa mistura de semente de papoula moída, mel e água.",
+    "en": "Pieces of baked flatbread soaked in a mixture of ground poppy seeds, honey and water."
+   },
+   "culturalContext": {
+    "pt": "As shuliky são servidas no dia de Makovei, em agosto, festa da colheita da papoula na Ucrânia. Lembram a kutia de Natal, mas com pão no lugar do trigo.",
+    "en": "Shuliky are served on Makovei day, in August, a poppy harvest feast in Ukraine. They recall Christmas kutia, but with bread in place of wheat."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 400,
+     "note": {
+      "pt": "150 ml na massa e o resto para a papoula",
+      "en": "150 ml in the dough and the rest for the poppy"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "semente-de-papoula",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "mel",
+     "unit": "ML",
+     "qty": 120
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça uma massa simples com a farinha, a água, o óleo e o sal e asse em discos finos a 200 °C por 10 a 15 minutos.",
+     "en": "Make a simple dough with the flour, water, oil and salt and bake in thin discs at 200 °C for 10 to 15 minutes."
+    },
+    {
+     "pt": "Cozinhe a semente de papoula em água quente por 10 minutos, escorra e moa bem.",
+     "en": "Soak the poppy seeds in hot water for 10 minutes, drain and grind well."
+    },
+    {
+     "pt": "Misture com o mel e um pouco de água morna.",
+     "en": "Mix with the honey and a little warm water."
+    },
+    {
+     "pt": "Quebre o pão em pedaços e misture com a papoula.",
+     "en": "Break the bread into pieces and mix with the poppy seeds."
+    },
+    {
+     "pt": "Deixe descansar por 30 minutos e sirva.",
+     "en": "Rest for 30 minutes and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Moa bem a papoula até soltar um leite branco.",
+     "en": "Grind the poppy seeds well until they release a white milk."
+    },
+    {
+     "pt": "Deixe o pão absorver o molho por 30 minutos.",
+     "en": "Let the bread soak up the sauce for 30 minutes."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ukrainian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ukrainian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ua-lvivskyi-syrnyk",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 25,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍰",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Lvivskyi syrnyk",
+    "en": "Lvivskyi syrnyk (Lviv cheesecake)"
+   },
+   "description": {
+    "pt": "Cheesecake de Lviv de queijo fresco, ovos e passas, com cobertura de chocolate.",
+    "en": "Lviv cheesecake of fresh cheese, eggs and raisins, with a chocolate glaze."
+   },
+   "culturalContext": {
+    "pt": "O syrnyk de Lviv, no oeste da Ucrânia, é um cheesecake assado de tvorog com passas e cobertura de chocolate, servido nos cafés históricos da cidade.",
+    "en": "Lviv syrnyk, from western Ukraine, is a baked tvorog cheesecake with raisins and a chocolate glaze, served in the city's historic cafés."
+   },
+   "ingredients": [
+    {
+     "id": "twarog-ou-ricota",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "separados",
+      "en": "separated"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 180
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "semolina",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "laranja",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "raspas",
+      "en": "zest"
+     }
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "chocolate-amargo",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 50
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Passe a ricota pela peneira e misture com as gemas, o açúcar, a manteiga, a semolina, as raspas de laranja e as passas.",
+     "en": "Push the ricotta through a sieve and mix with the yolks, sugar, butter, semolina, orange zest and raisins."
+    },
+    {
+     "pt": "Bata as claras em neve e incorpore.",
+     "en": "Whip the whites and fold in."
+    },
+    {
+     "pt": "Despeje numa forma de 22 cm untada.",
+     "en": "Pour into a greased 22 cm tin."
+    },
+    {
+     "pt": "Asse a 170 °C por 55 a 60 minutos e esfrie no forno desligado.",
+     "en": "Bake at 170 °C for 55 to 60 minutes and cool in the switched-off oven."
+    },
+    {
+     "pt": "Cubra com o chocolate derretido com o leite e gele.",
+     "en": "Cover with the chocolate melted with the milk and chill."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Passe o queijo por uma peneira para ficar liso.",
+     "en": "Push the cheese through a sieve so it's smooth."
+    },
+    {
+     "pt": "Deixe esfriar no forno desligado para não rachar.",
+     "en": "Let it cool in the switched-off oven so it doesn't crack."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Syrnyk (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Syrnyk",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Lviv",
+    "en": "Lviv"
+   }
+  },
+  {
+   "id": "ua-halushky",
+   "category": "massas",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Halushky",
+    "en": "Halushky (Ukrainian dumplings)"
+   },
+   "description": {
+    "pt": "Bolinhas de massa cozidas, servidas com toucinho frito, cebola dourada e creme azedo.",
+    "en": "Small boiled dough dumplings, served with fried pork fat, golden onion and sour cream."
+   },
+   "culturalContext": {
+    "pt": "Os halushky são um dos pratos mais associados a Poltava, no centro da Ucrânia, onde a cidade tem até um monumento a eles. Aparecem também em Gogol.",
+    "en": "Halushky are one of the dishes most associated with Poltava in central Ukraine, where the city even has a monument to them. They also appear in Gogol."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "ou toucinho (salo)",
+      "en": "or pork fat (salo)"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, os ovos, a água e o sal numa massa macia.",
+     "en": "Mix the flour, eggs, water and salt into a soft dough."
+    },
+    {
+     "pt": "Abra em rolinhos e corte pedaços de 2 cm.",
+     "en": "Roll into ropes and cut 2 cm pieces."
+    },
+    {
+     "pt": "Cozinhe em água salgada fervendo até subirem e mais 3 minutos.",
+     "en": "Cook in boiling salted water until they rise and 3 minutes more."
+    },
+    {
+     "pt": "Frite o bacon com a cebola até dourar.",
+     "en": "Fry the bacon with the onion until golden."
+    },
+    {
+     "pt": "Misture os halushky com o bacon e sirva com creme azedo.",
+     "en": "Toss the halushky with the bacon and serve with sour cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A massa deve ficar macia, mas não grudenta.",
+     "en": "The dough should be soft but not sticky."
+    },
+    {
+     "pt": "Cozinhe em levas para não grudarem.",
+     "en": "Cook in batches so they don't stick."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Halušky (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Halu%C5%A1ky",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Poltava",
+    "en": "Poltava"
+   }
+  },
+  {
+   "id": "ua-makivnyk",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 40,
+   "cookMinutes": 40,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Makivnyk",
+    "en": "Makivnyk (Ukrainian poppy seed roll)"
+   },
+   "description": {
+    "pt": "Rocambole de massa fermentada doce recheado com sementes de papoula, mel, passas e nozes.",
+    "en": "Roll of sweet yeast dough filled with poppy seeds, honey, raisins and walnuts."
+   },
+   "culturalContext": {
+    "pt": "O makivnyk é feito no Natal e na Páscoa na Ucrânia. A papoula é ingrediente tradicional das festas de inverno, também presente na kutia.",
+    "en": "Makivnyk is made at Christmas and Easter in Ukraine. Poppy seed is a traditional winter festival ingredient, also found in kutia."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 400,
+     "note": {
+      "pt": "200 ml na massa e 200 ml para a papoula",
+      "en": "200 ml in the dough and 200 ml for the poppy seeds"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "70 g na massa e 80 g no recheio",
+      "en": "70 g in the dough and 80 g in the filling"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "2 na massa e 1 para pincelar",
+      "en": "2 in the dough and 1 for brushing"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "semente-de-papoula",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "mel",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 60
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, o fermento, o leite morno, o açúcar, os ovos, a manteiga e o sal e deixe crescer por 1 hora.",
+     "en": "Make the dough with the flour, yeast, warm milk, sugar, eggs, butter and salt and let rise for 1 hour."
+    },
+    {
+     "pt": "Escalde a papoula em leite, escorra e moa. Misture com o mel, o açúcar, as passas e as nozes.",
+     "en": "Scald the poppy seeds in milk, drain and grind. Mix with the honey, sugar, raisins and walnuts."
+    },
+    {
+     "pt": "Abra a massa num retângulo, espalhe o recheio e enrole.",
+     "en": "Roll the dough into a rectangle, spread the filling and roll up."
+    },
+    {
+     "pt": "Deixe crescer por 30 minutos e pincele ovo.",
+     "en": "Let rise for 30 minutes and brush with egg."
+    },
+    {
+     "pt": "Asse a 180 °C por 35 a 40 minutos.",
+     "en": "Bake at 180 °C for 35 to 40 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Escalde e moa a papoula para soltar o sabor.",
+     "en": "Scald and grind the poppy seeds to release the flavour."
+    },
+    {
+     "pt": "Enrole apertado para o espiral ficar bonito.",
+     "en": "Roll tightly so the spiral looks good."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Poppy seed roll (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Poppy%20seed%20roll",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ua-holubtsi",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 40,
+   "cookMinutes": 75,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥬",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Holubtsi",
+    "en": "Holubtsi (Ukrainian cabbage rolls)"
+   },
+   "description": {
+    "pt": "Charutos de repolho recheados com arroz e carne, cozidos em molho de tomate com creme azedo.",
+    "en": "Cabbage rolls filled with rice and meat, cooked in tomato sauce with sour cream."
+   },
+   "culturalContext": {
+    "pt": "Os holubtsi, pombinhos, são servidos na Ucrânia em festas, casamentos e na ceia de Natal (em versão sem carne). Cada região tem seu recheio, com arroz, trigo-sarraceno ou batata.",
+    "en": "Holubtsi, little doves, are served in Ukraine at celebrations, weddings and Christmas Eve (in a meatless version). Each region has its own filling, with rice, buckwheat or potato."
+   },
+   "ingredients": [
+    {
+     "id": "repolho",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "grande",
+      "en": "large"
+     }
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "meio cozido",
+      "en": "half-cooked"
+     }
+    },
+    {
+     "id": "carne-suina-moida",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 250,
+     "note": {
+      "pt": "100 ml no molho e 150 ml para servir",
+      "en": "100 ml in the sauce and 150 ml to serve"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Escalde o repolho inteiro e solte as folhas, tirando o talo grosso.",
+     "en": "Blanch the whole cabbage and loosen the leaves, removing the thick stalk."
+    },
+    {
+     "pt": "Misture o arroz meio cozido com a carne, a cebola refogada, a cenoura ralada, o sal e a pimenta.",
+     "en": "Mix the half-cooked rice with the meat, sautéed onion, grated carrot, salt and pepper."
+    },
+    {
+     "pt": "Enrole porções nas folhas e arrume bem juntos numa panela.",
+     "en": "Roll portions in the leaves and pack tightly in a pot."
+    },
+    {
+     "pt": "Cubra com o tomate batido com a água e o creme azedo.",
+     "en": "Cover with the tomato blended with the water and sour cream."
+    },
+    {
+     "pt": "Cozinhe tampado em fogo baixo por 1 hora e sirva com creme azedo.",
+     "en": "Cook covered over low heat for 1 hour and serve with sour cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Escalde o repolho inteiro para soltar as folhas.",
+     "en": "Blanch the whole cabbage to loosen the leaves."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo para não abrirem.",
+     "en": "Cook over low heat so they don't open."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cabbage roll (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cabbage%20roll",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ua-medivnyk",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 20,
+   "cookMinutes": 45,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍯",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Medivnyk",
+    "en": "Medivnyk (Ukrainian honey cake)"
+   },
+   "description": {
+    "pt": "Bolo de mel escuro e úmido com especiarias, nozes e passas, feito para o Natal e o Ano-Novo.",
+    "en": "Dark, moist spiced honey cake with walnuts and raisins, made for Christmas and New Year."
+   },
+   "culturalContext": {
+    "pt": "O medivnyk é o bolo de mel da Ucrânia, feito em festas e no Rosh Hashaná pelas comunidades judaicas ucranianas. Diferente do medovik russo, não é de camadas, mas um bolo único.",
+    "en": "Medivnyk is Ukraine's honey cake, made at celebrations and at Rosh Hashanah by Ukrainian Jewish communities. Unlike Russian medovik, it isn't layered but a single cake."
+   },
+   "ingredients": [
+    {
+     "id": "mel",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "acucar-mascavo",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "cafe-espresso",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 6,
+     "note": {
+      "pt": "ou bicarbonato",
+      "en": "or baking soda"
+     }
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "cravo",
+     "unit": "PINCH",
+     "qty": 1,
+     "note": {
+      "pt": "em pó",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "gengibre-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 60
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o mel com o açúcar mascavo e a manteiga até dissolver. Esfrie.",
+     "en": "Heat the honey with the brown sugar and butter until dissolved. Cool."
+    },
+    {
+     "pt": "Bata os ovos e junte à mistura de mel com o café.",
+     "en": "Beat the eggs and add to the honey mixture with the coffee."
+    },
+    {
+     "pt": "Adicione a farinha, o bicarbonato, a canela, o cravo, a noz-moscada e o gengibre.",
+     "en": "Add the flour, baking soda, cinnamon, cloves, nutmeg and ginger."
+    },
+    {
+     "pt": "Junte as nozes e as passas.",
+     "en": "Add the walnuts and raisins."
+    },
+    {
+     "pt": "Asse numa forma untada a 170 °C por 40 a 45 minutos.",
+     "en": "Bake in a greased tin at 170 °C for 40 to 45 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Fica melhor depois de um dia embrulhado.",
+     "en": "It's better after a day wrapped up."
+    },
+    {
+     "pt": "Mel escuro dá mais sabor.",
+     "en": "Dark honey gives more flavour."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Honey cake (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Honey%20cake",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ua-verhuny",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 30,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🎀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Verhuny",
+    "en": "Verhuny (Ukrainian fried pastry bows)"
+   },
+   "description": {
+    "pt": "Laços crocantes de massa fina frita, polvilhados com açúcar de confeiteiro, feitos no Natal e no Carnaval.",
+    "en": "Crisp bows of thin fried dough, dusted with icing sugar, made at Christmas and Carnival."
+   },
+   "culturalContext": {
+    "pt": "Os verhuny são doces fritos da Ucrânia, parentes dos faworki poloneses e dos chiacchiere italianos. A massa é cortada em tiras com um corte no meio, por onde se passa uma ponta.",
+    "en": "Verhuny are Ukrainian fried sweets, cousins of Polish faworki and Italian chiacchiere. The dough is cut into strips with a slit in the middle, through which one end is pulled."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "só as gemas",
+      "en": "yolks only"
+     }
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 10,
+     "note": {
+      "pt": "ou vodca",
+      "en": "or vodka"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 600,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 40
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, as gemas, o creme azedo, o açúcar, o sal e a vodca ou vinagre numa massa firme.",
+     "en": "Mix the flour, yolks, sour cream, sugar, salt and vodka or vinegar into a firm dough."
+    },
+    {
+     "pt": "Descanse por 30 minutos e abra bem fina.",
+     "en": "Rest for 30 minutes and roll very thin."
+    },
+    {
+     "pt": "Corte em tiras de 3 por 10 cm, faça um corte no meio e passe uma ponta por ele.",
+     "en": "Cut into 3 by 10 cm strips, make a slit in the middle and pull one end through it."
+    },
+    {
+     "pt": "Frite em óleo quente por 1 minuto, até dourar.",
+     "en": "Fry in hot oil for 1 minute, until golden."
+    },
+    {
+     "pt": "Escorra e polvilhe açúcar de confeiteiro.",
+     "en": "Drain and dust with icing sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Abra a massa bem fina para ficarem crocantes.",
+     "en": "Roll the dough very thin so they're crisp."
+    },
+    {
+     "pt": "Frite poucos de cada vez.",
+     "en": "Fry a few at a time."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Angel wings (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Angel%20wings",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ua-smetannyk",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 30,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍰",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Smetannyk",
+    "en": "Smetannyk (Ukrainian sour cream cake)"
+   },
+   "description": {
+    "pt": "Bolo de camadas de massa leve de creme azedo, recheado com creme de creme azedo e açúcar.",
+    "en": "Layer cake of light sour cream sponge, filled with sour cream and sugar cream."
+   },
+   "culturalContext": {
+    "pt": "O smetannyk é um bolo caseiro da Ucrânia, feito com smetana, o creme azedo usado em quase tudo na cozinha ucraniana. É fácil e barato, comum em aniversários.",
+    "en": "Smetannyk is a Ukrainian home cake, made with smetana, the sour cream used in almost everything in Ukrainian cooking. It's easy and cheap, common at birthdays."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 800,
+     "note": {
+      "pt": "300 ml na massa e 500 ml no creme",
+      "en": "300 ml in the batter and 500 ml in the cream"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "cacau-em-po",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata os ovos com o açúcar, junte o creme azedo, a farinha, o fermento e o cacau em metade da massa.",
+     "en": "Beat the eggs with the sugar, add the sour cream, flour, baking powder and cocoa to half the batter."
+    },
+    {
+     "pt": "Asse duas massas, uma clara e uma escura, a 180 °C por 25 a 30 minutos.",
+     "en": "Bake two cakes, one light and one dark, at 180 °C for 25 to 30 minutes."
+    },
+    {
+     "pt": "Corte cada uma ao meio na horizontal.",
+     "en": "Cut each in half horizontally."
+    },
+    {
+     "pt": "Bata o creme azedo gelado com o açúcar de confeiteiro e a baunilha.",
+     "en": "Whip the chilled sour cream with the icing sugar and vanilla."
+    },
+    {
+     "pt": "Monte alternando as camadas com o creme e gele por 8 horas.",
+     "en": "Assemble alternating the layers with the cream and chill for 8 hours."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe descansar de um dia para o outro.",
+     "en": "Rest it overnight."
+    },
+    {
+     "pt": "Use creme azedo bem gelado para o recheio.",
+     "en": "Use well-chilled sour cream for the filling."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ukrainian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ukrainian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ua-kartoplia-z-hrybamy",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍄",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Smazhena kartoplia z hrybamy",
+    "en": "Smazhena kartoplia z hrybamy (Ukrainian fried potatoes with mushrooms)"
+   },
+   "description": {
+    "pt": "Batata frita na frigideira com cogumelos, cebola e endro, servida com creme azedo.",
+    "en": "Pan-fried potatoes with mushrooms, onion and dill, served with sour cream."
+   },
+   "culturalContext": {
+    "pt": "A batata frita com cogumelos é comida de casa no outono na Ucrânia, quando famílias colhem cogumelos nas florestas. É servida com creme azedo e picles.",
+    "en": "Fried potatoes with mushrooms is autumn home food in Ukraine, when families pick mushrooms in the forests. It's served with sour cream and pickles."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "champignon",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "pepino-em-conserva",
+     "unit": "G",
+     "qty": 80
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte a batata em palitos e frite no óleo em fogo médio até dourar.",
+     "en": "Cut the potato into sticks and fry in oil over medium heat until golden."
+    },
+    {
+     "pt": "Em outra frigideira, refogue os cogumelos com a cebola até dourar.",
+     "en": "In another pan, sauté the mushrooms with the onion until golden."
+    },
+    {
+     "pt": "Junte os cogumelos à batata.",
+     "en": "Add the mushrooms to the potatoes."
+    },
+    {
+     "pt": "Tempere com sal, pimenta e endro.",
+     "en": "Season with salt, pepper and dill."
+    },
+    {
+     "pt": "Sirva com creme azedo e picles.",
+     "en": "Serve with sour cream and pickles."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Frite a batata e o cogumelo separados para dourarem.",
+     "en": "Fry the potato and mushrooms separately so they brown."
+    },
+    {
+     "pt": "Endro fresco no fim.",
+     "en": "Fresh dill at the end."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ukrainian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ukrainian%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ua-varenyky-z-vyshnyamy",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 50,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍒",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Varenyky z vyshnyamy",
+    "en": "Varenyky z vyshnyamy (Ukrainian sour cherry dumplings)"
+   },
+   "description": {
+    "pt": "Pastéis cozidos de massa fina recheados com cerejas ácidas, servidos com creme azedo e mel.",
+    "en": "Boiled thin-dough dumplings filled with sour cherries, served with sour cream and honey."
+   },
+   "culturalContext": {
+    "pt": "Os varenyky de cereja são o doce do verão na Ucrânia, na época das cerejas ácidas (vyshnia). A cereja é um dos símbolos da Ucrânia em canções e poemas.",
+    "en": "Cherry varenyky are the summer sweet of Ukraine, in sour cherry (vyshnia) season. The cherry is one of Ukraine's symbols in songs and poems."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 350
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "cerejas-em-calda",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "escorridas, ou cerejas ácidas frescas",
+      "en": "drained, or fresh sour cherries"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "mel",
+     "unit": "ML",
+     "qty": 30
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, o ovo, a água, o óleo e o sal e descanse por 30 minutos.",
+     "en": "Make the dough with the flour, egg, water, oil and salt and rest for 30 minutes."
+    },
+    {
+     "pt": "Escorra as cerejas e misture com o açúcar e o amido.",
+     "en": "Drain the cherries and mix with the sugar and starch."
+    },
+    {
+     "pt": "Abra a massa fina, corte círculos, recheie e feche em meia-lua.",
+     "en": "Roll the dough thin, cut circles, fill and fold into half-moons."
+    },
+    {
+     "pt": "Cozinhe em água fervente até subirem e mais 2 minutos.",
+     "en": "Cook in boiling water until they float and 2 minutes more."
+    },
+    {
+     "pt": "Sirva com creme azedo, mel e a calda das cerejas.",
+     "en": "Serve with sour cream, honey and the cherry juice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Escorra bem as cerejas e junte amido.",
+     "en": "Drain the cherries well and add starch."
+    },
+    {
+     "pt": "Feche bem para o suco não vazar.",
+     "en": "Seal well so the juice doesn't leak."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Varenyky (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Varenyky",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

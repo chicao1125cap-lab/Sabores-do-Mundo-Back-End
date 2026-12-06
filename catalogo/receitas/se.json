@@ -1,0 +1,3284 @@
+{
+ "country": "SE",
+ "recipes": [
+  {
+   "id": "se-kottbullar",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 35,
+   "cookMinutes": 25,
+   "difficulty": "MEDIUM",
+   "popularity": 80,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧆",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Köttbullar (almôndegas suecas)",
+    "en": "Köttbullar (Swedish meatballs)"
+   },
+   "description": {
+    "pt": "Almôndegas pequenas de carne bovina e suína, douradas na manteiga, com molho, batata e geleia de lingonberry.",
+    "en": "Small beef and pork meatballs browned in butter, with gravy, potatoes and lingonberry jam."
+   },
+   "culturalContext": {
+    "pt": "Köttbullar significa literalmente bolinhos de carne. A palavra aparece pela primeira vez num livro de receitas de 1755, e antes disso, desde meados do século XVII, essas almôndegas eram mais comumente chamadas de frikadeller. Tornaram-se populares em meados do século XIX, quando os moedores de carne se espalharam. Em 2018, uma publicação feita por um usuário na conta oficial da Suécia no Twitter afirmou que a receita viria da Turquia, trazida pelo rei Carlos XII em 1714; o historiador da alimentação Richard Tellström disse que não há provas, e a publicação foi retirada. São servidas com molho, batata e geleia de lingonberry.",
+    "en": "Köttbullar literally means meat balls. The word first appears in a 1755 cookbook, and before that, from the mid-17th century, these meatballs were more commonly called frikadeller. They became popular in the mid-19th century, when meat grinders spread. In 2018 a post made by a user on Sweden's official Twitter account claimed the recipe came from Turkey, brought by King Charles XII in 1714; food historian Richard Tellström said there was no evidence, and the post was withdrawn. They are served with gravy, potatoes and lingonberry jam."
+   },
+   "ingredients": [
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "carne-suina-moida",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "ralada fina",
+      "en": "finely grated"
+     }
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 70,
+     "note": {
+      "pt": "40 g para fritar e 30 g para o molho",
+      "en": "40 g for frying and 30 g for the gravy"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 30,
+     "note": {
+      "pt": "para o molho",
+      "en": "for the gravy"
+     }
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 100,
+     "note": {
+      "pt": "opcional, para o molho",
+      "en": "optional, for the gravy"
+     },
+     "optional": true
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "cozida, para servir",
+      "en": "boiled, to serve"
+     }
+    },
+    {
+     "id": "geleia-de-lingonberry",
+     "unit": "G",
+     "qty": 120,
+     "note": {
+      "pt": "para servir",
+      "en": "to serve"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha de rosca com o leite e deixe 10 minutos para hidratar.",
+     "en": "Mix the breadcrumbs with the milk and leave 10 minutes to soak."
+    },
+    {
+     "pt": "Junte as carnes, a cebola, o ovo, o sal e as pimentas e misture até formar uma massa homogênea, sem sovar demais.",
+     "en": "Add the meats, onion, egg, salt and peppers and mix into an even mixture, without overworking."
+    },
+    {
+     "pt": "Com as mãos molhadas, modele bolinhas de 2 a 3 cm.",
+     "en": "With wet hands, shape balls of 2 to 3 cm."
+    },
+    {
+     "pt": "Frite em lotes na manteiga, em fogo médio, por cerca de 8 minutos, até dourar e cozinhar por dentro. Reserve.",
+     "en": "Fry in batches in the butter over medium heat for about 8 minutes, until browned and cooked through. Set aside."
+    },
+    {
+     "pt": "Na mesma frigideira, derreta o restante da manteiga, junte a farinha de trigo e mexa por 1 minuto. Adicione o caldo aos poucos, mexendo, e cozinhe por 5 minutos até engrossar. Se quiser, termine com o creme de leite.",
+     "en": "In the same pan, melt the rest of the butter, add the flour and stir for 1 minute. Add the stock gradually, stirring, and cook for 5 minutes until thick. Finish with the cream if you like."
+    },
+    {
+     "pt": "Sirva as almôndegas com o molho, a batata cozida e a geleia de lingonberry.",
+     "en": "Serve the meatballs with the gravy, boiled potatoes and lingonberry jam."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Molhe as mãos em água fria antes de modelar: a massa não gruda.",
+     "en": "Wet your hands with cold water before shaping: the mixture won't stick."
+    },
+    {
+     "pt": "Frite em fogo médio e sacuda a frigideira para as bolinhas dourarem por igual.",
+     "en": "Fry over medium heat and shake the pan so the balls brown evenly."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/se-kottbullar.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Meatball (almôndegas suecas) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Meatball",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "se-kanelbullar",
+   "category": "paes-e-salgados",
+   "servings": 20,
+   "prepMinutes": 40,
+   "cookMinutes": 12,
+   "difficulty": "MEDIUM",
+   "popularity": 60,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Kanelbullar",
+    "en": "Kanelbullar"
+   },
+   "description": {
+    "pt": "Pães doces em espiral recheados com manteiga, açúcar e canela, perfumados com cardamomo.",
+    "en": "Spiral sweet buns filled with butter, sugar and cinnamon, scented with cardamom."
+   },
+   "culturalContext": {
+    "pt": "Os kanelbullar são os pães de canela suecos, centro do fika, a pausa para café com doce. A massa costuma levar cardamomo e a cobertura é de açúcar perolado. A Suécia celebra o Dia do Pão de Canela em 4 de outubro.",
+    "en": "Kanelbullar are Swedish cinnamon buns, the heart of fika, the coffee and pastry break. The dough usually has cardamom and the topping is pearl sugar. Sweden celebrates Cinnamon Bun Day on October 4."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 550
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "morno",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 160,
+     "note": {
+      "pt": "80 g na massa e 80 g no recheio",
+      "en": "80 g in the dough and 80 g in the filling"
+     }
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 175,
+     "note": {
+      "pt": "75 g na massa e 100 g mole no recheio",
+      "en": "75 g in the dough and 100 g soft in the filling"
+     }
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 12
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "batido, para pincelar",
+      "en": "beaten, for brushing"
+     }
+    },
+    {
+     "id": "acucar-perolado",
+     "unit": "G",
+     "qty": 40
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o fermento com o leite morno. Junte a farinha, 80 g de açúcar, o cardamomo, o sal e 75 g de manteiga e sove até ficar lisa. Deixe crescer por 1 hora.",
+     "en": "Mix the yeast with the warm milk. Add the flour, 80 g of sugar, cardamom, salt and 75 g of butter and knead until smooth. Let rise for 1 hour."
+    },
+    {
+     "pt": "Misture 100 g de manteiga mole, 80 g de açúcar e a canela.",
+     "en": "Mix 100 g of soft butter, 80 g of sugar and the cinnamon."
+    },
+    {
+     "pt": "Abra a massa num retângulo de 30 x 50 cm, espalhe o recheio, enrole pelo lado longo e corte em 20 fatias.",
+     "en": "Roll the dough into a 30 x 50 cm rectangle, spread the filling, roll up along the long side and cut into 20 slices."
+    },
+    {
+     "pt": "Coloque em forminhas de papel, deixe crescer por 30 minutos, pincele com ovo e polvilhe o açúcar perolado.",
+     "en": "Place in paper cases, let rise for 30 minutes, brush with egg and sprinkle with the pearl sugar."
+    },
+    {
+     "pt": "Asse a 220 °C por 10 a 12 minutos, até dourar.",
+     "en": "Bake at 220 °C for 10 to 12 minutes, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A manteiga do recheio deve estar bem mole para espalhar sem rasgar a massa.",
+     "en": "The filling butter should be very soft so it spreads without tearing the dough."
+    },
+    {
+     "pt": "Não asse demais: os pães devem ficar macios.",
+     "en": "Don't overbake: the buns should stay soft."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cinnamon roll (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Cinnamon_roll",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-gravlax",
+   "category": "entradas",
+   "servings": 8,
+   "prepMinutes": 20,
+   "cookMinutes": 0,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Gravlax",
+    "en": "Gravlax"
+   },
+   "description": {
+    "pt": "Salmão curado com sal, açúcar e endro, fatiado fino e servido com molho de mostarda.",
+    "en": "Salmon cured with salt, sugar and dill, thinly sliced and served with mustard sauce."
+   },
+   "culturalContext": {
+    "pt": "O nome quer dizer salmão enterrado: na Idade Média, pescadores escandinavos salgavam o peixe e o enterravam na areia para fermentar levemente. Hoje o gravlax é curado na geladeira com sal, açúcar e endro, e é presença certa na mesa de festas suecas, servido com o molho hovmästarsås.",
+    "en": "The name means buried salmon: in the Middle Ages, Scandinavian fishermen salted the fish and buried it in the sand to ferment lightly. Today gravlax is cured in the fridge with salt, sugar and dill, and is a fixture on Swedish festive tables, served with hovmästarsås sauce."
+   },
+   "ingredients": [
+    {
+     "id": "salmao",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "dois filés com pele",
+      "en": "two skin-on fillets"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 3,
+     "note": {
+      "pt": "moída grossa",
+      "en": "coarsely ground"
+     }
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 40,
+     "note": {
+      "pt": "para o molho",
+      "en": "for the sauce"
+     }
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 10
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o sal, o açúcar e a pimenta. Espalhe metade num refratário, coloque metade do endro e um filé com a pele para baixo.",
+     "en": "Mix the salt, sugar and pepper. Spread half in a dish, add half the dill and one fillet skin side down."
+    },
+    {
+     "pt": "Cubra com o resto da mistura e do endro e feche com o outro filé, pele para cima.",
+     "en": "Cover with the rest of the mixture and dill and close with the other fillet, skin side up."
+    },
+    {
+     "pt": "Cubra com filme, ponha um peso por cima e leve à geladeira por 48 horas, virando a cada 12 horas.",
+     "en": "Cover with plastic wrap, put a weight on top and refrigerate for 48 hours, turning every 12 hours."
+    },
+    {
+     "pt": "Para o molho, misture a mostarda, o açúcar e o vinagre e junte o óleo em fio, batendo. Finalize com endro picado.",
+     "en": "For the sauce, mix the mustard, sugar and vinegar and drizzle in the oil while whisking. Finish with chopped dill."
+    },
+    {
+     "pt": "Raspe os temperos, fatie o salmão bem fino e em diagonal e sirva com o molho.",
+     "en": "Scrape off the seasonings, slice the salmon very thinly on the diagonal and serve with the sauce."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Por segurança, use salmão próprio para consumo cru ou congele-o a -20 °C por 24 horas antes de curar.",
+     "en": "For safety, use salmon fit for raw consumption or freeze it at -20 °C for 24 hours before curing."
+    },
+    {
+     "pt": "Vire o peixe a cada 12 horas para curar por igual.",
+     "en": "Turn the fish every 12 hours so it cures evenly."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Gravlax (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Gravlax",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-janssons-frestelse",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 50,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Janssons frestelse",
+    "en": "Janssons frestelse"
+   },
+   "description": {
+    "pt": "Gratinado de batata em palitos, cebola e anchovas suecas, assado no creme de leite.",
+    "en": "Gratin of potato sticks, onion and Swedish anchovies baked in cream."
+   },
+   "culturalContext": {
+    "pt": "O nome quer dizer a tentação de Jansson, e a origem do nome é incerta: uma das histórias fala de um cantor de ópera do século XIX, Pelle Janzon, outra de um filme sueco de 1928. O prato não pode faltar no julbord, o bufê de Natal sueco. As ansjovis suecas são espadilhas curadas, mais doces que a anchova mediterrânea.",
+    "en": "The name means Jansson's temptation, and its origin is uncertain: one story points to a 19th-century opera singer, Pelle Janzon, another to a 1928 Swedish film. The dish is a must on the julbord, the Swedish Christmas buffet. Swedish ansjovis are cured sprats, sweeter than Mediterranean anchovies."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "em palitos finos",
+      "en": "in thin sticks"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em fatias",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "espadilha-em-conserva",
+     "unit": "G",
+     "qty": 125
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 20
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte a batata em palitos finos e a cebola em fatias. Refogue a cebola na metade da manteiga até ficar macia.",
+     "en": "Cut the potatoes into thin sticks and the onion into slices. Sauté the onion in half the butter until soft."
+    },
+    {
+     "pt": "Unte um refratário e faça camadas de batata, cebola e anchovas, terminando com batata.",
+     "en": "Grease a baking dish and layer potatoes, onion and anchovies, finishing with potatoes."
+    },
+    {
+     "pt": "Despeje metade do creme de leite e asse a 200 °C por 25 minutos.",
+     "en": "Pour in half the cream and bake at 200 °C for 25 minutes."
+    },
+    {
+     "pt": "Junte o restante do creme, polvilhe a farinha de rosca e distribua o resto da manteiga.",
+     "en": "Add the rest of the cream, sprinkle the breadcrumbs and dot with the rest of the butter."
+    },
+    {
+     "pt": "Asse por mais 25 minutos, até a batata ficar macia e a superfície dourar.",
+     "en": "Bake for 25 more minutes, until the potatoes are tender and the top is golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use as ansjovis suecas se encontrar: o sabor é mais adocicado.",
+     "en": "Use Swedish ansjovis if you can find them: the flavor is sweeter."
+    },
+    {
+     "pt": "Regue com um pouco da salmoura das anchovas para mais sabor.",
+     "en": "Drizzle in a little of the anchovy brine for more flavor."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Jansson's temptation (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Jansson%27s%20temptation",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-kladdkaka",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 10,
+   "cookMinutes": 18,
+   "difficulty": "EASY",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍫",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Kladdkaka",
+    "en": "Kladdkaka"
+   },
+   "description": {
+    "pt": "Bolo sueco de chocolate denso e úmido, com casquinha por fora e centro cremoso.",
+    "en": "Dense, moist Swedish chocolate cake with a crisp crust and a gooey center."
+   },
+   "culturalContext": {
+    "pt": "Kladdkaka quer dizer bolo melado, e o nome descreve o centro mole e grudento que é a graça do bolo. Ele não leva fermento e fica pouco tempo no forno. É um dos doces mais feitos em casa na Suécia, servido com chantili ou sorvete na fika, a pausa para o café.",
+    "en": "Kladdkaka means sticky cake, and the name describes the soft, gooey center that is the cake's charm. It has no baking powder and spends little time in the oven. It is one of the most home-baked sweets in Sweden, served with whipped cream or ice cream at fika, the coffee break."
+   },
+   "ingredients": [
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 90
+    },
+    {
+     "id": "cacau-em-po",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 200,
+     "note": {
+      "pt": "batido, para servir",
+      "en": "whipped, to serve"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Derreta a manteiga e deixe amornar.",
+     "en": "Melt the butter and let it cool slightly."
+    },
+    {
+     "pt": "Misture o açúcar, os ovos, a farinha, o cacau, a baunilha e o sal, sem bater demais.",
+     "en": "Mix the sugar, eggs, flour, cocoa, vanilla and salt, without overbeating."
+    },
+    {
+     "pt": "Junte a manteiga derretida e misture até ficar homogêneo.",
+     "en": "Add the melted butter and mix until smooth."
+    },
+    {
+     "pt": "Despeje numa forma de 22 cm untada e polvilhada com farinha de rosca ou cacau.",
+     "en": "Pour into a greased 22 cm pan dusted with breadcrumbs or cocoa."
+    },
+    {
+     "pt": "Asse a 175 °C por 15 a 18 minutos. Espere esfriar antes de desenformar e sirva com chantili.",
+     "en": "Bake at 175 °C for 15 to 18 minutes. Let cool before unmolding and serve with whipped cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não asse demais: o palito deve sair com massa úmida grudada.",
+     "en": "Don't overbake: the skewer should come out with moist batter stuck to it."
+    },
+    {
+     "pt": "Fica ainda mais gostoso depois de algumas horas na geladeira.",
+     "en": "It's even tastier after a few hours in the fridge."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kladdkaka (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kladdkaka",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-pyttipanna",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍳",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Pyttipanna",
+    "en": "Pyttipanna (Swedish hash)"
+   },
+   "description": {
+    "pt": "Picadinho de batata, cebola, carne e bacon na frigideira, servido com ovo frito e beterraba.",
+    "en": "Pan hash of potato, onion, meat and bacon, served with a fried egg and beetroot."
+   },
+   "culturalContext": {
+    "pt": "O nome quer dizer pequenos pedaços na panela. Nasceu como forma de aproveitar sobras de carne e batata e é servido em toda a Escandinávia, sempre com ovo de gema mole e beterraba em conserva.",
+    "en": "The name means small pieces in a pan. It began as a way to use up leftover meat and potatoes and is served all over Scandinavia, always with a runny egg and pickled beetroot."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 700,
+     "note": {
+      "pt": "cozida e fria",
+      "en": "boiled and cold"
+     }
+    },
+    {
+     "id": "lombo-suino",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "assado ou cozido, de sobra",
+      "en": "leftover roast or boiled"
+     }
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "beterraba",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "cozida, em conserva ou fatiada",
+      "en": "cooked, pickled or sliced"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte a batata cozida, a carne e o bacon em cubos de 1 cm e pique a cebola.",
+     "en": "Cut the boiled potato, meat and bacon into 1 cm cubes and chop the onion."
+    },
+    {
+     "pt": "Frite a batata na manteiga até dourar e reserve.",
+     "en": "Fry the potato in the butter until golden and set aside."
+    },
+    {
+     "pt": "Na mesma frigideira, doure o bacon, a carne e a cebola.",
+     "en": "In the same pan, brown the bacon, meat and onion."
+    },
+    {
+     "pt": "Volte a batata, tempere com sal e pimenta e misture. Frite os ovos e sirva um sobre cada porção, com beterraba e salsinha.",
+     "en": "Return the potato, season with salt and pepper and toss. Fry the eggs and serve one on each portion, with beetroot and parsley."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Doure cada ingrediente separado: a batata fica crocante e a cebola não queima.",
+     "en": "Brown each ingredient separately: the potato gets crisp and the onion doesn't burn."
+    },
+    {
+     "pt": "Corte tudo no mesmo tamanho, em cubos de 1 cm.",
+     "en": "Cut everything the same size, in 1 cm cubes."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pyttipanna (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pyttipanna",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-semlor",
+   "category": "sobremesas",
+   "servings": 10,
+   "prepMinutes": 40,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧁",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Semlor",
+    "en": "Semlor (Swedish cream buns)"
+   },
+   "description": {
+    "pt": "Pãezinhos de cardamomo recheados com pasta de amêndoa e chantili, polvilhados com açúcar.",
+    "en": "Cardamom buns filled with almond paste and whipped cream, dusted with sugar."
+   },
+   "culturalContext": {
+    "pt": "A semla é o doce da terça-feira de carnaval na Suécia, e hoje aparece nas padarias semanas antes. Segundo a tradição, o rei Adolf Fredrik morreu em 1771 depois de um banquete que terminou com semlor.",
+    "en": "The semla is Sweden's Shrove Tuesday treat, and today it appears in bakeries weeks earlier. According to tradition, King Adolf Fredrik died in 1771 after a feast that ended with semlor."
+   },
+   "ingredients": [
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 75
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 5,
+     "note": {
+      "pt": "moído",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "farinha-de-amendoa",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 400,
+     "note": {
+      "pt": "batido",
+      "en": "whipped"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o leite com a manteiga até amornar. Junte o fermento, o açúcar, o cardamomo, o sal, metade do ovo batido e a farinha e sove por 10 minutos.",
+     "en": "Warm the milk with the butter until lukewarm. Add the yeast, sugar, cardamom, salt, half the beaten egg and the flour and knead for 10 minutes."
+    },
+    {
+     "pt": "Deixe crescer por 40 minutos, divida em 10 bolinhas e deixe crescer mais 40 minutos numa assadeira.",
+     "en": "Let rise for 40 minutes, divide into 10 balls and let rise another 40 minutes on a baking sheet."
+    },
+    {
+     "pt": "Pincele com o restante do ovo e asse a 220 °C por 8 a 10 minutos. Deixe esfriar.",
+     "en": "Brush with the rest of the egg and bake at 220 °C for 8 to 10 minutes. Let cool."
+    },
+    {
+     "pt": "Corte uma tampa de cada pão, retire um pouco de miolo e misture com a farinha de amêndoa, o açúcar de confeiteiro e um pouco de leite até virar uma pasta.",
+     "en": "Cut a lid off each bun, scoop out a little crumb and mix it with the almond flour, icing sugar and a splash of milk into a paste."
+    },
+    {
+     "pt": "Recheie com a pasta, cubra com o creme batido, recoloque a tampa e polvilhe açúcar de confeiteiro.",
+     "en": "Fill with the paste, top with whipped cream, replace the lid and dust with icing sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Moa o cardamomo na hora: o aroma é o centro do doce.",
+     "en": "Grind the cardamom fresh: its aroma is the heart of the bun."
+    },
+    {
+     "pt": "Use o miolo retirado do pão na pasta de amêndoa.",
+     "en": "Use the crumb scooped from the bun in the almond paste."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Semla (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Semla",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-raggmunk",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥞",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Raggmunk",
+    "en": "Raggmunk (Swedish potato pancakes)"
+   },
+   "description": {
+    "pt": "Panquecas finas e rendadas de batata crua ralada, servidas com bacon e geleia de lingonberry.",
+    "en": "Thin, lacy pancakes of grated raw potato, served with bacon and lingonberry jam."
+   },
+   "culturalContext": {
+    "pt": "A raggmunk é um prato simples e antigo da Suécia, servido no almoço com bacon frito e a geleia ácida de lingonberry, fruta das florestas nórdicas.",
+    "en": "Raggmunk is a simple, old Swedish dish served at lunch with fried pork and the tart jam of lingonberries, a Nordic forest fruit."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "geleia-de-lingonberry",
+     "unit": "G",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a farinha com o leite, os ovos e o sal até ficar liso.",
+     "en": "Whisk the flour with the milk, eggs and salt until smooth."
+    },
+    {
+     "pt": "Rale a batata crua no ralo grosso e misture à massa.",
+     "en": "Grate the raw potato coarsely and mix it into the batter."
+    },
+    {
+     "pt": "Frite o bacon até ficar crocante e reserve.",
+     "en": "Fry the bacon until crisp and set aside."
+    },
+    {
+     "pt": "Na manteiga, frite porções finas da massa por 3 a 4 minutos de cada lado, até dourarem.",
+     "en": "In the butter, fry thin portions of batter for 3 to 4 minutes per side, until golden."
+    },
+    {
+     "pt": "Sirva as panquecas com o bacon e a geleia de lingonberry.",
+     "en": "Serve the pancakes with the bacon and lingonberry jam."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Rale a batata só na hora de fritar, para não escurecer.",
+     "en": "Grate the potato just before frying so it doesn't darken."
+    },
+    {
+     "pt": "Use bastante manteiga e fogo médio para as bordas ficarem rendadas.",
+     "en": "Use plenty of butter and medium heat so the edges turn lacy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Raggmunk (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Raggmunk",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-toast-skagen",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 5,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🦐",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Toast Skagen",
+    "en": "Toast Skagen"
+   },
+   "description": {
+    "pt": "Torradas na manteiga cobertas com salada de camarão, maionese, endro e raiz-forte.",
+    "en": "Butter-fried toast topped with a prawn salad of mayonnaise, dill and horseradish."
+   },
+   "culturalContext": {
+    "pt": "O Toast Skagen foi criado pelo restaurateur sueco Tore Wretman nos anos 1950 e leva o nome de Skagen, porto de pesca na ponta norte da Dinamarca. É uma das entradas mais clássicas da Suécia.",
+    "en": "Toast Skagen was created by Swedish restaurateur Tore Wretman in the 1950s and is named after Skagen, a fishing port at the northern tip of Denmark. It is one of Sweden's most classic starters."
+   },
+   "ingredients": [
+    {
+     "id": "camarao",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "cozidos e limpos",
+      "en": "cooked and peeled"
+     }
+    },
+    {
+     "id": "maionese",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "raiz-forte",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pao-de-forma-inteiro",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "fatias",
+      "en": "slices"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Pique os camarões grosseiramente.",
+     "en": "Roughly chop the prawns."
+    },
+    {
+     "pt": "Misture a maionese, o creme azedo, o endro, a raiz-forte, o suco de limão, sal e pimenta.",
+     "en": "Mix the mayonnaise, sour cream, dill, horseradish, lemon juice, salt and pepper."
+    },
+    {
+     "pt": "Junte os camarões ao molho.",
+     "en": "Fold the prawns into the sauce."
+    },
+    {
+     "pt": "Doure as fatias de pão na manteiga, cubra com a salada de camarão e decore com endro e limão.",
+     "en": "Fry the bread slices in the butter, top with the prawn salad and garnish with dill and lemon."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Misture os camarões com o molho só na hora, para não soltarem água.",
+     "en": "Mix the prawns with the sauce just before serving so they don't release water."
+    },
+    {
+     "pt": "Doure o pão na manteiga só de um lado.",
+     "en": "Fry the bread in butter on one side only."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Toast Skagen (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Toast%20Skagen",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-lussekatter",
+   "category": "sobremesas",
+   "servings": 20,
+   "prepMinutes": 40,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧁",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Lussekatter",
+    "en": "Lussekatter (Swedish saffron buns)"
+   },
+   "description": {
+    "pt": "Pãezinhos de açafrão em forma de S, com uma passa em cada curva, do Dia de Santa Lúcia.",
+    "en": "S-shaped saffron buns with a raisin in each curl, for St Lucia's Day."
+   },
+   "culturalContext": {
+    "pt": "Os lussekatter são assados na Suécia para o Dia de Santa Lúcia, 13 de dezembro, quando procissões de crianças vestidas de branco cantam com velas. O açafrão dá a cor dourada.",
+    "en": "Lussekatter are baked in Sweden for St Lucia's Day, 13 December, when processions of children dressed in white sing by candlelight. Saffron gives them their golden colour."
+   },
+   "ingredients": [
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "acafrao-pistilos",
+     "unit": "PINCH",
+     "qty": 3
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "ou ricota",
+      "en": "or quark"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 900
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o leite com a manteiga até amornar. Junte o açafrão esmagado com o açúcar.",
+     "en": "Warm the milk with the butter until lukewarm. Add the saffron crushed with the sugar."
+    },
+    {
+     "pt": "Adicione o fermento, o requeijão ou creme azedo, o sal e a farinha e sove por 10 minutos. Deixe crescer por 1 hora.",
+     "en": "Add the yeast, quark or sour cream, salt and flour and knead for 10 minutes. Let rise for 1 hour."
+    },
+    {
+     "pt": "Divida em 20 partes, faça rolinhos de 20 cm e enrole as pontas em direções opostas formando um S.",
+     "en": "Divide into 20 pieces, roll into 20 cm ropes and curl the ends in opposite directions into an S."
+    },
+    {
+     "pt": "Coloque uma passa no centro de cada curva e deixe crescer por 30 minutos.",
+     "en": "Press a raisin into the centre of each curl and let rise for 30 minutes."
+    },
+    {
+     "pt": "Pincele com ovo e asse a 220 °C por 8 a 10 minutos.",
+     "en": "Brush with egg and bake at 220 °C for 8 to 10 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esmague o açafrão com um pouco de açúcar antes de usar.",
+     "en": "Crush the saffron with a little sugar before using."
+    },
+    {
+     "pt": "Não asse demais: os pães devem continuar macios.",
+     "en": "Don't overbake: the buns should stay soft."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Lussekatt (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Lussekatt",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-kroppkakor",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 40,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kroppkakor",
+    "en": "Kroppkakor (Swedish stuffed potato dumplings)"
+   },
+   "description": {
+    "pt": "Bolinhos de batata recheados com carne de porco e cebola, servidos com manteiga e geleia de lingonberry.",
+    "en": "Potato dumplings filled with pork and onion, served with butter and lingonberry jam."
+   },
+   "culturalContext": {
+    "pt": "As kroppkakor são uma especialidade de Småland e da ilha de Öland, no sul da Suécia, onde cada região defende a sua receita. São servidas com manteiga derretida, creme e geleia de lingonberry.",
+    "en": "Kroppkakor are a speciality of Småland and the island of Öland in southern Sweden, where each region defends its recipe. They are served with melted butter, cream and lingonberry jam."
+   },
+   "ingredients": [
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 1200,
+     "note": {
+      "pt": "800 g crua e 400 g cozida",
+      "en": "800 g raw and 400 g boiled"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "geleia-de-lingonberry",
+     "unit": "G",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue o bacon e a cebola picados com a pimenta-da-jamaica.",
+     "en": "Sauté the chopped bacon and onion with the allspice."
+    },
+    {
+     "pt": "Rale a batata crua, esprema bem e misture com a batata cozida amassada, a farinha e o sal.",
+     "en": "Grate the raw potato, squeeze well and mix with the mashed boiled potato, flour and salt."
+    },
+    {
+     "pt": "Faça bolas, abra um buraco no centro, recheie e feche.",
+     "en": "Shape balls, make a hole in the centre, fill and close."
+    },
+    {
+     "pt": "Cozinhe em água com sal fervilhando por 10 a 15 minutos, até subirem.",
+     "en": "Cook in simmering salted water for 10 to 15 minutes, until they float."
+    },
+    {
+     "pt": "Sirva com manteiga derretida e geleia de lingonberry.",
+     "en": "Serve with melted butter and lingonberry jam."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe em água só fervilhando.",
+     "en": "Cook in barely simmering water."
+    },
+    {
+     "pt": "Feche bem a massa em volta do recheio.",
+     "en": "Seal the dough well around the filling."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kroppkaka (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kroppkaka",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Småland",
+    "en": "Småland"
+   }
+  },
+  {
+   "id": "se-flaskpannkaka",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥓",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Fläskpannkaka",
+    "en": "Fläskpannkaka (Swedish oven pancake with pork)"
+   },
+   "description": {
+    "pt": "Panqueca grossa assada no forno com cubos de bacon, servida com geleia de lingonberry.",
+    "en": "Thick oven-baked pancake with diced bacon, served with lingonberry jam."
+   },
+   "culturalContext": {
+    "pt": "A fläskpannkaka é um jantar simples e barato da Suécia, feito numa assadeira grande. O contraste do bacon salgado com a geleia ácida de lingonberry é o que define o prato.",
+    "en": "Fläskpannkaka is a simple, cheap Swedish dinner made in a large tray. The contrast between salty bacon and tart lingonberry jam defines the dish."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "geleia-de-lingonberry",
+     "unit": "G",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a farinha, o leite, os ovos e o sal até ficar liso. Descanse por 15 minutos.",
+     "en": "Whisk the flour, milk, eggs and salt until smooth. Rest for 15 minutes."
+    },
+    {
+     "pt": "Asse o bacon em cubos numa assadeira a 225 °C por 8 minutos.",
+     "en": "Roast the diced bacon in a tray at 225 °C for 8 minutes."
+    },
+    {
+     "pt": "Despeje a massa sobre o bacon quente.",
+     "en": "Pour the batter over the hot bacon."
+    },
+    {
+     "pt": "Asse por 20 a 25 minutos, até crescer e dourar.",
+     "en": "Bake for 20 to 25 minutes, until puffed and golden."
+    },
+    {
+     "pt": "Corte em quadrados e sirva com geleia de lingonberry.",
+     "en": "Cut into squares and serve with lingonberry jam."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Asse o bacon primeiro na assadeira para soltar a gordura.",
+     "en": "Roast the bacon in the tray first to render the fat."
+    },
+    {
+     "pt": "Não abra o forno nos primeiros 20 minutos.",
+     "en": "Don't open the oven for the first 20 minutes."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Fläskpannkaka (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Fl%C3%A4skpannkaka",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-ostkaka",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 15,
+   "cookMinutes": 50,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍰",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Ostkaka",
+    "en": "Ostkaka (Swedish curd cake)"
+   },
+   "description": {
+    "pt": "Torta sueca de queijo fresco, ovos, creme e amêndoas, servida morna com geleia e creme.",
+    "en": "Swedish fresh-cheese cake with eggs, cream and almonds, served warm with jam and cream."
+   },
+   "culturalContext": {
+    "pt": "A ostkaka de Småland é uma das sobremesas mais antigas da Suécia, tradicionalmente feita coalhando o leite em casa. É servida morna, com geleia de frutas vermelhas e creme batido.",
+    "en": "Småland ostkaka is one of Sweden's oldest desserts, traditionally made by curdling milk at home. It is served warm with berry jam and whipped cream."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "twarog-ou-ricota",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "farinha-de-amendoa",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "geleia-de-framboesa",
+     "unit": "G",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata os ovos com o açúcar.",
+     "en": "Whisk the eggs with the sugar."
+    },
+    {
+     "pt": "Junte a ricota, o creme de leite, a farinha, a farinha de amêndoa e a baunilha e misture.",
+     "en": "Add the ricotta, cream, flour, almond flour and vanilla and mix."
+    },
+    {
+     "pt": "Despeje numa forma untada.",
+     "en": "Pour into a greased dish."
+    },
+    {
+     "pt": "Asse a 175 °C por 45 a 50 minutos, até dourar e firmar.",
+     "en": "Bake at 175 °C for 45 to 50 minutes, until golden and set."
+    },
+    {
+     "pt": "Sirva morna com geleia de framboesa e creme batido.",
+     "en": "Serve warm with raspberry jam and whipped cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Sirva morna, não gelada.",
+     "en": "Serve warm, not cold."
+    },
+    {
+     "pt": "O centro deve ficar firme mas macio.",
+     "en": "The centre should be set but soft."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ostkaka (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ostkaka",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Småland",
+    "en": "Småland"
+   }
+  },
+  {
+   "id": "se-arter-med-flask",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 120,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Ärtsoppa med fläsk",
+    "en": "Ärtsoppa med fläsk (Swedish pea soup with pork)"
+   },
+   "description": {
+    "pt": "Sopa de ervilha amarela seca com carne de porco salgada, mostarda e manjerona, servida às quintas-feiras.",
+    "en": "Dried yellow pea soup with salted pork, mustard and marjoram, served on Thursdays."
+   },
+   "culturalContext": {
+    "pt": "Na Suécia, a sopa de ervilha é tradicionalmente servida às quintas-feiras, seguida de panquecas com geleia. O costume é antigo, ligado à preparação para o jejum de sexta-feira.",
+    "en": "In Sweden, pea soup is traditionally served on Thursdays, followed by pancakes with jam. The custom is old, linked to preparing for the Friday fast."
+   },
+   "ingredients": [
+    {
+     "id": "ervilha-seca-partida",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "amarela",
+      "en": "yellow"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "costelinha-suina-salgada",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "manjerona-seca",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a ervilha demolhada com a cebola, a carne de porco e a manjerona por 1 hora e 30 minutos.",
+     "en": "Cook the soaked peas with the onion, pork and marjoram for 1 hour 30 minutes."
+    },
+    {
+     "pt": "Retire a carne, corte em fatias e volte à panela.",
+     "en": "Remove the pork, slice and return to the pot."
+    },
+    {
+     "pt": "Cozinhe por mais 20 minutos, até a ervilha desmanchar.",
+     "en": "Cook 20 more minutes, until the peas break down."
+    },
+    {
+     "pt": "Acerte o sal.",
+     "en": "Season with salt."
+    },
+    {
+     "pt": "Sirva com mostarda.",
+     "en": "Serve with mustard."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a ervilha de molho de véspera.",
+     "en": "Soak the peas overnight."
+    },
+    {
+     "pt": "Sirva com mostarda e, de sobremesa, panquecas finas com geleia.",
+     "en": "Serve with mustard and, for dessert, thin pancakes with jam."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pea soup (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pea%20soup",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-chokladbollar",
+   "category": "sobremesas",
+   "servings": 20,
+   "prepMinutes": 15,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍫",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Chokladbollar",
+    "en": "Chokladbollar (Swedish chocolate oat balls)"
+   },
+   "description": {
+    "pt": "Bolinhas sem forno de aveia, manteiga, açúcar, cacau e café, passadas no coco.",
+    "en": "No-bake balls of oats, butter, sugar, cocoa and coffee, rolled in coconut."
+   },
+   "culturalContext": {
+    "pt": "As chokladbollar são um dos doces mais comuns da fika, a pausa sueca para café, e uma das primeiras receitas que crianças suecas aprendem a fazer.",
+    "en": "Chokladbollar are among the most common treats of fika, the Swedish coffee break, and one of the first recipes Swedish children learn to make."
+   },
+   "ingredients": [
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "aveia-em-flocos",
+     "unit": "G",
+     "qty": 180
+    },
+    {
+     "id": "cacau-em-po",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "cafe-espresso",
+     "unit": "ML",
+     "qty": 30,
+     "note": {
+      "pt": "frio",
+      "en": "cold"
+     }
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 50
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a manteiga amolecida com o açúcar.",
+     "en": "Beat the softened butter with the sugar."
+    },
+    {
+     "pt": "Junte a aveia, o cacau, a baunilha e o café frio e misture bem.",
+     "en": "Add the oats, cocoa, vanilla and cold coffee and mix well."
+    },
+    {
+     "pt": "Leve à geladeira por 30 minutos.",
+     "en": "Chill for 30 minutes."
+    },
+    {
+     "pt": "Enrole bolinhas e passe no coco ralado.",
+     "en": "Roll into balls and coat in desiccated coconut."
+    },
+    {
+     "pt": "Guarde na geladeira.",
+     "en": "Keep in the fridge."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Gele por 30 minutos para enrolar com facilidade.",
+     "en": "Chill for 30 minutes so they roll easily."
+    },
+    {
+     "pt": "Sem café, use leite.",
+     "en": "Without coffee, use milk."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chokladboll (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Chokladboll",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-wallenbergare",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥩",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Wallenbergare",
+    "en": "Wallenbergare (Swedish veal patties)"
+   },
+   "description": {
+    "pt": "Bifes macios de vitela moída com gemas e creme, empanados e fritos na manteiga, com purê, ervilhas e lingonberry.",
+    "en": "Tender patties of minced veal with egg yolks and cream, breaded and fried in butter, with mash, peas and lingonberry."
+   },
+   "culturalContext": {
+    "pt": "O wallenbergare leva o nome da família Wallenberg, uma das mais influentes da Suécia. É um clássico da cozinha sueca de restaurante, feito com carne de vitela muito fria.",
+    "en": "Wallenbergare is named after the Wallenberg family, one of Sweden's most influential. It is a classic of Swedish restaurant cooking, made with very cold veal."
+   },
+   "ingredients": [
+    {
+     "id": "vitela-em-bifes",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "moída",
+      "en": "minced"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "só as gemas",
+      "en": "yolks only"
+     }
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "em purê",
+      "en": "mashed"
+     }
+    },
+    {
+     "id": "ervilha",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "geleia-de-lingonberry",
+     "unit": "G",
+     "qty": 80
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a carne gelada com o sal e junte as gemas e o creme gelado aos poucos.",
+     "en": "Beat the cold meat with the salt and add the yolks and cold cream gradually."
+    },
+    {
+     "pt": "Modele 4 bifes grossos.",
+     "en": "Shape 4 thick patties."
+    },
+    {
+     "pt": "Passe na farinha de rosca.",
+     "en": "Coat in breadcrumbs."
+    },
+    {
+     "pt": "Frite na manteiga em fogo médio por 4 minutos de cada lado.",
+     "en": "Fry in butter over medium heat for 4 minutes per side."
+    },
+    {
+     "pt": "Sirva com purê, ervilhas, manteiga derretida e geleia de lingonberry.",
+     "en": "Serve with mash, peas, melted butter and lingonberry jam."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mantenha a carne e o creme bem gelados.",
+     "en": "Keep the meat and cream very cold."
+    },
+    {
+     "pt": "Frite em fogo médio para não queimar a farinha de rosca.",
+     "en": "Fry over medium heat so the breadcrumbs don't burn."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Wallenbergare (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Wallenbergare",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-smorgastarta",
+   "category": "entradas",
+   "servings": 12,
+   "prepMinutes": 40,
+   "cookMinutes": 0,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🎂",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Smörgåstårta",
+    "en": "Smörgåstårta (Swedish sandwich cake)"
+   },
+   "description": {
+    "pt": "Bolo salgado de camadas de pão de forma com recheios de camarão, ovo, salmão e maionese, coberto e decorado.",
+    "en": "Savoury layer cake of sandwich bread with shrimp, egg, salmon and mayonnaise fillings, covered and decorated."
+   },
+   "culturalContext": {
+    "pt": "A smörgåstårta, torta-sanduíche, é servida em festas suecas como batizados, formaturas e aniversários. Surgiu nos anos 1960 e virou clássico.",
+    "en": "Smörgåstårta, sandwich cake, is served at Swedish celebrations such as christenings, graduations and birthdays. It emerged in the 1960s and became a classic."
+   },
+   "ingredients": [
+    {
+     "id": "maionese",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "creme-azedo",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "cozidos",
+      "en": "hard-boiled"
+     }
+    },
+    {
+     "id": "camarao",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "cozido",
+      "en": "cooked"
+     }
+    },
+    {
+     "id": "pao-de-forma-inteiro",
+     "unit": "UNIT",
+     "qty": 12,
+     "note": {
+      "pt": "fatias sem casca",
+      "en": "crustless slices"
+     }
+    },
+    {
+     "id": "salmao",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "defumado",
+      "en": "smoked"
+     }
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a maionese com o creme azedo e o endro.",
+     "en": "Mix the mayonnaise with the sour cream and dill."
+    },
+    {
+     "pt": "Faça um recheio de ovo picado com um pouco do creme e outro de camarão com o creme.",
+     "en": "Make one filling of chopped egg with some of the cream and another of shrimp with the cream."
+    },
+    {
+     "pt": "Monte camadas de pão sem casca, recheio de ovo, pão, recheio de camarão e pão.",
+     "en": "Layer crustless bread, egg filling, bread, shrimp filling and bread."
+    },
+    {
+     "pt": "Cubra tudo com o restante do creme e leve à geladeira de véspera.",
+     "en": "Cover everything with the rest of the cream and chill overnight."
+    },
+    {
+     "pt": "Decore com salmão, camarão, pepino, limão, ovo e endro.",
+     "en": "Decorate with salmon, shrimp, cucumber, lemon, egg and dill."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Monte de véspera para os sabores assentarem.",
+     "en": "Assemble the day before so the flavours settle."
+    },
+    {
+     "pt": "Decore só na hora de servir.",
+     "en": "Decorate just before serving."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Smörgåstårta (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sm%C3%B6rg%C3%A5st%C3%A5rta",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-kalops",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 120,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kalops",
+    "en": "Kalops (Swedish beef stew)"
+   },
+   "description": {
+    "pt": "Ensopado sueco de carne com cebola, cenoura, louro e pimenta-da-jamaica, servido com batata e beterraba em conserva.",
+    "en": "Swedish beef stew with onion, carrot, bay leaf and allspice, served with potatoes and pickled beetroot."
+   },
+   "culturalContext": {
+    "pt": "O kalops é um ensopado tradicional sueco, comum no inverno. A pimenta-da-jamaica e o louro são os temperos característicos, e a beterraba em conserva acompanha.",
+    "en": "Kalops is a traditional Swedish stew, common in winter. Allspice and bay leaf are its characteristic seasonings, and pickled beetroot goes alongside."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 800
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 4,
+     "note": {
+      "pt": "em grãos",
+      "en": "whole"
+     }
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "beterraba",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em conserva",
+      "en": "pickled"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Passe a carne na farinha e doure na manteiga.",
+     "en": "Dust the beef in flour and brown in the butter."
+    },
+    {
+     "pt": "Junte a cebola e a cenoura e refogue.",
+     "en": "Add the onion and carrot and sauté."
+    },
+    {
+     "pt": "Adicione a água, a pimenta-da-jamaica e o louro.",
+     "en": "Add the water, allspice and bay leaf."
+    },
+    {
+     "pt": "Cozinhe tampado em fogo baixo por 2 horas.",
+     "en": "Simmer covered for 2 hours."
+    },
+    {
+     "pt": "Sirva com batata cozida e beterraba em conserva.",
+     "en": "Serve with boiled potatoes and pickled beetroot."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Passe a carne na farinha antes de dourar para engrossar o molho.",
+     "en": "Dust the meat in flour before browning to thicken the sauce."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo até desmanchar.",
+     "en": "Cook over low heat until it falls apart."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kalops (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kalops",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-flygande-jacob",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍌",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Flygande Jacob",
+    "en": "Flygande Jacob (Swedish flying Jacob)"
+   },
+   "description": {
+    "pt": "Frango assado em molho de creme com molho de pimenta, banana, bacon e amendoim, servido com arroz.",
+    "en": "Chicken baked in a cream sauce with chilli sauce, banana, bacon and peanuts, served with rice."
+   },
+   "culturalContext": {
+    "pt": "A Flygande Jacob, Jacob voador, foi publicada em 1976 numa revista sueca e criada por Ove Jacobsson, que trabalhava com frete aéreo. A mistura inusitada virou um clássico das casas suecas.",
+    "en": "Flygande Jacob, flying Jacob, was published in 1976 in a Swedish magazine and created by Ove Jacobsson, who worked in air freight. The unusual combination became a classic in Swedish homes."
+   },
+   "ingredients": [
+    {
+     "id": "peito-de-frango",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "cozido e desfiado",
+      "en": "cooked and shredded"
+     }
+    },
+    {
+     "id": "banana",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "ketchup",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "molho-de-pimenta-doce",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "amendoim-torrado",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Coloque o frango cozido desfiado num refratário e cubra com bananas fatiadas.",
+     "en": "Put the shredded cooked chicken in a baking dish and cover with sliced bananas."
+    },
+    {
+     "pt": "Bata o creme até engrossar levemente e misture o ketchup, o molho de pimenta e o páprica.",
+     "en": "Lightly whip the cream and mix in the ketchup, chilli sauce and paprika."
+    },
+    {
+     "pt": "Despeje sobre o frango.",
+     "en": "Pour over the chicken."
+    },
+    {
+     "pt": "Asse a 225 °C por 20 minutos.",
+     "en": "Bake at 225 °C for 20 minutes."
+    },
+    {
+     "pt": "Cubra com bacon frito e amendoim e sirva com arroz.",
+     "en": "Top with fried bacon and peanuts and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte o amendoim e o bacon só no fim para ficarem crocantes.",
+     "en": "Add the peanuts and bacon only at the end so they stay crisp."
+    },
+    {
+     "pt": "Use frango já cozido para ser rápido.",
+     "en": "Use cooked chicken to be quick."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Flygande Jacob (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Flygande%20Jacob",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-vasterbottenpaj",
+   "category": "entradas",
+   "servings": 8,
+   "prepMinutes": 20,
+   "cookMinutes": 45,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Västerbottenpaj",
+    "en": "Västerbottenpaj (Swedish cheese pie)"
+   },
+   "description": {
+    "pt": "Torta salgada de massa amanteigada com recheio cremoso de queijo maturado, ovos e creme.",
+    "en": "Savoury pie of buttery pastry with a creamy filling of aged cheese, eggs and cream."
+   },
+   "culturalContext": {
+    "pt": "A Västerbottenpaj é servida na Suécia nas festas de lagostim de agosto (kräftskiva). O queijo original, maturado e salgado, vem da região de Västerbotten.",
+    "en": "Västerbottenpaj is served in Sweden at the August crayfish parties (kräftskiva). The original aged, salty cheese comes from the Västerbotten region."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 30,
+     "note": {
+      "pt": "gelada",
+      "en": "iced"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "parmigiano",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "ou queijo Västerbotten",
+      "en": "or Västerbotten cheese"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, a manteiga gelada e a água e forre uma forma.",
+     "en": "Make the pastry with the flour, cold butter and water and line a tin."
+    },
+    {
+     "pt": "Leve à geladeira por 20 minutos e pré-asse a 200 °C por 12 minutos.",
+     "en": "Chill for 20 minutes and blind-bake at 200 °C for 12 minutes."
+    },
+    {
+     "pt": "Bata os ovos com o creme, o leite e a pimenta.",
+     "en": "Whisk the eggs with the cream, milk and pepper."
+    },
+    {
+     "pt": "Junte o queijo ralado e despeje na massa.",
+     "en": "Add the grated cheese and pour into the case."
+    },
+    {
+     "pt": "Asse a 180 °C por 30 minutos, até firmar e dourar.",
+     "en": "Bake at 180 °C for 30 minutes, until set and golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pré-asse a massa para o fundo ficar crocante.",
+     "en": "Blind-bake the pastry so the base is crisp."
+    },
+    {
+     "pt": "Sem o queijo sueco, use um queijo duro maturado e salgado.",
+     "en": "Without the Swedish cheese, use an aged, salty hard cheese."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Västerbottensost (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=V%C3%A4sterbottensost",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Västerbotten",
+    "en": "Västerbotten"
+   }
+  },
+  {
+   "id": "se-kaldolmar",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 40,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥬",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kåldolmar",
+    "en": "Kåldolmar (Swedish cabbage rolls)"
+   },
+   "description": {
+    "pt": "Charutos de folha de repolho recheados com carne moída e arroz, pincelados com xarope e assados até caramelizar.",
+    "en": "Cabbage leaf rolls filled with minced meat and rice, brushed with syrup and baked until caramelised."
+   },
+   "culturalContext": {
+    "pt": "Os kåldolmar chegaram à Suécia no século 18, quando o rei Carlos XII voltou do Império Otomano com credores turcos. O xarope que carameliza os charutos é o toque sueco. Desde 2010 o 30 de novembro é o dia do kåldolmar na Suécia.",
+    "en": "Kåldolmar came to Sweden in the 18th century, when King Charles XII returned from the Ottoman Empire with Turkish creditors. The syrup that caramelises the rolls is the Swedish touch. Since 2010, 30 November has been Sweden's kåldolmar day."
+   },
+   "ingredients": [
+    {
+     "id": "repolho",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "grande",
+      "en": "large"
+     }
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "arroz-cozido",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "xarope-dourado",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "geleia-de-lingonberry",
+     "unit": "G",
+     "qty": 100
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Escalde as folhas de repolho e tire o talo grosso.",
+     "en": "Blanch the cabbage leaves and remove the thick stalk."
+    },
+    {
+     "pt": "Misture a carne com o arroz cozido, o ovo, o leite, a cebola, o sal e a pimenta.",
+     "en": "Mix the meat with the cooked rice, egg, milk, onion, salt and pepper."
+    },
+    {
+     "pt": "Enrole uma porção em cada folha e arrume numa assadeira.",
+     "en": "Roll a portion in each leaf and arrange in a tray."
+    },
+    {
+     "pt": "Pincele o xarope, cubra com cubos de manteiga e asse a 200 °C por 20 minutos.",
+     "en": "Brush with the syrup, dot with butter and bake at 200 °C for 20 minutes."
+    },
+    {
+     "pt": "Junte o caldo e asse mais 30 minutos, regando. Sirva com batata e geleia de lingonberry.",
+     "en": "Add the stock and bake 30 more minutes, basting. Serve with potatoes and lingonberry jam."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Escalde as folhas até ficarem maleáveis.",
+     "en": "Blanch the leaves until pliable."
+    },
+    {
+     "pt": "Regue com o caldo durante o forno.",
+     "en": "Baste with stock while baking."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cabbage roll (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cabbage%20roll",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-biff-a-la-lindstrom",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍔",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Biff à la Lindström",
+    "en": "Biff à la Lindström (Swedish beetroot burgers)"
+   },
+   "description": {
+    "pt": "Hambúrgueres de carne moída com beterraba em conserva, alcaparras e cebola, fritos e servidos com batata.",
+    "en": "Patties of minced beef with pickled beetroot, capers and onion, fried and served with potatoes."
+   },
+   "culturalContext": {
+    "pt": "O biff à la Lindström leva o nome de Henrik Lindström, que teria ensinado a receita num hotel de Kalmar em 1862. A beterraba deixa a carne avermelhada.",
+    "en": "Biff à la Lindström is named after Henrik Lindström, said to have taught the recipe at a hotel in Kalmar in 1862. The beetroot turns the meat reddish."
+   },
+   "ingredients": [
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "beterraba",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em conserva",
+      "en": "pickled"
+     }
+    },
+    {
+     "id": "alcaparras",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 150,
+     "note": {
+      "pt": "50 ml na carne e 100 ml no molho",
+      "en": "50 ml in the meat and 100 ml in the sauce"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a carne com a beterraba em conserva picada, as alcaparras, a cebola, o ovo, o creme, o sal e a pimenta.",
+     "en": "Mix the meat with the chopped pickled beetroot, capers, onion, egg, cream, salt and pepper."
+    },
+    {
+     "pt": "Modele hambúrgueres.",
+     "en": "Shape patties."
+    },
+    {
+     "pt": "Frite na manteiga em fogo médio, 4 minutos de cada lado.",
+     "en": "Fry in butter over medium heat, 4 minutes per side."
+    },
+    {
+     "pt": "Junte o creme restante à frigideira e reduza para um molho rápido.",
+     "en": "Add the remaining cream to the pan and reduce into a quick sauce."
+    },
+    {
+     "pt": "Sirva com batata cozida e o molho.",
+     "en": "Serve with boiled potatoes and the sauce."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não aperte demais para ficarem macios.",
+     "en": "Don't pack them too tightly so they stay tender."
+    },
+    {
+     "pt": "Frite em fogo médio.",
+     "en": "Fry over medium heat."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Biff à la Lindström (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Biff%20%C3%A0%20la%20Lindstr%C3%B6m",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-sockerkaka",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 15,
+   "cookMinutes": 45,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍰",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Sockerkaka",
+    "en": "Sockerkaka (Swedish sponge cake)"
+   },
+   "description": {
+    "pt": "Bolo simples e fofo de ovos, açúcar, manteiga e farinha, perfumado com limão ou cardamomo, assado em forma de anel.",
+    "en": "Simple, fluffy cake of eggs, sugar, butter and flour, scented with lemon or cardamom, baked in a ring tin."
+   },
+   "culturalContext": {
+    "pt": "A sockerkaka, bolo de açúcar, é o bolo mais básico das casas suecas, servido no fika, a pausa para café e doce que faz parte da cultura do país.",
+    "en": "Sockerkaka, sugar cake, is the most basic cake of Swedish homes, served at fika, the coffee-and-sweet break that's part of the country's culture."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "raspas",
+      "en": "zest"
+     }
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata os ovos com o açúcar até ficar claro e fofo.",
+     "en": "Beat the eggs with the sugar until pale and fluffy."
+    },
+    {
+     "pt": "Junte a manteiga derretida e o leite.",
+     "en": "Add the melted butter and milk."
+    },
+    {
+     "pt": "Adicione a farinha, o fermento e as raspas de limão ou o cardamomo.",
+     "en": "Add the flour, baking powder and lemon zest or cardamom."
+    },
+    {
+     "pt": "Despeje numa forma de anel untada e polvilhada com farinha de rosca.",
+     "en": "Pour into a greased ring tin dusted with breadcrumbs."
+    },
+    {
+     "pt": "Asse a 175 °C por 40 a 45 minutos.",
+     "en": "Bake at 175 °C for 40 to 45 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata bem os ovos com o açúcar.",
+     "en": "Beat the eggs with the sugar well."
+    },
+    {
+     "pt": "Polvilhe a forma com farinha de rosca, como é tradição.",
+     "en": "Dust the tin with breadcrumbs, as is traditional."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sponge cake (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sponge%20cake",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-laxpudding",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 50,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Laxpudding",
+    "en": "Laxpudding (Swedish salmon and potato bake)"
+   },
+   "description": {
+    "pt": "Gratinado sueco de camadas de batata, salmão curado ou defumado, cebola e endro, com creme de ovos, servido com manteiga derretida.",
+    "en": "Swedish bake of layered potato, cured or smoked salmon, onion and dill, with egg custard, served with melted butter."
+   },
+   "culturalContext": {
+    "pt": "O laxpudding é prato de casa e da mesa de Páscoa e Natal na Suécia. Na Suécia, pudding também quer dizer gratinado salgado, como o kålpudding de repolho.",
+    "en": "Laxpudding is home food and a dish on the Swedish Easter and Christmas tables. In Swedish, pudding also means a savoury bake, as in cabbage kålpudding."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "salmao",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "curado ou defumado",
+      "en": "cured or smoked"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 70,
+     "note": {
+      "pt": "20 g para a cebola e 50 g para servir",
+      "en": "20 g for the onion and 50 g to serve"
+     }
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe as batatas com casca, descasque e fatie.",
+     "en": "Boil the potatoes in their skins, peel and slice."
+    },
+    {
+     "pt": "Num refratário untado, faça camadas de batata, salmão, cebola refogada e endro.",
+     "en": "In a greased dish, layer potato, salmon, sautéed onion and dill."
+    },
+    {
+     "pt": "Bata os ovos com o leite, o creme, o sal e a pimenta.",
+     "en": "Whisk the eggs with the milk, cream, salt and pepper."
+    },
+    {
+     "pt": "Despeje sobre as camadas.",
+     "en": "Pour over the layers."
+    },
+    {
+     "pt": "Asse a 200 °C por 40 a 45 minutos e sirva com manteiga derretida.",
+     "en": "Bake at 200 °C for 40 to 45 minutes and serve with melted butter."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use salmão curado (gravlax) ou defumado.",
+     "en": "Use cured (gravlax) or smoked salmon."
+    },
+    {
+     "pt": "Sirva com manteiga derretida.",
+     "en": "Serve with melted butter."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Swedish cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Swedish%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-prinsesstarta",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 90,
+   "cookMinutes": 40,
+   "difficulty": "HARD",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "💚",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Prinsesstårta",
+    "en": "Prinsesstårta (Swedish princess cake)"
+   },
+   "description": {
+    "pt": "Bolo em cúpula de pão de ló, geleia de framboesa, creme de baunilha e chantili, coberto com marzipã verde.",
+    "en": "Domed cake of sponge, raspberry jam, vanilla custard and whipped cream, covered in green marzipan."
+   },
+   "culturalContext": {
+    "pt": "A prinsesstårta foi criada por Jenny Åkerström, professora de culinária das princesas suecas, e publicada nos anos 1940. A cobertura verde de marzipã é a marca do bolo.",
+    "en": "Prinsesstårta was created by Jenny Åkerström, cookery teacher to the Swedish princesses, and published in the 1940s. The green marzipan covering is the cake's signature."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 7,
+     "note": {
+      "pt": "4 no pão de ló, 2 gemas no creme e 1 clara no marzipã",
+      "en": "4 in the sponge, 2 yolks in the custard and 1 white in the marzipan"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 220,
+     "note": {
+      "pt": "150 g no pão de ló e 70 g no creme",
+      "en": "150 g in the sponge and 70 g in the custard"
+     }
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 70
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "geleia-de-framboesa",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "farinha-de-amendoa",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 220
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Asse um pão de ló com os ovos, o açúcar, o amido e a farinha e corte em três discos.",
+     "en": "Bake a sponge with the eggs, sugar, starch and flour and cut into three discs."
+    },
+    {
+     "pt": "Cozinhe o leite com as gemas, o açúcar, o amido e a baunilha até engrossar e esfrie.",
+     "en": "Cook the milk with the yolks, sugar, starch and vanilla until thick and cool."
+    },
+    {
+     "pt": "Monte um disco com geleia e creme, outro disco com creme e o último, cobrindo tudo com chantili em cúpula.",
+     "en": "Layer one disc with jam and custard, another with custard and the last, covering everything with a dome of whipped cream."
+    },
+    {
+     "pt": "Misture a farinha de amêndoa com o açúcar de confeiteiro, a clara e o corante verde para o marzipã e abra fino.",
+     "en": "Mix the ground almonds with the icing sugar, egg white and green colouring for the marzipan and roll thin."
+    },
+    {
+     "pt": "Cubra o bolo com o marzipã e polvilhe açúcar de confeiteiro.",
+     "en": "Cover the cake with the marzipan and dust with icing sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Monte a cúpula de chantili antes de cobrir.",
+     "en": "Build the whipped cream dome before covering."
+    },
+    {
+     "pt": "Faça o marzipã com antecedência.",
+     "en": "Make the marzipan ahead."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Princess cake (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Princess%20cake",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "se-korv-stroganoff",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌭",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Korv stroganoff",
+    "en": "Korv stroganoff (Swedish sausage stroganoff)"
+   },
+   "description": {
+    "pt": "Tiras de linguiça defumada refogadas com cebola num molho de tomate e creme, servidas com arroz.",
+    "en": "Strips of smoked sausage sautéed with onion in a tomato cream sauce, served with rice."
+   },
+   "culturalContext": {
+    "pt": "O korv stroganoff é uma adaptação sueca barata do estrogonofe russo, feita com falukorv, linguiça defumada típica. É um dos jantares de semana mais comuns na Suécia.",
+    "en": "Korv stroganoff is a cheap Swedish adaptation of Russian stroganoff, made with falukorv, a typical smoked sausage. It's one of the most common weeknight dinners in Sweden."
+   },
+   "ingredients": [
+    {
+     "id": "linguica-calabresa",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "ou falukorv",
+      "en": "or falukorv"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte a linguiça em tiras e doure na manteiga.",
+     "en": "Cut the sausage into strips and brown in butter."
+    },
+    {
+     "pt": "Junte a cebola e refogue.",
+     "en": "Add the onion and sauté."
+    },
+    {
+     "pt": "Adicione o extrato de tomate, a mostarda e o creme.",
+     "en": "Add the tomato paste, mustard and cream."
+    },
+    {
+     "pt": "Cozinhe por 10 minutos, até engrossar.",
+     "en": "Cook for 10 minutes, until thick."
+    },
+    {
+     "pt": "Sirva com arroz e salsinha.",
+     "en": "Serve with rice and parsley."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Doure bem a linguiça.",
+     "en": "Brown the sausage well."
+    },
+    {
+     "pt": "Sirva com arroz branco.",
+     "en": "Serve with white rice."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Korv Stroganoff (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Korv%20Stroganoff",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

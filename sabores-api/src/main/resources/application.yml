@@ -1,0 +1,125 @@
+# Configuração base. Segredos SEMPRE por variável de ambiente; aqui ficam só nomes e valores não secretos.
+# O perfil prod não tem padrão para nenhum segredo: faltou variável, a aplicação não sobe.
+spring:
+  application:
+    name: sabores-api
+  threads:
+    virtual:
+      enabled: true
+  main:
+    banner-mode: off
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        default_batch_fetch_size: 32
+        jdbc:
+          time_zone: UTC
+  datasource:
+    url: ${SPRING_DATASOURCE_URL}
+    username: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+    hikari:
+      maximum-pool-size: ${DB_POOL_MAXIMO:10}
+      minimum-idle: ${DB_POOL_MINIMO_OCIOSO:2}
+      idle-timeout: ${DB_POOL_IDLE_MS:300000}
+      max-lifetime: ${DB_POOL_VIDA_MS:1500000}
+      keepalive-time: ${DB_POOL_KEEPALIVE_MS:240000}
+      connection-timeout: 5000
+      leak-detection-threshold: 60000
+  flyway:
+    # Migrações rodam com o usuário dono; a aplicação usa o usuário app (só leitura e escrita de dados).
+    user: ${FLYWAY_USER}
+    password: ${FLYWAY_PASSWORD}
+    locations: classpath:db/migration
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 6MB
+  mail:
+    host: ${SMTP_HOST:}
+    port: ${SMTP_PORTA:587}
+    username: ${SMTP_USUARIO:}
+    password: ${SMTP_SENHA:}
+    properties:
+      mail.smtp.auth: true
+      mail.smtp.starttls.enable: true
+      mail.smtp.starttls.required: true
+      mail.smtp.connectiontimeout: 5000
+      mail.smtp.timeout: 10000
+      mail.smtp.writetimeout: 10000
+
+server:
+  shutdown: graceful
+  forward-headers-strategy: native
+  error:
+    include-message: never
+    include-stacktrace: never
+    include-exception: false
+    include-binding-errors: never
+  tomcat:
+    max-swallow-size: 6MB
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+      probes:
+        enabled: true
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+logging:
+  level:
+    root: INFO
+    org.hibernate.SQL: WARN
+
+sabores:
+  seguranca:
+    jwt-chave: ${SABORES_JWT_CHAVE}
+    cripto-chave: ${SABORES_CRIPTO_CHAVE}
+    indice-cego-chave: ${SABORES_INDICE_CEGO_CHAVE}
+    cookie-seguro: true
+    cookie-dominio: ${SABORES_COOKIE_DOMINIO:}
+    acesso-minutos: 15
+    renovacao-dias: 30
+  cors:
+    origens-permitidas: ${SABORES_CORS_ORIGENS}
+  app:
+    url-front: ${SABORES_URL_FRONT}
+    versao-termos: "2026-12-01"
+    versao-privacidade: "2026-12-01"
+  armazenamento:
+    endpoint: ${S3_ENDPOINT:}
+    regiao: ${S3_REGIAO:auto}
+    bucket: ${S3_BUCKET}
+    chave-acesso: ${S3_CHAVE_ACESSO}
+    chave-secreta: ${S3_CHAVE_SECRETA}
+    criar-bucket-se-faltar: false
+    tempo-limite-segundos: 10
+  pagamento:
+    provedor: ${SABORES_PAGAMENTO_PROVEDOR}
+    webhook-segredo: ${SABORES_WEBHOOK_SEGREDO}
+  tarefas:
+    segredo: ${SABORES_TAREFAS_SEGREDO}
+    agendadas: true
+  email:
+    modo: ${SABORES_EMAIL_MODO:smtp}
+    remetente: ${SABORES_EMAIL_REMETENTE:}
+  limites:
+    geral-por-minuto-por-ip: 300
+    auth-por-minuto-por-ip: 20
+    falhas-de-login-por-conta: 5
+    sincronizacoes-por-minuto-por-conta: 120
+    sondagens-por-dez-minutos: 30
+    corpo-maximo-bytes: 65536

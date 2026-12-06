@@ -1,0 +1,3325 @@
+{
+ "country": "LK",
+ "recipes": [
+  {
+   "id": "lk-pol-sambol",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥥",
+   "dietaryTags": [
+    "VEGAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Pol sambol",
+    "en": "Pol sambol"
+   },
+   "description": {
+    "pt": "Acompanhamento de coco fresco ralado com cebola roxa, pimenta, limão e sal.",
+    "en": "Fresh grated coconut relish with red onion, chili, lime and salt."
+   },
+   "culturalContext": {
+    "pt": "O pol sambol, sambol de coco, está em quase toda refeição no Sri Lanka. Acompanha arroz com curry, pães como o roti e os hoppers (panquecas em forma de tigela). A receita tradicional leva maldive fish, um atum seco e defumado, que pode ser omitido.",
+    "en": "Pol sambol, coconut sambol, is part of almost every meal in Sri Lanka. It accompanies rice and curry, breads such as roti and hoppers (bowl-shaped pancakes). The traditional recipe has Maldive fish, a dried smoked tuna, which can be left out."
+   },
+   "ingredients": [
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "de preferência fresco",
+      "en": "preferably fresh"
+     }
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada fina",
+      "en": "finely chopped"
+     }
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 5,
+     "note": {
+      "pt": "a gosto",
+      "en": "to taste"
+     }
+    },
+    {
+     "id": "pimenta-calabresa",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "camarao-seco",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "moído, no lugar do maldive fish",
+      "en": "ground, instead of Maldive fish"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Amasse a cebola, a pimenta em pó, a pimenta calabresa e o sal num pilão ou tigela até formar uma pasta.",
+     "en": "Mash the onion, chili powder, chili flakes and salt in a mortar or bowl into a paste."
+    },
+    {
+     "pt": "Junte o coco e misture com as mãos até ficar todo alaranjado.",
+     "en": "Add the coconut and mix with your hands until it's all orange."
+    },
+    {
+     "pt": "Acrescente o camarão seco, se usar.",
+     "en": "Add the dried shrimp, if using."
+    },
+    {
+     "pt": "Tempere com o suco de limão e acerte o sal.",
+     "en": "Season with the lime juice and adjust the salt."
+    },
+    {
+     "pt": "Sirva com arroz, curry ou pão.",
+     "en": "Serve with rice, curry or bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use coco fresco ralado se puder: a textura é bem melhor.",
+     "en": "Use freshly grated coconut if you can: the texture is much better."
+    },
+    {
+     "pt": "Amasse a cebola com a pimenta antes de juntar o coco: os sabores se espalham.",
+     "en": "Mash the onion with the chili before adding the coconut: the flavors spread."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pol sambola (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Pol_sambola",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-kottu-roti",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍳",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kottu roti",
+    "en": "Kottu roti"
+   },
+   "description": {
+    "pt": "Pão roti picado e salteado na chapa com legumes, ovo, frango e curry.",
+    "en": "Chopped roti stir-fried on a griddle with vegetables, egg, chicken and curry."
+   },
+   "culturalContext": {
+    "pt": "O kottu roti é a comida de rua mais popular do Sri Lanka, especialmente à noite. O roti é picado na chapa com duas lâminas de metal, junto com legumes, ovo, carne e molho de curry, e o barulho ritmado das lâminas anuncia de longe que há kottu sendo preparado.",
+    "en": "Kottu roti is Sri Lanka's most popular street food, especially at night. The roti is chopped on the griddle with two metal blades, along with vegetables, egg, meat and curry sauce, and the rhythmic clatter of the blades announces from afar that kottu is being made."
+   },
+   "ingredients": [
+    {
+     "id": "massa-de-paratha",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "fatiada",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "folha-de-curry",
+     "unit": "UNIT",
+     "qty": 10,
+     "note": {
+      "pt": "opcional",
+      "en": "optional"
+     },
+     "optional": true
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 45
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em tiras",
+      "en": "in strips"
+     }
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "em tiras",
+      "en": "in strips"
+     }
+    },
+    {
+     "id": "alho-poro",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "fatiado",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "peito-de-frango",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "cozido e desfiado",
+      "en": "cooked and shredded"
+     }
+    },
+    {
+     "id": "curry-em-po",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "shoyu",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte o roti em tiras finas.",
+     "en": "Cut the roti into thin strips."
+    },
+    {
+     "pt": "Refogue a cebola, o alho, a pimenta verde e as folhas de curry no óleo, junte a cenoura, o repolho e o alho-poró e salteie por 4 minutos.",
+     "en": "Sauté the onion, garlic, green chili and curry leaves in the oil, add the carrot, cabbage and leek and stir-fry for 4 minutes."
+    },
+    {
+     "pt": "Junte o frango cozido desfiado, o curry em pó, o shoyu e o sal.",
+     "en": "Add the shredded cooked chicken, curry powder, soy sauce and salt."
+    },
+    {
+     "pt": "Empurre para o lado, quebre os ovos e mexa até firmarem.",
+     "en": "Push to one side, crack in the eggs and stir until set."
+    },
+    {
+     "pt": "Junte o roti e salteie picando com a espátula por 3 a 4 minutos, até misturar tudo. Sirva quente.",
+     "en": "Add the roti and stir-fry, chopping with the spatula, for 3 to 4 minutes, until everything is mixed. Serve hot."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use sobras de curry de frango, se tiver: o molho dá muito sabor.",
+     "en": "Use leftover chicken curry if you have it: the sauce adds lots of flavor."
+    },
+    {
+     "pt": "Pique o roti em tiras finas antes de levar à chapa.",
+     "en": "Cut the roti into thin strips before it hits the griddle."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kottu (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kottu",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-parippu",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍛",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Parippu",
+    "en": "Parippu"
+   },
+   "description": {
+    "pt": "Curry cremoso de lentilha vermelha no leite de coco, temperado com mostarda, cebola e folhas de curry.",
+    "en": "Creamy red lentil curry in coconut milk, seasoned with mustard seeds, onion and curry leaves."
+   },
+   "culturalContext": {
+    "pt": "O parippu, curry de lentilha, está em quase toda refeição de arroz com curry no Sri Lanka, onde várias preparações pequenas são servidas juntas. A lentilha vermelha cozinha no leite de coco com cúrcuma, e um tempero frito de sementes de mostarda, cebola e folhas de curry vai por cima no final.",
+    "en": "Parippu, lentil curry, is part of almost every rice and curry meal in Sri Lanka, where several small dishes are served together. The red lentils cook in coconut milk with turmeric, and a fried tempering of mustard seeds, onion and curry leaves goes on top at the end."
+   },
+   "ingredients": [
+    {
+     "id": "lentilha-vermelha",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "aberta",
+      "en": "slit"
+     }
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "semente-de-mostarda",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes, fatiados",
+      "en": "cloves, sliced"
+     }
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "folha-de-curry",
+     "unit": "UNIT",
+     "qty": 10,
+     "note": {
+      "pt": "opcional",
+      "en": "optional"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Lave a lentilha e cozinhe na água com a cúrcuma, a pimenta verde e metade da cebola por 15 minutos.",
+     "en": "Rinse the lentils and cook them in the water with the turmeric, green chili and half the onion for 15 minutes."
+    },
+    {
+     "pt": "Junte o leite de coco e o sal e cozinhe por mais 5 minutos, até ficar cremoso.",
+     "en": "Add the coconut milk and salt and cook for 5 more minutes, until creamy."
+    },
+    {
+     "pt": "Aqueça o óleo e frite as sementes de mostarda até estourarem.",
+     "en": "Heat the oil and fry the mustard seeds until they pop."
+    },
+    {
+     "pt": "Junte o resto da cebola, o alho, o cominho e as folhas de curry e frite até dourar.",
+     "en": "Add the rest of the onion, garlic, cumin and curry leaves and fry until golden."
+    },
+    {
+     "pt": "Despeje o tempero sobre o curry e sirva com arroz.",
+     "en": "Pour the tempering over the curry and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte o leite de coco mais grosso no fim, para o curry ficar cremoso.",
+     "en": "Add the thicker coconut milk at the end so the curry stays creamy."
+    },
+    {
+     "pt": "As folhas de curry dão o perfume típico; use se encontrar.",
+     "en": "Curry leaves give the typical aroma; use them if you can find them."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Parippu (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Parippu",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-kiribath",
+   "category": "cafe-da-manha",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Kiribath com lunu miris",
+    "en": "Kiribath with lunu miris"
+   },
+   "description": {
+    "pt": "Arroz cozido no leite de coco, firme e cortado em losangos, servido com pasta picante de cebola.",
+    "en": "Rice cooked in coconut milk, set and cut into diamonds, served with spicy onion relish."
+   },
+   "culturalContext": {
+    "pt": "Kiribath quer dizer arroz de leite. É o prato das ocasiões auspiciosas no Sri Lanka: o primeiro do Ano-Novo cingalês e tâmil, em abril, o primeiro dia de cada mês em muitas casas e as celebrações de família. É cortado em losangos e servido com lunu miris, uma pasta de cebola, pimenta e limão.",
+    "en": "Kiribath means milk rice. It is the dish of auspicious occasions in Sri Lanka: the first meal of the Sinhala and Tamil New Year, in April, the first day of each month in many homes and family celebrations. It is cut into diamonds and served with lunu miris, a relish of onion, chili and lime."
+   },
+   "ingredients": [
+    {
+     "id": "arroz-curto",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 700
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada fina",
+      "en": "finely chopped"
+     }
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "pimenta-calabresa",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "camarao-seco",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "moído, opcional",
+      "en": "ground, optional"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o arroz na água por 15 minutos, até quase secar.",
+     "en": "Cook the rice in the water for 15 minutes, until almost dry."
+    },
+    {
+     "pt": "Junte o leite de coco e o sal e cozinhe em fogo baixo, mexendo, por mais 10 a 15 minutos, até ficar bem cremoso e grudento.",
+     "en": "Add the coconut milk and salt and cook over low heat, stirring, for 10 to 15 more minutes, until very creamy and sticky."
+    },
+    {
+     "pt": "Espalhe numa travessa, alise a superfície e deixe firmar por 15 minutos.",
+     "en": "Spread in a dish, smooth the surface and let set for 15 minutes."
+    },
+    {
+     "pt": "Para o lunu miris, amasse a cebola, a pimenta em pó, a pimenta calabresa, o sal e o suco de limão. Junte o camarão seco, se usar.",
+     "en": "For the lunu miris, pound the onion, chili powder, chili flakes, salt and lime juice. Add the dried shrimp, if using."
+    },
+    {
+     "pt": "Corte o arroz em losangos e sirva com o lunu miris.",
+     "en": "Cut the rice into diamonds and serve with the lunu miris."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Alise o arroz com uma folha de bananeira ou papel-manteiga untado.",
+     "en": "Smooth the rice with a banana leaf or greased parchment paper."
+    },
+    {
+     "pt": "Corte enquanto ainda estiver morno.",
+     "en": "Cut it while still warm."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kiribath (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kiribath",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-appa",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥞",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Appa (hoppers)",
+    "en": "Appa (Sri Lankan hoppers)"
+   },
+   "description": {
+    "pt": "Panquecas em forma de tigela, de farinha de arroz fermentada e leite de coco, crocantes nas bordas.",
+    "en": "Bowl-shaped pancakes of fermented rice flour and coconut milk, crisp at the edges."
+   },
+   "culturalContext": {
+    "pt": "Os hoppers são o café da manhã e o jantar de rua do Sri Lanka, feitos numa panelinha funda chamada appachatti. O egg hopper leva um ovo inteiro cozido no centro.",
+    "en": "Hoppers are Sri Lanka's breakfast and street dinner, made in a small deep pan called an appachatti. An egg hopper has a whole egg cooked in the centre."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-arroz",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 3,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200,
+     "note": {
+      "pt": "morna",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha de arroz, o fermento, o açúcar e a água morna. Deixe fermentar coberto por 4 a 6 horas.",
+     "en": "Mix the rice flour, yeast, sugar and warm water. Cover and let ferment for 4 to 6 hours."
+    },
+    {
+     "pt": "Junte o leite de coco e o sal até a massa ficar como um creme ralo.",
+     "en": "Add the coconut milk and salt until the batter is like thin cream."
+    },
+    {
+     "pt": "Aqueça uma panela pequena e funda untada, despeje uma concha de massa e gire para cobrir as laterais.",
+     "en": "Heat a small, deep greased pan, pour in a ladle of batter and swirl to coat the sides."
+    },
+    {
+     "pt": "Tampe e cozinhe por 3 minutos, até as bordas ficarem crocantes e o centro macio. Se quiser, quebre um ovo no centro antes de tampar.",
+     "en": "Cover and cook for 3 minutes, until the edges are crisp and the centre soft. If you like, crack an egg in the centre before covering."
+    },
+    {
+     "pt": "Sirva com pol sambol ou curry.",
+     "en": "Serve with pol sambol or curry."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Gire a frigideira logo depois de despejar a massa, para subir pelas laterais.",
+     "en": "Swirl the pan right after pouring in the batter so it climbs the sides."
+    },
+    {
+     "pt": "Sem panela própria, use uma wok pequena antiaderente.",
+     "en": "Without the special pan, use a small non-stick wok."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Appam (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Appam",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-ambul-thiyal",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Ambul thiyal",
+    "en": "Ambul thiyal (sour fish curry)"
+   },
+   "description": {
+    "pt": "Atum cozido até secar num tempero azedo e apimentado de pimenta-do-reino e goraka.",
+    "en": "Tuna cooked dry in a sour, peppery seasoning of black pepper and goraka."
+   },
+   "culturalContext": {
+    "pt": "O ambul thiyal, peixe azedo, vem do sul do Sri Lanka. O goraka, fruto seco e ácido, e a pimenta-do-reino ajudavam a conservar o peixe por dias antes da geladeira.",
+    "en": "Ambul thiyal, sour fish, comes from southern Sri Lanka. Goraka, a dried sour fruit, and black pepper helped preserve the fish for days before refrigeration."
+   },
+   "ingredients": [
+    {
+     "id": "tamarindo",
+     "unit": "G",
+     "qty": 40,
+     "note": {
+      "pt": "ou goraka",
+      "en": "or goraka"
+     }
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "moída grossa",
+      "en": "coarsely ground"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "atum-fresco",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "em cubos grandes",
+      "en": "in large cubes"
+     }
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "folha-de-curry",
+     "unit": "UNIT",
+     "qty": 10
+    },
+    {
+     "id": "folha-de-pandan",
+     "unit": "UNIT",
+     "qty": 1,
+     "optional": true
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Hidrate o goraka ou o tamarindo em um pouco de água quente e amasse até virar pasta.",
+     "en": "Soak the goraka or tamarind in a little hot water and mash into a paste."
+    },
+    {
+     "pt": "Misture a pasta com a pimenta-do-reino, o alho, o gengibre, a cúrcuma e o sal.",
+     "en": "Mix the paste with the black pepper, garlic, ginger, turmeric and salt."
+    },
+    {
+     "pt": "Envolva os cubos de atum no tempero e arrume numa panela com a canela, as folhas de curry e a folha de pandan.",
+     "en": "Coat the tuna cubes in the seasoning and place in a pot with the cinnamon, curry leaves and pandan leaf."
+    },
+    {
+     "pt": "Junte a água e cozinhe em fogo baixo, destampado, por 25 a 30 minutos, balançando a panela, até secar.",
+     "en": "Add the water and cook over low heat, uncovered, for 25 to 30 minutes, swirling the pot, until dry."
+    },
+    {
+     "pt": "Sirva com arroz.",
+     "en": "Serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe em fogo baixo até o líquido quase secar e o tempero grudar no peixe.",
+     "en": "Cook over low heat until the liquid almost evaporates and the seasoning clings to the fish."
+    },
+    {
+     "pt": "Sem goraka, use polpa de tamarindo.",
+     "en": "Without goraka, use tamarind pulp."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ambul thiyal (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ambul%20thiyal",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-watalappan",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 50,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍮",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Watalappan",
+    "en": "Watalappan (coconut jaggery pudding)"
+   },
+   "description": {
+    "pt": "Pudim cozido no vapor de leite de coco, rapadura, ovos, cardamomo e noz-moscada.",
+    "en": "Steamed pudding of coconut milk, jaggery, eggs, cardamom and nutmeg."
+   },
+   "culturalContext": {
+    "pt": "O watalappan foi trazido ao Sri Lanka pela comunidade malaia e é hoje o doce do Eid entre os muçulmanos do país, também servido em casamentos. A rapadura de palmeira (kithul jaggery) dá o sabor caramelizado.",
+    "en": "Watalappan was brought to Sri Lanka by the Malay community and is now the Eid dessert among the country's Muslims, also served at weddings. Palm jaggery (kithul jaggery) gives its caramel flavour."
+   },
+   "ingredients": [
+    {
+     "id": "rapadura",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "ou açúcar de palmeira",
+      "en": "or palm sugar"
+     }
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 3,
+     "note": {
+      "pt": "moído",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "castanha-de-caju",
+     "unit": "G",
+     "qty": 30
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Rale a rapadura e dissolva no leite de coco morno.",
+     "en": "Grate the jaggery and dissolve it in the warm coconut milk."
+    },
+    {
+     "pt": "Bata os ovos levemente, sem espumar, e junte ao leite de coco com o cardamomo, a noz-moscada e o sal.",
+     "en": "Beat the eggs lightly, without frothing, and add to the coconut milk with the cardamom, nutmeg and salt."
+    },
+    {
+     "pt": "Coe a mistura e distribua em potinhos ou numa forma.",
+     "en": "Strain the mixture and pour into ramekins or a dish."
+    },
+    {
+     "pt": "Cozinhe no vapor em fogo baixo, ou em banho-maria no forno a 160 °C, por 40 a 50 minutos, até firmar.",
+     "en": "Steam over low heat, or bake in a water bath at 160 °C, for 40 to 50 minutes, until set."
+    },
+    {
+     "pt": "Decore com castanha-de-caju e sirva frio.",
+     "en": "Decorate with cashews and serve cold."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Coe a mistura antes de cozinhar para o pudim ficar liso.",
+     "en": "Strain the mixture before cooking so the pudding is smooth."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo: vapor forte deixa o pudim cheio de furos.",
+     "en": "Steam gently: strong steam leaves the pudding full of holes."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Watalappam (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Watalappam",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-kukul-mas-curry",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 45,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍛",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kukul mas curry",
+    "en": "Kukul mas curry (Sri Lankan chicken curry)"
+   },
+   "description": {
+    "pt": "Curry de frango cingalês com curry em pó tostado, canela, folhas de curry, pandan e leite de coco.",
+    "en": "Sinhalese chicken curry with roasted curry powder, cinnamon, curry leaves, pandan and coconut milk."
+   },
+   "culturalContext": {
+    "pt": "O curry de frango é um dos pratos de domingo no Sri Lanka. O curry em pó cingalês é tostado até escurecer, o que dá um sabor mais profundo que o de outros curries do sul da Ásia.",
+    "en": "Chicken curry is a Sunday dish in Sri Lanka. Sinhalese curry powder is roasted until dark, which gives a deeper flavour than other South Asian curries."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "curry-em-po",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "tostado",
+      "en": "roasted"
+     }
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "folha-de-curry",
+     "unit": "UNIT",
+     "qty": 15
+    },
+    {
+     "id": "folha-de-pandan",
+     "unit": "UNIT",
+     "qty": 1,
+     "optional": true
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o frango com metade do curry tostado, a cúrcuma, a pimenta em pó e sal.",
+     "en": "Season the chicken with half the roasted curry powder, the turmeric, chilli powder and salt."
+    },
+    {
+     "pt": "Frite no óleo a cebola, o alho, o gengibre, as folhas de curry, o pandan e a canela até a cebola dourar.",
+     "en": "Fry the onion, garlic, ginger, curry leaves, pandan and cinnamon in the oil until the onion is golden."
+    },
+    {
+     "pt": "Junte o frango e o tomate e refogue por 5 minutos.",
+     "en": "Add the chicken and tomato and sauté for 5 minutes."
+    },
+    {
+     "pt": "Adicione a água e o restante do curry e cozinhe tampado por 25 minutos.",
+     "en": "Add the water and the rest of the curry powder and cook covered for 25 minutes."
+    },
+    {
+     "pt": "Junte o leite de coco e cozinhe por mais 10 minutos, sem ferver forte. Sirva com arroz.",
+     "en": "Add the coconut milk and cook 10 more minutes without boiling hard. Serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste o curry em pó numa frigideira seca até escurecer e cheirar.",
+     "en": "Toast the curry powder in a dry pan until dark and fragrant."
+    },
+    {
+     "pt": "Junte o leite de coco no fim, sem deixar ferver forte.",
+     "en": "Add the coconut milk at the end without boiling hard."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sri Lankan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sri%20Lankan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-fish-cutlets",
+   "category": "entradas",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Fish cutlets",
+    "en": "Sri Lankan fish cutlets"
+   },
+   "description": {
+    "pt": "Bolinhas de peixe e batata com pimenta verde e folhas de curry, empanadas e fritas.",
+    "en": "Fish and potato balls with green chilli and curry leaves, breaded and fried."
+   },
+   "culturalContext": {
+    "pt": "Os cutlets de peixe são o petisco das festas e do chá da tarde no Sri Lanka, herança da culinária burgher, comunidade de descendentes de portugueses e holandeses. São feitos com cavala em lata ou peixe fresco.",
+    "en": "Fish cutlets are the snack for parties and afternoon tea in Sri Lanka, a legacy of Burgher cooking, a community of Portuguese and Dutch descent. They are made with tinned mackerel or fresh fish."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "folha-de-curry",
+     "unit": "UNIT",
+     "qty": 10
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 750,
+     "note": {
+      "pt": "para refogar e fritar",
+      "en": "for sautéing and frying"
+     }
+    },
+    {
+     "id": "atum-em-lata",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "ou cavala em lata",
+      "en": "or tinned mackerel"
+     }
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "cozida e amassada",
+      "en": "boiled and mashed"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "o suco",
+      "en": "juice"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola, o alho, o gengibre, a pimenta verde e as folhas de curry no óleo.",
+     "en": "Sauté the onion, garlic, ginger, green chilli and curry leaves in the oil."
+    },
+    {
+     "pt": "Junte o peixe escorrido, a pimenta-do-reino e sal e misture.",
+     "en": "Add the drained fish, black pepper and salt and mix."
+    },
+    {
+     "pt": "Adicione a batata amassada e o suco de limão e misture bem. Deixe esfriar.",
+     "en": "Add the mashed potato and lemon juice and mix well. Let cool."
+    },
+    {
+     "pt": "Faça bolinhas, passe no ovo batido e na farinha de rosca.",
+     "en": "Shape balls, dip in beaten egg and coat in breadcrumbs."
+    },
+    {
+     "pt": "Frite em óleo quente até dourarem.",
+     "en": "Fry in hot oil until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a mistura bem temperada e picante: a casca suaviza.",
+     "en": "Keep the mixture well seasoned and spicy: the coating mellows it."
+    },
+    {
+     "pt": "Faça bolinhas pequenas, do tamanho de uma noz.",
+     "en": "Shape small balls, the size of a walnut."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Fish cutlet (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Fish%20cutlet",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-wambatu-moju",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍆",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Wambatu moju",
+    "en": "Wambatu moju (eggplant pickle)"
+   },
+   "description": {
+    "pt": "Picles agridoce de berinjela frita com cebola roxa, pimenta verde, mostarda e vinagre.",
+    "en": "Sweet and sour pickle of fried eggplant with shallots, green chilli, mustard and vinegar."
+   },
+   "culturalContext": {
+    "pt": "O moju de berinjela é um acompanhamento de festas e do lamprais no Sri Lanka, com influência da culinária malaia. Doce, azedo e picante, ele equilibra os curries.",
+    "en": "Eggplant moju is a side for celebrations and lamprais in Sri Lanka, influenced by Malay cooking. Sweet, sour and spicy, it balances the curries."
+   },
+   "ingredients": [
+    {
+     "id": "berinjela",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 10,
+     "note": {
+      "pt": "pequenas",
+      "en": "small"
+     }
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 5
+    },
+    {
+     "id": "semente-de-mostarda",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte a berinjela em tiras, tempere com a cúrcuma e o sal e frite no óleo até dourar. Escorra.",
+     "en": "Cut the eggplant into strips, season with the turmeric and salt and fry in the oil until golden. Drain."
+    },
+    {
+     "pt": "Frite rapidamente as cebolas roxas inteiras e as pimentas verdes.",
+     "en": "Quickly fry the whole shallots and the green chillies."
+    },
+    {
+     "pt": "Moa as sementes de mostarda com o vinagre e cozinhe com o açúcar e a pimenta em pó por 3 minutos.",
+     "en": "Grind the mustard seeds with the vinegar and cook with the sugar and chilli powder for 3 minutes."
+    },
+    {
+     "pt": "Junte a berinjela, as cebolas e as pimentas à calda e misture.",
+     "en": "Add the eggplant, shallots and chillies to the syrup and mix."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Frite a berinjela até ficar bem dourada.",
+     "en": "Fry the eggplant until deep golden."
+    },
+    {
+     "pt": "Fica melhor no dia seguinte.",
+     "en": "It is better the next day."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sri Lankan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sri%20Lankan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-pol-roti",
+   "category": "paes-e-salgados",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫓",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Pol roti",
+    "en": "Pol roti (Sri Lankan coconut flatbread)"
+   },
+   "description": {
+    "pt": "Pão chato de farinha e coco ralado com cebola e pimenta, assado na chapa.",
+    "en": "Flatbread of flour and grated coconut with onion and chilli, cooked on a griddle."
+   },
+   "culturalContext": {
+    "pt": "O pol roti, pão de coco, é um café da manhã e lanche comum no Sri Lanka. Vai muito bem com lunu miris, uma pasta de cebola e pimenta, ou com curry.",
+    "en": "Pol roti, coconut bread, is a common breakfast and snack in Sri Lanka. It goes very well with lunu miris, an onion and chilli relish, or with curry."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "fresco, se possível",
+      "en": "fresh if possible"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o coco ralado, o sal, a cebola e a pimenta verde picadas.",
+     "en": "Mix the flour, grated coconut, salt and the chopped onion and green chilli."
+    },
+    {
+     "pt": "Junte a água aos poucos e amasse até formar uma massa macia. Descanse por 10 minutos.",
+     "en": "Add the water gradually and knead into a soft dough. Rest for 10 minutes."
+    },
+    {
+     "pt": "Divida em 6 bolas e achate cada uma com as mãos até 1 cm.",
+     "en": "Divide into 6 balls and flatten each by hand to 1 cm."
+    },
+    {
+     "pt": "Asse numa chapa levemente untada por 4 a 5 minutos de cada lado, até dourar.",
+     "en": "Cook on a lightly greased griddle for 4 to 5 minutes per side, until golden."
+    },
+    {
+     "pt": "Sirva quente com sambol ou curry.",
+     "en": "Serve hot with sambol or curry."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A massa deve ficar macia mas não grudenta.",
+     "en": "The dough should be soft but not sticky."
+    },
+    {
+     "pt": "Asse em fogo médio para cozinhar por dentro.",
+     "en": "Cook over medium heat so the inside cooks through."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pol roti (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pol%20roti",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-ala-thel-dala",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Ala thel dala",
+    "en": "Ala thel dala (Sri Lankan devilled potatoes)"
+   },
+   "description": {
+    "pt": "Batatas cozidas e salteadas com cebola, pimenta seca em flocos, mostarda e folhas de curry.",
+    "en": "Boiled potatoes stir-fried with onion, chilli flakes, mustard seeds and curry leaves."
+   },
+   "culturalContext": {
+    "pt": "Ala thel dala quer dizer batata frita no óleo, em cingalês. É um acompanhamento picante muito comum no Sri Lanka, servido com arroz e curry ou com pão.",
+    "en": "Ala thel dala means potato fried in oil in Sinhala. It is a very common spicy side in Sri Lanka, served with rice and curry or with bread."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 700
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "semente-de-mostarda",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "folha-de-curry",
+     "unit": "UNIT",
+     "qty": 10
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-calabresa",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe as batatas com casca até ficarem macias, descasque e corte em cubos.",
+     "en": "Boil the potatoes in their skins until tender, peel and cube."
+    },
+    {
+     "pt": "Aqueça o óleo e frite a mostarda até estalar, depois as folhas de curry.",
+     "en": "Heat the oil and fry the mustard seeds until they pop, then the curry leaves."
+    },
+    {
+     "pt": "Junte a cebola e a pimenta verde e refogue até dourar.",
+     "en": "Add the onion and green chilli and cook until golden."
+    },
+    {
+     "pt": "Adicione a pimenta calabresa, a cúrcuma e as batatas e salteie por 5 minutos.",
+     "en": "Add the chilli flakes, turmeric and potatoes and stir-fry for 5 minutes."
+    },
+    {
+     "pt": "Acerte o sal e sirva.",
+     "en": "Season with salt and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe as batatas com casca para não esfarelarem.",
+     "en": "Boil the potatoes in their skins so they don't crumble."
+    },
+    {
+     "pt": "Ajuste a pimenta em flocos: o prato costuma ser bem picante.",
+     "en": "Adjust the chilli flakes: the dish is usually quite hot."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sri Lankan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sri%20Lankan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-kiri-hodi",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥥",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Kiri hodi",
+    "en": "Kiri hodi (Sri Lankan coconut milk gravy)"
+   },
+   "description": {
+    "pt": "Caldo suave e amarelo de leite de coco com cebola, folhas de curry, cúrcuma e feno-grego.",
+    "en": "Mild, yellow coconut milk gravy with onion, curry leaves, turmeric and fenugreek."
+   },
+   "culturalContext": {
+    "pt": "O kiri hodi, caldo de leite, é servido no Sri Lanka com string hoppers, appa e pão. É suave para equilibrar sambols picantes.",
+    "en": "Kiri hodi, milk gravy, is served in Sri Lanka with string hoppers, appa and bread. It is mild to balance spicy sambols."
+   },
+   "ingredients": [
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "folha-de-curry",
+     "unit": "UNIT",
+     "qty": 10
+    },
+    {
+     "id": "feno-grego",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 600,
+     "note": {
+      "pt": "metade diluída em água e metade grossa",
+      "en": "half diluted with water and half thick"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 0.5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Coloque a cebola, a pimenta verde, o alho, as folhas de curry, o feno-grego, a cúrcuma e a canela numa panela com o leite de coco ralo.",
+     "en": "Put the onion, green chilli, garlic, curry leaves, fenugreek, turmeric and cinnamon in a pot with the thin coconut milk."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo por 10 minutos.",
+     "en": "Simmer for 10 minutes."
+    },
+    {
+     "pt": "Junte o leite de coco grosso e aqueça sem ferver.",
+     "en": "Add the thick coconut milk and heat without boiling."
+    },
+    {
+     "pt": "Tempere com o sal e o suco de limão.",
+     "en": "Season with the salt and lime juice."
+    },
+    {
+     "pt": "Sirva com appa ou pão.",
+     "en": "Serve with appa or bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não deixe o leite de coco ferver forte.",
+     "en": "Don't let the coconut milk boil hard."
+    },
+    {
+     "pt": "Ovos cozidos podem ser juntados no fim.",
+     "en": "Boiled eggs can be added at the end."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kiri hodi (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kiri%20hodi",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-isso-vadai",
+   "category": "comidas-de-rua",
+   "servings": 12,
+   "prepMinutes": 30,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🦐",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Isso vadai",
+    "en": "Isso vadai (Sri Lankan prawn lentil fritters)"
+   },
+   "description": {
+    "pt": "Bolinhos de lentilha temperados, fritos com um camarão inteiro por cima, vendidos na praia.",
+    "en": "Spiced lentil fritters fried with a whole prawn on top, sold at the beach."
+   },
+   "culturalContext": {
+    "pt": "Os isso vadai são vendidos ao pôr do sol na praia de Galle Face, em Colombo, nas carrocinhas de comida de rua. Isso quer dizer camarão em cingalês.",
+    "en": "Isso vadai are sold at sunset on Galle Face beach in Colombo from street food carts. Isso means prawn in Sinhala."
+   },
+   "ingredients": [
+    {
+     "id": "lentilha-vermelha",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "ou chana dal",
+      "en": "or chana dal"
+     }
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "folha-de-curry",
+     "unit": "UNIT",
+     "qty": 10
+    },
+    {
+     "id": "erva-doce",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "camarao",
+     "unit": "UNIT",
+     "qty": 12,
+     "note": {
+      "pt": "com casca",
+      "en": "shell-on"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 750,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Deixe a lentilha de molho por 3 horas, escorra e bata grosseiramente.",
+     "en": "Soak the lentils for 3 hours, drain and blend coarsely."
+    },
+    {
+     "pt": "Misture com a cebola, a pimenta verde, as folhas de curry, a erva-doce e o sal.",
+     "en": "Mix with the onion, green chilli, curry leaves, fennel seeds and salt."
+    },
+    {
+     "pt": "Modele discos achatados e aperte um camarão por cima de cada um.",
+     "en": "Shape flat discs and press a prawn on top of each."
+    },
+    {
+     "pt": "Frite em óleo a 175 °C até dourar.",
+     "en": "Fry in oil at 175 °C until golden."
+    },
+    {
+     "pt": "Sirva com cebola e molho de pimenta.",
+     "en": "Serve with onion and chilli sauce."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a lentilha de molho por pelo menos 3 horas.",
+     "en": "Soak the lentils for at least 3 hours."
+    },
+    {
+     "pt": "Não bata demais: a massa deve ter textura.",
+     "en": "Don't over-blend: the mixture should have texture."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Vada (food) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Vada%20%28food%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-devilled-chicken",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Devilled chicken",
+    "en": "Devilled chicken (Sri Lankan spicy stir-fry)"
+   },
+   "description": {
+    "pt": "Frango frito e salteado com cebola, pimentões, tomate e um molho picante e adocicado de pimenta e ketchup.",
+    "en": "Chicken fried and stir-fried with onion, peppers, tomato and a sweet-spicy sauce of chilli and ketchup."
+   },
+   "culturalContext": {
+    "pt": "Os pratos devilled, apimentados, são muito populares no Sri Lanka, servidos em bares e festas como petisco com bebida. A técnica tem influência chinesa e colonial.",
+    "en": "Devilled dishes are very popular in Sri Lanka, served in bars and at parties as a snack with drinks. The technique has Chinese and colonial influence."
+   },
+   "ingredients": [
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 700,
+     "note": {
+      "pt": "desossada, em cubos",
+      "en": "boneless, cubed"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "shoyu",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-calabresa",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "ketchup",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "molho-de-pimenta-doce",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o frango com sal, pimenta e shoyu e frite até dourar.",
+     "en": "Season the chicken with salt, pepper and soy sauce and fry until golden."
+    },
+    {
+     "pt": "Salteie a cebola em pétalas, o pimentão e o alho em fogo alto.",
+     "en": "Stir-fry the onion petals, pepper and garlic over high heat."
+    },
+    {
+     "pt": "Junte a pimenta calabresa, o ketchup, o molho de pimenta e o açúcar.",
+     "en": "Add the chilli flakes, ketchup, chilli sauce and sugar."
+    },
+    {
+     "pt": "Volte o frango e o tomate e salteie por 3 minutos.",
+     "en": "Return the chicken and tomato and toss for 3 minutes."
+    },
+    {
+     "pt": "Finalize com cebolinha e sirva.",
+     "en": "Finish with spring onions and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Frite o frango antes para ficar crocante.",
+     "en": "Fry the chicken first so it's crisp."
+    },
+    {
+     "pt": "Use fogo alto para saltear.",
+     "en": "Use high heat to stir-fry."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sri Lankan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sri%20Lankan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-pittu",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Pittu",
+    "en": "Pittu (steamed rice flour and coconut)"
+   },
+   "description": {
+    "pt": "Cilindros de farinha de arroz e coco ralado cozidos no vapor, servidos com leite de coco e curry.",
+    "en": "Cylinders of rice flour and grated coconut steamed, served with coconut milk and curry."
+   },
+   "culturalContext": {
+    "pt": "O pittu é um café da manhã do Sri Lanka e do sul da Índia, cozido em tubos de bambu ou metal. É servido com curry de frango ou peixe e leite de coco.",
+    "en": "Pittu is a breakfast of Sri Lanka and southern India, steamed in bamboo or metal tubes. It is served with chicken or fish curry and coconut milk."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-arroz",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 180,
+     "note": {
+      "pt": "morna",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 200
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Toste a farinha de arroz a seco por 5 minutos e esfrie.",
+     "en": "Dry-toast the rice flour for 5 minutes and cool."
+    },
+    {
+     "pt": "Esfregue a farinha com o sal e a água morna até formar grumos úmidos.",
+     "en": "Rub the flour with the salt and warm water into damp crumbs."
+    },
+    {
+     "pt": "Encha um tubo de vapor ou forminhas, alternando camadas de massa e coco ralado.",
+     "en": "Fill a steamer tube or moulds, alternating layers of mixture and grated coconut."
+    },
+    {
+     "pt": "Cozinhe no vapor por 10 a 12 minutos.",
+     "en": "Steam for 10 to 12 minutes."
+    },
+    {
+     "pt": "Sirva com leite de coco e curry.",
+     "en": "Serve with coconut milk and curry."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A massa deve ficar úmida e granulada, não grudenta.",
+     "en": "The mixture should be damp and crumbly, not sticky."
+    },
+    {
+     "pt": "Sem tubo, cozinhe em forminhas.",
+     "en": "Without a tube, steam in small moulds."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Puttu (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Puttu",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-black-pork-curry",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 75,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐖",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Black pork curry",
+    "en": "Black pork curry (Sri Lankan)"
+   },
+   "description": {
+    "pt": "Curry escuro de carne de porco com especiarias torradas, goraka ou tamarindo, folhas de curry e vinagre.",
+    "en": "Dark pork curry with roasted spices, goraka or tamarind, curry leaves and vinegar."
+   },
+   "culturalContext": {
+    "pt": "O curry preto de porco é um prato do Sri Lanka, muito ligado às comunidades cingalesa e burgher. As especiarias torradas até escurecer dão a cor e o sabor profundo.",
+    "en": "Black pork curry is a Sri Lankan dish, closely tied to the Sinhalese and Burgher communities. Spices roasted until dark give the colour and deep flavour."
+   },
+   "ingredients": [
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "em grão, de preferência",
+      "en": "seeds ideally"
+     }
+    },
+    {
+     "id": "cominho-em-grao",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "erva-doce",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "barriga-suina-com-pele",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "em cubos",
+      "en": "cubed"
+     }
+    },
+    {
+     "id": "tamarindo",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "ou goraka",
+      "en": "or goraka"
+     }
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "folha-de-curry",
+     "unit": "UNIT",
+     "qty": 10
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 400
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Torre o coentro em grão, o cominho, a erva-doce, a pimenta-do-reino, o cravo e a canela até escurecer e moa.",
+     "en": "Roast the coriander seeds, cumin, fennel, black pepper, cloves and cinnamon until dark and grind."
+    },
+    {
+     "pt": "Marine a carne com o pó, o tamarindo, o vinagre, o sal e a pimenta em pó por 30 minutos.",
+     "en": "Marinate the pork with the powder, tamarind, vinegar, salt and chilli powder for 30 minutes."
+    },
+    {
+     "pt": "Refogue a cebola, o alho, o gengibre e as folhas de curry no óleo.",
+     "en": "Sauté the onion, garlic, ginger and curry leaves in the oil."
+    },
+    {
+     "pt": "Junte a carne e a água e cozinhe em fogo baixo por 1 hora.",
+     "en": "Add the pork and water and simmer for 1 hour."
+    },
+    {
+     "pt": "Cozinhe destampado até o molho engrossar e sirva com arroz.",
+     "en": "Cook uncovered until the sauce thickens and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Torre o pó de curry até ficar bem escuro, sem queimar.",
+     "en": "Roast the curry powder until very dark, without burning."
+    },
+    {
+     "pt": "Cozinhe até a carne ficar macia e o molho espesso.",
+     "en": "Cook until the meat is tender and the sauce thick."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sri Lankan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sri%20Lankan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-mallung",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥬",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Mallung",
+    "en": "Mallung (Sri Lankan greens with coconut)"
+   },
+   "description": {
+    "pt": "Folhas verdes picadas bem fino salteadas com coco ralado, cebola, pimenta verde, cúrcuma e limão.",
+    "en": "Finely chopped greens stir-fried with grated coconut, onion, green chilli, turmeric and lime."
+   },
+   "culturalContext": {
+    "pt": "O mallung é servido em quase toda refeição de arroz e curry no Sri Lanka. Pode ser feito com várias folhas, como gotu kola, couve ou folhas de mandioca.",
+    "en": "Mallung is served with almost every rice and curry meal in Sri Lanka. It can be made with various leaves, such as gotu kola, kale or cassava leaves."
+   },
+   "ingredients": [
+    {
+     "id": "couve-galega",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 0.5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Pique as folhas bem fino.",
+     "en": "Chop the leaves very finely."
+    },
+    {
+     "pt": "Misture o coco ralado com a cebola, a pimenta verde, a cúrcuma e o sal.",
+     "en": "Mix the grated coconut with the onion, green chilli, turmeric and salt."
+    },
+    {
+     "pt": "Coloque as folhas numa panela, cubra com a mistura de coco e tampe por 2 minutos.",
+     "en": "Put the leaves in a pan, cover with the coconut mixture and cover for 2 minutes."
+    },
+    {
+     "pt": "Mexa e cozinhe por mais 3 minutos em fogo médio.",
+     "en": "Stir and cook 3 more minutes over medium heat."
+    },
+    {
+     "pt": "Junte o suco de limão e sirva.",
+     "en": "Add the lime juice and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pique as folhas bem fino.",
+     "en": "Chop the leaves very finely."
+    },
+    {
+     "pt": "Cozinhe pouco para manter a cor verde.",
+     "en": "Cook briefly to keep the green colour."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Mallung (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Mallung",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-seeni-sambol",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧅",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Seeni sambol",
+    "en": "Seeni sambol (Sri Lankan caramelised onion relish)"
+   },
+   "description": {
+    "pt": "Cebola caramelizada lentamente com pimenta, peixe seco, tamarindo, açúcar e especiarias, adocicada e picante.",
+    "en": "Onion slowly caramelised with chilli, dried fish, tamarind, sugar and spices, sweet and spicy."
+   },
+   "culturalContext": {
+    "pt": "O seeni sambol, sambol doce, é servido no Sri Lanka com appa (hoppers), pão e arroz. Dura dias e é recheio comum de pãezinhos (seeni sambol bun).",
+    "en": "Seeni sambol, sweet sambol, is served in Sri Lanka with appa (hoppers), bread and rice. It keeps for days and is a common filling for buns (seeni sambol bun)."
+   },
+   "ingredients": [
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "folha-de-curry",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "pimenta-calabresa",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "camarao-seco",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "tamarindo",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Frite as folhas de curry, a canela e o cardamomo no óleo.",
+     "en": "Fry the curry leaves, cinnamon and cardamom in the oil."
+    },
+    {
+     "pt": "Junte a cebola fatiada e cozinhe em fogo baixo por 30 minutos, até ficar marrom.",
+     "en": "Add the sliced onion and cook over low heat for 30 minutes, until brown."
+    },
+    {
+     "pt": "Adicione a pimenta, o camarão seco moído e o tamarindo dissolvido em água.",
+     "en": "Add the chilli, ground dried shrimp and tamarind dissolved in water."
+    },
+    {
+     "pt": "Junte o açúcar e o sal e cozinhe até ficar escuro e pegajoso.",
+     "en": "Add the sugar and salt and cook until dark and sticky."
+    },
+    {
+     "pt": "Sirva com pão ou arroz.",
+     "en": "Serve with bread or rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe a cebola bem devagar até escurecer.",
+     "en": "Cook the onion very slowly until dark."
+    },
+    {
+     "pt": "Equilibre o doce e o azedo no fim.",
+     "en": "Balance sweet and sour at the end."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Seeni sambol (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Seeni%20sambol",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-beetroot-curry",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🟣",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Beetroot curry",
+    "en": "Beetroot curry (Sri Lankan)"
+   },
+   "description": {
+    "pt": "Beterraba em tiras cozida no leite de coco com cebola, pimenta verde, folhas de curry e especiarias tostadas.",
+    "en": "Beetroot strips cooked in coconut milk with onion, green chilli, curry leaves and roasted spices."
+   },
+   "culturalContext": {
+    "pt": "O curry de beterraba é um dos curries de legumes servidos no rice and curry, a refeição básica do Sri Lanka, em que vários curries pequenos acompanham o arroz.",
+    "en": "Beetroot curry is one of the vegetable curries served in rice and curry, Sri Lanka's staple meal, in which several small curries accompany the rice."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "folha-de-curry",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "beterraba",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "coentro-em-po",
+     "unit": "G",
+     "qty": 4,
+     "note": {
+      "pt": "tostado, ou pó de curry",
+      "en": "roasted, or curry powder"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 400,
+     "note": {
+      "pt": "200 ml diluído e 200 ml grosso",
+      "en": "200 ml diluted and 200 ml thick"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 0.5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola, o alho, a pimenta verde, as folhas de curry e a canela no óleo.",
+     "en": "Sauté the onion, garlic, green chilli, curry leaves and cinnamon in the oil."
+    },
+    {
+     "pt": "Junte a beterraba em palitos, a cúrcuma, o pó de curry e o sal.",
+     "en": "Add the beetroot sticks, turmeric, curry powder and salt."
+    },
+    {
+     "pt": "Adicione o leite de coco ralo (diluído) e cozinhe por 15 minutos.",
+     "en": "Add the thin (diluted) coconut milk and cook for 15 minutes."
+    },
+    {
+     "pt": "Junte o leite de coco grosso e cozinhe por 5 minutos.",
+     "en": "Add the thick coconut milk and cook for 5 minutes."
+    },
+    {
+     "pt": "Finalize com suco de limão e sirva com arroz.",
+     "en": "Finish with lime juice and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte a beterraba em palitos finos.",
+     "en": "Cut the beetroot into thin sticks."
+    },
+    {
+     "pt": "Use pó de curry tostado, típico do Sri Lanka.",
+     "en": "Use roasted curry powder, typical of Sri Lanka."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sri Lankan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sri%20Lankan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-kaju-curry",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥜",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Kaju curry",
+    "en": "Kaju curry (Sri Lankan cashew curry)"
+   },
+   "description": {
+    "pt": "Castanhas-de-caju demolhadas cozidas num curry de leite de coco com cebola, folhas de curry, pandan e especiarias tostadas.",
+    "en": "Soaked cashews cooked in a coconut milk curry with onion, curry leaves, pandan and roasted spices."
+   },
+   "culturalContext": {
+    "pt": "O kaju maluwa, curry de castanha-de-caju, é servido no Sri Lanka em casamentos e ocasiões especiais, por ser caro. As castanhas ficam de molho até amaciar.",
+    "en": "Kaju maluwa, cashew curry, is served in Sri Lanka at weddings and special occasions, as it's expensive. The cashews soak until soft."
+   },
+   "ingredients": [
+    {
+     "id": "castanha-de-caju",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "folha-de-curry",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "folha-de-pandan",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "curry-em-po",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "ervilha",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Deixe as castanhas de molho em água por 4 horas e escorra.",
+     "en": "Soak the cashews in water for 4 hours and drain."
+    },
+    {
+     "pt": "Refogue a cebola, o alho, o gengibre, a pimenta verde, as folhas de curry, o pandan e a canela no óleo.",
+     "en": "Sauté the onion, garlic, ginger, green chilli, curry leaves, pandan and cinnamon in the oil."
+    },
+    {
+     "pt": "Junte a cúrcuma, o pó de curry e as castanhas e mexa.",
+     "en": "Add the turmeric, curry powder and cashews and stir."
+    },
+    {
+     "pt": "Adicione o leite de coco e cozinhe em fogo baixo por 20 minutos. Junte a ervilha.",
+     "en": "Add the coconut milk and simmer for 20 minutes. Add the peas."
+    },
+    {
+     "pt": "Acerte o sal e sirva com arroz.",
+     "en": "Season and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe as castanhas de molho por 4 horas.",
+     "en": "Soak the cashews for 4 hours."
+    },
+    {
+     "pt": "Ervilhas são um acréscimo comum.",
+     "en": "Peas are a common addition."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sri Lankan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sri%20Lankan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-idiyappam",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍜",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Indi appa",
+    "en": "Indi appa (Sri Lankan string hoppers)"
+   },
+   "description": {
+    "pt": "Ninhos de fios de massa de farinha de arroz cozidos no vapor, servidos com curry e pol sambol.",
+    "en": "Nests of steamed rice-flour noodle threads, served with curry and pol sambol."
+   },
+   "culturalContext": {
+    "pt": "Os indi appa, ou string hoppers, são o café da manhã e jantar comum no Sri Lanka e no sul da Índia (idiyappam). A massa é espremida numa prensa em fios finos.",
+    "en": "Indi appa, or string hoppers, are a common breakfast and dinner in Sri Lanka and southern India (idiyappam). The dough is pressed through a press into fine strands."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-arroz",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 350,
+     "note": {
+      "pt": "fervente",
+      "en": "boiling"
+     }
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 80,
+     "note": {
+      "pt": "para o sambol",
+      "en": "for the sambol"
+     }
+    },
+    {
+     "id": "pimenta-calabresa",
+     "unit": "PINCH",
+     "qty": 2
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 0.5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Toste levemente a farinha de arroz numa frigideira seca.",
+     "en": "Lightly toast the rice flour in a dry pan."
+    },
+    {
+     "pt": "Junte o sal e a água fervente aos poucos, mexendo, até formar uma massa macia.",
+     "en": "Add the salt and boiling water gradually, stirring, to form a soft dough."
+    },
+    {
+     "pt": "Coloque na prensa e esprema fios em ninhos sobre esteirinhas ou papel.",
+     "en": "Put in the press and squeeze threads into nests on small mats or paper."
+    },
+    {
+     "pt": "Cozinhe no vapor por 8 a 10 minutos.",
+     "en": "Steam for 8 to 10 minutes."
+    },
+    {
+     "pt": "Sirva com curry de frango ou de lentilha e sambol de coco.",
+     "en": "Serve with chicken or lentil curry and coconut sambol."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use farinha de arroz tostada e água fervente.",
+     "en": "Use toasted rice flour and boiling water."
+    },
+    {
+     "pt": "Sem prensa, use um saco de confeitar com bico fino.",
+     "en": "Without a press, use a piping bag with a fine nozzle."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Idiyappam (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Idiyappam",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-kokis",
+   "category": "sobremesas",
+   "servings": 20,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌸",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Kokis",
+    "en": "Kokis (Sri Lankan rosette cookies)"
+   },
+   "description": {
+    "pt": "Biscoitos crocantes em forma de flor feitos com massa de farinha de arroz e leite de coco, fritos num molde de ferro.",
+    "en": "Crisp flower-shaped cookies made with rice flour and coconut milk batter, fried on an iron mould."
+   },
+   "culturalContext": {
+    "pt": "Os kokis são obrigatórios na mesa do Ano-Novo cingalês e tâmil, em abril, no Sri Lanka. A origem pode ser holandesa, ligada aos biscoitos de rosa do período colonial.",
+    "en": "Kokis are a must on the Sinhala and Tamil New Year table in April in Sri Lanka. The origin may be Dutch, linked to colonial-era rosette cookies."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-arroz",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "curcuma",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 800,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a farinha de arroz, o ovo, o leite de coco, o açúcar, o sal e a cúrcuma até ficar uma massa lisa.",
+     "en": "Whisk the rice flour, egg, coconut milk, sugar, salt and turmeric into a smooth batter."
+    },
+    {
+     "pt": "Aqueça o óleo com o molde dentro.",
+     "en": "Heat the oil with the mould in it."
+    },
+    {
+     "pt": "Mergulhe o molde quente na massa até três quartos da altura.",
+     "en": "Dip the hot mould into the batter to three-quarters of its height."
+    },
+    {
+     "pt": "Frite até a massa se soltar e dourar levemente, empurrando com um palito.",
+     "en": "Fry until the batter releases and is lightly golden, pushing it off with a skewer."
+    },
+    {
+     "pt": "Escorra e guarde em pote fechado.",
+     "en": "Drain and keep in an airtight jar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Aqueça o molde no óleo antes de mergulhar na massa.",
+     "en": "Heat the mould in the oil before dipping in the batter."
+    },
+    {
+     "pt": "A massa não pode cobrir o topo do molde.",
+     "en": "The batter mustn't cover the top of the mould."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kokis (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kokis",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-lunu-miris",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌶️",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Lunu miris",
+    "en": "Lunu miris (Sri Lankan onion chilli sambol)"
+   },
+   "description": {
+    "pt": "Sambol cru e muito picante de cebola roxa, pimenta, sal, limão e peixe seco, moído no pilão.",
+    "en": "Raw, very spicy sambol of red onion, chilli, salt, lime and dried fish, pounded in a mortar."
+   },
+   "culturalContext": {
+    "pt": "O lunu miris, cebola e pimenta em cingalês, é servido no Sri Lanka com kiribath (arroz de leite de coco), hoppers e pão. É moído na pedra (miris gala).",
+    "en": "Lunu miris, onion and chilli in Sinhala, is served in Sri Lanka with kiribath (coconut milk rice), hoppers and bread. It's ground on a stone (miris gala)."
+   },
+   "ingredients": [
+    {
+     "id": "pimenta-calabresa",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "camarao-seco",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "ou peixe seco (Maldive fish)",
+      "en": "or dried fish (Maldive fish)"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Moa a pimenta e o sal no pilão.",
+     "en": "Pound the chilli and salt in a mortar."
+    },
+    {
+     "pt": "Junte a cebola roxa e moa grosseiramente.",
+     "en": "Add the red onion and pound coarsely."
+    },
+    {
+     "pt": "Adicione o camarão ou peixe seco moído.",
+     "en": "Add the ground dried shrimp or fish."
+    },
+    {
+     "pt": "Tempere com o suco de limão.",
+     "en": "Season with the lime juice."
+    },
+    {
+     "pt": "Sirva com kiribath ou pão.",
+     "en": "Serve with kiribath or bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Moa no pilão, não no liquidificador.",
+     "en": "Pound in a mortar, not a blender."
+    },
+    {
+     "pt": "Regule a pimenta ao gosto.",
+     "en": "Adjust the chilli to taste."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sambal (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sambal",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "lk-milk-toffee",
+   "category": "sobremesas",
+   "servings": 20,
+   "prepMinutes": 5,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍬",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Milk toffee",
+    "en": "Milk toffee (Sri Lankan condensed milk fudge)"
+   },
+   "description": {
+    "pt": "Docinhos firmes de leite condensado e açúcar com cardamomo e castanha-de-caju, cortados em quadrados.",
+    "en": "Firm sweets of condensed milk and sugar with cardamom and cashews, cut into squares."
+   },
+   "culturalContext": {
+    "pt": "O milk toffee é obrigatório no Ano-Novo cingalês e tâmil e em festas no Sri Lanka. Parece um fudge firme e é cortado em losangos ou quadrados.",
+    "en": "Milk toffee is a must at the Sinhala and Tamil New Year and at celebrations in Sri Lanka. It's like a firm fudge and is cut into diamonds or squares."
+   },
+   "ingredients": [
+    {
+     "id": "leite-condensado",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "cardamomo",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 3
+    },
+    {
+     "id": "castanha-de-caju",
+     "unit": "G",
+     "qty": 50
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Coloque o leite condensado, o açúcar e a manteiga numa panela de fundo grosso.",
+     "en": "Put the condensed milk, sugar and butter in a heavy pan."
+    },
+    {
+     "pt": "Cozinhe em fogo médio, mexendo sem parar, por 25 minutos, até soltar da panela.",
+     "en": "Cook over medium heat, stirring constantly, for 25 minutes, until it leaves the pan."
+    },
+    {
+     "pt": "Junte o cardamomo, a baunilha e a castanha-de-caju picada.",
+     "en": "Add the cardamom, vanilla and chopped cashews."
+    },
+    {
+     "pt": "Despeje numa forma untada e alise.",
+     "en": "Pour into a greased tin and smooth."
+    },
+    {
+     "pt": "Corte em quadrados ainda morno e deixe esfriar.",
+     "en": "Cut into squares while warm and let cool."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa sem parar para não queimar.",
+     "en": "Stir constantly so it doesn't burn."
+    },
+    {
+     "pt": "Corte ainda morno.",
+     "en": "Cut while still warm."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Milk toffee (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Milk%20toffee",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

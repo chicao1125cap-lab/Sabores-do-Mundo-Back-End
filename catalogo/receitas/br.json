@@ -1,0 +1,3679 @@
+{
+ "country": "BR",
+ "recipes": [
+  {
+   "id": "br-feijoada",
+   "category": "pratos-principais",
+   "servings": 8,
+   "prepMinutes": 40,
+   "cookMinutes": 180,
+   "difficulty": "MEDIUM",
+   "popularity": 100,
+   "featured": true,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Feijoada",
+    "en": "Feijoada"
+   },
+   "description": {
+    "pt": "Ensopado de feijão-preto cozido lentamente com carnes suínas e carne-seca. Servido tradicionalmente com arroz branco, couve refogada, farofa e laranja.",
+    "en": "Black bean stew slowly cooked with pork cuts and dried salted beef. Traditionally served with white rice, sautéed collard greens, farofa and orange."
+   },
+   "culturalContext": {
+    "pt": "É considerada um dos pratos mais emblemáticos do Brasil e costuma reunir família e amigos, especialmente às quartas-feiras e aos sábados. A versão popular de que teria surgido nas senzalas é contestada por historiadores, que apontam parentesco com ensopados de feijão e carnes da tradição portuguesa.",
+    "en": "It is considered one of Brazil's most emblematic dishes and often brings family and friends together, especially on Wednesdays and Saturdays. The popular story that it was born in the slave quarters is disputed by historians, who point to its kinship with bean and meat stews from the Portuguese tradition."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-preto",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "carne-seca",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "dessalgada",
+      "en": "desalted"
+     }
+    },
+    {
+     "id": "costelinha-suina-salgada",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "dessalgada",
+      "en": "desalted"
+     }
+    },
+    {
+     "id": "linguica-calabresa",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em rodelas",
+      "en": "sliced into rounds"
+     }
+    },
+    {
+     "id": "paio",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em rodelas",
+      "en": "sliced into rounds"
+     }
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "em cubos",
+      "en": "diced"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Na véspera, deixe o feijão de molho em água fria e as carnes salgadas de molho em outra vasilha, trocando a água 3 a 4 vezes.",
+     "en": "The day before, soak the beans in cold water and the salted meats in another bowl, changing the water 3 or 4 times."
+    },
+    {
+     "pt": "Cozinhe a carne-seca e a costelinha em água por cerca de 40 minutos para dessalgar e amaciar. Descarte a água.",
+     "en": "Cook the dried beef and the ribs in water for about 40 minutes to desalt and tenderize them. Discard the water."
+    },
+    {
+     "pt": "Cozinhe o feijão com as folhas de louro em água nova, em fogo baixo, até começar a amaciar (cerca de 1 hora).",
+     "en": "Cook the beans with the bay leaves in fresh water over low heat until they start to soften (about 1 hour)."
+    },
+    {
+     "pt": "Junte a carne-seca e a costelinha ao feijão e continue cozinhando por mais 1 hora.",
+     "en": "Add the dried beef and the ribs to the beans and keep cooking for 1 more hour."
+    },
+    {
+     "pt": "Em uma frigideira, doure o bacon no óleo, acrescente a linguiça e o paio e, por fim, a cebola e o alho até ficarem macios.",
+     "en": "In a skillet, brown the bacon in the oil, add the calabresa and the paio and, last, the onion and garlic until soft."
+    },
+    {
+     "pt": "Transfira o refogado para a panela do feijão e cozinhe por mais 30 a 40 minutos, até o caldo encorpar. Acerte o sal no final.",
+     "en": "Transfer the sauté to the bean pot and cook for 30 to 40 more minutes, until the broth thickens. Adjust the salt at the end."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe as carnes salgadas de molho na véspera, trocando a água algumas vezes, para retirar o excesso de sal.",
+     "en": "Soak the salted meats the day before, changing the water a few times, to remove excess salt."
+    },
+    {
+     "pt": "Amasse uma concha de feijão e devolva à panela para engrossar o caldo.",
+     "en": "Mash a ladle of beans and return it to the pot to thicken the broth."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-feijoada.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Feijoada (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Feijoada",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-pao-de-queijo",
+   "category": "paes-e-salgados",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 90,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Pão de queijo",
+    "en": "Pão de queijo (cheese bread)"
+   },
+   "description": {
+    "pt": "Bolinhos assados de massa de polvilho e queijo, crocantes por fora e elásticos por dentro.",
+    "en": "Baked balls of cassava starch and cheese dough, crisp outside and chewy inside."
+   },
+   "culturalContext": {
+    "pt": "Associado à culinária mineira, é feito com polvilho, derivado da mandioca, e queijo curado. Hoje é consumido em todo o Brasil no café da manhã e no lanche.",
+    "en": "Associated with the cooking of Minas Gerais, it is made with polvilho, a cassava starch, and cured cheese. Today it is eaten all over Brazil at breakfast and as a snack."
+   },
+   "ingredients": [
+    {
+     "id": "polvilho-azedo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "polvilho-doce",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 240
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "queijo-meia-cura",
+     "unit": "G",
+     "qty": 250
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva o leite, a água, o óleo e o sal.",
+     "en": "Bring the milk, water, oil and salt to a boil."
+    },
+    {
+     "pt": "Escalde os polvilhos com o líquido fervente, mexendo até formar uma massa úmida e sem grumos. Deixe amornar.",
+     "en": "Scald the starches with the boiling liquid, stirring until you get a moist, lump-free dough. Let it cool slightly."
+    },
+    {
+     "pt": "Acrescente os ovos um a um, sovando bem, e depois o queijo, até a massa ficar lisa e desgrudar das mãos.",
+     "en": "Add the eggs one at a time, kneading well, then the cheese, until the dough is smooth and no longer sticks to your hands."
+    },
+    {
+     "pt": "Com as mãos untadas, modele bolinhas de cerca de 3 cm.",
+     "en": "With greased hands, shape balls of about 3 cm."
+    },
+    {
+     "pt": "Asse em forno preaquecido a 200 °C por 20 a 25 minutos, até dourarem.",
+     "en": "Bake in an oven preheated to 200 °C for 20 to 25 minutes, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "O polvilho é naturalmente sem glúten, mas confira no rótulo se o produto não tem risco de contaminação cruzada.",
+     "en": "Cassava starch is naturally gluten-free, but check the label for any risk of cross-contamination."
+    },
+    {
+     "pt": "A massa modelada pode ser congelada crua e assada direto do freezer, com alguns minutos a mais de forno.",
+     "en": "The shaped dough can be frozen raw and baked straight from the freezer, with a few extra minutes in the oven."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-pao-de-queijo.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Pão de queijo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Pão_de_queijo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Minas Gerais",
+    "en": "Minas Gerais"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-brigadeiro",
+   "category": "sobremesas",
+   "servings": 25,
+   "prepMinutes": 40,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 88,
+   "featured": true,
+   "exclusivaAssinante": false,
+   "emoji": "🍫",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Brigadeiro",
+    "en": "Brigadeiro"
+   },
+   "description": {
+    "pt": "Docinho de leite condensado, cacau e manteiga, enrolado em bolinhas e coberto com chocolate granulado.",
+    "en": "Small chocolate fudge balls made with condensed milk, cocoa and butter, rolled in chocolate sprinkles."
+   },
+   "culturalContext": {
+    "pt": "Presença obrigatória nas festas de aniversário brasileiras. A versão mais difundida liga o nome à campanha presidencial do brigadeiro Eduardo Gomes, em 1945, quando o doce teria sido vendido para arrecadar fundos.",
+    "en": "A must at Brazilian birthday parties. The most widespread story links the name to the 1945 presidential campaign of Brigadier Eduardo Gomes, when the sweet was supposedly sold to raise funds."
+   },
+   "ingredients": [
+    {
+     "id": "leite-condensado",
+     "unit": "G",
+     "qty": 395,
+     "note": {
+      "pt": "1 lata",
+      "en": "1 can"
+     }
+    },
+    {
+     "id": "cacau-em-po",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "chocolate-granulado",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "para cobrir",
+      "en": "for coating"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Em uma panela, misture o leite condensado, o cacau e a manteiga.",
+     "en": "In a saucepan, mix the condensed milk, cocoa and butter."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo, mexendo sem parar, por cerca de 10 minutos, até a massa desgrudar do fundo da panela.",
+     "en": "Cook over low heat, stirring constantly, for about 10 minutes, until the mixture pulls away from the bottom of the pan."
+    },
+    {
+     "pt": "Transfira para um prato untado e deixe esfriar completamente.",
+     "en": "Transfer to a greased plate and let it cool completely."
+    },
+    {
+     "pt": "Com as mãos untadas, enrole bolinhas, passe no granulado e coloque em forminhas.",
+     "en": "With greased hands, roll into balls, coat in sprinkles and place in paper cups."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "O ponto certo é quando a massa desgruda do fundo da panela ao inclinar.",
+     "en": "It's ready when the mixture pulls away from the bottom of the pan as you tilt it."
+    },
+    {
+     "pt": "Unte as mãos com manteiga para enrolar sem grudar.",
+     "en": "Grease your hands with butter to roll without sticking."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-brigadeiro.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Brigadeiro (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Brigadeiro",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-moqueca-baiana",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 25,
+   "difficulty": "MEDIUM",
+   "popularity": 80,
+   "featured": true,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Moqueca baiana",
+    "en": "Moqueca baiana (Bahian fish stew)"
+   },
+   "description": {
+    "pt": "Peixe cozido em camadas com tomate, pimentões e cebola, no leite de coco e no azeite de dendê.",
+    "en": "Fish cooked in layers with tomato, bell peppers and onion, in coconut milk and red palm oil."
+   },
+   "culturalContext": {
+    "pt": "A versão baiana leva leite de coco e dendê, herança da culinária afro-brasileira. A moqueca capixaba, do Espírito Santo, é feita sem esses dois ingredientes, com urucum e em panela de barro.",
+    "en": "The Bahian version uses coconut milk and dendê palm oil, a legacy of Afro-Brazilian cooking. The moqueca capixaba from Espírito Santo is made without those two ingredients, with annatto and in a clay pot."
+   },
+   "ingredients": [
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "em postas",
+      "en": "in steaks"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "suco",
+      "en": "juice"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes, amassados",
+      "en": "cloves, crushed"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "em rodelas",
+      "en": "in rings"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em rodelas",
+      "en": "in rings"
+     }
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em rodelas",
+      "en": "in rings"
+     }
+    },
+    {
+     "id": "pimentao-amarelo",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em rodelas",
+      "en": "in rings"
+     }
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "azeite-de-dende",
+     "unit": "ML",
+     "qty": 45
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o peixe com o suco de limão, o alho e sal e deixe descansar por 20 minutos.",
+     "en": "Season the fish with the lime juice, garlic and salt and let rest for 20 minutes."
+    },
+    {
+     "pt": "Em uma panela larga, faça camadas de cebola, tomate e pimentões e acomode o peixe por cima. Cubra com o restante dos legumes.",
+     "en": "In a wide pan, make layers of onion, tomato and bell peppers and place the fish on top. Cover with the rest of the vegetables."
+    },
+    {
+     "pt": "Regue com o leite de coco e o dendê, tampe e cozinhe em fogo médio por cerca de 20 minutos, balançando a panela de vez em quando.",
+     "en": "Pour over the coconut milk and palm oil, cover and cook over medium heat for about 20 minutes, shaking the pan now and then."
+    },
+    {
+     "pt": "Acerte o sal, espalhe o coentro e sirva em seguida.",
+     "en": "Adjust the salt, scatter the cilantro and serve right away."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não mexa a moqueca com colher: balance a panela para o peixe não desmanchar.",
+     "en": "Don't stir the moqueca with a spoon: shake the pan so the fish doesn't fall apart."
+    },
+    {
+     "pt": "Sirva com arroz branco e pirão.",
+     "en": "Serve with white rice and pirão (fish broth porridge)."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-moqueca-baiana.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Moqueca (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Moqueca",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Bahia",
+    "en": "Bahia"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-tapioca",
+   "category": "cafe-da-manha",
+   "servings": 1,
+   "prepMinutes": 5,
+   "cookMinutes": 5,
+   "difficulty": "EASY",
+   "popularity": 72,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫓",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Tapioca com queijo coalho",
+    "en": "Tapioca with coalho cheese"
+   },
+   "description": {
+    "pt": "Disco feito só com a goma da mandioca, que se une na frigideira quente, recheado com queijo coalho.",
+    "en": "A disc made only of cassava starch, which binds in a hot skillet, filled with coalho cheese."
+   },
+   "culturalContext": {
+    "pt": "A tapioca vem dos povos indígenas, que já extraíam a goma da mandioca antes da colonização. Hoje é vendida em feiras e esquinas de todo o país, com recheios doces e salgados.",
+    "en": "Tapioca comes from Indigenous peoples, who already extracted starch from cassava before colonization. Today it is sold at street markets and corners across the country, with sweet and savory fillings."
+   },
+   "ingredients": [
+    {
+     "id": "goma-de-tapioca",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "queijo-coalho",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 5,
+     "optional": true
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Peneire a goma com o sal sobre uma frigideira antiaderente quente, formando um disco uniforme.",
+     "en": "Sift the starch with the salt over a hot nonstick skillet, forming an even disc."
+    },
+    {
+     "pt": "Cozinhe em fogo médio por 1 a 2 minutos, até a goma se unir e desgrudar das bordas.",
+     "en": "Cook over medium heat for 1 to 2 minutes, until the starch binds and comes away from the edges."
+    },
+    {
+     "pt": "Espalhe o queijo sobre metade do disco e dobre ao meio.",
+     "en": "Spread the cheese over half the disc and fold it in half."
+    },
+    {
+     "pt": "Deixe mais 1 minuto para o queijo derreter. Se quiser, pincele manteiga por cima.",
+     "en": "Leave 1 more minute for the cheese to melt. If you like, brush butter on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A frigideira deve estar bem quente e seca, sem óleo.",
+     "en": "The skillet must be very hot and dry, without oil."
+    },
+    {
+     "pt": "Peneire a goma para a massa ficar uniforme.",
+     "en": "Sift the starch so the disc is even."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-tapioca.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Tapioca (referência histórica)",
+     "url": "https://pt.wikipedia.org/wiki/Tapioca",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Nordeste e Norte",
+    "en": "Northeast and North"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-baiao-de-dois",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 70,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍛",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Baião de dois",
+    "en": "Baião de dois"
+   },
+   "description": {
+    "pt": "Arroz cozido junto com feijão-de-corda, finalizado com queijo coalho, manteiga de garrafa e coentro.",
+    "en": "Rice cooked together with cowpeas, finished with coalho cheese, clarified butter and cilantro."
+   },
+   "culturalContext": {
+    "pt": "Símbolo da cozinha do sertão nordestino, especialmente do Ceará. Nasceu do hábito de cozinhar o feijão e o arroz na mesma panela, aproveitando o caldo do feijão. O nome é associado ao baião, ritmo musical nordestino.",
+    "en": "A symbol of the cooking of the northeastern backlands, especially Ceará. It was born from the habit of cooking beans and rice in the same pot, using the bean broth. The name is associated with baião, a northeastern musical rhythm."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-de-corda",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "de molho na véspera",
+      "en": "soaked the day before"
+     }
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "em cubos",
+      "en": "diced"
+     },
+     "optional": true
+    },
+    {
+     "id": "linguica-calabresa",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em rodelas",
+      "en": "sliced into rounds"
+     },
+     "optional": true
+    },
+    {
+     "id": "manteiga-de-garrafa",
+     "unit": "ML",
+     "qty": 45,
+     "note": {
+      "pt": "dividida",
+      "en": "divided"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "queijo-coalho",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "em cubos",
+      "en": "diced"
+     }
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Escorra o feijão do molho e cozinhe em 1,5 litro de água por cerca de 30 minutos, até ficar macio sem desmanchar. Reserve o feijão e o caldo separadamente.",
+     "en": "Drain the soaked beans and cook them in 1.5 liters of water for about 30 minutes, until soft but whole. Keep the beans and the broth separately."
+    },
+    {
+     "pt": "Numa panela grande, doure o bacon e a linguiça (se usar) em metade da manteiga de garrafa. Junte a cebola e o alho e refogue até murcharem.",
+     "en": "In a large pot, brown the bacon and sausage (if using) in half the clarified butter. Add the onion and garlic and sauté until soft."
+    },
+    {
+     "pt": "Acrescente o arroz e refogue por 2 minutos. Junte o feijão e cerca de 600 ml do caldo quente, prove o sal e deixe ferver.",
+     "en": "Add the rice and sauté for 2 minutes. Add the beans and about 600 ml of the hot broth, taste for salt and bring to a boil."
+    },
+    {
+     "pt": "Abaixe o fogo, tampe e cozinhe por 18 a 20 minutos, até o arroz ficar macio e o líquido secar.",
+     "en": "Lower the heat, cover and cook for 18 to 20 minutes, until the rice is tender and the liquid is absorbed."
+    },
+    {
+     "pt": "Desligue o fogo, misture o queijo coalho, o coentro, a cebolinha e o restante da manteiga de garrafa. Tampe por 5 minutos antes de servir.",
+     "en": "Turn off the heat and stir in the coalho cheese, cilantro, scallions and the rest of the clarified butter. Cover for 5 minutes before serving."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o feijão de molho na véspera: cozinha mais rápido e por igual.",
+     "en": "Soak the beans the day before: they cook faster and more evenly."
+    },
+    {
+     "pt": "Cozinhe o feijão só até ficar macio, sem desmanchar, e guarde o caldo: é ele que cozinha o arroz.",
+     "en": "Cook the beans only until soft, without falling apart, and keep the broth: it is what cooks the rice."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-baiao-de-dois.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Baião de dois (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Bai%C3%A3o_de_dois",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Ceará (Nordeste)",
+    "en": "Ceará (Northeast)"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-arroz-carreteiro",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 58,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Arroz carreteiro",
+    "en": "Arroz carreteiro"
+   },
+   "description": {
+    "pt": "Arroz cozido na mesma panela com charque em cubos, cebola, alho e cheiro-verde.",
+    "en": "Rice cooked in the same pot with diced dried salted beef, onion, garlic and herbs."
+   },
+   "culturalContext": {
+    "pt": "Prato associado aos carreteiros, que transportavam cargas em carros de boi pelo sul do Brasil. O charque, carne salgada e seca ao sol, aguentava a viagem sem refrigeração e era cozido com arroz numa única panela.",
+    "en": "A dish associated with the carreteiros, who hauled cargo in ox carts across southern Brazil. Charque, beef salted and dried in the sun, survived the trip without refrigeration and was cooked with rice in a single pot."
+   },
+   "ingredients": [
+    {
+     "id": "carne-seca",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "dessalgada, em cubos pequenos",
+      "en": "desalted, in small cubes"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 45
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "sem sementes, picado",
+      "en": "seeded, chopped"
+     },
+     "optional": true
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "fervente",
+      "en": "boiling"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o charque dessalgado em água por 15 minutos para amaciar. Escorra.",
+     "en": "Cook the desalted beef in water for 15 minutes to soften it. Drain."
+    },
+    {
+     "pt": "Numa panela grande, doure o charque no óleo por cerca de 8 minutos. Junte a cebola, o alho e o tomate (se usar) e refogue.",
+     "en": "In a large pot, brown the beef in the oil for about 8 minutes. Add the onion, garlic and tomato (if using) and sauté."
+    },
+    {
+     "pt": "Acrescente o arroz e refogue por 2 minutos, mexendo para envolver na gordura.",
+     "en": "Add the rice and sauté for 2 minutes, stirring to coat it in the fat."
+    },
+    {
+     "pt": "Junte a água fervente, prove o sal e cozinhe em fogo baixo, tampado, por cerca de 18 minutos, até secar.",
+     "en": "Add the boiling water, taste for salt and cook covered over low heat for about 18 minutes, until dry."
+    },
+    {
+     "pt": "Finalize com salsinha, cebolinha e pimenta-do-reino.",
+     "en": "Finish with parsley, scallions and black pepper."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Dessalgue o charque na véspera, trocando a água 3 ou 4 vezes, e prove antes de salgar o arroz: muitas vezes não precisa de sal.",
+     "en": "Desalt the beef the day before, changing the water 3 or 4 times, and taste before salting the rice: it often needs no salt."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-arroz-carreteiro.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Arroz carreteiro (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Arroz_carreteiro",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Rio Grande do Sul (Sul)",
+    "en": "Rio Grande do Sul (South)"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-pudim-de-leite",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 90,
+   "featured": true,
+   "exclusivaAssinante": false,
+   "emoji": "🍮",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Pudim de leite condensado",
+    "en": "Brazilian flan (pudim de leite condensado)"
+   },
+   "description": {
+    "pt": "Pudim cremoso de leite condensado, leite e ovos, com calda de caramelo, assado em banho-maria.",
+    "en": "Creamy flan of condensed milk, milk and eggs with caramel sauce, baked in a water bath."
+   },
+   "culturalContext": {
+    "pt": "O pudim de leite brasileiro é uma variante do crème caramel francês feita com leite condensado. Na forma moderna, a receita de crème caramel foi documentada em 1897 no livro La cuisinière provençale, de Jean-Baptiste Reboul, e se espalhou com influência francesa, portuguesa e espanhola: há o quesillo da Venezuela, o leche flan das Filipinas e o flan de huevo da Espanha. A palavra flan muda de sentido conforme o lugar: nos países de língua espanhola é a sobremesa, e na Grã-Bretanha, uma torta salgada.",
+    "en": "Brazilian pudim de leite is a variant of French crème caramel made with condensed milk. In its modern form, the crème caramel recipe was documented in 1897 in Jean-Baptiste Reboul's La cuisinière provençale and spread with French, Portuguese and Spanish influence: there is Venezuelan quesillo, Filipino leche flan and Spanish flan de huevo. The word flan changes meaning by place: in Spanish-speaking countries it is the dessert, and in Britain a savory tart."
+   },
+   "ingredients": [
+    {
+     "id": "leite-condensado",
+     "unit": "G",
+     "qty": 395
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 395,
+     "note": {
+      "pt": "meça com a lata vazia do leite condensado",
+      "en": "measure with the empty condensed milk can"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "para a calda",
+      "en": "for the caramel"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 50,
+     "note": {
+      "pt": "para a calda",
+      "en": "for the caramel"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o forno a 180 °C. Coloque o açúcar numa panela em fogo médio, sem mexer, até derreter e ficar dourado escuro. Junte a água com cuidado (vai espirrar) e mexa até a calda ficar lisa.",
+     "en": "Heat the oven to 180 °C. Put the sugar in a saucepan over medium heat, without stirring, until melted and dark golden. Carefully add the water (it will spatter) and stir until the caramel is smooth."
+    },
+    {
+     "pt": "Despeje o caramelo numa forma com furo no meio (de uns 20 cm) e gire para cobrir o fundo e as laterais.",
+     "en": "Pour the caramel into a ring mold (about 20 cm) and swirl to coat the bottom and sides."
+    },
+    {
+     "pt": "Bata no liquidificador o leite condensado, o leite e os ovos por 1 minuto. Coe sobre a forma.",
+     "en": "Blend the condensed milk, milk and eggs for 1 minute. Strain into the mold."
+    },
+    {
+     "pt": "Cubra a forma com papel-alumínio e coloque dentro de uma assadeira funda com água quente até a metade da altura.",
+     "en": "Cover the mold with foil and place it in a deep pan with hot water halfway up."
+    },
+    {
+     "pt": "Asse por cerca de 1 hora, até o pudim firmar e ficar só levemente mole no centro. Deixe esfriar fora do forno.",
+     "en": "Bake for about 1 hour, until the flan is set and only slightly wobbly in the center. Let it cool outside the oven."
+    },
+    {
+     "pt": "Leve à geladeira por pelo menos 4 horas, passe uma faca nas bordas e desenforme sobre um prato.",
+     "en": "Chill for at least 4 hours, run a knife around the edges and unmold onto a plate."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Coe a mistura antes de assar: o pudim fica sem furinhos e com textura de seda.",
+     "en": "Strain the mixture before baking: the flan comes out without little holes and with a silky texture."
+    },
+    {
+     "pt": "Depois de frio, leve à geladeira por pelo menos 4 horas para desenformar sem quebrar.",
+     "en": "Once cool, chill for at least 4 hours so it unmolds without breaking."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-pudim-de-leite.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Crème caramel (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Cr%C3%A8me_caramel",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-quindim",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 25,
+   "cookMinutes": 40,
+   "difficulty": "MEDIUM",
+   "popularity": 80,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥥",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Quindim",
+    "en": "Quindim"
+   },
+   "description": {
+    "pt": "Doce amarelo brilhante de gemas, açúcar e coco ralado, assado em banho-maria em forminhas.",
+    "en": "Glossy yellow sweet of egg yolks, sugar and grated coconut, baked in small molds in a water bath."
+   },
+   "culturalContext": {
+    "pt": "O quindim é um doce brasileiro de herança portuguesa: o uso abundante de gemas é típico de muitos doces de Portugal. A combinação de gemas, coco e açúcar foi provavelmente criada por africanos escravizados no Nordeste do século XVII, onde havia muito coco e a cana-de-açúcar era a base da economia. O nome viria de dikende, palavra do quicongo, língua banta (explicação baseada numa única fonte). A mesma massa assada em forma de anel se chama quindão. Entre os doces portugueses parecidos estão o papo-de-anjo e os fios de ovos.",
+    "en": "Quindim is a Brazilian sweet of Portuguese heritage: the generous use of egg yolks is typical of many sweets from Portugal. The combination of yolks, coconut and sugar was probably created by enslaved Africans in 17th-century Northeast Brazil, where coconut was plentiful and sugarcane was the base of the economy. The name may come from dikende, a word in Kikongo, a Bantu language (an explanation based on a single source). The same mixture baked in a ring mold is called quindão. Similar Portuguese sweets include papo-de-anjo and fios de ovos."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 12,
+     "note": {
+      "pt": "só as gemas",
+      "en": "yolks only"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "mais um pouco para polvilhar as forminhas",
+      "en": "plus a little for dusting the molds"
+     }
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30,
+     "note": {
+      "pt": "para a massa e para untar",
+      "en": "for the mixture and for greasing"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o forno a 180 °C. Unte forminhas de empada com manteiga e polvilhe com açúcar.",
+     "en": "Heat the oven to 180 °C. Grease small tart molds with butter and dust with sugar."
+    },
+    {
+     "pt": "Misture as gemas peneiradas com o açúcar, sem bater, só até dissolver.",
+     "en": "Mix the sieved yolks with the sugar, without beating, just until dissolved."
+    },
+    {
+     "pt": "Junte o coco ralado e a manteiga derretida e misture bem. Deixe descansar por 15 minutos.",
+     "en": "Add the grated coconut and melted butter and mix well. Let rest for 15 minutes."
+    },
+    {
+     "pt": "Distribua a massa nas forminhas e coloque numa assadeira com água quente até a metade da altura.",
+     "en": "Divide the mixture among the molds and place them in a pan with hot water halfway up."
+    },
+    {
+     "pt": "Asse por cerca de 40 minutos, até a superfície ficar dourada e firme. Deixe esfriar e desenforme com cuidado.",
+     "en": "Bake for about 40 minutes, until the top is golden and firm. Let cool and unmold carefully."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não bata demais: espuma na massa deixa o quindim cheio de furinhos.",
+     "en": "Don't beat too much: foam in the mixture leaves the quindim full of holes."
+    },
+    {
+     "pt": "Guarde as claras para fazer suspiros ou omelete.",
+     "en": "Save the whites for meringues or an omelette."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-quindim.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Quindim (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Quindim",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-caipirinha",
+   "category": "bebidas",
+   "servings": 2,
+   "prepMinutes": 5,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 90,
+   "featured": true,
+   "exclusivaAssinante": false,
+   "emoji": "🍹",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Caipirinha",
+    "en": "Caipirinha"
+   },
+   "description": {
+    "pt": "Coquetel brasileiro de cachaça, limão e açúcar, servido com gelo.",
+    "en": "Brazilian cocktail of cachaça, lime and sugar, served over ice."
+   },
+   "culturalContext": {
+    "pt": "Caipirinha é o diminutivo de caipira, termo para quem vive no interior de São Paulo. A maior parte dos estudiosos situa a invenção da bebida no interior paulista, em 1918, e outros apontam fazendeiros da região de Piracicaba no século XIX; há quem sugira ligação com um remédio português do Alentejo, de 1918, de limão, alho e mel. Pela legislação brasileira (decreto 6.871/2009), só a versão com limão pode usar o nome caipirinha. A bebida é um coquetel oficial da IBA, na categoria Contemporary Classic, e foi declarada patrimônio cultural brasileiro em 2003. Bebida alcoólica, para maiores de 18 anos.",
+    "en": "Caipirinha is the diminutive of caipira, a term for people from the interior of São Paulo state. Most scholars place the drink's invention in the São Paulo countryside in 1918, and others point to farmers around Piracicaba in the 19th century; some suggest a link to a 1918 Portuguese remedy from the Alentejo made of lime, garlic and honey. Under Brazilian law (decree 6,871/2009), only the lime version may use the name caipirinha. The drink is an official IBA cocktail, in the Contemporary Classic category, and was declared Brazilian cultural heritage in 2003. Alcoholic drink, for adults only."
+   },
+   "ingredients": [
+    {
+     "id": "cachaca",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em pedaços, sem o miolo branco central",
+      "en": "in pieces, white core removed"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "gelo",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Coloque o limão e o açúcar em dois copos e amasse de leve com um socador.",
+     "en": "Put the lime and sugar in two glasses and muddle gently."
+    },
+    {
+     "pt": "Encha os copos com gelo.",
+     "en": "Fill the glasses with ice."
+    },
+    {
+     "pt": "Acrescente a cachaça e misture com uma colher até o açúcar dissolver. Sirva imediatamente.",
+     "en": "Add the cachaça and stir with a spoon until the sugar dissolves. Serve immediately."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Amasse o limão só o suficiente para soltar o suco: espremer demais traz amargor da casca branca.",
+     "en": "Muddle the lime only enough to release the juice: crushing too much brings bitterness from the white pith."
+    },
+    {
+     "pt": "Beba com moderação. Se for dirigir, não beba.",
+     "en": "Drink responsibly. If you're driving, don't drink."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-caipirinha.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Caipirinha (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Caipirinha",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "interior de São Paulo",
+    "en": "Interior of São Paulo"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-coxinha",
+   "category": "comidas-de-rua",
+   "servings": 8,
+   "prepMinutes": 60,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 95,
+   "featured": true,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Coxinha",
+    "en": "Coxinha"
+   },
+   "description": {
+    "pt": "Salgado de massa de caldo de frango recheado com frango desfiado e requeijão, empanado e frito.",
+    "en": "Savory snack of chicken-stock dough filled with shredded chicken and requeijão, breaded and fried."
+   },
+   "culturalContext": {
+    "pt": "A coxinha é um dos salgados mais populares do Brasil, presente em padarias, lanchonetes e festas. O formato imita uma coxa de frango. Sua origem é incerta: há uma lenda, sem comprovação, que liga o salgado a uma cozinheira da família imperial; o mais aceito é que tenha se popularizado em São Paulo com a industrialização, como lanche barato.",
+    "en": "Coxinha is one of Brazil's most popular snacks, found in bakeries, snack bars and parties. Its shape imitates a chicken drumstick (coxa). Its origin is uncertain: there is an unproven legend linking it to a cook of the imperial family; the most accepted view is that it became popular in São Paulo with industrialization, as a cheap snack."
+   },
+   "ingredients": [
+    {
+     "id": "peito-de-frango",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "metade em pedaços, metade picada",
+      "en": "half in pieces, half chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30,
+     "note": {
+      "pt": "mais 1 litro para fritar",
+      "en": "plus 1 liter for frying"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "requeijao",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 350
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "batidos, para empanar",
+      "en": "beaten, for breading"
+     }
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o frango na água com a metade da cebola, 1 dente de alho e sal por 25 minutos. Desfie o frango e reserve 750 ml do caldo.",
+     "en": "Cook the chicken in the water with half the onion, 1 garlic clove and salt for 25 minutes. Shred the chicken and save 750 ml of the broth."
+    },
+    {
+     "pt": "Refogue a cebola picada e o restante do alho em 30 ml de óleo, junte o frango, acerte o sal e finalize com a salsinha. Deixe esfriar e misture o requeijão.",
+     "en": "Sauté the chopped onion and the rest of the garlic in 30 ml of oil, add the chicken, adjust the salt and finish with the parsley. Let cool and mix in the requeijão."
+    },
+    {
+     "pt": "Ferva o caldo com a manteiga, junte a farinha de uma vez e mexa vigorosamente por 3 minutos, até a massa desgrudar da panela. Deixe amornar e sove até ficar lisa.",
+     "en": "Bring the broth to a boil with the butter, add the flour all at once and stir vigorously for 3 minutes, until the dough pulls away from the pan. Let cool slightly and knead until smooth."
+    },
+    {
+     "pt": "Pegue porções de massa, abra na palma da mão, recheie e feche puxando para cima, no formato de gota.",
+     "en": "Take portions of dough, flatten in your palm, fill and close by pulling upward into a teardrop shape."
+    },
+    {
+     "pt": "Passe no ovo e na farinha de rosca e frite em óleo a 180 °C até dourar. Escorra em papel.",
+     "en": "Coat in egg and breadcrumbs and fry in oil at 180 °C until golden. Drain on paper."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use o próprio caldo do cozimento do frango na massa: dá muito mais sabor.",
+     "en": "Use the chicken's own cooking broth in the dough: it adds much more flavor."
+    },
+    {
+     "pt": "Unte as mãos com óleo ao modelar para a massa não grudar.",
+     "en": "Grease your hands with oil when shaping so the dough doesn't stick."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-coxinha.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Coxinha (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Coxinha",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "São Paulo",
+    "en": "São Paulo"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-acaraje",
+   "category": "comidas-de-rua",
+   "servings": 6,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "HARD",
+   "popularity": 80,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧆",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Acarajé",
+    "en": "Acarajé"
+   },
+   "description": {
+    "pt": "Bolinho de feijão-fradinho frito no dendê, aberto e recheado com camarão seco, vinagrete e pimenta.",
+    "en": "Black-eyed pea fritter fried in palm oil, split and filled with dried shrimp, vinaigrette and chili."
+   },
+   "culturalContext": {
+    "pt": "O acarajé tem origem na África Ocidental, onde o bolinho de feijão é conhecido como akara, e chegou à Bahia com os africanos escravizados. Está ligado ao candomblé, em que é oferenda à orixá Iansã. O ofício das baianas de acarajé, com seus trajes brancos e tabuleiros, foi registrado como patrimônio imaterial pelo IPHAN em 2005.",
+    "en": "Acarajé originated in West Africa, where the bean fritter is known as akara, and reached Bahia with enslaved Africans. It is linked to Candomblé, in which it is an offering to the orixá Iansã. The craft of the baianas de acarajé, with their white outfits and trays, was registered as intangible heritage by IPHAN in 2005."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-fradinho",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "de molho por 12 horas",
+      "en": "soaked for 12 hours"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "1 na massa e 1 no vinagrete",
+      "en": "1 in the batter and 1 in the vinaigrette"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "azeite-de-dende",
+     "unit": "ML",
+     "qty": 800,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "camarao-seco",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "sem cabeça",
+      "en": "heads removed"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picados",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "a gosto",
+      "en": "to taste"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Esfregue o feijão de molho entre as mãos e retire as cascas que boiarem. Repita até ficar quase sem casca.",
+     "en": "Rub the soaked beans between your hands and remove the skins that float. Repeat until almost skinless."
+    },
+    {
+     "pt": "Bata o feijão com 1 cebola e o sal no processador até virar uma pasta. Bata com colher de pau por 5 minutos, até ficar aerada.",
+     "en": "Blend the beans with 1 onion and the salt in a food processor into a paste. Beat with a wooden spoon for 5 minutes, until airy."
+    },
+    {
+     "pt": "Aqueça o dendê numa panela funda a 170 °C e frite colheradas da massa até ficarem bem douradas. Escorra.",
+     "en": "Heat the palm oil in a deep pot to 170 °C and fry spoonfuls of batter until deep golden. Drain."
+    },
+    {
+     "pt": "Prepare o vinagrete com a outra cebola picada, o tomate, o coentro e o limão.",
+     "en": "Make the vinaigrette with the other onion, chopped, the tomato, cilantro and lime."
+    },
+    {
+     "pt": "Abra os bolinhos ao meio e recheie com o camarão seco, o vinagrete e a pimenta.",
+     "en": "Split the fritters and fill with the dried shrimp, vinaigrette and chili."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o feijão de molho de um dia para o outro e esfregue bem para soltar a casca.",
+     "en": "Soak the beans overnight and rub them well to remove the skins."
+    },
+    {
+     "pt": "Bata a massa com colher de pau até ficar aerada: é isso que deixa o bolinho leve.",
+     "en": "Beat the batter with a wooden spoon until airy: that's what makes the fritter light."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-acaraje.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Acarajé (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Acaraj%C3%A9",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Bahia",
+    "en": "Bahia"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-feijao-tropeiro",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 80,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Feijão tropeiro",
+    "en": "Feijão tropeiro"
+   },
+   "description": {
+    "pt": "Feijão cozido e salteado com bacon, linguiça, ovos, couve e farinha de mandioca.",
+    "en": "Cooked beans tossed with bacon, sausage, eggs, collard greens and cassava flour."
+   },
+   "culturalContext": {
+    "pt": "O nome vem dos tropeiros, condutores de tropas de mulas que levavam mercadorias pelo interior do Brasil entre os séculos XVII e XIX. Eles carregavam ingredientes que duravam a viagem, como feijão, farinha e toucinho, e os misturavam nas paradas. Hoje o prato é símbolo da cozinha mineira.",
+    "en": "The name comes from the tropeiros, mule-train drivers who carried goods through Brazil's interior between the 17th and 19th centuries. They carried ingredients that lasted the journey, such as beans, cassava flour and salt pork, and mixed them at stops. Today the dish is a symbol of Minas Gerais cooking."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-carioca",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "cozido al dente e escorrido",
+      "en": "cooked al dente and drained"
+     }
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "em cubos",
+      "en": "diced"
+     }
+    },
+    {
+     "id": "linguica-calabresa",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "em rodelas",
+      "en": "sliced into rounds"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "couve-galega",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "em tiras finas",
+      "en": "in thin strips"
+     }
+    },
+    {
+     "id": "farinha-de-mandioca",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Frite o bacon numa panela larga até dourar e soltar a gordura. Junte a linguiça e frite por 5 minutos.",
+     "en": "Fry the bacon in a wide pot until golden and the fat renders. Add the sausage and fry for 5 minutes."
+    },
+    {
+     "pt": "Acrescente a cebola e o alho e refogue até murchar. Abra um espaço, quebre os ovos e mexa até cozinharem.",
+     "en": "Add the onion and garlic and sauté until soft. Make a space, crack in the eggs and stir until cooked."
+    },
+    {
+     "pt": "Junte o feijão escorrido e misture com cuidado por 3 minutos.",
+     "en": "Add the drained beans and mix gently for 3 minutes."
+    },
+    {
+     "pt": "Acrescente a couve e, depois, a farinha aos poucos, mexendo até dar liga.",
+     "en": "Add the collard greens and then the flour little by little, stirring until it binds."
+    },
+    {
+     "pt": "Acerte o sal e finalize com a cebolinha.",
+     "en": "Adjust the salt and finish with the scallions."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "O feijão deve estar cozido mas firme, e bem escorrido.",
+     "en": "The beans should be cooked but firm, and well drained."
+    },
+    {
+     "pt": "Junte a farinha aos poucos, só até dar liga: a mistura deve ficar úmida, não seca.",
+     "en": "Add the flour little by little, just until it binds: the mixture should stay moist, not dry."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-feijao-tropeiro.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Feijão tropeiro (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Feij%C3%A3o_tropeiro",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Minas Gerais",
+    "en": "Minas Gerais"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-vatapa",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 65,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Vatapá",
+    "en": "Vatapá"
+   },
+   "description": {
+    "pt": "Creme baiano de pão, leite de coco, camarão seco, amendoim, castanha e dendê.",
+    "en": "Bahian cream of bread, coconut milk, dried shrimp, peanuts, cashews and palm oil."
+   },
+   "culturalContext": {
+    "pt": "O vatapá é um dos pratos da cozinha afro-baiana, servido sozinho com arroz ou como recheio do acarajé. A receita reúne heranças africanas, indígenas e portuguesas: o dendê e o camarão seco, a mandioca ou o pão, o leite de coco. No Pará existe uma versão própria, feita com farinha de trigo e servida com camarão.",
+    "en": "Vatapá is one of the dishes of Afro-Bahian cooking, served on its own with rice or as a filling for acarajé. The recipe brings together African, Indigenous and Portuguese heritage: palm oil and dried shrimp, cassava or bread, coconut milk. Pará has its own version, made with wheat flour and served with shrimp."
+   },
+   "ingredients": [
+    {
+     "id": "pao-amanhecido",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "sem casca",
+      "en": "crusts removed"
+     }
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "camarao-seco",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "dessalgado",
+      "en": "desalted"
+     }
+    },
+    {
+     "id": "amendoim-torrado",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "castanha-de-caju",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "azeite-de-dende",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Deixe o pão de molho no leite de coco com a água por 10 minutos.",
+     "en": "Soak the bread in the coconut milk and water for 10 minutes."
+    },
+    {
+     "pt": "Bata no liquidificador o camarão seco, o amendoim, a castanha, a cebola e o gengibre com um pouco do leite de coco.",
+     "en": "Blend the dried shrimp, peanuts, cashews, onion and ginger with a little coconut milk."
+    },
+    {
+     "pt": "Junte o pão com o líquido e bata até ficar liso.",
+     "en": "Add the bread with its liquid and blend until smooth."
+    },
+    {
+     "pt": "Leve a mistura a uma panela com o dendê e cozinhe em fogo baixo por 20 minutos, mexendo sempre, até engrossar.",
+     "en": "Cook the mixture in a pot with the palm oil over low heat for 20 minutes, stirring constantly, until thick."
+    },
+    {
+     "pt": "Acerte o sal e finalize com o coentro.",
+     "en": "Adjust the salt and finish with the cilantro."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa sem parar no fogo: o vatapá gruda fácil no fundo da panela.",
+     "en": "Stir constantly over the heat: vatapá sticks easily to the bottom of the pan."
+    },
+    {
+     "pt": "Ele engrossa ao esfriar; ajuste com mais leite de coco ao reaquecer.",
+     "en": "It thickens as it cools; loosen with more coconut milk when reheating."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-vatapa.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Vatapá (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Vatap%C3%A1",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Bahia",
+    "en": "Bahia"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-bobo-de-camarao",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 40,
+   "difficulty": "MEDIUM",
+   "popularity": 75,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍤",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Bobó de camarão",
+    "en": "Bobó de camarão (shrimp bobó)"
+   },
+   "description": {
+    "pt": "Camarões num creme de mandioca com leite de coco e dendê.",
+    "en": "Shrimp in a cassava cream with coconut milk and palm oil."
+   },
+   "culturalContext": {
+    "pt": "O bobó é um prato da cozinha baiana de origem africana; o nome é associado a um prato de feijão de povos da África Ocidental. Na Bahia, a mandioca virou a base do creme, que recebe leite de coco, dendê e camarão. É servido com arroz branco.",
+    "en": "Bobó is a Bahian dish of African origin; the name is associated with a bean dish of West African peoples. In Bahia, cassava became the base of the cream, which gets coconut milk, palm oil and shrimp. It is served with white rice."
+   },
+   "ingredients": [
+    {
+     "id": "mandioca",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "descascada e em pedaços",
+      "en": "peeled, in pieces"
+     }
+    },
+    {
+     "id": "camarao",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "limpo",
+      "en": "cleaned"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "picados",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "azeite-de-dende",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a mandioca em água com sal até ficar bem macia. Bata com 300 ml da água do cozimento até virar um creme.",
+     "en": "Cook the cassava in salted water until very soft. Blend with 300 ml of the cooking water into a cream."
+    },
+    {
+     "pt": "Tempere o camarão com o limão, metade do alho e sal.",
+     "en": "Season the shrimp with the lime, half the garlic and salt."
+    },
+    {
+     "pt": "Refogue a cebola, o restante do alho, o tomate e o pimentão no azeite por 8 minutos.",
+     "en": "Sauté the onion, the rest of the garlic, tomato and bell pepper in the olive oil for 8 minutes."
+    },
+    {
+     "pt": "Junte o creme de mandioca, o leite de coco e o dendê e cozinhe por 5 minutos, mexendo.",
+     "en": "Add the cassava cream, coconut milk and palm oil and cook for 5 minutes, stirring."
+    },
+    {
+     "pt": "Acrescente o camarão e cozinhe por 3 a 4 minutos. Finalize com o coentro e sirva com arroz.",
+     "en": "Add the shrimp and cook for 3 to 4 minutes. Finish with the cilantro and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe a mandioca até desmanchar e bata ainda quente com o caldo: o creme fica liso.",
+     "en": "Cook the cassava until it falls apart and blend it hot with the cooking water: the cream stays smooth."
+    },
+    {
+     "pt": "Junte o camarão no final para não endurecer.",
+     "en": "Add the shrimp at the end so it doesn't toughen."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-bobo-de-camarao.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Bobó de camarão (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Bob%C3%B3_de_camar%C3%A3o",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Bahia",
+    "en": "Bahia"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-escondidinho-de-carne-seca",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 80,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥘",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Escondidinho de carne-seca",
+    "en": "Escondidinho de carne-seca"
+   },
+   "description": {
+    "pt": "Carne-seca desfiada coberta com purê de mandioca e queijo, gratinada no forno.",
+    "en": "Shredded dried beef covered with cassava mash and cheese, baked until golden."
+   },
+   "culturalContext": {
+    "pt": "O escondidinho é um prato de origem nordestina: a carne fica escondida sob o purê. A carne-seca e a mandioca são dois ingredientes básicos do sertão, onde a carne salgada e seca ao sol resistia ao calor sem refrigeração. Hoje há versões com frango, camarão e carne de sol pelo país todo.",
+    "en": "Escondidinho, little hidden one, is a northeastern dish: the meat is hidden under the mash. Dried beef and cassava are two staples of the sertão, where meat salted and dried in the sun survived the heat without refrigeration. Today there are versions with chicken, shrimp and sun-dried beef all over the country."
+   },
+   "ingredients": [
+    {
+     "id": "carne-seca",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "dessalgada",
+      "en": "desalted"
+     }
+    },
+    {
+     "id": "mandioca",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "descascada",
+      "en": "peeled"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 200,
+     "note": {
+      "pt": "quente",
+      "en": "hot"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picados",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "queijo-coalho",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne-seca dessalgada em panela de pressão por 30 minutos. Desfie.",
+     "en": "Cook the desalted beef in a pressure cooker for 30 minutes. Shred it."
+    },
+    {
+     "pt": "Refogue a cebola e o alho no óleo, junte o tomate e a carne e cozinhe por 10 minutos. Finalize com a cebolinha.",
+     "en": "Sauté the onion and garlic in the oil, add the tomato and the beef and cook for 10 minutes. Finish with the scallions."
+    },
+    {
+     "pt": "Cozinhe a mandioca até desmanchar, retire os fios e amasse com a manteiga e o leite quente. Acerte o sal.",
+     "en": "Cook the cassava until it falls apart, remove the fibers and mash with the butter and hot milk. Adjust the salt."
+    },
+    {
+     "pt": "Aqueça o forno a 200 °C. Numa travessa, espalhe a carne e cubra com o purê.",
+     "en": "Heat the oven to 200 °C. Spread the beef in a dish and cover with the mash."
+    },
+    {
+     "pt": "Cubra com o queijo e asse por 20 minutos, até gratinar.",
+     "en": "Top with the cheese and bake for 20 minutes, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Dessalgue a carne-seca de um dia para o outro, trocando a água 3 ou 4 vezes.",
+     "en": "Desalt the dried beef overnight, changing the water 3 or 4 times."
+    },
+    {
+     "pt": "Gratine com queijo coalho ou meia cura: os dois são tradicionais.",
+     "en": "Gratinate with coalho or semi-cured cheese: both are traditional."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-escondidinho-de-carne-seca.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Brazilian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Brazilian_cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Nordeste",
+    "en": "Northeast"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-galinhada",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 45,
+   "difficulty": "EASY",
+   "popularity": 75,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍛",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Galinhada",
+    "en": "Galinhada"
+   },
+   "description": {
+    "pt": "Arroz cozido junto com frango, açafrão-da-terra, tomate e cheiro-verde, numa panela só.",
+    "en": "Rice cooked together with chicken, turmeric, tomato and fresh herbs, in a single pot."
+   },
+   "culturalContext": {
+    "pt": "A galinhada é um prato de panela única ligado ao interior do Brasil, especialmente a Goiás e Minas Gerais. O arroz e o frango cozinham juntos, e o açafrão-da-terra dá a cor amarela. Em Goiás, é comum acrescentar pequi, fruto típico do Cerrado.",
+    "en": "Galinhada is a one-pot dish linked to Brazil's interior, especially Goiás and Minas Gerais. The rice and chicken cook together, and turmeric gives the yellow color. In Goiás it is common to add pequi, a fruit typical of the Cerrado."
+   },
+   "ingredients": [
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picados",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 900,
+     "note": {
+      "pt": "quente",
+      "en": "hot"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o frango com o limão, metade do alho e sal e deixe 20 minutos.",
+     "en": "Season the chicken with the lime, half the garlic and salt and leave for 20 minutes."
+    },
+    {
+     "pt": "Doure o frango no óleo numa panela larga, em lotes, até ficar bem dourado.",
+     "en": "Brown the chicken in the oil in a wide pot, in batches, until well browned."
+    },
+    {
+     "pt": "Junte a cebola, o restante do alho e o tomate e refogue por 5 minutos. Acrescente o açafrão-da-terra e o arroz e mexa por 2 minutos.",
+     "en": "Add the onion, the rest of the garlic and the tomato and sauté for 5 minutes. Add the turmeric and rice and stir for 2 minutes."
+    },
+    {
+     "pt": "Adicione a água quente, acerte o sal, tampe e cozinhe em fogo baixo por 20 minutos, até o arroz ficar macio.",
+     "en": "Add the hot water, adjust the salt, cover and cook over low heat for 20 minutes, until the rice is tender."
+    },
+    {
+     "pt": "Finalize com a salsinha e a cebolinha.",
+     "en": "Finish with the parsley and scallions."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Doure bem o frango antes do arroz: o fundo da panela dá sabor ao prato.",
+     "en": "Brown the chicken well before the rice: the bottom of the pot flavors the dish."
+    },
+    {
+     "pt": "Se tiver pequi, junte com o arroz para a versão goiana.",
+     "en": "If you have pequi, add it with the rice for the Goiás version."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-galinhada.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Brazilian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Brazilian_cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Goiás",
+    "en": "Goiás"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-cuca-de-banana",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 25,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 70,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍌",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Cuca de banana",
+    "en": "Banana cuca"
+   },
+   "description": {
+    "pt": "Bolo macio coberto com banana, canela e farofa doce crocante.",
+    "en": "Soft cake topped with banana, cinnamon and a crunchy sweet crumble."
+   },
+   "culturalContext": {
+    "pt": "A cuca chegou ao Sul do Brasil com os imigrantes alemães no século XIX; o nome vem do alemão Kuchen, bolo. A farofa doce de cobertura lembra o Streusel alemão. É presença certa em cafés coloniais e festas de cidades de colonização alemã, como as do Vale do Itajaí.",
+    "en": "Cuca reached southern Brazil with German immigrants in the 19th century; the name comes from the German Kuchen, cake. The sweet crumble on top recalls German Streusel. It is a fixture of colonial-style cafés and festivals in towns of German settlement, such as those in the Itajaí Valley."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 450,
+     "note": {
+      "pt": "300 g para a massa e 150 g para a farofa",
+      "en": "300 g for the batter and 150 g for the crumble"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "150 g para a massa e 100 g para a farofa",
+      "en": "150 g for the batter and 100 g for the crumble"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 170,
+     "note": {
+      "pt": "70 g derretida para a massa e 100 g gelada para a farofa",
+      "en": "70 g melted for the batter and 100 g cold for the crumble"
+     }
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "banana",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "maduras, em rodelas",
+      "en": "ripe, sliced"
+     }
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o forno a 180 °C e unte uma assadeira de 25 x 35 cm.",
+     "en": "Heat the oven to 180 °C and grease a 25 x 35 cm pan."
+    },
+    {
+     "pt": "Bata os ovos com 150 g de açúcar, junte o leite e a manteiga derretida e misture 300 g de farinha. Por último, o fermento.",
+     "en": "Beat the eggs with 150 g of sugar, add the milk and melted butter and mix in 300 g of flour. Last, the baking powder."
+    },
+    {
+     "pt": "Espalhe a massa na assadeira e cubra com a banana. Polvilhe a canela.",
+     "en": "Spread the batter in the pan and cover with the banana. Sprinkle with the cinnamon."
+    },
+    {
+     "pt": "Misture 150 g de farinha, 100 g de açúcar e a manteiga gelada com a ponta dos dedos até virar uma farofa grossa e espalhe por cima.",
+     "en": "Rub 150 g of flour, 100 g of sugar and the cold butter together with your fingertips into a coarse crumble and spread on top."
+    },
+    {
+     "pt": "Asse por 35 a 40 minutos, até a farofa dourar e um palito sair limpo.",
+     "en": "Bake for 35 to 40 minutes, until the crumble is golden and a toothpick comes out clean."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use manteiga gelada na farofa e misture com a ponta dos dedos: ela fica crocante.",
+     "en": "Use cold butter in the crumble and mix with your fingertips: it stays crunchy."
+    },
+    {
+     "pt": "Bananas bem maduras deixam a cuca mais doce e úmida.",
+     "en": "Very ripe bananas make the cuca sweeter and moister."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-cuca-de-banana.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Streuselkuchen (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Streuselkuchen",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Santa Catarina e Rio Grande do Sul",
+    "en": "Santa Catarina and Rio Grande do Sul"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-pastel-de-feira",
+   "category": "comidas-de-rua",
+   "servings": 8,
+   "prepMinutes": 40,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 85,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Pastel de feira",
+    "en": "Pastel de feira (market pastel)"
+   },
+   "description": {
+    "pt": "Pastel de massa fina e crocante recheado com carne moída, frito na hora.",
+    "en": "Thin, crisp fried pastry filled with ground beef, fried to order."
+   },
+   "culturalContext": {
+    "pt": "O pastel frito é presença obrigatória nas feiras livres de São Paulo e de muitas cidades brasileiras, quase sempre com caldo de cana. A versão mais contada atribui a popularização a imigrantes chineses e, depois, japoneses, que vendiam pastéis nas feiras e nas pastelarias a partir de meados do século XX.",
+    "en": "Fried pastel is a must at the street markets of São Paulo and many Brazilian cities, almost always with sugarcane juice. The most common account credits its popularity to Chinese and, later, Japanese immigrants, who sold pastéis at the markets and in pastry shops from the mid-20th century."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 220,
+     "note": {
+      "pt": "morna",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30,
+     "note": {
+      "pt": "mais 1 litro para fritar",
+      "en": "plus 1 liter for frying"
+     }
+    },
+    {
+     "id": "cachaca",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "mais para o recheio",
+      "en": "plus more for the filling"
+     }
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "azeitona-verde",
+     "unit": "G",
+     "qty": 60,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "cozidos e picados",
+      "en": "boiled and chopped"
+     }
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha com o sal, junte a água, 30 ml de óleo e a cachaça e sove até ficar lisa. Descanse coberta por 30 minutos.",
+     "en": "Mix the flour with the salt, add the water, 30 ml of oil and the cachaça and knead until smooth. Rest covered for 30 minutes."
+    },
+    {
+     "pt": "Refogue a cebola e o alho, junte a carne e frite até secar. Tempere e misture a azeitona, o ovo e a cebolinha. Deixe esfriar.",
+     "en": "Sauté the onion and garlic, add the beef and fry until dry. Season and mix in the olive, egg and scallions. Let cool."
+    },
+    {
+     "pt": "Abra a massa bem fina e corte retângulos de 12 x 20 cm.",
+     "en": "Roll the dough very thin and cut 12 x 20 cm rectangles."
+    },
+    {
+     "pt": "Recheie metade de cada retângulo, dobre e feche as bordas com um garfo.",
+     "en": "Fill half of each rectangle, fold over and seal the edges with a fork."
+    },
+    {
+     "pt": "Frite em óleo a 180 °C até estufar e dourar. Escorra e sirva quente.",
+     "en": "Fry in oil at 180 °C until puffed and golden. Drain and serve hot."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A cachaça na massa faz bolhas na fritura e deixa o pastel crocante.",
+     "en": "The cachaça in the dough creates bubbles when frying and makes the pastel crisp."
+    },
+    {
+     "pt": "Feche bem as bordas com um garfo para o recheio não vazar no óleo.",
+     "en": "Seal the edges well with a fork so the filling doesn't leak into the oil."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-pastel-de-feira.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Pastel (food) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Pastel_(food)",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "São Paulo",
+    "en": "São Paulo"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-acai-na-tigela",
+   "category": "sobremesas",
+   "servings": 2,
+   "prepMinutes": 10,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 85,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫐",
+   "dietaryTags": [
+    "VEGAN"
+   ],
+   "name": {
+    "pt": "Açaí na tigela",
+    "en": "Açaí bowl"
+   },
+   "description": {
+    "pt": "Creme gelado de açaí batido com banana, servido com granola e frutas.",
+    "en": "Frozen açaí cream blended with banana, served with granola and fruit."
+   },
+   "culturalContext": {
+    "pt": "O açaí é o fruto de uma palmeira da Amazônia. No Pará, é comida do dia a dia: a polpa é tomada sem açúcar, acompanhando peixe frito e farinha de mandioca. A versão gelada, doce e com granola se popularizou no Sudeste nas últimas décadas do século XX, ligada à praia e à academia, e depois se espalhou pelo mundo.",
+    "en": "Açaí is the fruit of an Amazonian palm. In Pará it is everyday food: the pulp is eaten unsweetened, alongside fried fish and cassava flour. The frozen, sweet version with granola became popular in Southeast Brazil in the last decades of the 20th century, linked to the beach and the gym, and then spread around the world."
+   },
+   "ingredients": [
+    {
+     "id": "polpa-de-acai",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "congelada",
+      "en": "frozen"
+     }
+    },
+    {
+     "id": "banana",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "1 congelada para bater e 1 em rodelas",
+      "en": "1 frozen for blending and 1 sliced"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "ou a gosto",
+      "en": "or to taste"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "granola",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "morango",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "em fatias",
+      "en": "sliced"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Quebre a polpa congelada em pedaços.",
+     "en": "Break the frozen pulp into pieces."
+    },
+    {
+     "pt": "Bata no liquidificador a polpa, a banana congelada, o açúcar e a água, parando para mexer, até formar um creme grosso.",
+     "en": "Blend the pulp, frozen banana, sugar and water, stopping to stir, into a thick cream."
+    },
+    {
+     "pt": "Divida em tigelas.",
+     "en": "Divide among bowls."
+    },
+    {
+     "pt": "Cubra com a granola, a banana em rodelas e o morango e sirva na hora.",
+     "en": "Top with the granola, sliced banana and strawberries and serve right away."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata a polpa ainda congelada e use pouca água: o creme fica firme.",
+     "en": "Blend the pulp while still frozen and use little water: the cream stays thick."
+    },
+    {
+     "pt": "Para a versão paraense, sirva a polpa sem açúcar com farinha de mandioca.",
+     "en": "For the Pará version, serve the pulp unsweetened with cassava flour."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-acai-na-tigela.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Açaí na tigela (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/A%C3%A7a%C3%AD_na_tigela",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Pará",
+    "en": "Pará"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-canjica",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 10,
+   "cookMinutes": 90,
+   "difficulty": "EASY",
+   "popularity": 70,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Canjica",
+    "en": "Canjica"
+   },
+   "description": {
+    "pt": "Milho branco cozido em leite com leite condensado, coco, canela e amendoim, típico de festa junina.",
+    "en": "White hominy cooked in milk with condensed milk, coconut, cinnamon and peanuts, a June festival classic."
+   },
+   "culturalContext": {
+    "pt": "A canjica é um doce das festas juninas, ligadas ao ciclo do milho e aos santos de junho. Os nomes mudam pelo país: no Sudeste e no Sul, canjica é o doce de milho branco em leite; no Nordeste, esse mesmo doce se chama mungunzá, e canjica é um creme de milho verde.",
+    "en": "Canjica is a sweet of the festas juninas, tied to the corn harvest and the June saints. Names change across the country: in the Southeast and South, canjica is the white hominy sweet in milk; in the Northeast that same sweet is called mungunzá, and canjica is a fresh corn cream."
+   },
+   "ingredients": [
+    {
+     "id": "milho-de-canjica",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "de molho por 12 horas",
+      "en": "soaked for 12 hours"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "leite-condensado",
+     "unit": "G",
+     "qty": 395
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "amendoim-torrado",
+     "unit": "G",
+     "qty": 80,
+     "note": {
+      "pt": "moído grosso",
+      "en": "coarsely ground"
+     }
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 3,
+     "note": {
+      "pt": "para servir",
+      "en": "to serve"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Escorra o milho e cozinhe na água por 40 minutos na pressão (ou cerca de 1h30 em panela comum), até ficar macio.",
+     "en": "Drain the corn and cook it in the water for 40 minutes in a pressure cooker (or about 1 hour 30 minutes in a regular pot), until tender."
+    },
+    {
+     "pt": "Escorra parte da água, deixando o milho levemente coberto.",
+     "en": "Drain part of the water, leaving the corn lightly covered."
+    },
+    {
+     "pt": "Junte o leite, a canela em pau e o cravo e cozinhe em fogo baixo por 20 minutos.",
+     "en": "Add the milk, cinnamon sticks and cloves and cook over low heat for 20 minutes."
+    },
+    {
+     "pt": "Acrescente o leite condensado, o coco e o amendoim e cozinhe por mais 10 minutos, mexendo, até encorpar.",
+     "en": "Add the condensed milk, coconut and peanuts and cook for 10 more minutes, stirring, until thickened."
+    },
+    {
+     "pt": "Sirva quente ou fria, com canela em pó.",
+     "en": "Serve hot or cold, with ground cinnamon."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o milho de molho de um dia para o outro: cozinha mais rápido.",
+     "en": "Soak the corn overnight: it cooks faster."
+    },
+    {
+     "pt": "Na panela de pressão, o milho fica macio em cerca de 40 minutos.",
+     "en": "In a pressure cooker, the corn softens in about 40 minutes."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-canjica.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Canjica (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Canjica",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-frango-com-quiabo",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 50,
+   "difficulty": "EASY",
+   "popularity": 70,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Frango com quiabo",
+    "en": "Chicken with okra"
+   },
+   "description": {
+    "pt": "Frango ensopado com quiabo dourado, servido com angu ou arroz.",
+    "en": "Chicken stew with browned okra, served with angu or rice."
+   },
+   "culturalContext": {
+    "pt": "Frango com quiabo é um clássico da cozinha mineira de fogão a lenha, geralmente acompanhado de angu, a polenta de fubá sem sal. O quiabo chegou ao Brasil vindo da África e se tornou ingrediente comum em Minas e na Bahia.",
+    "en": "Chicken with okra is a classic of Minas Gerais wood-stove cooking, usually served with angu, an unsalted cornmeal polenta. Okra came to Brazil from Africa and became a common ingredient in Minas and Bahia."
+   },
+   "ingredients": [
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 1200,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "picados",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "quente",
+      "en": "hot"
+     }
+    },
+    {
+     "id": "quiabo",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "em rodelas",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "fuba",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "para o angu",
+      "en": "for the angu"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o frango com o limão, metade do alho e sal. Doure em 30 ml de óleo, em lotes.",
+     "en": "Season the chicken with the lime, half the garlic and salt. Brown it in 30 ml of oil, in batches."
+    },
+    {
+     "pt": "Junte a cebola, o restante do alho, o tomate e o açafrão-da-terra e refogue por 5 minutos. Adicione a água, tampe e cozinhe por 30 minutos.",
+     "en": "Add the onion, the rest of the garlic, the tomato and turmeric and sauté for 5 minutes. Add the water, cover and cook for 30 minutes."
+    },
+    {
+     "pt": "Numa frigideira bem quente, doure o quiabo em 30 ml de óleo por 8 minutos, mexendo pouco.",
+     "en": "In a very hot skillet, brown the okra in 30 ml of oil for 8 minutes, stirring little."
+    },
+    {
+     "pt": "Junte o quiabo ao frango e cozinhe por 5 minutos. Finalize com a cebolinha.",
+     "en": "Add the okra to the chicken and cook for 5 minutes. Finish with the scallions."
+    },
+    {
+     "pt": "Para o angu, cozinhe o fubá em 1 litro de água, mexendo, por 25 minutos.",
+     "en": "For the angu, cook the cornmeal in 1 liter of water, stirring, for 25 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Seque bem o quiabo e doure-o separado em fogo alto: assim ele não fica babento.",
+     "en": "Dry the okra well and brown it separately over high heat: that way it isn't slimy."
+    },
+    {
+     "pt": "Um fio de limão no quiabo ao refogar ajuda a cortar a baba.",
+     "en": "A squeeze of lime on the okra while sautéing helps cut the slime."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-frango-com-quiabo.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Brazilian cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Brazilian_cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Minas Gerais",
+    "en": "Minas Gerais"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-cocada",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 65,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥥",
+   "dietaryTags": [
+    "VEGAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Cocada",
+    "en": "Cocada"
+   },
+   "description": {
+    "pt": "Doce de coco ralado cozido em calda de açúcar até dar ponto de corte.",
+    "en": "Grated coconut sweet cooked in sugar syrup until firm enough to cut."
+   },
+   "culturalContext": {
+    "pt": "A cocada é um doce tradicional do Nordeste, vendido em tabuleiros na praia e nas feiras. Faz parte da doçaria nascida dos engenhos de açúcar do período colonial, em que o coco e a cana se encontraram. Há versões brancas, queimadas, de colher e de corte.",
+    "en": "Cocada is a traditional sweet of Northeast Brazil, sold from trays on the beach and at street markets. It is part of the confectionery born on the sugar plantations of the colonial period, where coconut and sugarcane met. There are white, toasted, spoonable and sliceable versions."
+   },
+   "ingredients": [
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "de preferência fresco",
+      "en": "preferably fresh"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "opcional",
+      "en": "optional"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva o açúcar com a água e o cravo por 5 minutos, até formar uma calda rala.",
+     "en": "Boil the sugar with the water and cloves for 5 minutes, until a thin syrup forms."
+    },
+    {
+     "pt": "Junte o coco e cozinhe em fogo médio, mexendo sempre, por 20 a 25 minutos.",
+     "en": "Add the coconut and cook over medium heat, stirring constantly, for 20 to 25 minutes."
+    },
+    {
+     "pt": "Quando a massa desgrudar do fundo da panela, desligue.",
+     "en": "When the mixture pulls away from the bottom of the pan, turn off the heat."
+    },
+    {
+     "pt": "Espalhe numa superfície untada ou faça montinhos com uma colher.",
+     "en": "Spread on a greased surface or drop spoonfuls."
+    },
+    {
+     "pt": "Deixe esfriar e firmar antes de cortar.",
+     "en": "Let cool and set before cutting."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Para a cocada queimada, deixe a calda caramelizar antes de juntar o coco.",
+     "en": "For toasted cocada, let the syrup caramelize before adding the coconut."
+    },
+    {
+     "pt": "O ponto é quando a massa desgruda do fundo da panela.",
+     "en": "It's ready when the mixture pulls away from the bottom of the pan."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/br-cocada.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Cocada (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Cocada",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Nordeste",
+    "en": "Northeast"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "br-moqueca-capixaba",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Moqueca capixaba",
+    "en": "Moqueca capixaba (Espírito Santo fish stew)"
+   },
+   "description": {
+    "pt": "Peixe cozido em panela de barro com tomate, cebola, coentro, urucum e azeite, sem dendê nem leite de coco.",
+    "en": "Fish cooked in a clay pot with tomato, onion, coriander, annatto and olive oil, without palm oil or coconut milk."
+   },
+   "culturalContext": {
+    "pt": "A moqueca capixaba é do Espírito Santo, feita tradicionalmente em panela de barro de Goiabeiras, ofício reconhecido como patrimônio imaterial do Brasil. Os capixabas fazem questão de dizer que moqueca de verdade não leva dendê.",
+    "en": "Moqueca capixaba comes from Espírito Santo, traditionally made in clay pots from Goiabeiras, a craft recognised as intangible heritage of Brazil. Capixabas insist that real moqueca has no palm oil."
+   },
+   "ingredients": [
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "em postas",
+      "en": "in steaks"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "pasta-de-urucum",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o peixe com alho, limão e sal por 20 minutos.",
+     "en": "Season the fish with garlic, lime and salt for 20 minutes."
+    },
+    {
+     "pt": "Na panela, unte com azeite e urucum e faça camadas de cebola, tomate e coentro, com o peixe no meio.",
+     "en": "Grease the pot with olive oil and annatto and layer onion, tomato and coriander, with the fish in the middle."
+    },
+    {
+     "pt": "Regue com mais azeite e urucum, tampe e cozinhe em fogo médio por 15 minutos, sem mexer.",
+     "en": "Drizzle with more oil and annatto, cover and cook over medium heat for 15 minutes, without stirring."
+    },
+    {
+     "pt": "Junte a cebolinha e o restante do coentro e cozinhe por mais 5 minutos.",
+     "en": "Add the spring onions and the rest of the coriander and cook 5 more minutes."
+    },
+    {
+     "pt": "Sirva com arroz branco e pirão.",
+     "en": "Serve with white rice and pirão."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Sirva na própria panela de barro, que mantém o calor.",
+     "en": "Serve in the clay pot itself, which keeps the heat."
+    },
+    {
+     "pt": "Não mexa com colher: balance a panela.",
+     "en": "Don't stir with a spoon: shake the pot."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Moqueca (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Moqueca",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Espírito Santo",
+    "en": "Espírito Santo"
+   }
+  },
+  {
+   "id": "br-bolo-de-fuba",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 15,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍰",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Bolo de fubá",
+    "en": "Bolo de fubá (Brazilian cornmeal cake)"
+   },
+   "description": {
+    "pt": "Bolo simples e macio de fubá, leite, ovos e erva-doce, para o café da tarde.",
+    "en": "Simple, soft cake of cornmeal, milk, eggs and anise, for afternoon coffee."
+   },
+   "culturalContext": {
+    "pt": "O bolo de fubá é um clássico do café da tarde no Brasil, sobretudo no interior de Minas Gerais e São Paulo. O fubá, farinha de milho, vem da tradição indígena do milho.",
+    "en": "Bolo de fubá is a classic of afternoon coffee in Brazil, especially in rural Minas Gerais and São Paulo. Fubá, cornmeal, comes from the Indigenous tradition of corn."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "fuba",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "erva-doce",
+     "unit": "G",
+     "qty": 3,
+     "note": {
+      "pt": "sementes",
+      "en": "seeds"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata os ovos, o açúcar, o óleo e o leite no liquidificador.",
+     "en": "Blend the eggs, sugar, oil and milk."
+    },
+    {
+     "pt": "Junte o fubá e a farinha e bata até ficar liso.",
+     "en": "Add the cornmeal and flour and blend until smooth."
+    },
+    {
+     "pt": "Misture o fermento e a erva-doce.",
+     "en": "Stir in the baking powder and anise seeds."
+    },
+    {
+     "pt": "Despeje numa forma untada e enfarinhada.",
+     "en": "Pour into a greased and floured tin."
+    },
+    {
+     "pt": "Asse a 180 °C por 40 minutos.",
+     "en": "Bake at 180 °C for 40 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A erva-doce é opcional, mas tradicional em muitas casas.",
+     "en": "Anise seed is optional but traditional in many homes."
+    },
+    {
+     "pt": "Um pedaço de queijo cortado em cubinhos na massa é uma variação comum.",
+     "en": "Diced cheese in the batter is a common variation."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bolo de fubá (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bolo%20de%20fub%C3%A1",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "br-beijinho",
+   "category": "sobremesas",
+   "servings": 25,
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 55,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥥",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Beijinho",
+    "en": "Beijinho (Brazilian coconut truffle)"
+   },
+   "description": {
+    "pt": "Docinho de leite condensado e coco, enrolado no açúcar com um cravo espetado.",
+    "en": "Little sweet of condensed milk and coconut, rolled in sugar with a clove on top."
+   },
+   "culturalContext": {
+    "pt": "O beijinho, também chamado de branquinho em algumas regiões, divide com o brigadeiro as mesas das festas de aniversário no Brasil.",
+    "en": "Beijinho, also called branquinho in some regions, shares Brazil's birthday party tables with brigadeiro."
+   },
+   "ingredients": [
+    {
+     "id": "leite-condensado",
+     "unit": "G",
+     "qty": 395,
+     "note": {
+      "pt": "1 lata",
+      "en": "1 tin"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 80,
+     "note": {
+      "pt": "50 g na massa e 30 g para enrolar, se quiser",
+      "en": "50 g in the mix and 30 g for rolling, optional"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 60,
+     "note": {
+      "pt": "cristal",
+      "en": "granulated"
+     }
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 25,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Leve o leite condensado, a manteiga e o coco ao fogo baixo, mexendo sem parar.",
+     "en": "Cook the condensed milk, butter and coconut over low heat, stirring constantly."
+    },
+    {
+     "pt": "Cozinhe por 10 minutos, até soltar do fundo.",
+     "en": "Cook for 10 minutes, until it pulls away from the bottom."
+    },
+    {
+     "pt": "Passe para um prato untado e deixe esfriar.",
+     "en": "Transfer to a greased plate and let cool."
+    },
+    {
+     "pt": "Enrole bolinhas, passe no açúcar cristal e espete um cravo.",
+     "en": "Roll into balls, coat in sugar and press a clove on top."
+    },
+    {
+     "pt": "Coloque em forminhas.",
+     "en": "Place in paper cases."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe até soltar do fundo da panela.",
+     "en": "Cook until it pulls away from the bottom of the pan."
+    },
+    {
+     "pt": "O cravo é decorativo; avise as crianças para não comer.",
+     "en": "The clove is decorative; tell children not to eat it."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Beijinho (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Beijinho",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

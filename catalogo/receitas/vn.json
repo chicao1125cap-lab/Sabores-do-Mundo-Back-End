@@ -1,0 +1,3745 @@
+{
+ "country": "VN",
+ "recipes": [
+  {
+   "id": "vn-goi-cuon",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 40,
+   "cookMinutes": 10,
+   "difficulty": "MEDIUM",
+   "popularity": 70,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌯",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Gỏi cuốn (rolinhos frescos vietnamitas)",
+    "en": "Gỏi cuốn (Vietnamese fresh rolls)"
+   },
+   "description": {
+    "pt": "Rolinhos frescos de papel de arroz com camarão, macarrão, ervas e folhas, servidos com molho de amendoim.",
+    "en": "Fresh rice paper rolls with shrimp, noodles, herbs and greens, served with peanut sauce."
+   },
+   "culturalContext": {
+    "pt": "Gỏi cuốn quer dizer rolinho de salada e é o nome usado no sul do Vietnã; no norte são chamados de nem cuốn, e no centro, simplesmente rolinhos de papel de arroz. São servidos frios e crus, ao contrário dos rolinhos fritos como o chả giò, e feitos com bánh tráng, o papel de arroz. O recheio tradicional leva porco, camarão, legumes e macarrão de arroz. Costumam ser comidos em grupo, em casa, com molhos como o de amendoim ou o nước chấm. Em inglês os nomes variam muito, de summer roll a spring roll.",
+    "en": "Gỏi cuốn means salad roll and is the name used in southern Vietnam; in the north they are called nem cuốn, and in the center simply rice paper rolls. They are served cold and uncooked, unlike fried rolls such as chả giò, and made with bánh tráng, rice paper. The traditional filling has pork, shrimp, vegetables and rice noodles. They are often eaten in groups at home, with sauces such as peanut sauce or nước chấm. In English the names vary a lot, from summer roll to spring roll."
+   },
+   "ingredients": [
+    {
+     "id": "papel-de-arroz",
+     "unit": "UNIT",
+     "qty": 12
+    },
+    {
+     "id": "macarrao-de-arroz",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "fino, se encontrar",
+      "en": "thin, if you can find it"
+     }
+    },
+    {
+     "id": "camarao",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "alface",
+     "unit": "UNIT",
+     "qty": 8,
+     "note": {
+      "pt": "folhas",
+      "en": "leaves"
+     }
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em palitos",
+      "en": "in matchsticks"
+     }
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em palitos",
+      "en": "in matchsticks"
+     }
+    },
+    {
+     "id": "amendoim-torrado",
+     "unit": "G",
+     "qty": 50,
+     "note": {
+      "pt": "triturado",
+      "en": "crushed"
+     }
+    },
+    {
+     "id": "molho-hoisin",
+     "unit": "ML",
+     "qty": 45
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 45
+    },
+    {
+     "id": "pimenta-calabresa",
+     "unit": "PINCH",
+     "qty": 1,
+     "note": {
+      "pt": "a gosto",
+      "en": "to taste"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe os camarões em água fervente por 2 a 3 minutos, até ficarem rosados. Escorra, esfrie e corte ao meio no comprimento.",
+     "en": "Cook the shrimp in boiling water for 2 to 3 minutes, until pink. Drain, cool and halve lengthwise."
+    },
+    {
+     "pt": "Cozinhe o macarrão conforme a embalagem, escorra e lave em água fria.",
+     "en": "Cook the noodles according to the package, drain and rinse in cold water."
+    },
+    {
+     "pt": "Misture o hoisin, a água e metade do amendoim para o molho e polvilhe o restante por cima. Acrescente a pimenta, se quiser.",
+     "en": "Mix the hoisin, water and half the peanuts for the sauce and sprinkle the rest on top. Add chili if you like."
+    },
+    {
+     "pt": "Molhe uma folha de papel de arroz rapidamente em água morna e coloque numa tábua úmida.",
+     "en": "Dip a rice paper sheet quickly in warm water and place it on a damp board."
+    },
+    {
+     "pt": "Coloque no terço inferior uma folha de alface, um pouco de macarrão, cenoura, pepino e as ervas. Dobre a borda inferior sobre o recheio e as laterais.",
+     "en": "On the lower third, place a lettuce leaf, a little noodles, carrot, cucumber and herbs. Fold the bottom edge over the filling and then the sides."
+    },
+    {
+     "pt": "Coloque 3 metades de camarão virados para baixo ao lado do recheio e enrole firme até o final. Repita com as demais folhas.",
+     "en": "Place 3 shrimp halves cut side down next to the filling and roll tightly to the end. Repeat with the other sheets."
+    },
+    {
+     "pt": "Sirva imediatamente, com o molho de amendoim.",
+     "en": "Serve immediately, with the peanut sauce."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Molhe o papel de arroz só por 2 a 3 segundos: ele continua amolecendo enquanto você monta.",
+     "en": "Dip the rice paper for only 2 to 3 seconds: it keeps softening while you assemble."
+    },
+    {
+     "pt": "Disponha os camarões por último na linha da frente, para aparecerem através do papel.",
+     "en": "Place the shrimp last along the front edge so they show through the paper."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/vn-goi-cuon.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Vietnamese spring rolls (gỏi cuốn) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/G%E1%BB%8Fi_cu%E1%BB%91n",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "vn-pho-bo",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 240,
+   "difficulty": "HARD",
+   "popularity": 80,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍜",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Phở bò",
+    "en": "Phở bò (beef pho)"
+   },
+   "description": {
+    "pt": "Sopa vietnamita de macarrão de arroz em caldo de ossos bovinos perfumado com anis-estrelado, gengibre e cebola tostados.",
+    "en": "Vietnamese rice noodle soup in a beef bone broth perfumed with star anise and charred ginger and onion."
+   },
+   "culturalContext": {
+    "pt": "O phở moderno surgiu entre 1900 e 1907 no norte do Vietnã, perto de Hanói, na província de Nam Định, e um dicionário de 1931 foi o primeiro a defini-lo como sopa. A origem do nome é disputada: alguns o ligam ao pot-au-feu francês, mas estudiosos contestam; outra teoria o liga a um prato cantonês de macarrão com carne. O caldo cozinha por horas, com ossos, rabo e cebola e gengibre tostados, e o molho de peixe entra perto do fim. O phở do norte tem caldo claro e leve, e o do sul, mais doce, com brotos de feijão, manjericão e molho hoisin. Depois da divisão de 1954, mais de um milhão de pessoas fugiram do norte para o sul, o que espalhou o prato. O Vietnã criou o Dia do Phở em 12 de dezembro de 2017.",
+    "en": "Modern phở appeared between 1900 and 1907 in northern Vietnam, near Hanoi, in Nam Định province, and a 1931 dictionary was the first to define it as a soup. The origin of the name is disputed: some link it to the French pot-au-feu, but scholars contest that; another theory links it to a Cantonese beef noodle dish. The broth simmers for hours, with bones, oxtail and charred onion and ginger, and fish sauce goes in near the end. Northern phở has a clear, light broth, and southern phở is sweeter, with bean sprouts, basil and hoisin sauce. After the 1954 partition, more than a million people fled from north to south, spreading the dish. Vietnam created Phở Day on December 12, 2017."
+   },
+   "ingredients": [
+    {
+     "id": "osso-bovino",
+     "unit": "G",
+     "qty": 1500,
+     "note": {
+      "pt": "com tutano e rabo",
+      "en": "with marrow and oxtail"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "inteiras, tostadas na chama",
+      "en": "whole, charred over the flame"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 60,
+     "note": {
+      "pt": "um pedaço tostado",
+      "en": "a charred piece"
+     }
+    },
+    {
+     "id": "anis-estrelado",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 45
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "macarrao-de-arroz",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "cozido conforme a embalagem",
+      "en": "cooked according to the package"
+     }
+    },
+    {
+     "id": "fraldinha-fatiada",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em fatias finíssimas, cruas",
+      "en": "in paper-thin slices, raw"
+     }
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 40,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "broto-de-feijao",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "manjericao",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em gomos",
+      "en": "in wedges"
+     }
+    },
+    {
+     "id": "pimenta-serrano",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em fatias",
+      "en": "sliced"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cubra os ossos com água fria, deixe ferver por 10 minutos, escorra e lave bem os ossos e a panela.",
+     "en": "Cover the bones with cold water, boil for 10 minutes, drain and rinse the bones and the pot well."
+    },
+    {
+     "pt": "Volte com os ossos e 3,5 litros de água. Tosta a cebola e o gengibre direto na chama (ou no forno) até escurecerem e junte à panela.",
+     "en": "Return the bones with 3.5 liters of water. Char the onion and ginger directly over the flame (or in the oven) until blackened and add to the pot."
+    },
+    {
+     "pt": "Tosta rapidamente o anis, a canela e o cravo numa panela seca e junte ao caldo. Cozinhe em fogo baixo por 4 horas, retirando a espuma.",
+     "en": "Quickly toast the star anise, cinnamon and cloves in a dry pan and add to the broth. Simmer over low heat for 4 hours, skimming."
+    },
+    {
+     "pt": "Coe o caldo, tempere com o molho de peixe, o açúcar e o sal e mantenha fervendo.",
+     "en": "Strain the broth, season with the fish sauce, sugar and salt and keep it boiling."
+    },
+    {
+     "pt": "Divida o macarrão em tigelas, cubra com as fatias cruas de carne e despeje o caldo fervendo por cima, para cozinhar a carne.",
+     "en": "Divide the noodles among bowls, top with the raw beef slices and pour the boiling broth over to cook the meat."
+    },
+    {
+     "pt": "Sirva com a cebolinha, o coentro, os brotos, o manjericão, o limão e a pimenta à parte.",
+     "en": "Serve with the scallions, cilantro, bean sprouts, basil, lime and chili on the side."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Escalde os ossos por 10 minutos e lave antes de cozinhar: o caldo fica limpo e claro.",
+     "en": "Blanch the bones for 10 minutes and rinse before cooking: the broth stays clean and clear."
+    },
+    {
+     "pt": "Tire a espuma com frequência durante as primeiras horas.",
+     "en": "Skim the foam often during the first hours."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/vn-pho-bo.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Pho (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Pho",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "vn-banh-mi",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 45,
+   "difficulty": "MEDIUM",
+   "popularity": 85,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥖",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bánh mì",
+    "en": "Bánh mì"
+   },
+   "description": {
+    "pt": "Sanduíche vietnamita de baguete crocante com carne de porco assada, legumes em conserva, coentro, pimenta e maionese.",
+    "en": "Vietnamese sandwich on a crisp baguette with roast pork, pickled vegetables, cilantro, chili and mayonnaise."
+   },
+   "culturalContext": {
+    "pt": "A baguete foi introduzida no Vietnã pela administração colonial francesa em meados do século XIX. Durante a Primeira Guerra, a falta de trigo importado levou padeiros a misturar farinha de arroz, o que deixou o pão mais leve. Nos anos 1950 surgiu em Saigon o estilo vietnamita do sanduíche, como comida de rua; a padaria Hòa Mã foi uma das primeiras a vender bánh mì thịt, em 1958. O nome vem de bánh (pães e bolos) e mì (trigo), e a explicação de que vem do francês pain de mie é considerada falsa. Recheios típicos: chả lụa, patê, coentro, pepino, conserva de cenoura e daikon (đồ chua), pimenta e maionese. A palavra entrou no Oxford English Dictionary em 24 de março de 2011.",
+    "en": "The baguette was introduced to Vietnam by the French colonial administration in the mid-19th century. During World War I, the shortage of imported wheat led bakers to mix in rice flour, which made the bread lighter. In the 1950s the Vietnamese-style sandwich appeared in Saigon as street food; the Hòa Mã bakery was one of the first to sell bánh mì thịt, in 1958. The name comes from bánh (breads and cakes) and mì (wheat), and the explanation that it comes from the French pain de mie is considered false. Typical fillings: chả lụa, pâté, cilantro, cucumber, pickled carrot and daikon (đồ chua), chili and mayonnaise. The word entered the Oxford English Dictionary on March 24, 2011."
+   },
+   "ingredients": [
+    {
+     "id": "lombo-suino",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "shoyu",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 30,
+     "note": {
+      "pt": "10 g para a carne e 20 g para a conserva",
+      "en": "10 g for the pork and 20 g for the pickles"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em palitos finos",
+      "en": "in thin matchsticks"
+     }
+    },
+    {
+     "id": "daikon",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "em palitos finos",
+      "en": "in thin matchsticks"
+     }
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "baguete",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "pequenas",
+      "en": "small"
+     }
+    },
+    {
+     "id": "maionese",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em tiras",
+      "en": "in strips"
+     }
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "pimenta-serrano",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em fatias",
+      "en": "sliced"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o shoyu, metade do alho, 10 g de açúcar e o óleo, passe no lombo e deixe marinar por 30 minutos.",
+     "en": "Mix the soy sauce, half the garlic, 10 g of sugar and the oil, rub over the pork loin and marinate for 30 minutes."
+    },
+    {
+     "pt": "Prepare a conserva: misture o vinagre, a água, 20 g de açúcar e o sal até dissolver e cubra a cenoura e o daikon. Deixe por pelo menos 30 minutos.",
+     "en": "Make the pickles: mix the vinegar, water, 20 g of sugar and salt until dissolved and pour over the carrot and daikon. Leave for at least 30 minutes."
+    },
+    {
+     "pt": "Asse o lombo a 200 °C por 35 a 40 minutos, até cozinhar por dentro e dourar. Deixe descansar 10 minutos e corte em fatias finas.",
+     "en": "Roast the pork at 200 °C for 35 to 40 minutes, until cooked through and browned. Rest 10 minutes and slice thinly."
+    },
+    {
+     "pt": "Abra as baguetes ao meio, aqueça rapidamente no forno e passe a maionese.",
+     "en": "Split the baguettes, warm them quickly in the oven and spread with mayonnaise."
+    },
+    {
+     "pt": "Recheie com a carne, a conserva escorrida, o pepino, o coentro e a pimenta.",
+     "en": "Fill with the pork, drained pickles, cucumber, cilantro and chili."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Faça a conserva com antecedência: quanto mais tempo no vinagre, melhor.",
+     "en": "Make the pickles ahead: the longer in vinegar, the better."
+    },
+    {
+     "pt": "Aqueça as baguetes no forno por 3 minutos antes de montar: a casca fica crocante.",
+     "en": "Warm the baguettes in the oven for 3 minutes before assembling: the crust gets crisp."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/vn-banh-mi.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Bánh mì (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/B%C3%A1nh_m%C3%AC",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "vn-bun-cha",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 40,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍜",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bún chả",
+    "en": "Bún chả"
+   },
+   "description": {
+    "pt": "Porco grelhado em hambúrgueres e fatias, servido em caldo agridoce com macarrão de arroz e ervas.",
+    "en": "Grilled pork patties and slices served in a sweet-and-sour broth with rice noodles and herbs."
+   },
+   "culturalContext": {
+    "pt": "O bún chả é um prato típico de Hanói, comido no almoço em barracas de rua com fumaça de carvão. O porco grelhado vem num caldo de molho de peixe, açúcar e limão, e cada um mergulha o macarrão de arroz e as ervas frescas. Ficou famoso no mundo em 2016, quando Barack Obama o comeu com Anthony Bourdain em Hanói.",
+    "en": "Bún chả is a typical Hanoi dish, eaten at lunch at charcoal-smoky street stalls. The grilled pork comes in a broth of fish sauce, sugar and lime, and each person dips the rice noodles and fresh herbs. It became world-famous in 2016, when Barack Obama ate it with Anthony Bourdain in Hanoi."
+   },
+   "ingredients": [
+    {
+     "id": "carne-suina-moida",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "paleta-suina",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em fatias finas",
+      "en": "thinly sliced"
+     }
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 90,
+     "note": {
+      "pt": "45 ml na marinada, 45 ml no caldo",
+      "en": "45 ml in the marinade, 45 ml in the broth"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "morna",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "pimenta-dedo-de-moca",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "fatiada",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "mamao-verde",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "macarrao-de-arroz",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "alface",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a carne moída e as fatias de porco, separadas, com o molho de peixe, o açúcar, o alho e a cebola-roxa picados. Marine por 1 hora.",
+     "en": "Mix the ground pork and the pork slices, separately, with the fish sauce, sugar and chopped garlic and shallot. Marinate for 1 hour."
+    },
+    {
+     "pt": "Molde pequenos hambúrgueres com a carne moída.",
+     "en": "Shape small patties with the ground pork."
+    },
+    {
+     "pt": "Prepare o caldo com a água morna, o molho de peixe, o açúcar, o vinagre, o suco de limão, o alho e a pimenta, e junte a cenoura e o mamão verde fatiados finos.",
+     "en": "Make the broth with the warm water, fish sauce, sugar, vinegar, lime juice, garlic and chili, and add the thinly sliced carrot and green papaya."
+    },
+    {
+     "pt": "Grelhe os hambúrgueres e as fatias até dourarem e coloque-os no caldo.",
+     "en": "Grill the patties and slices until browned and place them in the broth."
+    },
+    {
+     "pt": "Sirva com o macarrão de arroz cozido, a alface e as ervas, para mergulhar no caldo.",
+     "en": "Serve with the cooked rice noodles, lettuce and herbs, to dip into the broth."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine a carne por pelo menos 1 hora.",
+     "en": "Marinate the meat for at least 1 hour."
+    },
+    {
+     "pt": "Grelhe no carvão se puder: o sabor defumado é essencial.",
+     "en": "Grill over charcoal if you can: the smoky flavor is essential."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bún chả (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=B%C3%BAn%20ch%E1%BA%A3",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Hanói",
+    "en": "Hanoi"
+   }
+  },
+  {
+   "id": "vn-banh-xeo",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 30,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥞",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bánh xèo",
+    "en": "Bánh xèo"
+   },
+   "description": {
+    "pt": "Panqueca crocante de arroz, coco e cúrcuma, recheada com camarão, porco e broto de feijão.",
+    "en": "Crispy rice, coconut and turmeric pancake filled with shrimp, pork and bean sprouts."
+   },
+   "culturalContext": {
+    "pt": "O nome imita o chiado da massa caindo na frigideira quente, xèo. A panqueca amarela, colorida pela cúrcuma, é comida enrolada em folhas de alface e ervas e mergulhada no nước chấm, o molho de peixe adocicado. No sul do Vietnã ela é grande e fina; no centro, menor e mais grossa.",
+    "en": "The name imitates the sizzle of the batter hitting the hot pan, xèo. The yellow pancake, colored by turmeric, is eaten wrapped in lettuce leaves and herbs and dipped in nước chấm, the sweetened fish sauce. In southern Vietnam it is large and thin; in the center, smaller and thicker."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-arroz",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "paleta-suina",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "em fatias finas",
+      "en": "thinly sliced"
+     }
+    },
+    {
+     "id": "camarao",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "limpo",
+      "en": "cleaned"
+     }
+    },
+    {
+     "id": "broto-de-feijao",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 45
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "pimenta-dedo-de-moca",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alface",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 15
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha de arroz, o leite de coco, a água, a cúrcuma, o sal e a cebolinha. Descanse por 30 minutos.",
+     "en": "Mix the rice flour, coconut milk, water, turmeric, salt and scallions. Rest for 30 minutes."
+    },
+    {
+     "pt": "Para o molho, misture o molho de peixe, o açúcar, o suco de limão, a água, o alho e a pimenta.",
+     "en": "For the sauce, mix the fish sauce, sugar, lime juice, water, garlic and chili."
+    },
+    {
+     "pt": "Numa frigideira bem quente e untada, doure algumas fatias de porco e camarões.",
+     "en": "In a very hot greased skillet, brown a few pork slices and shrimp."
+    },
+    {
+     "pt": "Despeje uma concha de massa, girando a frigideira, coloque o broto de feijão, tampe por 2 minutos e destampe até ficar crocante.",
+     "en": "Pour in a ladle of batter, swirling the pan, add the bean sprouts, cover for 2 minutes and uncover until crispy."
+    },
+    {
+     "pt": "Dobre ao meio e sirva com alface, ervas e o molho.",
+     "en": "Fold in half and serve with lettuce, herbs and the sauce."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a massa descansar 30 minutos.",
+     "en": "Let the batter rest for 30 minutes."
+    },
+    {
+     "pt": "Espalhe a massa bem fina, girando a frigideira, para ficar crocante.",
+     "en": "Spread the batter very thin, swirling the pan, so it turns crispy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bánh xèo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=B%C3%A1nh%20x%C3%A8o",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "vn-ca-kho-to",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Cá kho tộ",
+    "en": "Cá kho tộ (caramelised clay pot fish)"
+   },
+   "description": {
+    "pt": "Peixe cozido em panela de barro num molho de caramelo, molho de peixe e pimenta-do-reino.",
+    "en": "Fish braised in a clay pot in caramel, fish sauce and black pepper."
+   },
+   "culturalContext": {
+    "pt": "O cá kho tộ é comida de casa no sul do Vietnã, no delta do Mekong, onde o bagre é abundante. O molho escuro de caramelo e molho de peixe fica salgado e adocicado, para comer com muito arroz.",
+    "en": "Cá kho tộ is home food in southern Vietnam, in the Mekong Delta, where catfish is plentiful. The dark caramel and fish sauce braise is salty and sweet, meant to be eaten with lots of rice."
+   },
+   "ingredients": [
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "bagre ou outro peixe firme, em postas",
+      "en": "catfish or another firm fish, in steaks"
+     }
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "pequena",
+      "en": "small"
+     }
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200,
+     "note": {
+      "pt": "ou água de coco",
+      "en": "or coconut water"
+     }
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o peixe com metade do molho de peixe, metade do açúcar, o alho e a cebola roxa picados e a pimenta. Deixe marinando por 30 minutos.",
+     "en": "Season the fish with half the fish sauce, half the sugar, the chopped garlic and shallot and the pepper. Marinate for 30 minutes."
+    },
+    {
+     "pt": "Derreta o restante do açúcar com o óleo numa panela de barro ou pesada até virar caramelo escuro.",
+     "en": "Melt the rest of the sugar with the oil in a clay pot or heavy pan until it turns to dark caramel."
+    },
+    {
+     "pt": "Junte o peixe com a marinada e doure por 2 minutos de cada lado.",
+     "en": "Add the fish with the marinade and brown for 2 minutes per side."
+    },
+    {
+     "pt": "Adicione a água de coco ou água e o restante do molho de peixe e cozinhe em fogo baixo por 30 minutos, virando uma vez.",
+     "en": "Add the coconut water or water and the rest of the fish sauce and simmer for 30 minutes, turning once."
+    },
+    {
+     "pt": "Finalize com bastante pimenta-do-reino, a pimenta fresca e cebolinha. Sirva com arroz.",
+     "en": "Finish with plenty of black pepper, the fresh chilli and spring onions. Serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o caramelo ficar cor de âmbar escuro, sem queimar: queimado, amarga.",
+     "en": "Take the caramel to dark amber without burning it: burnt, it turns bitter."
+    },
+    {
+     "pt": "Cozinhe destampado no fim para o molho engrossar.",
+     "en": "Cook uncovered at the end so the sauce thickens."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cá kho tộ (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=C%C3%A1%20kho%20t%E1%BB%99",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "vn-ca-phe-trung",
+   "category": "bebidas",
+   "servings": 2,
+   "prepMinutes": 10,
+   "cookMinutes": 5,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "☕",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Cà phê trứng (café com ovo)",
+    "en": "Cà phê trứng (Vietnamese egg coffee)"
+   },
+   "description": {
+    "pt": "Café forte coberto por um creme espesso de gema batida com leite condensado.",
+    "en": "Strong coffee topped with a thick cream of whipped egg yolk and condensed milk."
+   },
+   "culturalContext": {
+    "pt": "O café com ovo foi criado em Hanói em 1946 por Nguyễn Văn Giảng, que trabalhava no hotel Metropole, numa época de falta de leite. O café que leva o nome da família ainda funciona na cidade.",
+    "en": "Egg coffee was created in Hanoi in 1946 by Nguyễn Văn Giảng, who worked at the Metropole hotel, at a time when milk was scarce. The café bearing his family's name still operates in the city."
+   },
+   "ingredients": [
+    {
+     "id": "cafe-espresso",
+     "unit": "ML",
+     "qty": 120,
+     "note": {
+      "pt": "bem forte",
+      "en": "very strong"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "só as gemas, de ovos frescos",
+      "en": "yolks only, from fresh eggs"
+     }
+    },
+    {
+     "id": "leite-condensado",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Prepare o café bem forte.",
+     "en": "Brew very strong coffee."
+    },
+    {
+     "pt": "Bata as gemas com o leite condensado e o açúcar por 5 minutos, até virar um creme claro e espesso.",
+     "en": "Whisk the yolks with the condensed milk and sugar for 5 minutes, into a pale, thick cream."
+    },
+    {
+     "pt": "Despeje o café em xícaras pequenas.",
+     "en": "Pour the coffee into small cups."
+    },
+    {
+     "pt": "Cubra com o creme de gema e sirva com colher.",
+     "en": "Top with the egg cream and serve with a spoon."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata a gema por vários minutos, até ficar clara e dobrar de volume.",
+     "en": "Whisk the yolk for several minutes, until pale and doubled in volume."
+    },
+    {
+     "pt": "Sirva a xícara dentro de uma tigela com água quente para o café não esfriar.",
+     "en": "Serve the cup in a bowl of hot water so the coffee stays warm."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Egg coffee (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Egg%20coffee",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Hanói",
+    "en": "Hanoi"
+   }
+  },
+  {
+   "id": "vn-che-chuoi",
+   "category": "sobremesas",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍌",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Chè chuối",
+    "en": "Chè chuối (banana coconut pudding)"
+   },
+   "description": {
+    "pt": "Doce morno de banana cozida no leite de coco com sagu e amendoim torrado.",
+    "en": "Warm dessert of banana cooked in coconut milk with tapioca pearls and roasted peanuts."
+   },
+   "culturalContext": {
+    "pt": "Chè é o nome de uma grande família de doces vietnamitas em forma de sopa ou bebida, com feijões, frutas, tapioca e leite de coco. O de banana é um dos mais comuns, servido morno.",
+    "en": "Chè is the name of a large family of Vietnamese sweet soups and drinks, with beans, fruit, tapioca and coconut milk. The banana one is among the most common, served warm."
+   },
+   "ingredients": [
+    {
+     "id": "sagu",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "banana",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "maduras e firmes",
+      "en": "ripe but firm"
+     }
+    },
+    {
+     "id": "amendoim-torrado",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "gergelim",
+     "unit": "G",
+     "qty": 5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o sagu em água fervente por 10 minutos, até ficar quase transparente. Escorra e lave.",
+     "en": "Cook the tapioca pearls in boiling water for 10 minutes, until almost clear. Drain and rinse."
+    },
+    {
+     "pt": "Aqueça o leite de coco com a água, o açúcar e o sal.",
+     "en": "Heat the coconut milk with the water, sugar and salt."
+    },
+    {
+     "pt": "Junte as bananas em rodelas grossas e cozinhe por 5 minutos.",
+     "en": "Add the bananas in thick slices and cook for 5 minutes."
+    },
+    {
+     "pt": "Adicione o sagu e cozinhe por mais 3 minutos.",
+     "en": "Add the tapioca pearls and cook 3 more minutes."
+    },
+    {
+     "pt": "Sirva morno com amendoim torrado e gergelim por cima.",
+     "en": "Serve warm topped with roasted peanuts and sesame."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use bananas maduras mas firmes, que não desmanchem.",
+     "en": "Use ripe but firm bananas that won't fall apart."
+    },
+    {
+     "pt": "Uma pitada de sal realça o doce do coco.",
+     "en": "A pinch of salt brings out the sweetness of the coconut."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chè (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ch%C3%A8",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "vn-thit-kho-trung",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 75,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥚",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Thịt kho trứng",
+    "en": "Thịt kho trứng (caramelised pork and eggs)"
+   },
+   "description": {
+    "pt": "Barriga de porco e ovos cozidos devagar em caramelo, molho de peixe e água de coco.",
+    "en": "Pork belly and eggs slowly braised in caramel, fish sauce and coconut water."
+   },
+   "culturalContext": {
+    "pt": "O thịt kho trứng é o prato do Tết, o Ano-Novo lunar, no sul do Vietnã, feito em grande quantidade porque dura vários dias. O caldo de coco e caramelo deixa a carne macia e os ovos marrons.",
+    "en": "Thịt kho trứng is the dish of Tết, the Lunar New Year, in southern Vietnam, made in large batches because it keeps for days. The coconut and caramel broth makes the meat tender and turns the eggs brown."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "barriga-suina-com-pele",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 700,
+     "note": {
+      "pt": "de preferência água de coco",
+      "en": "ideally coconut water"
+     }
+    },
+    {
+     "id": "arroz-cozido",
+     "unit": "G",
+     "qty": 600,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe os ovos por 8 minutos, descasque e reserve.",
+     "en": "Boil the eggs for 8 minutes, peel and set aside."
+    },
+    {
+     "pt": "Doure a carne em cubos grandes, junte o alho e a cebola roxa.",
+     "en": "Brown the pork in large cubes, add the garlic and shallot."
+    },
+    {
+     "pt": "Derreta o açúcar até virar caramelo escuro e junte à carne com o molho de peixe.",
+     "en": "Melt the sugar into dark caramel and add to the pork with the fish sauce."
+    },
+    {
+     "pt": "Cubra com a água de coco e cozinhe em fogo baixo por 50 minutos.",
+     "en": "Cover with the coconut water and simmer for 50 minutes."
+    },
+    {
+     "pt": "Junte os ovos e cozinhe por mais 20 minutos, virando. Sirva com arroz e picles.",
+     "en": "Add the eggs and cook 20 more minutes, turning. Serve with rice and pickles."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Fica melhor no dia seguinte.",
+     "en": "It is better the next day."
+    },
+    {
+     "pt": "Tire a espuma de vez em quando para o caldo ficar limpo.",
+     "en": "Skim now and then so the broth stays clear."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Thịt kho (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Th%E1%BB%8Bt%20kho",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "vn-canh-chua",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Canh chua",
+    "en": "Canh chua (sweet and sour fish soup)"
+   },
+   "description": {
+    "pt": "Sopa azeda e doce de peixe com tamarindo, abacaxi, tomate, quiabo e broto de feijão.",
+    "en": "Sour and sweet fish soup with tamarind, pineapple, tomato, okra and bean sprouts."
+   },
+   "culturalContext": {
+    "pt": "A canh chua, sopa azeda, é comida de todos os dias no delta do Mekong, no sul do Vietnã. O tamarindo dá o azedo, o abacaxi dá o doce, e o prato é coberto com alho frito e ervas.",
+    "en": "Canh chua, sour soup, is everyday food in the Mekong Delta of southern Vietnam. Tamarind gives the sourness, pineapple the sweetness, and it is topped with fried garlic and herbs."
+   },
+   "ingredients": [
+    {
+     "id": "tamarindo",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 25
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "abacaxi",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "quiabo",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "bagre ou outro peixe firme, em postas",
+      "en": "catfish or another firm fish, in steaks"
+     }
+    },
+    {
+     "id": "broto-de-feijao",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes, fritos",
+      "en": "cloves, fried"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Dissolva o tamarindo em água quente e coe.",
+     "en": "Dissolve the tamarind in hot water and strain."
+    },
+    {
+     "pt": "Ferva a água com o caldo de tamarindo, o açúcar e o molho de peixe.",
+     "en": "Bring the water to a boil with the tamarind liquid, sugar and fish sauce."
+    },
+    {
+     "pt": "Junte o abacaxi, o tomate e o quiabo e cozinhe por 5 minutos.",
+     "en": "Add the pineapple, tomato and okra and cook for 5 minutes."
+    },
+    {
+     "pt": "Adicione o peixe em postas e cozinhe por 5 minutos em fogo baixo.",
+     "en": "Add the fish steaks and simmer for 5 minutes."
+    },
+    {
+     "pt": "Junte o broto de feijão, desligue e finalize com coentro, pimenta e alho frito.",
+     "en": "Add the bean sprouts, turn off the heat and finish with coriander, chilli and fried garlic."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte o broto de feijão só no fim, para ficar crocante.",
+     "en": "Add the bean sprouts only at the end so they stay crunchy."
+    },
+    {
+     "pt": "Ajuste o equilíbrio de azedo, doce e salgado provando.",
+     "en": "Balance the sour, sweet and salty by tasting."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Canh chua (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Canh%20chua",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Delta do Mekong",
+    "en": "Mekong Delta"
+   }
+  },
+  {
+   "id": "vn-com-tam",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Cơm tấm",
+    "en": "Cơm tấm (broken rice with grilled pork)"
+   },
+   "description": {
+    "pt": "Arroz quebrado com costeleta de porco grelhada no capim-limão, ovo e nước chấm.",
+    "en": "Broken rice with lemongrass grilled pork chop, egg and nước chấm."
+   },
+   "culturalContext": {
+    "pt": "O cơm tấm, arroz quebrado, é o prato de Saigon (Cidade de Ho Chi Minh). Era feito com os grãos quebrados que sobravam do beneficiamento e não podiam ser vendidos, e virou um clássico.",
+    "en": "Cơm tấm, broken rice, is the dish of Saigon (Ho Chi Minh City). It was made with the broken grains left over from milling that couldn't be sold, and became a classic."
+   },
+   "ingredients": [
+    {
+     "id": "capim-limao",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "lombo-suino",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "costeletas finas",
+      "en": "thin chops"
+     }
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "de preferência quebrado",
+      "en": "ideally broken rice"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata o capim-limão, o alho, a cebola roxa, o molho de peixe, o açúcar e o óleo e marine as costeletas por pelo menos 2 horas.",
+     "en": "Blend the lemongrass, garlic, shallot, fish sauce, sugar and oil and marinate the chops for at least 2 hours."
+    },
+    {
+     "pt": "Cozinhe o arroz.",
+     "en": "Cook the rice."
+    },
+    {
+     "pt": "Grelhe as costeletas em fogo alto por 4 a 5 minutos de cada lado.",
+     "en": "Grill the chops over high heat for 4 to 5 minutes per side."
+    },
+    {
+     "pt": "Misture o molho de peixe, o açúcar, o limão, a água, o alho e a pimenta para o nước chấm.",
+     "en": "Mix the fish sauce, sugar, lime, water, garlic and chilli for the nước chấm."
+    },
+    {
+     "pt": "Sirva o arroz com a carne, ovo frito, pepino, tomate e o molho.",
+     "en": "Serve the rice with the pork, fried egg, cucumber, tomato and the sauce."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine a carne de um dia para o outro.",
+     "en": "Marinate the meat overnight."
+    },
+    {
+     "pt": "Grelhe em fogo alto para caramelizar.",
+     "en": "Grill over high heat to caramelise."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cơm tấm (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=C%C6%A1m%20t%E1%BA%A5m",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Saigon",
+    "en": "Saigon"
+   }
+  },
+  {
+   "id": "vn-ga-xao-sa-ot",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Gà xào sả ớt",
+    "en": "Gà xào sả ớt (lemongrass chilli chicken)"
+   },
+   "description": {
+    "pt": "Frango salteado com capim-limão, pimenta, alho e molho de peixe, levemente caramelizado.",
+    "en": "Chicken stir-fried with lemongrass, chilli, garlic and fish sauce, lightly caramelised."
+   },
+   "culturalContext": {
+    "pt": "O frango com capim-limão e pimenta é um prato caseiro do sul do Vietnã, rápido e muito perfumado. É servido com arroz branco.",
+    "en": "Lemongrass chilli chicken is a home dish from southern Vietnam, quick and very fragrant. It is served with white rice."
+   },
+   "ingredients": [
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "desossada",
+      "en": "boneless"
+     }
+    },
+    {
+     "id": "capim-limao",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "picados bem fino",
+      "en": "very finely chopped"
+     }
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Marine o frango com metade do capim-limão, o molho de peixe, o açúcar e a cúrcuma por 30 minutos.",
+     "en": "Marinate the chicken with half the lemongrass, the fish sauce, sugar and turmeric for 30 minutes."
+    },
+    {
+     "pt": "Frite o restante do capim-limão, o alho e a pimenta no óleo até perfumar.",
+     "en": "Fry the rest of the lemongrass, the garlic and chilli in the oil until fragrant."
+    },
+    {
+     "pt": "Junte o frango e salteie em fogo alto por 8 a 10 minutos, até dourar e caramelizar.",
+     "en": "Add the chicken and stir-fry over high heat for 8 to 10 minutes, until browned and caramelised."
+    },
+    {
+     "pt": "Adicione a cebola e um pouco de água e cozinhe por 2 minutos.",
+     "en": "Add the onion and a splash of water and cook for 2 minutes."
+    },
+    {
+     "pt": "Sirva com arroz e coentro.",
+     "en": "Serve with rice and coriander."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pique o capim-limão bem fino: ele fica crocante na fritura.",
+     "en": "Chop the lemongrass very finely: it turns crisp when fried."
+    },
+    {
+     "pt": "Deixe o frango caramelizar no açúcar.",
+     "en": "Let the chicken caramelise in the sugar."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Vietnamese cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Vietnamese%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "vn-bun-bo-hue",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 180,
+   "difficulty": "HARD",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍜",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bún bò Huế",
+    "en": "Bún bò Huế (spicy Huế beef noodle soup)"
+   },
+   "description": {
+    "pt": "Sopa picante de macarrão de arroz com carne, caldo perfumado com capim-limão e pasta de camarão.",
+    "en": "Spicy rice noodle soup with beef, broth scented with lemongrass and shrimp paste."
+   },
+   "culturalContext": {
+    "pt": "O bún bò Huế vem de Huế, antiga capital imperial do Vietnã, no centro do país. É mais picante e encorpado que o phở, com capim-limão e pasta de camarão fermentada no caldo.",
+    "en": "Bún bò Huế comes from Huế, Vietnam's former imperial capital in the centre of the country. It is spicier and richer than phở, with lemongrass and fermented shrimp paste in the broth."
+   },
+   "ingredients": [
+    {
+     "id": "osso-bovino",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "lagarto-bovino",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 4000
+    },
+    {
+     "id": "capim-limao",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "3 amassados e 2 picados",
+      "en": "3 bruised and 2 chopped"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "pasta-de-camarao",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "macarrao-de-arroz",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "grosso",
+      "en": "thick"
+     }
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "broto-de-feijao",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Afervente os ossos e a carne, descarte a água e lave.",
+     "en": "Blanch the bones and beef, discard the water and rinse."
+    },
+    {
+     "pt": "Cozinhe com água nova, o capim-limão amassado, a cebola e o açúcar por 2 horas e 30 minutos, tirando a espuma.",
+     "en": "Simmer with fresh water, bruised lemongrass, onion and sugar for 2 hours 30 minutes, skimming."
+    },
+    {
+     "pt": "Dissolva a pasta de camarão em água e junte ao caldo com o molho de peixe. Retire a carne e fatie.",
+     "en": "Dissolve the shrimp paste in water and add to the broth with the fish sauce. Remove the beef and slice."
+    },
+    {
+     "pt": "Frite o capim-limão picado, o alho e a pimenta em pó no óleo e junte ao caldo.",
+     "en": "Fry the chopped lemongrass, garlic and chilli powder in oil and add to the broth."
+    },
+    {
+     "pt": "Cozinhe o macarrão e monte as tigelas com macarrão, carne, caldo, ervas, broto de feijão e limão.",
+     "en": "Cook the noodles and assemble bowls with noodles, beef, broth, herbs, bean sprouts and lime."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Dissolva a pasta de camarão em água antes de juntar ao caldo.",
+     "en": "Dissolve the shrimp paste in water before adding to the broth."
+    },
+    {
+     "pt": "Frite a pimenta e o capim-limão em óleo para fazer o óleo vermelho da sopa.",
+     "en": "Fry the chilli and lemongrass in oil to make the soup's red oil."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bún bò Huế (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=B%C3%BAn%20b%C3%B2%20Hu%E1%BA%BF",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Huế",
+    "en": "Huế"
+   }
+  },
+  {
+   "id": "vn-cha-gio",
+   "category": "entradas",
+   "servings": 20,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥢",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Chả giò",
+    "en": "Chả giò (Vietnamese fried spring rolls)"
+   },
+   "description": {
+    "pt": "Rolinhos fritos de papel de arroz recheados com carne de porco, camarão, cogumelos, cenoura e macarrão de arroz.",
+    "en": "Fried rice paper rolls filled with pork, shrimp, mushrooms, carrot and rice noodles."
+   },
+   "culturalContext": {
+    "pt": "O chả giò, chamado nem rán no norte, é o rolinho frito do Vietnã, servido em festas, no Tết (Ano-Novo lunar) e enrolado em alface e ervas com nước chấm.",
+    "en": "Chả giò, called nem rán in the north, is Vietnam's fried roll, served at parties, at Tết (Lunar New Year) and wrapped in lettuce and herbs with nước chấm."
+   },
+   "ingredients": [
+    {
+     "id": "macarrao-de-arroz",
+     "unit": "G",
+     "qty": 50,
+     "note": {
+      "pt": "fino",
+      "en": "thin"
+     }
+    },
+    {
+     "id": "cogumelo-seco",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "carne-suina-moida",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "camarao",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "papel-de-arroz",
+     "unit": "UNIT",
+     "qty": 20
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "alface",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Hidrate o macarrão e os cogumelos e pique.",
+     "en": "Soak the noodles and mushrooms and chop."
+    },
+    {
+     "pt": "Misture com a carne, o camarão picado, a cenoura ralada, o ovo, o molho de peixe e a pimenta.",
+     "en": "Mix with the pork, chopped shrimp, grated carrot, egg, fish sauce and pepper."
+    },
+    {
+     "pt": "Umedeça o papel de arroz, recheie e enrole bem apertado, dobrando as laterais.",
+     "en": "Wet the rice paper, fill and roll up tightly, folding in the sides."
+    },
+    {
+     "pt": "Frite em óleo a 160 °C por 8 minutos, escorra e frite de novo a 180 °C até dourar.",
+     "en": "Fry in oil at 160 °C for 8 minutes, drain and fry again at 180 °C until golden."
+    },
+    {
+     "pt": "Sirva com alface, ervas e nước chấm.",
+     "en": "Serve with lettuce, herbs and nước chấm."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Umedeça o papel de arroz só até amolecer para não rasgar.",
+     "en": "Wet the rice paper only until soft so it doesn't tear."
+    },
+    {
+     "pt": "Frite em óleo médio, em duas etapas, para ficar crocante.",
+     "en": "Fry in medium-hot oil, in two stages, so it's crisp."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chả giò (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ch%E1%BA%A3%20gi%C3%B2",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "vn-xoi-xeo",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 40,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Xôi xéo",
+    "en": "Xôi xéo (Hanoi sticky rice with mung bean)"
+   },
+   "description": {
+    "pt": "Arroz glutinoso amarelo cozido no vapor, coberto com purê de feijão-mungo, cebola frita crocante e gordura de cebola.",
+    "en": "Yellow steamed sticky rice topped with mung bean paste, crispy fried shallots and shallot oil."
+   },
+   "culturalContext": {
+    "pt": "O xôi xéo é um café da manhã de rua de Hanói, vendido embrulhado em folha de bananeira. A cúrcuma dá cor ao arroz.",
+    "en": "Xôi xéo is a Hanoi street breakfast, sold wrapped in banana leaf. Turmeric colours the rice."
+   },
+   "ingredients": [
+    {
+     "id": "arroz-glutinoso",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "feijao-mungo",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "descascado",
+      "en": "hulled"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 80
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Deixe o arroz glutinoso de molho com a cúrcuma, e o feijão-mungo descascado em outra tigela, por 6 horas.",
+     "en": "Soak the sticky rice with the turmeric, and the hulled mung beans in another bowl, for 6 hours."
+    },
+    {
+     "pt": "Cozinhe o arroz no vapor por 30 minutos, regando com água salgada na metade.",
+     "en": "Steam the rice for 30 minutes, sprinkling with salted water halfway."
+    },
+    {
+     "pt": "Cozinhe o feijão no vapor por 25 minutos e amasse com sal até formar uma pasta firme.",
+     "en": "Steam the beans for 25 minutes and mash with salt into a firm paste."
+    },
+    {
+     "pt": "Frite a cebola roxa fatiada no óleo até dourar.",
+     "en": "Fry the sliced shallots in the oil until golden."
+    },
+    {
+     "pt": "Sirva o arroz com fatias da pasta de feijão, a cebola frita e um pouco do óleo.",
+     "en": "Serve the rice with slices of bean paste, the fried shallots and some of the oil."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o arroz e o feijão de molho de véspera.",
+     "en": "Soak the rice and beans overnight."
+    },
+    {
+     "pt": "Fatie o feijão-mungo cozido com uma linha ou faca, como se faz em Hanói.",
+     "en": "Slice the cooked mung bean with a thread or knife, as in Hanoi."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Xôi (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=X%C3%B4i",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "vn-bo-luc-lac",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥩",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bò lúc lắc",
+    "en": "Bò lúc lắc (Vietnamese shaking beef)"
+   },
+   "description": {
+    "pt": "Cubos de carne salteados em fogo alto com alho, molho de ostra e shoyu, servidos sobre agrião, tomate e cebola.",
+    "en": "Beef cubes stir-fried over high heat with garlic, oyster sauce and soy, served on watercress, tomato and onion."
+   },
+   "culturalContext": {
+    "pt": "Bò lúc lắc quer dizer carne sacudida, pelo movimento da wok. O prato tem influência francesa, no uso de carne bovina e manteiga, e era um prato de ocasião no sul do Vietnã.",
+    "en": "Bò lúc lắc means shaking beef, for the wok movement. The dish shows French influence in its use of beef and butter and was a special-occasion dish in southern Vietnam."
+   },
+   "ingredients": [
+    {
+     "id": "file-mignon",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "em cubos",
+      "en": "cubed"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "molho-de-ostra",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "shoyu",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "agriao",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Marine a carne com o alho, o molho de ostra, o shoyu, o açúcar e a pimenta por 30 minutos.",
+     "en": "Marinate the beef with the garlic, oyster sauce, soy sauce, sugar and pepper for 30 minutes."
+    },
+    {
+     "pt": "Aqueça a wok até soltar fumaça e sele a carne em porções, sacudindo, por 2 minutos.",
+     "en": "Heat the wok until smoking and sear the beef in batches, shaking, for 2 minutes."
+    },
+    {
+     "pt": "Junte a manteiga e a cebola em pétalas e salteie por 1 minuto.",
+     "en": "Add the butter and onion petals and toss for 1 minute."
+    },
+    {
+     "pt": "Arrume o agrião, o tomate e a cebola roxa num prato.",
+     "en": "Arrange the watercress, tomato and red onion on a plate."
+    },
+    {
+     "pt": "Coloque a carne por cima e sirva com sal, pimenta e limão.",
+     "en": "Put the beef on top and serve with salt, pepper and lime."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Sele a carne em fogo muito alto, em porções.",
+     "en": "Sear the beef over very high heat, in batches."
+    },
+    {
+     "pt": "Sirva com sal, pimenta e limão para mergulhar.",
+     "en": "Serve with salt, pepper and lime for dipping."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Shaking beef (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Shaking%20beef",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "vn-bun-thit-nuong",
+   "category": "massas",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bún thịt nướng",
+    "en": "Bún thịt nướng (Vietnamese grilled pork noodle bowl)"
+   },
+   "description": {
+    "pt": "Macarrão de arroz frio com carne de porco grelhada no capim-limão, ervas frescas, amendoim e nước chấm.",
+    "en": "Cold rice noodles with lemongrass grilled pork, fresh herbs, peanuts and nước chấm."
+   },
+   "culturalContext": {
+    "pt": "O bún thịt nướng é um prato do sul do Vietnã, servido em tigelas com macarrão frio, ervas e muitos acompanhamentos, muitas vezes com chả giò por cima.",
+    "en": "Bún thịt nướng is a dish from southern Vietnam, served in bowls with cold noodles, herbs and many sides, often topped with chả giò."
+   },
+   "ingredients": [
+    {
+     "id": "lombo-suino",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "fatiado",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "capim-limao",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 60,
+     "note": {
+      "pt": "30 ml na marinada e 30 ml no molho",
+      "en": "30 ml in the marinade and 30 ml in the sauce"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "macarrao-de-arroz",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "fino",
+      "en": "thin"
+     }
+    },
+    {
+     "id": "alface",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "amendoim-torrado",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 80
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Marine a carne fatiada com o capim-limão, o alho, o molho de peixe, o açúcar e o óleo.",
+     "en": "Marinate the sliced pork with the lemongrass, garlic, fish sauce, sugar and oil."
+    },
+    {
+     "pt": "Grelhe em fogo alto até caramelizar.",
+     "en": "Grill over high heat until caramelised."
+    },
+    {
+     "pt": "Cozinhe o macarrão, escorra e lave em água fria.",
+     "en": "Cook the noodles, drain and rinse in cold water."
+    },
+    {
+     "pt": "Monte tigelas com alface, pepino, ervas, macarrão e a carne.",
+     "en": "Build bowls with lettuce, cucumber, herbs, noodles and the pork."
+    },
+    {
+     "pt": "Cubra com amendoim e cebolinha e sirva com nước chấm.",
+     "en": "Top with peanuts and spring onions and serve with nước chấm."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine a carne por pelo menos 1 hora.",
+     "en": "Marinate the pork for at least 1 hour."
+    },
+    {
+     "pt": "Use ervas frescas variadas: hortelã, coentro e manjericão.",
+     "en": "Use a variety of fresh herbs: mint, coriander and basil."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bún thịt nướng (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=B%C3%BAn%20th%E1%BB%8Bt%20n%C6%B0%E1%BB%9Bng",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "vn-banh-cuon",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 30,
+   "difficulty": "HARD",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bánh cuốn",
+    "en": "Bánh cuốn (Vietnamese steamed rice rolls)"
+   },
+   "description": {
+    "pt": "Folhas finíssimas de massa de arroz cozidas no vapor, enroladas com porco moído e cogumelos, com cebola frita e nước chấm.",
+    "en": "Paper-thin steamed rice sheets rolled with minced pork and mushrooms, with fried shallots and nước chấm."
+   },
+   "culturalContext": {
+    "pt": "O bánh cuốn é um café da manhã do norte do Vietnã, especialmente de Hanói. As folhas são feitas na hora sobre um pano esticado em cima de uma panela de vapor.",
+    "en": "Bánh cuốn is a breakfast of northern Vietnam, especially Hanoi. The sheets are made to order on a cloth stretched over a steamer."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-arroz",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 550,
+     "note": {
+      "pt": "500 ml na massa e 50 ml no molho",
+      "en": "500 ml in the batter and 50 ml in the sauce"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60,
+     "note": {
+      "pt": "10 ml na massa e o resto para fritar a cebola",
+      "en": "10 ml in the batter and the rest to fry the onion"
+     }
+    },
+    {
+     "id": "carne-suina-moida",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "cogumelo-seco",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a farinha de arroz, o amido, a água, o sal e o óleo e descanse por 30 minutos.",
+     "en": "Whisk the rice flour, starch, water, salt and oil and rest for 30 minutes."
+    },
+    {
+     "pt": "Refogue a carne com os cogumelos hidratados picados, a cebola e o molho de peixe.",
+     "en": "Sauté the pork with the chopped rehydrated mushrooms, onion and fish sauce."
+    },
+    {
+     "pt": "Numa frigideira antiaderente untada, espalhe uma camada fina de massa e cozinhe tampado por 1 minuto.",
+     "en": "In an oiled non-stick pan, spread a thin layer of batter and cook covered for 1 minute."
+    },
+    {
+     "pt": "Coloque o recheio, enrole e transfira para o prato.",
+     "en": "Add the filling, roll up and transfer to the plate."
+    },
+    {
+     "pt": "Sirva com cebola frita, ervas e nước chấm (molho de peixe com limão, açúcar, água e pimenta).",
+     "en": "Serve with fried onion, herbs and nước chấm (fish sauce with lime, sugar, water and chilli)."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use frigideira antiaderente tampada para imitar o vapor.",
+     "en": "Use a covered non-stick pan to imitate steaming."
+    },
+    {
+     "pt": "A massa deve ser bem rala.",
+     "en": "The batter should be very thin."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bánh cuốn (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=B%C3%A1nh%20cu%E1%BB%91n",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Hanói",
+    "en": "Hanoi"
+   }
+  },
+  {
+   "id": "vn-bo-kho",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 150,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bò kho",
+    "en": "Bò kho (Vietnamese beef stew)"
+   },
+   "description": {
+    "pt": "Ensopado de carne com capim-limão, anis-estrelado, canela, gengibre, tomate e cenoura, servido com pão ou macarrão.",
+    "en": "Beef stew with lemongrass, star anise, cinnamon, ginger, tomato and carrot, served with bread or noodles."
+   },
+   "culturalContext": {
+    "pt": "O bò kho é um ensopado vietnamita do sul que mostra a influência francesa: é comido no café da manhã com baguete (bánh mì) ou com macarrão de arroz.",
+    "en": "Bò kho is a southern Vietnamese stew showing French influence: it's eaten for breakfast with baguette (bánh mì) or with rice noodles."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "capim-limao",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "talos",
+      "en": "stalks"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "pasta-de-urucum",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "ou páprica",
+      "en": "or paprika"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "anis-estrelado",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "baguete",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "manjericao",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Marine a carne em cubos com o capim-limão, o alho, o gengibre, o molho de peixe, o açúcar e o urucum por 1 hora.",
+     "en": "Marinate the cubed beef with the lemongrass, garlic, ginger, fish sauce, sugar and annatto for 1 hour."
+    },
+    {
+     "pt": "Doure a carne no óleo.",
+     "en": "Brown the beef in the oil."
+    },
+    {
+     "pt": "Junte o tomate, a água, o anis-estrelado e a canela e cozinhe por 2 horas.",
+     "en": "Add the tomato, water, star anise and cinnamon and simmer for 2 hours."
+    },
+    {
+     "pt": "Adicione a cenoura e cozinhe por 25 minutos.",
+     "en": "Add the carrot and cook for 25 minutes."
+    },
+    {
+     "pt": "Sirva com baguete, manjericão e limão.",
+     "en": "Serve with baguette, basil and lime."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine a carne com as especiarias antes.",
+     "en": "Marinate the meat with the spices first."
+    },
+    {
+     "pt": "Sirva com pão para molhar.",
+     "en": "Serve with bread for dipping."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bò kho (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=B%C3%B2%20kho",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "vn-ca-phe-sua-da",
+   "category": "bebidas",
+   "servings": 1,
+   "prepMinutes": 5,
+   "cookMinutes": 5,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "☕",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Cà phê sữa đá",
+    "en": "Cà phê sữa đá (Vietnamese iced coffee)"
+   },
+   "description": {
+    "pt": "Café forte coado no filtro phin sobre leite condensado, misturado e servido com gelo.",
+    "en": "Strong coffee dripped through a phin filter over condensed milk, stirred and served over ice."
+   },
+   "culturalContext": {
+    "pt": "O cà phê sữa đá é o café gelado do Vietnã, segundo maior produtor de café do mundo. O leite condensado entrou no lugar do leite fresco, raro no clima quente.",
+    "en": "Cà phê sữa đá is Vietnam's iced coffee; the country is the world's second-largest coffee producer. Condensed milk took the place of fresh milk, scarce in the hot climate."
+   },
+   "ingredients": [
+    {
+     "id": "leite-condensado",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cafe-moido",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "moagem grossa, torra escura",
+      "en": "coarse grind, dark roast"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 100,
+     "note": {
+      "pt": "quente",
+      "en": "hot"
+     }
+    },
+    {
+     "id": "gelo",
+     "unit": "G",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Coloque o leite condensado no fundo do copo.",
+     "en": "Put the condensed milk in the bottom of the glass."
+    },
+    {
+     "pt": "Coloque o café no filtro, pressione levemente e regue com um pouco de água quente para inchar.",
+     "en": "Put the coffee in the filter, press lightly and pour over a little hot water to bloom."
+    },
+    {
+     "pt": "Complete com água quente e deixe pingar por 4 a 5 minutos.",
+     "en": "Top up with hot water and let it drip for 4 to 5 minutes."
+    },
+    {
+     "pt": "Misture o café com o leite condensado.",
+     "en": "Stir the coffee into the condensed milk."
+    },
+    {
+     "pt": "Despeje sobre um copo com gelo.",
+     "en": "Pour over a glass of ice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use café moído grosso e torra escura.",
+     "en": "Use coarse-ground, dark-roast coffee."
+    },
+    {
+     "pt": "Espere o café pingar devagar.",
+     "en": "Let the coffee drip slowly."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Vietnamese iced coffee (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Vietnamese%20iced%20coffee",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "vn-ga-kho-gung",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 35,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Gà kho gừng",
+    "en": "Gà kho gừng (Vietnamese ginger caramel chicken)"
+   },
+   "description": {
+    "pt": "Frango cozido num caramelo salgado de molho de peixe com muito gengibre, até o molho reduzir e brilhar.",
+    "en": "Chicken braised in a salty caramel of fish sauce with lots of ginger, until the sauce reduces and shines."
+   },
+   "culturalContext": {
+    "pt": "O gà kho gừng é um prato caseiro vietnamita da família kho, cozidos em caramelo e molho de peixe. É servido com arroz branco e legumes cozidos.",
+    "en": "Gà kho gừng is a Vietnamese home dish of the kho family, braised in caramel and fish sauce. It's served with white rice and boiled vegetables."
+   },
+   "ingredients": [
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 180
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Derreta o açúcar com um pouco de água até virar caramelo âmbar.",
+     "en": "Melt the sugar with a little water into an amber caramel."
+    },
+    {
+     "pt": "Junte o óleo, o alho e o gengibre em tiras e refogue.",
+     "en": "Add the oil, garlic and ginger strips and sauté."
+    },
+    {
+     "pt": "Adicione o frango e doure no caramelo.",
+     "en": "Add the chicken and brown in the caramel."
+    },
+    {
+     "pt": "Junte o molho de peixe, a pimenta e a água e cozinhe tampado por 20 minutos.",
+     "en": "Add the fish sauce, pepper and water and cook covered for 20 minutes."
+    },
+    {
+     "pt": "Destampe e reduza até o molho engrossar. Sirva com arroz e cebolinha.",
+     "en": "Uncover and reduce until the sauce thickens. Serve with rice and spring onion."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Faça o caramelo até ficar cor de âmbar, sem queimar.",
+     "en": "Cook the caramel to amber, without burning."
+    },
+    {
+     "pt": "Reduza o molho até grudar no frango.",
+     "en": "Reduce the sauce until it clings to the chicken."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kho (cooking technique) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kho%20%28cooking%20technique%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "vn-chao-ga",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥣",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Cháo gà",
+    "en": "Cháo gà (Vietnamese chicken rice porridge)"
+   },
+   "description": {
+    "pt": "Mingau de arroz cozido em caldo de frango com gengibre, coberto com frango desfiado, cebolinha e cebola frita.",
+    "en": "Rice porridge cooked in chicken broth with ginger, topped with shredded chicken, spring onion and fried shallots."
+   },
+   "culturalContext": {
+    "pt": "O cháo gà é o mingau de arroz vietnamita, comida de quem está doente e café da manhã de rua. Pequenos restaurantes servem o cháo com o frango à parte e salada de repolho.",
+    "en": "Cháo gà is Vietnamese rice porridge, food for the sick and a street breakfast. Small restaurants serve the cháo with the chicken on the side and cabbage salad."
+   },
+   "ingredients": [
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 25
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "1 no caldo e 1 frita",
+      "en": "1 in the broth and 1 fried"
+     }
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o frango em água com o gengibre e a cebola por 30 minutos. Desfie e reserve o caldo.",
+     "en": "Simmer the chicken in water with the ginger and onion for 30 minutes. Shred and keep the broth."
+    },
+    {
+     "pt": "Toste o arroz numa panela seca por 3 minutos.",
+     "en": "Toast the rice in a dry pot for 3 minutes."
+    },
+    {
+     "pt": "Junte o caldo e cozinhe em fogo baixo por 30 minutos, mexendo, até virar um mingau.",
+     "en": "Add the broth and simmer for 30 minutes, stirring, until porridge-like."
+    },
+    {
+     "pt": "Tempere com molho de peixe e pimenta.",
+     "en": "Season with fish sauce and pepper."
+    },
+    {
+     "pt": "Sirva com o frango, cebolinha, coentro, gengibre em tiras e cebola frita.",
+     "en": "Serve with the chicken, spring onion, coriander, ginger strips and fried onion."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste o arroz antes para dar sabor.",
+     "en": "Toast the rice first for flavour."
+    },
+    {
+     "pt": "Mexa de vez em quando para não grudar.",
+     "en": "Stir now and then so it doesn't stick."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Congee (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Congee",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "vn-sinh-to-bo",
+   "category": "bebidas",
+   "servings": 2,
+   "prepMinutes": 5,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥑",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sinh tố bơ",
+    "en": "Sinh tố bơ (Vietnamese avocado smoothie)"
+   },
+   "description": {
+    "pt": "Vitamina cremosa de abacate batido com leite condensado, leite e gelo.",
+    "en": "Creamy smoothie of avocado blended with condensed milk, milk and ice."
+   },
+   "culturalContext": {
+    "pt": "O sinh tố bơ é uma das vitaminas mais populares das barracas de suco do Vietnã, onde o abacate é tratado como fruta doce, como no Brasil.",
+    "en": "Sinh tố bơ is one of the most popular smoothies at Vietnam's juice stalls, where avocado is treated as a sweet fruit, as in Brazil."
+   },
+   "ingredients": [
+    {
+     "id": "abacate",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "leite-condensado",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "gelo",
+     "unit": "G",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte o abacate e tire a polpa.",
+     "en": "Cut the avocado and scoop out the flesh."
+    },
+    {
+     "pt": "Bata com o leite, o leite condensado e o gelo.",
+     "en": "Blend with the milk, condensed milk and ice."
+    },
+    {
+     "pt": "Bata até ficar bem liso e cremoso.",
+     "en": "Blend until very smooth and creamy."
+    },
+    {
+     "pt": "Prove e ajuste o doce.",
+     "en": "Taste and adjust the sweetness."
+    },
+    {
+     "pt": "Sirva na hora.",
+     "en": "Serve at once."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use abacate bem maduro.",
+     "en": "Use very ripe avocado."
+    },
+    {
+     "pt": "Ajuste o doce com o leite condensado.",
+     "en": "Adjust the sweetness with condensed milk."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Vietnamese cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Vietnamese%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "vn-banh-bot-loc",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🦐",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bánh bột lọc",
+    "en": "Bánh bột lọc (Huế tapioca dumplings)"
+   },
+   "description": {
+    "pt": "Bolinhos translúcidos de tapioca recheados com camarão e porco, cozidos e servidos com molho de peixe e cebolinha.",
+    "en": "Translucent tapioca dumplings filled with prawn and pork, boiled and served with fish sauce and spring onion."
+   },
+   "culturalContext": {
+    "pt": "Os bánh bột lọc são de Huế, antiga capital imperial do Vietnã, cidade famosa pelos petiscos delicados. A massa de tapioca fica transparente e elástica ao cozinhar.",
+    "en": "Bánh bột lọc are from Huế, Vietnam's old imperial capital, a city famous for delicate snacks. The tapioca dough turns transparent and chewy when cooked."
+   },
+   "ingredients": [
+    {
+     "id": "camarao",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "barriga-suina-com-pele",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "goma-de-tapioca",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 180,
+     "note": {
+      "pt": "fervente",
+      "en": "boiling"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue o camarão e o porco em cubinhos com a cebola, o molho de peixe, o açúcar e a pimenta até secar.",
+     "en": "Sauté the diced prawn and pork with the onion, fish sauce, sugar and pepper until dry."
+    },
+    {
+     "pt": "Misture a goma de tapioca com a água fervente e o sal e amasse até ficar lisa.",
+     "en": "Mix the tapioca starch with the boiling water and salt and knead until smooth."
+    },
+    {
+     "pt": "Abra porções pequenas, recheie e feche em meia-lua.",
+     "en": "Flatten small portions, fill and fold into half-moons."
+    },
+    {
+     "pt": "Cozinhe em água fervente até subirem e ficarem transparentes. Passe em água fria.",
+     "en": "Cook in boiling water until they float and turn clear. Rinse in cold water."
+    },
+    {
+     "pt": "Regue com óleo com cebolinha e sirva com nước chấm.",
+     "en": "Drizzle with spring onion oil and serve with nước chấm."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use água fervente na massa de tapioca.",
+     "en": "Use boiling water for the tapioca dough."
+    },
+    {
+     "pt": "Cozinhe até ficarem transparentes.",
+     "en": "Cook until transparent."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bánh bột lọc (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=B%C3%A1nh%20b%E1%BB%99t%20l%E1%BB%8Dc",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Huế",
+    "en": "Huế"
+   }
+  },
+  {
+   "id": "vn-com-ga-hoi-an",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 45,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Cơm gà Hội An",
+    "en": "Cơm gà Hội An (Hội An chicken rice)"
+   },
+   "description": {
+    "pt": "Arroz amarelo cozido no caldo de frango com cúrcuma, servido com frango desfiado temperado com cebola, ervas e limão.",
+    "en": "Yellow rice cooked in chicken broth with turmeric, served with shredded chicken dressed with onion, herbs and lime."
+   },
+   "culturalContext": {
+    "pt": "O cơm gà é a especialidade de Hội An, cidade histórica do centro do Vietnã. O arroz amarelo é cozido no caldo, e o frango é desfiado e temperado com ervas.",
+    "en": "Cơm gà is the speciality of Hội An, a historic town in central Vietnam. The yellow rice is cooked in the broth, and the chicken is shredded and dressed with herbs."
+   },
+   "ingredients": [
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o frango em água com gengibre e cebola por 30 minutos. Desfie e reserve o caldo.",
+     "en": "Simmer the chicken in water with ginger and onion for 30 minutes. Shred and keep the broth."
+    },
+    {
+     "pt": "Refogue o alho e a cúrcuma no óleo e junte o arroz lavado.",
+     "en": "Sauté the garlic and turmeric in oil and add the rinsed rice."
+    },
+    {
+     "pt": "Cozinhe o arroz no caldo do frango.",
+     "en": "Cook the rice in the chicken broth."
+    },
+    {
+     "pt": "Misture o frango desfiado com a cebola em fatias finas, o hortelã, o coentro, o limão, o molho de peixe e a pimenta.",
+     "en": "Toss the shredded chicken with thinly sliced onion, mint, coriander, lime, fish sauce and chilli."
+    },
+    {
+     "pt": "Sirva o arroz com o frango e o caldo à parte.",
+     "en": "Serve the rice with the chicken and the broth on the side."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o arroz no caldo do frango.",
+     "en": "Cook the rice in the chicken broth."
+    },
+    {
+     "pt": "Tempere o frango desfiado com cebola fina e rau răm (ou hortelã).",
+     "en": "Dress the shredded chicken with thin onion and rau răm (or mint)."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Hội An (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=H%E1%BB%99i%20An",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Hội An",
+    "en": "Hội An"
+   }
+  },
+  {
+   "id": "vn-che-ba-mau",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌈",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Chè ba màu",
+    "en": "Chè ba màu (Vietnamese three-colour dessert)"
+   },
+   "description": {
+    "pt": "Sobremesa em três camadas de feijão-vermelho, pasta de feijão-mungo e gelatina verde de pandan, com leite de coco e gelo picado.",
+    "en": "Layered dessert of red beans, mung bean paste and green pandan jelly, with coconut milk and crushed ice."
+   },
+   "culturalContext": {
+    "pt": "O chè ba màu, doce de três cores, é vendido em copos nas ruas do Vietnã, sobretudo no sul, e lembra o halo-halo e o ais kacang. Chè é a família de doces vietnamitas de colher.",
+    "en": "Chè ba màu, three-colour sweet, is sold in cups on Vietnam's streets, especially in the south, and recalls halo-halo and ais kacang. Chè is the family of Vietnamese spoon desserts."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-vermelho",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "feijao-mungo",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "folha-de-pandan",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "gelatina-em-po",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "gelo",
+     "unit": "G",
+     "qty": 400
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o feijão-vermelho com açúcar até ficar macio.",
+     "en": "Cook the red beans with sugar until soft."
+    },
+    {
+     "pt": "Cozinhe o feijão-mungo sem casca, amasse com açúcar e um pouco de leite de coco.",
+     "en": "Cook the hulled mung beans, mash with sugar and a little coconut milk."
+    },
+    {
+     "pt": "Faça uma gelatina com água, açúcar, folha de pandan e gelatina e corte em tirinhas.",
+     "en": "Make a jelly with water, sugar, pandan leaf and gelatine and cut into strips."
+    },
+    {
+     "pt": "Aqueça o leite de coco com açúcar e sal.",
+     "en": "Heat the coconut milk with sugar and salt."
+    },
+    {
+     "pt": "Monte em copos: feijão-vermelho, mungo, gelatina, gelo picado e leite de coco por cima.",
+     "en": "Assemble in glasses: red beans, mung, jelly, crushed ice and coconut milk on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Monte as camadas na hora.",
+     "en": "Assemble the layers at serving time."
+    },
+    {
+     "pt": "Gelo bem picado.",
+     "en": "Finely crushed ice."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chè (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ch%C3%A8",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

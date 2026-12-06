@@ -1,0 +1,3251 @@
+{
+ "country": "UY",
+ "recipes": [
+  {
+   "id": "uy-chivito",
+   "category": "comidas-de-rua",
+   "servings": 2,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 55,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥪",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Chivito",
+    "en": "Chivito"
+   },
+   "description": {
+    "pt": "Sanduíche de bife fino com presunto, queijo, bacon, ovo, alface, tomate e maionese.",
+    "en": "Steak sandwich with ham, cheese, bacon, egg, lettuce, tomato and mayonnaise."
+   },
+   "culturalContext": {
+    "pt": "O chivito é o sanduíche nacional do Uruguai. A história mais contada diz que nasceu em Punta del Este nos anos 1940, quando uma cliente pediu carne de cabrito (chivito) e o dono do restaurante, sem cabrito, improvisou com um bife. Também é servido no prato, com batatas fritas e salada.",
+    "en": "The chivito is Uruguay's national sandwich. The most common story says it was born in Punta del Este in the 1940s, when a customer asked for kid goat (chivito) and the restaurant owner, having none, improvised with a steak. It is also served on a plate, with fries and salad."
+   },
+   "ingredients": [
+    {
+     "id": "file-mignon",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "2 bifes finos",
+      "en": "2 thin steaks"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "pao-de-sanduiche",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "maionese",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "presunto",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "queijo-mussarela",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 60,
+     "note": {
+      "pt": "em fatias",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alface",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em rodelas",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "azeitona-verde",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "opcional",
+      "en": "optional"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Frite o bacon até ficar crocante e frite os ovos na mesma frigideira.",
+     "en": "Fry the bacon until crisp and fry the eggs in the same pan."
+    },
+    {
+     "pt": "Tempere os bifes com sal e grelhe em fogo alto por 1 minuto de cada lado.",
+     "en": "Season the steaks with salt and grill over high heat for 1 minute per side."
+    },
+    {
+     "pt": "Coloque o presunto e o queijo sobre os bifes, tampe a frigideira por 1 minuto para derreter.",
+     "en": "Place the ham and cheese on the steaks and cover the pan for 1 minute to melt."
+    },
+    {
+     "pt": "Toste os pães e passe maionese.",
+     "en": "Toast the rolls and spread with mayonnaise."
+    },
+    {
+     "pt": "Monte com a alface, o tomate, o bife com presunto e queijo, o bacon e o ovo.",
+     "en": "Assemble with the lettuce, tomato, steak with ham and cheese, bacon and egg."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "O bife deve ser bem fino e grelhado rápido, em fogo alto.",
+     "en": "The steak should be very thin and grilled quickly over high heat."
+    },
+    {
+     "pt": "Toste o pão por dentro para ele não encharcar.",
+     "en": "Toast the inside of the bread so it doesn't get soggy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chivito (sandwich) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Chivito_(sandwich)",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-torta-pascualina",
+   "category": "paes-e-salgados",
+   "servings": 8,
+   "prepMinutes": 40,
+   "cookMinutes": 45,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥧",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Torta pascualina",
+    "en": "Torta pascualina"
+   },
+   "description": {
+    "pt": "Torta de massa fina recheada com espinafre e ricota, com ovos inteiros escondidos dentro.",
+    "en": "Thin pastry pie filled with spinach and ricotta, with whole eggs hidden inside."
+   },
+   "culturalContext": {
+    "pt": "A torta pascualina chegou ao Uruguai e à Argentina com imigrantes de Gênova, na Itália, e o nome se liga à Páscoa, quando era tradicional. O recheio de acelga ou espinafre com queijo esconde ovos inteiros, que aparecem ao cortar. É comida quente ou fria, em casa e em piqueniques.",
+    "en": "Torta pascualina came to Uruguay and Argentina with immigrants from Genoa, Italy, and its name is linked to Easter (Pascua), when it was traditional. The chard or spinach and cheese filling hides whole eggs, which appear when the pie is cut. It is eaten hot or cold, at home and on picnics."
+   },
+   "ingredients": [
+    {
+     "id": "espinafre",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "twarog-ou-ricota",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "parmigiano",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 7,
+     "note": {
+      "pt": "2 no recheio, 4 inteiros, 1 para pincelar",
+      "en": "2 in the filling, 4 whole, 1 for brushing"
+     }
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "massa-folhada",
+     "unit": "G",
+     "qty": 600
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Escalde o espinafre, esprema e pique. Refogue a cebola no azeite e junte o espinafre.",
+     "en": "Blanch the spinach, squeeze and chop. Sauté the onion in the olive oil and add the spinach."
+    },
+    {
+     "pt": "Misture com a ricota, o parmesão, 2 ovos batidos, a noz-moscada e o sal.",
+     "en": "Mix with the ricotta, parmesan, 2 beaten eggs, nutmeg and salt."
+    },
+    {
+     "pt": "Forre uma forma com metade da massa e espalhe o recheio.",
+     "en": "Line a pan with half the pastry and spread the filling."
+    },
+    {
+     "pt": "Faça 4 covinhas, quebre um ovo inteiro em cada e cubra com o resto da massa, fechando as bordas.",
+     "en": "Make 4 wells, crack a whole egg into each and cover with the rest of the pastry, sealing the edges."
+    },
+    {
+     "pt": "Pincele com ovo batido, faça um furo no centro e asse a 190 °C por 40 a 45 minutos.",
+     "en": "Brush with beaten egg, cut a hole in the center and bake at 190 °C for 40 to 45 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esprema muito bem o espinafre cozido: o recheio não pode ficar aguado.",
+     "en": "Squeeze the cooked spinach very well: the filling must not be watery."
+    },
+    {
+     "pt": "Faça covinhas no recheio para os ovos inteiros.",
+     "en": "Make wells in the filling for the whole eggs."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Torta pascualina (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Torta%20pascualina",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-choripan",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌭",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Choripán",
+    "en": "Choripán"
+   },
+   "description": {
+    "pt": "Linguiça grelhada na brasa dentro do pão, com molho chimichurri.",
+    "en": "Grilled sausage in bread with chimichurri sauce."
+   },
+   "culturalContext": {
+    "pt": "O choripán, de chorizo e pan, é o sanduíche de linguiça grelhada mais popular do Uruguai e da Argentina, vendido em carrinhos de rua, estádios e servido como entrada no asado. A linguiça é aberta ao meio (mariposa) ou inteira, e o chimichurri, de salsinha, alho, orégano e vinagre, é indispensável.",
+    "en": "Choripán, from chorizo and pan, is the most popular grilled sausage sandwich in Uruguay and Argentina, sold from street carts, at stadiums and served as a starter at asados. The sausage is split open (mariposa) or left whole, and chimichurri, of parsley, garlic, oregano and vinegar, is essential."
+   },
+   "ingredients": [
+    {
+     "id": "salsicha-de-porco",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "4 linguiças tipo chorizo criollo",
+      "en": "4 chorizo-style sausages"
+     }
+    },
+    {
+     "id": "baguete",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "ou 4 pães franceses",
+      "en": "or 4 crusty rolls"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-calabresa",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "vinagre-de-vinho-tinto",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 80
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Para o chimichurri, misture a salsinha e o alho picados, o orégano, a pimenta calabresa, o sal, o vinagre e o azeite. Descanse por 30 minutos.",
+     "en": "For the chimichurri, mix the chopped parsley and garlic, oregano, chili flakes, salt, vinegar and olive oil. Rest for 30 minutes."
+    },
+    {
+     "pt": "Grelhe as linguiças na brasa ou na frigideira, virando, por 15 a 20 minutos, até cozinharem.",
+     "en": "Grill the sausages over coals or in a pan, turning, for 15 to 20 minutes, until cooked."
+    },
+    {
+     "pt": "Abra as linguiças ao meio no sentido do comprimento, se quiser.",
+     "en": "Split the sausages lengthwise, if you like."
+    },
+    {
+     "pt": "Toste os pães abertos na grelha.",
+     "en": "Toast the split rolls on the grill."
+    },
+    {
+     "pt": "Monte com a linguiça dentro do pão e regue com o chimichurri.",
+     "en": "Assemble with the sausage inside the bread and drizzle with chimichurri."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Abra a linguiça em borboleta para grelhar mais rápido e por igual.",
+     "en": "Butterfly the sausage so it grills faster and more evenly."
+    },
+    {
+     "pt": "Toste o pão na grelha no último minuto.",
+     "en": "Toast the bread on the grill in the last minute."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Choripán (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Chorip%C3%A1n",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-martin-fierro",
+   "category": "sobremesas",
+   "servings": 4,
+   "prepMinutes": 5,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Martín Fierro",
+    "en": "Martín Fierro"
+   },
+   "description": {
+    "pt": "Fatias de queijo fresco com doce de marmelo, a sobremesa mais simples do Rio da Prata.",
+    "en": "Slices of fresh cheese with quince paste, the simplest dessert of the River Plate."
+   },
+   "culturalContext": {
+    "pt": "O Martín Fierro é uma sobremesa do Uruguai e da Argentina: uma fatia de queijo fresco com outra de doce de marmelo ou de batata-doce. Leva o nome do personagem do poema gauchesco de José Hernández, publicado em 1872, e é parente próximo do romeu e julieta brasileiro.",
+    "en": "Martín Fierro is a dessert from Uruguay and Argentina: a slice of fresh cheese with one of quince or sweet potato paste. It is named after the character of José Hernández's gaucho poem, published in 1872, and is a close relative of Brazil's guava paste with cheese."
+   },
+   "ingredients": [
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "doce-de-marmelo",
+     "unit": "G",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte o queijo em fatias de 1 cm.",
+     "en": "Cut the cheese into 1 cm slices."
+    },
+    {
+     "pt": "Corte o doce de marmelo na mesma espessura.",
+     "en": "Cut the quince paste to the same thickness."
+    },
+    {
+     "pt": "Sobreponha uma fatia de doce a cada fatia de queijo.",
+     "en": "Stack a slice of paste on each slice of cheese."
+    },
+    {
+     "pt": "Arrume num prato.",
+     "en": "Arrange on a plate."
+    },
+    {
+     "pt": "Sirva em temperatura ambiente, como sobremesa.",
+     "en": "Serve at room temperature, as dessert."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use um queijo fresco firme e levemente salgado.",
+     "en": "Use a firm, lightly salty fresh cheese."
+    },
+    {
+     "pt": "Corte queijo e doce na mesma espessura.",
+     "en": "Cut the cheese and paste to the same thickness."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Martín Fierro (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Mart%C3%ADn%20Fierro",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-capeletis-a-la-caruso",
+   "category": "massas",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍝",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Capeletis a la Caruso",
+    "en": "Capeletis a la Caruso"
+   },
+   "description": {
+    "pt": "Capeletti num molho cremoso de creme de leite, presunto, cogumelos e queijo.",
+    "en": "Cappelletti in a creamy sauce of cream, ham, mushrooms and cheese."
+   },
+   "culturalContext": {
+    "pt": "O molho Caruso é uruguaio. Segundo a versão mais contada, foi criado em Montevidéu nos anos 1950 e batizado em homenagem ao tenor italiano Enrico Caruso. Os capeletis a la Caruso são um clássico dos almoços de domingo no país.",
+    "en": "Caruso sauce is Uruguayan. According to the most common account, it was created in Montevideo in the 1950s and named in honour of the Italian tenor Enrico Caruso. Capeletis a la Caruso are a classic of Sunday lunch in the country."
+   },
+   "ingredients": [
+    {
+     "id": "champignon",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "presunto",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "parmigiano",
+     "unit": "G",
+     "qty": 60,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "capeletti",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure os cogumelos fatiados na manteiga.",
+     "en": "Brown the sliced mushrooms in the butter."
+    },
+    {
+     "pt": "Junte o presunto em tiras e refogue por 1 minuto.",
+     "en": "Add the ham strips and sauté for 1 minute."
+    },
+    {
+     "pt": "Adicione o creme de leite e o leite e cozinhe em fogo baixo por 5 minutos, até engrossar. Junte o queijo, a noz-moscada e sal.",
+     "en": "Add the cream and milk and simmer for 5 minutes, until thick. Add the cheese, nutmeg and salt."
+    },
+    {
+     "pt": "Cozinhe o capeletti em água com sal, escorra e misture ao molho. Sirva com mais queijo.",
+     "en": "Cook the cappelletti in salted water, drain and toss with the sauce. Serve with more cheese."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não deixe o creme ferver forte depois de juntar o queijo.",
+     "en": "Don't let the cream boil hard once the cheese is in."
+    },
+    {
+     "pt": "Misture a massa no molho na própria panela.",
+     "en": "Toss the pasta in the sauce in the pan."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Caruso sauce (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Caruso%20sauce",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Montevidéu",
+    "en": "Montevideo"
+   }
+  },
+  {
+   "id": "uy-chaja",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 60,
+   "cookMinutes": 90,
+   "difficulty": "HARD",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍰",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Chajá",
+    "en": "Chajá (Uruguayan meringue cake)"
+   },
+   "description": {
+    "pt": "Bolo de pão de ló com creme batido, pêssegos em calda e pedaços de suspiro crocante.",
+    "en": "Sponge cake with whipped cream, peaches in syrup and crunchy meringue pieces."
+   },
+   "culturalContext": {
+    "pt": "O chajá foi criado em 1927 por Orlando Castellano, confeiteiro da cidade de Paysandú. O nome é o de uma ave dos pampas, cujas penas leves lembrariam a textura do doce.",
+    "en": "Chajá was created in 1927 by Orlando Castellano, a pastry chef in the town of Paysandú. The name is that of a pampas bird, whose light feathers supposedly resemble the texture of the cake."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 7,
+     "note": {
+      "pt": "3 claras para o suspiro e 4 ovos inteiros para o pão de ló",
+      "en": "3 whites for the meringue and 4 whole eggs for the sponge"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "pessego-em-calda",
+     "unit": "G",
+     "qty": 450,
+     "note": {
+      "pt": "com a calda",
+      "en": "with the syrup"
+     }
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "bem gelado",
+      "en": "well chilled"
+     }
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 50
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Asse o suspiro: bata as claras com 150 g de açúcar até ficar firme, faça montinhos e asse a 100 °C por 1 hora e 30 minutos.",
+     "en": "Bake the meringue: whisk the whites with 150 g of sugar until stiff, spoon into mounds and bake at 100 °C for 1 hour 30 minutes."
+    },
+    {
+     "pt": "Para o pão de ló, bata os ovos com 150 g de açúcar até triplicar de volume e incorpore a farinha peneirada. Asse numa forma de 24 cm a 180 °C por 30 minutos.",
+     "en": "For the sponge, whisk the eggs with 150 g of sugar until tripled in volume and fold in the sifted flour. Bake in a 24 cm pan at 180 °C for 30 minutes."
+    },
+    {
+     "pt": "Corte o pão de ló em duas camadas e umedeça com a calda dos pêssegos.",
+     "en": "Cut the sponge into two layers and moisten with the peach syrup."
+    },
+    {
+     "pt": "Bata o creme de leite com o açúcar de confeiteiro. Recheie com creme, pêssegos picados e suspiro quebrado.",
+     "en": "Whip the cream with the icing sugar. Fill with cream, chopped peaches and broken meringue."
+    },
+    {
+     "pt": "Cubra com creme e com bastante suspiro quebrado por cima e nas laterais.",
+     "en": "Cover with cream and plenty of broken meringue on top and sides."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Asse o suspiro bem seco: ele precisa ficar crocante.",
+     "en": "Bake the meringue very dry: it needs to be crisp."
+    },
+    {
+     "pt": "Monte poucas horas antes de servir, para o suspiro não amolecer.",
+     "en": "Assemble a few hours before serving so the meringue doesn't soften."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chajá (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Chaj%C3%A1",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Paysandú",
+    "en": "Paysandú"
+   }
+  },
+  {
+   "id": "uy-tortas-fritas",
+   "category": "comidas-de-rua",
+   "servings": 10,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫓",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Tortas fritas",
+    "en": "Tortas fritas (Uruguayan fried dough)"
+   },
+   "description": {
+    "pt": "Discos de massa simples fritos, comidos com açúcar ou puros nos dias de chuva com mate.",
+    "en": "Simple fried dough discs, eaten with sugar or plain on rainy days with mate."
+   },
+   "culturalContext": {
+    "pt": "No Uruguai e na Argentina há o costume de fazer tortas fritas nos dias de chuva, servidas com mate. A massa leva poucos ingredientes e pode ser comida com açúcar, doce de leite ou sal.",
+    "en": "In Uruguay and Argentina there is a custom of making tortas fritas on rainy days, served with mate. The dough has few ingredients and can be eaten with sugar, dulce de leche or salt."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 60,
+     "note": {
+      "pt": "ou banha",
+      "en": "or lard"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 250,
+     "note": {
+      "pt": "morna",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 750,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 50,
+     "note": {
+      "pt": "para polvilhar",
+      "en": "for dusting"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha, o sal e o fermento. Junte a manteiga derretida e a água morna e sove até ficar macia.",
+     "en": "Mix the flour, salt and baking powder. Add the melted butter and warm water and knead until soft."
+    },
+    {
+     "pt": "Descanse por 15 minutos e divida em 10 bolinhas.",
+     "en": "Rest for 15 minutes and divide into 10 balls."
+    },
+    {
+     "pt": "Abra cada bolinha em discos de 5 mm e faça um furo no centro.",
+     "en": "Roll each ball into 5 mm discs and poke a hole in the centre."
+    },
+    {
+     "pt": "Frite em óleo quente até dourarem dos dois lados.",
+     "en": "Fry in hot oil until golden on both sides."
+    },
+    {
+     "pt": "Escorra e sirva quentes, polvilhadas com açúcar ou puras.",
+     "en": "Drain and serve hot, dusted with sugar or plain."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Faça um furo no centro de cada disco para não estufar.",
+     "en": "Poke a hole in the centre of each disc so it doesn't puff up."
+    },
+    {
+     "pt": "Frite em óleo bem quente, uma ou duas de cada vez.",
+     "en": "Fry in very hot oil, one or two at a time."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Torta frita (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Torta%20frita",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-faina",
+   "category": "paes-e-salgados",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫓",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Fainá",
+    "en": "Fainá (chickpea flatbread)"
+   },
+   "description": {
+    "pt": "Panqueca fina e assada de farinha de grão-de-bico com azeite, comida sobre a pizza.",
+    "en": "Thin baked pancake of chickpea flour with olive oil, eaten on top of pizza."
+   },
+   "culturalContext": {
+    "pt": "A fainá chegou ao Uruguai e à Argentina com imigrantes da Ligúria, na Itália, onde se chama farinata. Em Montevidéu é tradição comer uma fatia de fainá em cima da fatia de pizza, a pizza a caballo.",
+    "en": "Fainá came to Uruguay and Argentina with immigrants from Liguria in Italy, where it is called farinata. In Montevideo it is a tradition to eat a slice of fainá on top of a slice of pizza, pizza a caballo."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-grao-de-bico",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 750
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha de grão-de-bico com a água e o sal, sem empelotar. Descanse por 2 horas, tirando a espuma.",
+     "en": "Mix the chickpea flour with the water and salt without lumps. Rest for 2 hours, skimming off the foam."
+    },
+    {
+     "pt": "Aqueça a forma com o azeite no forno a 250 °C.",
+     "en": "Heat the pan with the olive oil in the oven at 250 °C."
+    },
+    {
+     "pt": "Despeje a massa na forma quente, numa camada fina.",
+     "en": "Pour the batter into the hot pan in a thin layer."
+    },
+    {
+     "pt": "Asse por 15 a 20 minutos, até dourar por cima.",
+     "en": "Bake for 15 to 20 minutes, until golden on top."
+    },
+    {
+     "pt": "Polvilhe pimenta-do-reino e sirva em fatias, sozinha ou sobre pizza.",
+     "en": "Sprinkle with black pepper and serve in slices, on its own or on pizza."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a massa descansar pelo menos 2 horas.",
+     "en": "Rest the batter for at least 2 hours."
+    },
+    {
+     "pt": "Use forma bem quente e azeite generoso.",
+     "en": "Use a very hot pan and plenty of olive oil."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Farinata (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Farinata",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Montevidéu",
+    "en": "Montevideo"
+   }
+  },
+  {
+   "id": "uy-garrapinada",
+   "category": "comidas-de-rua",
+   "servings": 6,
+   "prepMinutes": 5,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥜",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Garrapiñada",
+    "en": "Garrapiñada (caramelised peanuts)"
+   },
+   "description": {
+    "pt": "Amendoim caramelizado em calda de açúcar até ficar crocante, vendido em carrinhos nas ruas.",
+    "en": "Peanuts caramelised in sugar syrup until crunchy, sold from street carts."
+   },
+   "culturalContext": {
+    "pt": "A garrapiñada é vendida em cones de papel por carrinhos nas ruas e praças de Montevidéu e Buenos Aires, com o cheiro de caramelo no ar. Parecida com o amendoim doce brasileiro.",
+    "en": "Garrapiñada is sold in paper cones by carts on the streets and squares of Montevideo and Buenos Aires, with the smell of caramel in the air. It is similar to Brazilian sweet peanuts."
+   },
+   "ingredients": [
+    {
+     "id": "amendoim-torrado",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "cru ou levemente torrado, com pele",
+      "en": "raw or lightly roasted, skin on"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 3
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Leve o amendoim, o açúcar e a água ao fogo médio, mexendo.",
+     "en": "Put the peanuts, sugar and water over medium heat, stirring."
+    },
+    {
+     "pt": "Quando a água evaporar, o açúcar cristaliza e cobre os grãos com uma areia branca. Continue mexendo.",
+     "en": "When the water evaporates, the sugar crystallises and coats the nuts in a white sand. Keep stirring."
+    },
+    {
+     "pt": "O açúcar volta a derreter e caramelizar: mexa até os grãos ficarem brilhantes.",
+     "en": "The sugar melts again and caramelises: stir until the nuts are glossy."
+    },
+    {
+     "pt": "Junte a baunilha, espalhe sobre papel untado e separe os grãos. Deixe esfriar.",
+     "en": "Add the vanilla, spread on greased paper and separate the nuts. Let cool."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa sem parar quando o açúcar começar a cristalizar.",
+     "en": "Stir constantly when the sugar begins to crystallise."
+    },
+    {
+     "pt": "Espalhe sobre papel untado para soltar os grãos.",
+     "en": "Spread on greased paper to separate the nuts."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Praline (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Praline",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-polenta-con-tuco",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍝",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Polenta con tuco",
+    "en": "Polenta con tuco (polenta with meat sauce)"
+   },
+   "description": {
+    "pt": "Polenta cremosa de fubá com manteiga e queijo, coberta com tuco, o molho de tomate com carne.",
+    "en": "Creamy cornmeal polenta with butter and cheese, topped with tuco, tomato and meat sauce."
+   },
+   "culturalContext": {
+    "pt": "A polenta com tuco é herança dos imigrantes italianos no Uruguai e na Argentina, comida de inverno e de domingo. Tuco é o nome rio-platense para o molho de tomate cozido devagar com carne.",
+    "en": "Polenta with tuco is a legacy of Italian immigrants in Uruguay and Argentina, winter and Sunday food. Tuco is the River Plate name for tomato sauce slowly cooked with meat."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "vinho-tinto-seco",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "fuba",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "parmigiano",
+     "unit": "G",
+     "qty": 80,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola, a cenoura e o alho no azeite, junte a carne e doure.",
+     "en": "Sauté the onion, carrot and garlic in the olive oil, add the meat and brown."
+    },
+    {
+     "pt": "Adicione o tomate pelado, o extrato, o louro, o orégano e o vinho e cozinhe em fogo baixo por 45 minutos.",
+     "en": "Add the tinned tomatoes, tomato paste, bay leaf, oregano and wine and simmer for 45 minutes."
+    },
+    {
+     "pt": "Ferva a água com o sal, junte o fubá em chuva e cozinhe por 20 minutos, mexendo.",
+     "en": "Boil the water with the salt, add the cornmeal in a stream and cook for 20 minutes, stirring."
+    },
+    {
+     "pt": "Junte a manteiga e metade do queijo à polenta.",
+     "en": "Stir the butter and half the cheese into the polenta."
+    },
+    {
+     "pt": "Sirva a polenta coberta com o tuco e o restante do queijo.",
+     "en": "Serve the polenta topped with the tuco and the remaining cheese."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o tuco devagar para ficar encorpado.",
+     "en": "Cook the tuco slowly so it is full-bodied."
+    },
+    {
+     "pt": "Mexa a polenta sempre para não empelotar.",
+     "en": "Stir the polenta constantly so it doesn't lump."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Polenta (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Polenta",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-pasta-frola",
+   "category": "sobremesas",
+   "servings": 10,
+   "prepMinutes": 25,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥧",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Pasta frola",
+    "en": "Pasta frola (quince lattice tart)"
+   },
+   "description": {
+    "pt": "Torta de massa amanteigada recheada com doce de marmelo e coberta com tiras em treliça.",
+    "en": "Buttery tart filled with quince paste and topped with lattice strips."
+   },
+   "culturalContext": {
+    "pt": "A pasta frola é um doce de lanche no Uruguai, na Argentina e no Paraguai, levado por imigrantes italianos. O recheio clássico é o dulce de membrillo, doce de marmelo.",
+    "en": "Pasta frola is a teatime sweet in Uruguay, Argentina and Paraguay, brought by Italian immigrants. The classic filling is dulce de membrillo, quince paste."
+   },
+   "ingredients": [
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "2 na massa e 1 para pincelar",
+      "en": "2 in the dough and 1 for brushing"
+     }
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "raspas",
+      "en": "zest"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 350
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "doce-de-marmelo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 50,
+     "note": {
+      "pt": "quente",
+      "en": "hot"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a manteiga com o açúcar, junte os ovos, as raspas de limão, a farinha e o fermento.",
+     "en": "Beat the butter with the sugar, add the eggs, lemon zest, flour and baking powder."
+    },
+    {
+     "pt": "Forre uma forma de 24 cm com dois terços da massa.",
+     "en": "Line a 24 cm tin with two-thirds of the dough."
+    },
+    {
+     "pt": "Amasse o doce de marmelo com a água quente e espalhe.",
+     "en": "Mash the quince paste with the hot water and spread it."
+    },
+    {
+     "pt": "Faça tiras com o restante da massa e monte a treliça.",
+     "en": "Cut strips from the rest of the dough and make the lattice."
+    },
+    {
+     "pt": "Pincele ovo e asse a 180 °C por 35 a 40 minutos.",
+     "en": "Brush with egg and bake at 180 °C for 35 to 40 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Amoleça o doce de marmelo com um pouco de água quente.",
+     "en": "Soften the quince paste with a little hot water."
+    },
+    {
+     "pt": "A treliça deve ficar bem fina.",
+     "en": "The lattice should be very thin."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pasta frola (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pasta%20frola",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-guiso-de-lentejas",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 45,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Guiso de lentejas",
+    "en": "Guiso de lentejas (Uruguayan lentil stew)"
+   },
+   "description": {
+    "pt": "Ensopado de lentilha com linguiça, bacon, batata, abóbora e pimentão.",
+    "en": "Lentil stew with sausage, bacon, potato, pumpkin and bell pepper."
+   },
+   "culturalContext": {
+    "pt": "O guiso de lentejas é comida de inverno no Uruguai, muito comum nas casas e nos restaurantes de bairro. Leva o que houver de carne curada e legumes.",
+    "en": "Guiso de lentejas is winter food in Uruguay, very common in homes and neighbourhood restaurants. It uses whatever cured meat and vegetables are at hand."
+   },
+   "ingredients": [
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "linguica-calabresa",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "lentilha",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure o bacon e a linguiça em rodelas no azeite.",
+     "en": "Brown the bacon and sliced sausage in the olive oil."
+    },
+    {
+     "pt": "Junte a cebola, o pimentão, a cenoura e o alho e refogue.",
+     "en": "Add the onion, pepper, carrot and garlic and sauté."
+    },
+    {
+     "pt": "Adicione o tomate, a páprica, o louro, a lentilha e a água e cozinhe por 20 minutos.",
+     "en": "Add the tomato, paprika, bay leaf, lentils and water and cook for 20 minutes."
+    },
+    {
+     "pt": "Junte a batata e a abóbora em cubos e cozinhe por mais 20 minutos.",
+     "en": "Add the cubed potato and pumpkin and cook 20 more minutes."
+    },
+    {
+     "pt": "Acerte o sal e sirva com salsinha.",
+     "en": "Season with salt and serve with parsley."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Doure bem a linguiça e o bacon para dar sabor ao caldo.",
+     "en": "Brown the sausage and bacon well to flavour the broth."
+    },
+    {
+     "pt": "Fica mais saboroso no dia seguinte.",
+     "en": "It tastes better the next day."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Lentil soup (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Lentil%20soup",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-puchero",
+   "category": "sopas",
+   "servings": 8,
+   "prepMinutes": 30,
+   "cookMinutes": 150,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Puchero",
+    "en": "Puchero (Uruguayan boiled dinner)"
+   },
+   "description": {
+    "pt": "Cozido de carnes com linguiça, legumes e grão-de-bico, servido com o caldo à parte.",
+    "en": "Stew of meats with sausage, vegetables and chickpeas, served with the broth separately."
+   },
+   "culturalContext": {
+    "pt": "O puchero é o cozido de inverno do Uruguai e da Argentina, herança do cocido espanhol. O caldo é servido primeiro, muitas vezes com arroz ou aletria, e depois as carnes e legumes.",
+    "en": "Puchero is the winter stew of Uruguay and Argentina, inherited from Spanish cocido. The broth is served first, often with rice or vermicelli, then the meats and vegetables."
+   },
+   "ingredients": [
+    {
+     "id": "lagarto-bovino",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "ou músculo",
+      "en": "or shank"
+     }
+    },
+    {
+     "id": "osso-bovino",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 4000
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "grao-de-bico-cozido",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "linguica-calabresa",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "espiga-de-milho",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "batata-doce",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "aletria",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a carne e o osso em água com a cebola e o louro por 1 hora e 30 minutos, tirando a espuma.",
+     "en": "Simmer the beef and bone in water with the onion and bay leaf for 1 hour 30 minutes, skimming."
+    },
+    {
+     "pt": "Junte o grão-de-bico, a linguiça, a cenoura e o milho e cozinhe por 30 minutos.",
+     "en": "Add the chickpeas, sausage, carrot and corn and cook for 30 minutes."
+    },
+    {
+     "pt": "Adicione a batata, a batata-doce, a abóbora e o repolho e cozinhe por mais 25 minutos.",
+     "en": "Add the potato, sweet potato, pumpkin and cabbage and cook 25 more minutes."
+    },
+    {
+     "pt": "Coe parte do caldo e cozinhe a aletria nele.",
+     "en": "Strain part of the broth and cook the vermicelli in it."
+    },
+    {
+     "pt": "Sirva a sopa e depois as carnes e legumes, com azeite e mostarda.",
+     "en": "Serve the soup and then the meats and vegetables, with olive oil and mustard."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte os legumes por tempo de cozimento.",
+     "en": "Add the vegetables in order of cooking time."
+    },
+    {
+     "pt": "Sirva com azeite, sal e mostarda à mesa.",
+     "en": "Serve with olive oil, salt and mustard at the table."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Puchero (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Puchero",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-tarta-de-zapallitos",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 25,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥧",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Tarta de zapallitos",
+    "en": "Tarta de zapallitos (zucchini tart)"
+   },
+   "description": {
+    "pt": "Torta salgada de massa fina recheada com abobrinha, cebola, queijo e ovos.",
+    "en": "Savoury tart of thin pastry filled with zucchini, onion, cheese and eggs."
+   },
+   "culturalContext": {
+    "pt": "As tartas são comida do dia a dia no Uruguai e na Argentina, vendidas em padarias e feitas em casa. A de zapallitos, abobrinha, é das mais comuns.",
+    "en": "Tartas are everyday food in Uruguay and Argentina, sold in bakeries and made at home. The zapallitos (zucchini) one is among the most common."
+   },
+   "ingredients": [
+    {
+     "id": "massa-folhada",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "abobrinha",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "3 no recheio e 1 para pincelar",
+      "en": "3 in the filling and 1 for brushing"
+     }
+    },
+    {
+     "id": "queijo-mussarela",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "parmigiano",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Forre uma forma de 24 cm com metade da massa folhada.",
+     "en": "Line a 24 cm tin with half the puff pastry."
+    },
+    {
+     "pt": "Refogue a cebola na manteiga, junte a abobrinha ralada e cozinhe até secar.",
+     "en": "Sauté the onion in the butter, add the grated zucchini and cook until dry."
+    },
+    {
+     "pt": "Misture com os ovos, o queijo, a noz-moscada e o sal.",
+     "en": "Mix with the eggs, cheese, nutmeg and salt."
+    },
+    {
+     "pt": "Despeje na massa e cubra com o restante, fechando as bordas.",
+     "en": "Pour into the pastry and cover with the rest, sealing the edges."
+    },
+    {
+     "pt": "Pincele ovo e asse a 190 °C por 35 a 40 minutos.",
+     "en": "Brush with egg and bake at 190 °C for 35 to 40 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Refogue a abobrinha até secar bem.",
+     "en": "Cook the zucchini until quite dry."
+    },
+    {
+     "pt": "Deixe descansar 10 minutos antes de cortar.",
+     "en": "Rest 10 minutes before cutting."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Uruguayan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Uruguayan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-ensalada-rusa",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥗",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Ensalada rusa",
+    "en": "Ensalada rusa (Uruguayan potato salad)"
+   },
+   "description": {
+    "pt": "Salada de batata, cenoura, ervilha e ovo cozidos em cubinhos, envolvidos em maionese.",
+    "en": "Salad of diced boiled potato, carrot, peas and egg, bound in mayonnaise."
+   },
+   "culturalContext": {
+    "pt": "A ensalada rusa, derivada da salada Olivier russa, é acompanhamento obrigatório de churrascos e festas no Uruguai e na Argentina, sobretudo no Natal.",
+    "en": "Ensalada rusa, derived from the Russian Olivier salad, is an essential side at barbecues and parties in Uruguay and Argentina, especially at Christmas."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 700
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "ervilha",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "maionese",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a batata e a cenoura em cubinhos até ficarem macias, mas firmes.",
+     "en": "Boil the diced potato and carrot until tender but firm."
+    },
+    {
+     "pt": "Cozinhe a ervilha por 3 minutos.",
+     "en": "Cook the peas for 3 minutes."
+    },
+    {
+     "pt": "Cozinhe os ovos e pique.",
+     "en": "Boil the eggs and chop."
+    },
+    {
+     "pt": "Misture tudo frio com a maionese, o suco de limão e o sal.",
+     "en": "Mix everything cold with the mayonnaise, lemon juice and salt."
+    },
+    {
+     "pt": "Sirva gelada.",
+     "en": "Serve chilled."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe os legumes al dente para não desmancharem.",
+     "en": "Cook the vegetables al dente so they don't fall apart."
+    },
+    {
+     "pt": "Misture a maionese com os legumes já frios.",
+     "en": "Mix the mayonnaise with the vegetables once cold."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Olivier salad (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Olivier%20salad",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-bunuelos-de-acelga",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥬",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Buñuelos de acelga",
+    "en": "Buñuelos de acelga (Uruguayan chard fritters)"
+   },
+   "description": {
+    "pt": "Bolinhos fritos de acelga picada numa massa leve de ovo, farinha e queijo.",
+    "en": "Fried fritters of chopped chard in a light batter of egg, flour and cheese."
+   },
+   "culturalContext": {
+    "pt": "Os buñuelos de acelga são comida caseira no Uruguai e na Argentina, servidos como acompanhamento ou lanche, às vezes com algas em versões costeiras.",
+    "en": "Chard buñuelos are home food in Uruguay and Argentina, served as a side or snack, sometimes with seaweed in coastal versions."
+   },
+   "ingredients": [
+    {
+     "id": "acelga",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "parmigiano",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "dente",
+      "en": "clove"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a acelga picada por 3 minutos, escorra e esprema.",
+     "en": "Cook the chopped chard for 3 minutes, drain and squeeze."
+    },
+    {
+     "pt": "Misture com os ovos, a farinha, o fermento, o queijo, o alho e o sal.",
+     "en": "Mix with the eggs, flour, baking powder, cheese, garlic and salt."
+    },
+    {
+     "pt": "Frite colheradas em óleo quente até dourar.",
+     "en": "Fry spoonfuls in hot oil until golden."
+    },
+    {
+     "pt": "Escorra em papel.",
+     "en": "Drain on paper."
+    },
+    {
+     "pt": "Sirva com limão.",
+     "en": "Serve with lemon."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Escorra bem a acelga cozida.",
+     "en": "Drain the cooked chard well."
+    },
+    {
+     "pt": "Frite colheradas em óleo quente.",
+     "en": "Fry spoonfuls in hot oil."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Uruguayan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Uruguayan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-ravioles-con-tuco",
+   "category": "massas",
+   "servings": 6,
+   "prepMinutes": 60,
+   "cookMinutes": 60,
+   "difficulty": "HARD",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍝",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Ravioles con tuco",
+    "en": "Ravioles con tuco (Uruguayan ravioli with meat sauce)"
+   },
+   "description": {
+    "pt": "Ravióli caseiro de ricota e espinafre servido com tuco, o molho de tomate com carne do Rio da Prata.",
+    "en": "Homemade ricotta and spinach ravioli served with tuco, the River Plate tomato and meat sauce."
+   },
+   "culturalContext": {
+    "pt": "Os ravioles con tuco são o almoço de domingo de muitas famílias uruguaias, herança da imigração italiana. Tuco é o nome do molho de tomate cozido longamente com carne.",
+    "en": "Ravioles con tuco are the Sunday lunch of many Uruguayan families, a legacy of Italian immigration. Tuco is the name for tomato sauce slowly cooked with meat."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "twarog-ou-ricota",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "espinafre",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "parmigiano",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola, o pimentão e a cenoura, junte a carne e doure. Adicione o tomate, o louro e o orégano e cozinhe por 45 minutos.",
+     "en": "Sauté the onion, pepper and carrot, add the meat and brown. Add the tomato, bay leaf and oregano and cook for 45 minutes."
+    },
+    {
+     "pt": "Faça a massa com a farinha, os ovos e o sal e descanse por 30 minutos.",
+     "en": "Make the dough with the flour, eggs and salt and rest for 30 minutes."
+    },
+    {
+     "pt": "Misture a ricota com o espinafre cozido e espremido, o queijo e a noz-moscada.",
+     "en": "Mix the ricotta with the cooked, squeezed spinach, cheese and nutmeg."
+    },
+    {
+     "pt": "Abra a massa, recheie e corte os ravióli.",
+     "en": "Roll out the dough, fill and cut the ravioli."
+    },
+    {
+     "pt": "Cozinhe em água salgada por 4 minutos e sirva com o tuco e queijo.",
+     "en": "Cook in salted water for 4 minutes and serve with the tuco and cheese."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o tuco em fogo baixo por pelo menos 45 minutos.",
+     "en": "Cook the tuco over low heat for at least 45 minutes."
+    },
+    {
+     "pt": "Feche bem os ravióli.",
+     "en": "Seal the ravioli well."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ravioli (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ravioli",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-sandwich-olimpico",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥪",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Sándwich olímpico",
+    "en": "Sándwich olímpico (Uruguayan layered sandwich)"
+   },
+   "description": {
+    "pt": "Sanduíche de várias camadas de pão de forma com presunto, queijo, ovo, alface, tomate e maionese.",
+    "en": "Multi-layer sandwich of white bread with ham, cheese, egg, lettuce, tomato and mayonnaise."
+   },
+   "culturalContext": {
+    "pt": "O sándwich olímpico é um clássico das confeitarias e bares uruguaios, servido em triângulos altos. Segundo a história mais contada, o nome vem das vitórias olímpicas do futebol uruguaio nos anos 1920.",
+    "en": "The sándwich olímpico is a classic of Uruguayan cafés and bars, served in tall triangles. According to the most common story, the name comes from Uruguay's Olympic football victories in the 1920s."
+   },
+   "ingredients": [
+    {
+     "id": "pao-de-forma-inteiro",
+     "unit": "UNIT",
+     "qty": 16,
+     "note": {
+      "pt": "fatias sem casca",
+      "en": "crustless slices"
+     }
+    },
+    {
+     "id": "maionese",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "presunto",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "queijo-edam",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "cozidos",
+      "en": "hard-boiled"
+     }
+    },
+    {
+     "id": "alface",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Passe maionese nas fatias de pão.",
+     "en": "Spread mayonnaise on the bread slices."
+    },
+    {
+     "pt": "Monte camadas: presunto e queijo, depois ovo cozido fatiado, depois alface e tomate.",
+     "en": "Build layers: ham and cheese, then sliced boiled egg, then lettuce and tomato."
+    },
+    {
+     "pt": "Feche com pão e repita para formar 3 andares.",
+     "en": "Close with bread and repeat to form 3 tiers."
+    },
+    {
+     "pt": "Prenda com palitos.",
+     "en": "Secure with toothpicks."
+    },
+    {
+     "pt": "Corte em triângulos e sirva.",
+     "en": "Cut into triangles and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte o pão sem casca.",
+     "en": "Use crustless bread."
+    },
+    {
+     "pt": "Prenda com palitos para não desmontar.",
+     "en": "Secure with toothpicks so it doesn't fall apart."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Uruguayan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Uruguayan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-guiso-de-arroz",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Guiso de arroz",
+    "en": "Guiso de arroz (Uruguayan rice stew)"
+   },
+   "description": {
+    "pt": "Arroz cozido com carne em cubos, linguiça, cenoura, abóbora, pimentão, tomate e caldo, até ficar úmido.",
+    "en": "Rice cooked with cubed beef, sausage, carrot, pumpkin, pepper, tomato and stock, until moist."
+   },
+   "culturalContext": {
+    "pt": "O guiso de arroz é comida de casa e de inverno no Uruguai, feito com o que houver na despensa. É servido úmido, entre ensopado e risoto, com queijo ralado.",
+    "en": "Guiso de arroz is home and winter food in Uruguay, made with whatever is in the pantry. It's served moist, between stew and risotto, with grated cheese."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "linguica-calabresa",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "parmigiano",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a carne em cubos e a linguiça em rodelas no óleo.",
+     "en": "Brown the cubed beef and sliced sausage in the oil."
+    },
+    {
+     "pt": "Junte a cebola, o pimentão, o alho e a cenoura e refogue.",
+     "en": "Add the onion, pepper, garlic and carrot and sauté."
+    },
+    {
+     "pt": "Adicione o tomate, a abóbora em cubos, o louro, a páprica e o caldo e cozinhe por 15 minutos.",
+     "en": "Add the tomato, cubed pumpkin, bay leaf, paprika and stock and cook for 15 minutes."
+    },
+    {
+     "pt": "Junte o arroz e cozinhe por 18 minutos, mexendo de vez em quando.",
+     "en": "Add the rice and cook for 18 minutes, stirring now and then."
+    },
+    {
+     "pt": "Sirva úmido com queijo ralado.",
+     "en": "Serve moist with grated cheese."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o guiso úmido, sem secar.",
+     "en": "Keep the stew moist, don't let it dry out."
+    },
+    {
+     "pt": "Sirva com queijo ralado.",
+     "en": "Serve with grated cheese."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Uruguayan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Uruguayan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-revuelto-de-zapallitos",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥒",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Revuelto de zapallitos",
+    "en": "Revuelto de zapallitos (Uruguayan courgette scramble)"
+   },
+   "description": {
+    "pt": "Abobrinhas refogadas com cebola e alho, misturadas com ovos mexidos e queijo ralado.",
+    "en": "Courgettes sautéed with onion and garlic, mixed with scrambled eggs and grated cheese."
+   },
+   "culturalContext": {
+    "pt": "O revuelto de zapallitos é um prato caseiro rápido e barato do Uruguai e da Argentina, feito com as abobrinhas redondas (zapallitos) da horta, servido como jantar leve.",
+    "en": "Revuelto de zapallitos is a quick, cheap home dish of Uruguay and Argentina, made with the round garden courgettes (zapallitos), served as a light supper."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "abobrinha",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 5
+    },
+    {
+     "id": "parmigiano",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola e o alho no azeite.",
+     "en": "Sauté the onion and garlic in the olive oil."
+    },
+    {
+     "pt": "Junte a abobrinha em cubos, o sal e a pimenta e cozinhe até amaciar e secar.",
+     "en": "Add the cubed courgette, salt and pepper and cook until tender and dry."
+    },
+    {
+     "pt": "Bata os ovos com o queijo ralado.",
+     "en": "Beat the eggs with the grated cheese."
+    },
+    {
+     "pt": "Despeje sobre a abobrinha e mexa em fogo baixo até os ovos firmarem, ainda cremosos.",
+     "en": "Pour over the courgette and stir over low heat until the eggs set, still creamy."
+    },
+    {
+     "pt": "Sirva com salsinha e pão.",
+     "en": "Serve with parsley and bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a abobrinha soltar e secar a água antes dos ovos.",
+     "en": "Let the courgette release and dry its water before the eggs."
+    },
+    {
+     "pt": "Desligue o fogo com os ovos ainda cremosos.",
+     "en": "Turn off the heat while the eggs are still creamy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Uruguayan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Uruguayan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-milanesa-de-pollo",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Milanesa de pollo",
+    "en": "Milanesa de pollo (Uruguayan chicken milanesa)"
+   },
+   "description": {
+    "pt": "Filés de frango finos empanados com ovo, alho e salsinha e farinha de rosca, fritos, servidos com purê ou salada.",
+    "en": "Thin chicken fillets breaded with egg, garlic, parsley and breadcrumbs, fried, served with mash or salad."
+   },
+   "culturalContext": {
+    "pt": "A milanesa é um dos pratos mais comidos no Uruguai e na Argentina, herança dos imigrantes italianos. É servida com purê, batata frita ou salada, e vira recheio de sanduíche.",
+    "en": "Milanesa is one of the most eaten dishes in Uruguay and Argentina, a legacy of Italian immigrants. It's served with mash, fries or salad, and becomes a sandwich filling."
+   },
+   "ingredients": [
+    {
+     "id": "peito-de-frango",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Abra e bata os filés de frango até ficarem finos.",
+     "en": "Butterfly and pound the chicken fillets thin."
+    },
+    {
+     "pt": "Bata os ovos com o alho, a salsinha, o sal e a pimenta.",
+     "en": "Beat the eggs with the garlic, parsley, salt and pepper."
+    },
+    {
+     "pt": "Passe os filés no ovo e na farinha de rosca, apertando.",
+     "en": "Dip the fillets in the egg and breadcrumbs, pressing."
+    },
+    {
+     "pt": "Frite em óleo quente por 3 minutos de cada lado.",
+     "en": "Fry in hot oil for 3 minutes per side."
+    },
+    {
+     "pt": "Sirva com limão e purê de batata.",
+     "en": "Serve with lemon and mashed potato."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata bem os filés para ficarem finos.",
+     "en": "Pound the fillets thin."
+    },
+    {
+     "pt": "Tempere o ovo com alho e salsinha.",
+     "en": "Season the egg with garlic and parsley."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Milanesa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Milanesa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-tortilla-de-papas",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥔",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Tortilla de papas uruguaya",
+    "en": "Tortilla de papas uruguaya (Uruguayan potato omelette)"
+   },
+   "description": {
+    "pt": "Omelete grossa de batata e cebola fritas com ovos, dourada dos dois lados, às vezes com queijo.",
+    "en": "Thick omelette of fried potato and onion with eggs, browned on both sides, sometimes with cheese."
+   },
+   "culturalContext": {
+    "pt": "A tortilla de papas chegou ao Uruguai com os imigrantes espanhóis e é comida de casa e de bar, servida quente ou fria, inteira ou em fatias no pão.",
+    "en": "Tortilla de papas came to Uruguay with Spanish immigrants and is home and bar food, served hot or cold, whole or in slices in bread."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "queijo-mussarela",
+     "unit": "G",
+     "qty": 80,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte a batata em cubos finos e a cebola em tiras.",
+     "en": "Cut the potato into thin cubes and the onion into strips."
+    },
+    {
+     "pt": "Frite no óleo em fogo médio por 15 minutos, até amaciar. Escorra.",
+     "en": "Fry in the oil over medium heat for 15 minutes, until soft. Drain."
+    },
+    {
+     "pt": "Bata os ovos com o sal e junte a batata, a cebola e o queijo.",
+     "en": "Beat the eggs with the salt and add the potato, onion and cheese."
+    },
+    {
+     "pt": "Despeje numa frigideira untada e cozinhe em fogo baixo por 6 minutos.",
+     "en": "Pour into an oiled pan and cook over low heat for 6 minutes."
+    },
+    {
+     "pt": "Vire com um prato e doure o outro lado por 4 minutos.",
+     "en": "Flip with a plate and brown the other side for 4 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Frite a batata em fogo médio para cozinhar sem dourar demais.",
+     "en": "Fry the potato over medium heat so it cooks without over-browning."
+    },
+    {
+     "pt": "Vire com ajuda de um prato.",
+     "en": "Flip with the help of a plate."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Spanish omelette (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Spanish%20omelette",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-croquetas-de-arroz",
+   "category": "entradas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Croquetas de arroz",
+    "en": "Croquetas de arroz (Uruguayan rice croquettes)"
+   },
+   "description": {
+    "pt": "Bolinhos de arroz cozido com queijo ralado, ovo e salsinha, empanados e fritos.",
+    "en": "Croquettes of cooked rice with grated cheese, egg and parsley, breaded and fried."
+   },
+   "culturalContext": {
+    "pt": "As croquetas de arroz são feitas no Uruguai e na Argentina para aproveitar o arroz da véspera. São servidas como entrada, acompanhamento ou merenda.",
+    "en": "Croquetas de arroz are made in Uruguay and Argentina to use up yesterday's rice. They're served as a starter, side or snack."
+   },
+   "ingredients": [
+    {
+     "id": "arroz-cozido",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "parmigiano",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o arroz frio com o queijo ralado, o ovo, a salsinha, a noz-moscada e o sal.",
+     "en": "Mix the cold rice with the grated cheese, egg, parsley, nutmeg and salt."
+    },
+    {
+     "pt": "Modele croquetes com as mãos molhadas.",
+     "en": "Shape croquettes with wet hands."
+    },
+    {
+     "pt": "Passe na farinha de rosca.",
+     "en": "Roll in breadcrumbs."
+    },
+    {
+     "pt": "Gele por 20 minutos.",
+     "en": "Chill for 20 minutes."
+    },
+    {
+     "pt": "Frite em óleo quente até dourar e escorra.",
+     "en": "Fry in hot oil until golden and drain."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use arroz bem cozido e frio.",
+     "en": "Use well-cooked, cold rice."
+    },
+    {
+     "pt": "Gele antes de fritar para firmar.",
+     "en": "Chill before frying so they firm up."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Croquette (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Croquette",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-albondigas-con-pure",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 25,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧆",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Albóndigas con puré",
+    "en": "Albóndigas con puré (Uruguayan meatballs with mash)"
+   },
+   "description": {
+    "pt": "Almôndegas de carne moída com pão, ovo e salsinha cozidas em molho de tomate, servidas sobre purê de batata.",
+    "en": "Meatballs of ground beef with bread, egg and parsley cooked in tomato sauce, served over mashed potato."
+   },
+   "culturalContext": {
+    "pt": "As albóndigas con puré são comida caseira uruguaia e do Rio da Prata, herança espanhola e italiana, muito comuns em almoços de semana.",
+    "en": "Albóndigas con puré are Uruguayan and River Plate home cooking, a Spanish and Italian legacy, very common at weekday lunches."
+   },
+   "ingredients": [
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "pao-amanhecido",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 200,
+     "note": {
+      "pt": "50 ml para o pão e 150 ml para o purê",
+      "en": "50 ml for the bread and 150 ml for the mash"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a carne com o pão molhado no leite, o ovo, o alho, a salsinha, o sal e a noz-moscada.",
+     "en": "Mix the beef with the milk-soaked bread, egg, garlic, parsley, salt and nutmeg."
+    },
+    {
+     "pt": "Enrole as almôndegas e doure no óleo.",
+     "en": "Roll the meatballs and brown in the oil."
+    },
+    {
+     "pt": "Junte a cebola, o tomate pelado e a água e cozinhe por 25 minutos.",
+     "en": "Add the onion, peeled tomatoes and water and cook for 25 minutes."
+    },
+    {
+     "pt": "Cozinhe a batata, amasse com a manteiga e o leite quente.",
+     "en": "Boil the potato and mash with the butter and hot milk."
+    },
+    {
+     "pt": "Sirva as almôndegas e o molho sobre o purê.",
+     "en": "Serve the meatballs and sauce over the mash."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Molhe as mãos para enrolar.",
+     "en": "Wet your hands to roll."
+    },
+    {
+     "pt": "Purê com bastante manteiga e leite quente.",
+     "en": "Mash with plenty of butter and hot milk."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Uruguayan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Uruguayan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "uy-pizza-uruguaya",
+   "category": "paes-e-salgados",
+   "servings": 8,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍕",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Pizza uruguaia de pizzeria",
+    "en": "Uruguayan pizzeria pizza"
+   },
+   "description": {
+    "pt": "Pizza de massa alta assada em forma retangular, coberta só com molho de tomate e orégano, vendida em fatias com fainá.",
+    "en": "Thick pizza baked in a rectangular tin, topped only with tomato sauce and oregano, sold by the slice with fainá."
+   },
+   "culturalContext": {
+    "pt": "Nas pizzerias de Montevidéu, a pizza mais simples leva só molho, sem queijo, e é vendida por fatia. Comê-la com uma fatia de fainá por cima é costume local.",
+    "en": "In Montevideo pizzerias, the simplest pizza has only sauce, no cheese, and is sold by the slice. Eating it with a slice of fainá on top is a local custom."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 50,
+     "note": {
+      "pt": "30 ml na massa e 20 ml no molho",
+      "en": "30 ml in the dough and 20 ml in the sauce"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 3
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, o fermento, o sal, o azeite e a água e deixe crescer 1 hora.",
+     "en": "Make the dough with the flour, yeast, salt, olive oil and water and let rise for 1 hour."
+    },
+    {
+     "pt": "Abra numa forma retangular untada e deixe crescer mais 30 minutos.",
+     "en": "Press into a greased rectangular tin and let rise 30 more minutes."
+    },
+    {
+     "pt": "Cozinhe o tomate pelado com o alho, o azeite, o orégano e o sal até engrossar.",
+     "en": "Cook the peeled tomatoes with the garlic, olive oil, oregano and salt until thick."
+    },
+    {
+     "pt": "Espalhe o molho na massa.",
+     "en": "Spread the sauce over the dough."
+    },
+    {
+     "pt": "Asse a 230 °C por 20 a 25 minutos e corte em retângulos.",
+     "en": "Bake at 230 °C for 20 to 25 minutes and cut into rectangles."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a massa crescer na própria forma.",
+     "en": "Let the dough rise in the tin."
+    },
+    {
+     "pt": "Molho grosso e bem temperado.",
+     "en": "Thick, well-seasoned sauce."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Uruguayan cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Uruguayan%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Montevidéu",
+    "en": "Montevideo"
+   }
+  },
+  {
+   "id": "uy-mate",
+   "category": "bebidas",
+   "servings": 1,
+   "prepMinutes": 5,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧉",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Mate uruguaio",
+    "en": "Uruguayan mate"
+   },
+   "description": {
+    "pt": "Erva-mate moída sem talos, cevada numa cuia com água quente (não fervente) e bebida pela bomba, amarga.",
+    "en": "Finely ground yerba mate without stems, brewed in a gourd with hot (not boiling) water and drunk through a bombilla, bitter."
+   },
+   "culturalContext": {
+    "pt": "O mate é a bebida nacional do Uruguai, onde se bebe mais erva-mate por pessoa do que em qualquer outro país, segundo dados frequentemente citados. É comum ver gente andando com a garrafa térmica debaixo do braço.",
+    "en": "Mate is Uruguay's national drink, where more yerba mate is drunk per person than in any other country, according to often-cited figures. It's common to see people walking with a thermos under their arm."
+   },
+   "ingredients": [
+    {
+     "id": "erva-mate",
+     "unit": "G",
+     "qty": 50,
+     "note": {
+      "pt": "estilo uruguaio, sem talos",
+      "en": "Uruguayan style, without stems"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "a 75 °C",
+      "en": "at 75 °C"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Encha a cuia até dois terços com a erva.",
+     "en": "Fill the gourd two-thirds with yerba."
+    },
+    {
+     "pt": "Tampe com a mão, vire e sacuda para o pó ir para cima.",
+     "en": "Cover with your hand, turn over and shake so the dust rises."
+    },
+    {
+     "pt": "Incline a erva para um lado e molhe a parte baixa com água morna.",
+     "en": "Tilt the yerba to one side and wet the lower part with warm water."
+    },
+    {
+     "pt": "Coloque a bomba no lado molhado.",
+     "en": "Put the bombilla in the wet side."
+    },
+    {
+     "pt": "Sirva água quente aos poucos e beba, repetindo.",
+     "en": "Pour hot water a little at a time and drink, repeating."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Água a cerca de 70 a 80 °C, nunca fervendo.",
+     "en": "Water at about 70 to 80 °C, never boiling."
+    },
+    {
+     "pt": "Não mexa a bomba.",
+     "en": "Don't stir the bombilla."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Mate (drink) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Mate%20%28drink%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

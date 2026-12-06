@@ -1,0 +1,3242 @@
+{
+ "country": "CV",
+ "recipes": [
+  {
+   "id": "cv-cachupa",
+   "category": "pratos-principais",
+   "servings": 8,
+   "prepMinutes": 30,
+   "cookMinutes": 180,
+   "difficulty": "MEDIUM",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Cachupa",
+    "en": "Cachupa"
+   },
+   "description": {
+    "pt": "Cozido lento de milho, feijões, carnes e legumes, o prato nacional de Cabo Verde.",
+    "en": "Slow stew of corn, beans, meats and vegetables, Cape Verde's national dish."
+   },
+   "culturalContext": {
+    "pt": "A cachupa é o prato nacional de Cabo Verde. Há a cachupa pobre, só com milho, feijão e legumes, e a cachupa rica, com várias carnes e linguiça. Cozinha por horas, e a sobra do dia seguinte é frita na frigideira e servida no café da manhã com ovo, a cachupa refogada.",
+    "en": "Cachupa is Cape Verde's national dish. There is cachupa pobre, with only corn, beans and vegetables, and cachupa rica, with several meats and sausage. It cooks for hours, and the next day's leftovers are fried in a pan and served at breakfast with egg, as cachupa refogada."
+   },
+   "ingredients": [
+    {
+     "id": "milho-de-canjica",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "de molho por 12 horas",
+      "en": "soaked for 12 hours"
+     }
+    },
+    {
+     "id": "feijao-manteiga",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "seco, de molho",
+      "en": "dried, soaked"
+     }
+    },
+    {
+     "id": "feijao-carioca",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "de molho",
+      "en": "soaked"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3000
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "linguica-calabresa",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em rodelas",
+      "en": "sliced into rounds"
+     }
+    },
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "mandioca",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "batata-doce",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em cunhas",
+      "en": "in wedges"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o milho e os feijões na água com o louro por 1h30, em fogo baixo, até ficarem quase macios.",
+     "en": "Cook the corn and beans in the water with the bay leaves for 1 hour 30 minutes, over low heat, until almost tender."
+    },
+    {
+     "pt": "Doure o bacon, a linguiça e o acém numa frigideira, junte a cebola e o alho e refogue por 5 minutos.",
+     "en": "Brown the bacon, sausage and beef in a skillet, add the onion and garlic and sauté for 5 minutes."
+    },
+    {
+     "pt": "Junte as carnes à panela do milho e cozinhe por mais 40 minutos.",
+     "en": "Add the meats to the corn pot and cook for 40 more minutes."
+    },
+    {
+     "pt": "Acrescente a mandioca, a batata-doce, a abóbora e o repolho e cozinhe por 30 minutos, até tudo ficar macio e o caldo encorpar.",
+     "en": "Add the cassava, sweet potato, pumpkin and cabbage and cook for 30 minutes, until everything is tender and the broth thickens."
+    },
+    {
+     "pt": "Acerte o sal e sirva.",
+     "en": "Adjust the salt and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o milho e os feijões de molho de um dia para o outro.",
+     "en": "Soak the corn and beans overnight."
+    },
+    {
+     "pt": "Guarde a sobra: frita no dia seguinte com ovo, é tão tradicional quanto a cachupa do dia.",
+     "en": "Save the leftovers: fried the next day with egg, it's as traditional as the cachupa itself."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/cv-cachupa.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Cachupa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Cachupa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "cv-pastel-com-diabo-dentro",
+   "category": "comidas-de-rua",
+   "servings": 8,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Pastel com diabo dentro",
+    "en": "Pastel com diabo dentro"
+   },
+   "description": {
+    "pt": "Pastéis fritos de massa de batata-doce e milho, recheados com atum picante.",
+    "en": "Fried turnovers of sweet potato and corn dough, filled with spicy tuna."
+   },
+   "culturalContext": {
+    "pt": "O pastel com diabo dentro é um salgado típico de Cabo Verde, vendido em festas e barracas. A massa é feita com batata-doce e farinha de milho, e o recheio de atum com cebola, tomate e malagueta é o diabo que dá nome ao pastel, por ser picante.",
+    "en": "Pastel com diabo dentro, pastry with the devil inside, is a typical savory snack from Cape Verde, sold at parties and stalls. The dough is made with sweet potato and cornmeal, and the filling of tuna with onion, tomato and chili is the devil that names the pastry, because it is spicy."
+   },
+   "ingredients": [
+    {
+     "id": "batata-doce",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "fuba",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 6
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 830,
+     "note": {
+      "pt": "30 ml para o recheio, o resto para fritar",
+      "en": "30 ml for the filling, the rest for frying"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "atum-em-lata",
+     "unit": "G",
+     "qty": 240
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a batata-doce, amasse e misture com o fubá, a farinha de trigo e o sal até formar uma massa que não grude.",
+     "en": "Boil the sweet potato, mash it and mix with the cornmeal, wheat flour and salt into a dough that doesn't stick."
+    },
+    {
+     "pt": "Refogue a cebola e o alho no óleo, junte o tomate, a malagueta e o atum e cozinhe por 5 minutos. Esfrie.",
+     "en": "Sauté the onion and garlic in the oil, add the tomato, chili and tuna and cook for 5 minutes. Cool."
+    },
+    {
+     "pt": "Abra a massa fina e corte círculos de 10 cm.",
+     "en": "Roll the dough thin and cut 10 cm circles."
+    },
+    {
+     "pt": "Recheie, feche em meia-lua e aperte as bordas com um garfo.",
+     "en": "Fill, fold into half-moons and press the edges with a fork."
+    },
+    {
+     "pt": "Frite em óleo quente por 2 a 3 minutos de cada lado, até dourar.",
+     "en": "Fry in hot oil for 2 to 3 minutes per side, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Amasse a batata-doce ainda quente com a farinha.",
+     "en": "Mash the sweet potato while still hot with the flour."
+    },
+    {
+     "pt": "Feche bem as bordas com um garfo para não abrirem na fritura.",
+     "en": "Seal the edges well with a fork so they don't open while frying."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pastel com diabo dentro (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pastel%20com%20diabo%20dentro",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-caldo-de-peixe",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 25,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Caldo de peixe",
+    "en": "Caldo de peixe"
+   },
+   "description": {
+    "pt": "Caldo de peixe com batata, batata-doce, mandioca e banana-da-terra verde.",
+    "en": "Fish broth with potatoes, sweet potatoes, cassava and green plantain."
+   },
+   "culturalContext": {
+    "pt": "O caldo de peixe é um prato do dia a dia de Cabo Verde, país de ilhas onde o peixe fresco, como a garoupa e o atum, é base da alimentação. O peixe cozinha num caldo de tomate e cebola com tubérculos e banana-da-terra verde, e é servido com o próprio caldo, às vezes engrossado com farinha de mandioca.",
+    "en": "Caldo de peixe is an everyday dish in Cape Verde, an island nation where fresh fish such as grouper and tuna is a dietary staple. The fish cooks in a tomato and onion broth with root vegetables and green plantain, and is served with its own broth, sometimes thickened with cassava flour."
+   },
+   "ingredients": [
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "em postas, como garoupa",
+      "en": "in steaks, such as grouper"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picados",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 45
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "mandioca",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in chunks"
+     }
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in chunks"
+     }
+    },
+    {
+     "id": "batata-doce",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in chunks"
+     }
+    },
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "verde, em pedaços",
+      "en": "green, in pieces"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o peixe com o alho, o sal e o limão.",
+     "en": "Season the fish with the garlic, salt and lime."
+    },
+    {
+     "pt": "Refogue a cebola, o tomate e o pimentão no azeite com o louro.",
+     "en": "Sauté the onion, tomato and bell pepper in the olive oil with the bay leaf."
+    },
+    {
+     "pt": "Junte a água, a mandioca e cozinhe por 10 minutos. Acrescente a batata, a batata-doce e a banana e cozinhe por mais 15 minutos.",
+     "en": "Add the water and cassava and cook for 10 minutes. Add the potato, sweet potato and plantain and cook for 15 more minutes."
+    },
+    {
+     "pt": "Coloque as postas de peixe por cima e cozinhe por 10 minutos, sem mexer.",
+     "en": "Place the fish steaks on top and cook for 10 minutes, without stirring."
+    },
+    {
+     "pt": "Acerte o sal e sirva com salsinha.",
+     "en": "Adjust the salt and serve with parsley."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte o peixe só no fim, para não desmanchar.",
+     "en": "Add the fish only at the end, so it doesn't fall apart."
+    },
+    {
+     "pt": "Cozinhe primeiro os tubérculos mais duros, como a mandioca.",
+     "en": "Cook the hardest roots, like cassava, first."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Verdean cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Verdean%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-doce-de-papaia",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍈",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Doce de papaia com queijo",
+    "en": "Doce de papaia com queijo"
+   },
+   "description": {
+    "pt": "Doce de mamão cozido com açúcar, canela e cravo, servido com queijo fresco.",
+    "en": "Papaya preserve cooked with sugar, cinnamon and clove, served with fresh cheese."
+   },
+   "culturalContext": {
+    "pt": "O doce de papaia é uma sobremesa tradicional de Cabo Verde, em que o mamão cozinha lentamente com açúcar e especiarias até ficar escuro e brilhante. É servido com queijo fresco de cabra, uma combinação de doce e salgado parecida com a do romeu e julieta brasileiro.",
+    "en": "Doce de papaia is a traditional Cape Verdean dessert in which papaya cooks slowly with sugar and spices until dark and glossy. It is served with fresh goat cheese, a sweet-and-salty pairing similar to Brazil's guava paste with cheese."
+   },
+   "ingredients": [
+    {
+     "id": "mamao-papaia",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "firme",
+      "en": "firm"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só as raspas",
+      "en": "zest only"
+     }
+    },
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "de preferência de cabra",
+      "en": "preferably goat"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Descasque o mamão, retire as sementes e corte em cubos pequenos.",
+     "en": "Peel the papaya, remove the seeds and cut into small cubes."
+    },
+    {
+     "pt": "Coloque numa panela com o açúcar, a canela em pau, o cravo e as raspas de limão e deixe soltar o líquido por 30 minutos.",
+     "en": "Put in a pot with the sugar, cinnamon stick, cloves and lemon zest and let the juices release for 30 minutes."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo por 50 a 60 minutos, mexendo de vez em quando, até o doce escurecer e a calda engrossar.",
+     "en": "Cook over low heat for 50 to 60 minutes, stirring occasionally, until the preserve darkens and the syrup thickens."
+    },
+    {
+     "pt": "Retire a canela e o cravo e deixe esfriar.",
+     "en": "Remove the cinnamon and cloves and let cool."
+    },
+    {
+     "pt": "Sirva com fatias de queijo fresco.",
+     "en": "Serve with slices of fresh cheese."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use mamão firme, ainda não muito mole.",
+     "en": "Use firm papaya, not too soft."
+    },
+    {
+     "pt": "Mexa no fim, quando a calda começar a engrossar, para não queimar.",
+     "en": "Stir at the end, when the syrup starts to thicken, so it doesn't burn."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Verdean cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Verdean%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-xerem",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Xerém",
+    "en": "Xerém (Cape Verdean pounded corn)"
+   },
+   "description": {
+    "pt": "Milho pilado cozido com carne de porco, cebola e louro até ficar cremoso.",
+    "en": "Pounded corn cooked with pork, onion and bay leaf until creamy."
+   },
+   "culturalContext": {
+    "pt": "O xerém, milho pilado grosso, é uma das bases da cozinha cabo-verdiana, ao lado da cachupa. É servido em festas e em dias de celebração, muitas vezes com carne de porco ou peixe.",
+    "en": "Xerém, coarsely pounded corn, is one of the foundations of Cape Verdean cooking, alongside cachupa. It is served at parties and celebrations, often with pork or fish."
+   },
+   "ingredients": [
+    {
+     "id": "lombo-suino",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "ou paleta, em cubos",
+      "en": "or shoulder, cubed"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "paprica-doce",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "fuba",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "grosso, ou milho quebrado",
+      "en": "coarse, or cracked corn"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a carne em cubos no azeite com a cebola, o alho, o louro e a páprica.",
+     "en": "Brown the cubed pork in the olive oil with the onion, garlic, bay leaf and paprika."
+    },
+    {
+     "pt": "Junte a água e cozinhe por 30 minutos.",
+     "en": "Add the water and cook for 30 minutes."
+    },
+    {
+     "pt": "Adicione o fubá grosso em chuva, mexendo, e tempere com sal.",
+     "en": "Add the coarse cornmeal in a stream, stirring, and season with salt."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo por 25 minutos, mexendo com frequência, até ficar cremoso.",
+     "en": "Cook over low heat for 25 minutes, stirring often, until creamy."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa sempre no fim do cozimento para o xerém não grudar.",
+     "en": "Stir constantly near the end of cooking so the xerém doesn't stick."
+    },
+    {
+     "pt": "Use fubá grosso ou milho quebrado para lembrar o milho pilado.",
+     "en": "Use coarse cornmeal or cracked corn to stand in for pounded corn."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Verdean cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Verdean%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-canja-de-galinha",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Canja cabo-verdiana",
+    "en": "Cape Verdean chicken and rice soup (canja)"
+   },
+   "description": {
+    "pt": "Canja grossa de galinha e arroz com cebola, alho e louro, servida em festas e velórios.",
+    "en": "Thick chicken and rice soup with onion, garlic and bay leaf, served at celebrations and wakes."
+   },
+   "culturalContext": {
+    "pt": "Em Cabo Verde a canja de galinha é servida em ocasiões marcantes: depois de casamentos, batizados, na noite de fim de ano e nos velórios, para alimentar quem fica acordado. É mais grossa que a canja portuguesa.",
+    "en": "In Cape Verde chicken canja is served on important occasions: after weddings and baptisms, on New Year's Eve and at wakes, to feed those who stay up. It is thicker than Portuguese canja."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola e o alho no azeite, junte o frango e doure levemente.",
+     "en": "Sauté the onion and garlic in the olive oil, add the chicken and brown lightly."
+    },
+    {
+     "pt": "Adicione a água, o louro e sal e cozinhe por 40 minutos.",
+     "en": "Add the water, bay leaf and salt and cook for 40 minutes."
+    },
+    {
+     "pt": "Retire o frango, desfie e descarte os ossos.",
+     "en": "Remove the chicken, shred it and discard the bones."
+    },
+    {
+     "pt": "Junte o arroz ao caldo e cozinhe por 20 minutos, mexendo de vez em quando. Volte o frango desfiado e acerte o sal.",
+     "en": "Add the rice to the broth and cook for 20 minutes, stirring now and then. Return the shredded chicken and adjust the salt."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Desfie o frango e volte à panela para a canja ficar encorpada.",
+     "en": "Shred the chicken and return it to the pot so the soup is hearty."
+    },
+    {
+     "pt": "Mexa no fim para o arroz soltar amido.",
+     "en": "Stir at the end so the rice releases its starch."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Canja de galinha (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Canja%20de%20galinha",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-pudim-de-queijo",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍮",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Pudim de queijo",
+    "en": "Cape Verdean cheese pudding (pudim de queijo)"
+   },
+   "description": {
+    "pt": "Pudim de queijo fresco de cabra com ovos e açúcar, assado em calda de caramelo.",
+    "en": "Pudding of fresh goat's cheese with eggs and sugar, baked in caramel."
+   },
+   "culturalContext": {
+    "pt": "O pudim de queijo é uma das sobremesas mais tradicionais de Cabo Verde, feito com o queijo fresco de cabra produzido nas ilhas, especialmente em Santo Antão e no Fogo.",
+    "en": "Cheese pudding is one of Cape Verde's most traditional desserts, made with the fresh goat's cheese produced on the islands, especially Santo Antão and Fogo."
+   },
+   "ingredients": [
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 350
+    },
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "de cabra, se possível",
+      "en": "goat's cheese if possible"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só as raspas",
+      "en": "zest only"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Derreta 100 g do açúcar até virar caramelo e cubra o fundo de uma forma de pudim.",
+     "en": "Melt 100 g of the sugar into caramel and coat the bottom of a pudding mould."
+    },
+    {
+     "pt": "Bata o queijo com o restante do açúcar até ficar liso.",
+     "en": "Beat the cheese with the rest of the sugar until smooth."
+    },
+    {
+     "pt": "Junte os ovos, a canela e as raspas de limão e bata só até misturar.",
+     "en": "Add the eggs, cinnamon and lemon zest and beat just until combined."
+    },
+    {
+     "pt": "Despeje na forma, asse em banho-maria a 170 °C por 1 hora, até firmar.",
+     "en": "Pour into the mould and bake in a water bath at 170 °C for 1 hour, until set."
+    },
+    {
+     "pt": "Deixe esfriar, leve à geladeira por 4 horas e desenforme.",
+     "en": "Let cool, refrigerate for 4 hours and turn out."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata o queijo até ficar bem liso antes de juntar os ovos.",
+     "en": "Beat the cheese until very smooth before adding the eggs."
+    },
+    {
+     "pt": "Asse em banho-maria em forno baixo para não formar furos.",
+     "en": "Bake in a water bath in a low oven so no holes form."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Verdean cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Verdean%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-djagacida",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Djagacida",
+    "en": "Djagacida (Cape Verdean corn and beans)"
+   },
+   "description": {
+    "pt": "Milho moído cozido com feijão, cebola, alho e louro até ficar cremoso.",
+    "en": "Ground corn cooked with beans, onion, garlic and bay leaf until creamy."
+   },
+   "culturalContext": {
+    "pt": "A djagacida é um prato simples do campo em Cabo Verde, feito com milho pilado e feijão, os ingredientes de base das ilhas. Acompanha peixe, carne ou é comida sozinha.",
+    "en": "Djagacida is a simple country dish in Cape Verde, made with pounded corn and beans, the islands' staple ingredients. It goes with fish or meat, or is eaten on its own."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "feijao-manteiga",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "cozido",
+      "en": "cooked"
+     }
+    },
+    {
+     "id": "fuba",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "grosso",
+      "en": "coarse"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola, o alho e o louro no azeite.",
+     "en": "Sauté the onion, garlic and bay leaf in the olive oil."
+    },
+    {
+     "pt": "Junte a água e o feijão cozido e ferva.",
+     "en": "Add the water and cooked beans and bring to a boil."
+    },
+    {
+     "pt": "Adicione o fubá em chuva, mexendo, e tempere com sal.",
+     "en": "Add the cornmeal in a stream, stirring, and season with salt."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo por 25 a 30 minutos, mexendo com frequência, até ficar cremoso.",
+     "en": "Cook over low heat for 25 to 30 minutes, stirring often, until creamy."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa sempre no fim para não grudar.",
+     "en": "Stir constantly at the end so it doesn't stick."
+    },
+    {
+     "pt": "Use feijão já cozido para encurtar o preparo.",
+     "en": "Use cooked beans to shorten the prep."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Verdean cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Verdean%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-cuscus-de-milho",
+   "category": "cafe-da-manha",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 45,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Cuscus de milho",
+    "en": "Cape Verdean corn couscous"
+   },
+   "description": {
+    "pt": "Bolo de farinha de milho cozido no vapor, servido com leite, mel ou manteiga no café da manhã.",
+    "en": "Steamed cornmeal cake, served with milk, honey or butter for breakfast."
+   },
+   "culturalContext": {
+    "pt": "O cuscus cabo-verdiano é feito com farinha de milho cozida no vapor num binde, uma panela de barro furada. É servido no café da manhã com leite, mel de cana ou manteiga.",
+    "en": "Cape Verdean couscous is made with cornmeal steamed in a binde, a perforated clay pot. It is served for breakfast with milk, cane honey or butter."
+   },
+   "ingredients": [
+    {
+     "id": "fuba",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "fino",
+      "en": "fine"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "para servir",
+      "en": "for serving"
+     },
+     "optional": true
+    },
+    {
+     "id": "mel",
+     "unit": "G",
+     "qty": 80,
+     "note": {
+      "pt": "ou melado de cana",
+      "en": "or cane syrup"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha com o sal e o açúcar e umedeça com a água aos poucos, esfregando até virar uma farofa úmida.",
+     "en": "Mix the meal with the salt and sugar and moisten with the water gradually, rubbing into a damp crumb."
+    },
+    {
+     "pt": "Coloque no cuscuzeiro forrado com um pano, sem apertar.",
+     "en": "Put into the steamer lined with a cloth, without packing."
+    },
+    {
+     "pt": "Cozinhe no vapor por 40 a 45 minutos, até firmar.",
+     "en": "Steam for 40 to 45 minutes, until firm."
+    },
+    {
+     "pt": "Desenforme, corte em fatias e sirva com leite, mel ou manteiga.",
+     "en": "Turn out, slice and serve with milk, honey or butter."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Umedeça a farinha aos poucos, esfregando com as mãos, para formar grumos pequenos.",
+     "en": "Moisten the meal gradually, rubbing with your hands, to form small crumbs."
+    },
+    {
+     "pt": "Sem binde, use um cuscuzeiro ou uma peneira sobre uma panela.",
+     "en": "Without a binde, use a couscous steamer or a sieve over a pot."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Verdean cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Verdean%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-cachupa-guisada",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍳",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Cachupa guisada",
+    "en": "Cachupa guisada (fried leftover cachupa)"
+   },
+   "description": {
+    "pt": "Cachupa do dia anterior frita na frigideira até tostar, servida com ovo estrelado e linguiça.",
+    "en": "Leftover cachupa fried until crisp, served with a fried egg and sausage."
+   },
+   "culturalContext": {
+    "pt": "A cachupa guisada, ou refogada, é o café da manhã de Cabo Verde, feita com a cachupa que sobrou do dia anterior. Tostada na frigideira, ganha casquinha e vai à mesa com ovo e linguiça.",
+    "en": "Cachupa guisada, or refogada, is Cape Verde's breakfast, made with cachupa left from the day before. Fried in a pan, it gets a crust and comes with egg and sausage."
+   },
+   "ingredients": [
+    {
+     "id": "linguica-calabresa",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "ou chouriço",
+      "en": "or chorizo"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "milho-de-canjica",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "cozido",
+      "en": "cooked"
+     }
+    },
+    {
+     "id": "feijao-manteiga",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "cozido",
+      "en": "cooked"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a linguiça em rodelas e a cebola no azeite.",
+     "en": "Brown the sliced sausage and the onion in the olive oil."
+    },
+    {
+     "pt": "Junte o milho e o feijão cozidos (a cachupa de véspera) e espalhe na frigideira.",
+     "en": "Add the cooked corn and beans (the day-old cachupa) and spread in the pan."
+    },
+    {
+     "pt": "Deixe tostar em fogo médio sem mexer por 5 minutos, vire e toste do outro lado.",
+     "en": "Let it crisp over medium heat without stirring for 5 minutes, turn and crisp the other side."
+    },
+    {
+     "pt": "Frite os ovos e sirva por cima da cachupa.",
+     "en": "Fry the eggs and serve on top of the cachupa."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a cachupa formar casquinha no fundo antes de mexer.",
+     "en": "Let the cachupa form a crust on the bottom before stirring."
+    },
+    {
+     "pt": "Use cachupa fria, de véspera.",
+     "en": "Use cold, day-old cachupa."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cachupa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cachupa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-feijoada",
+   "category": "pratos-principais",
+   "servings": 8,
+   "prepMinutes": 20,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Feijoada cabo-verdiana",
+    "en": "Cape Verdean feijoada"
+   },
+   "description": {
+    "pt": "Feijão cozido com carne de porco, chouriço e legumes como abóbora, couve e batata-doce.",
+    "en": "Beans cooked with pork, chouriço and vegetables such as pumpkin, kale and sweet potato."
+   },
+   "culturalContext": {
+    "pt": "Em Cabo Verde, a feijoada leva feijão de várias cores e muitos legumes da terra, como abóbora, batata-doce e mandioca. É um prato de domingo e de festa.",
+    "en": "In Cape Verde, feijoada uses beans of various colours and plenty of local vegetables such as pumpkin, sweet potato and cassava. It is a Sunday and festive dish."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-vermelho",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "chourico",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "paleta-suina",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "batata-doce",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "mandioca",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "couve-galega",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o feijão demolhado com o louro por 1 hora.",
+     "en": "Cook the soaked beans with the bay leaf for 1 hour."
+    },
+    {
+     "pt": "Refogue o toucinho, a cebola e o alho, junte o chouriço e a carne de porco e doure.",
+     "en": "Sauté the bacon, onion and garlic, add the chouriço and pork and brown."
+    },
+    {
+     "pt": "Junte a carne ao feijão com o tomate e cozinhe por 30 minutos.",
+     "en": "Add the meat to the beans with the tomato and cook for 30 minutes."
+    },
+    {
+     "pt": "Adicione a batata-doce, a mandioca e a abóbora e cozinhe por 20 minutos. Junte a couve nos últimos 5 minutos.",
+     "en": "Add the sweet potato, cassava and pumpkin and cook for 20 minutes. Add the kale in the last 5 minutes."
+    },
+    {
+     "pt": "Acerte o sal e sirva com arroz.",
+     "en": "Season with salt and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o feijão de molho de véspera.",
+     "en": "Soak the beans the night before."
+    },
+    {
+     "pt": "Junte os legumes em etapas para não desmancharem.",
+     "en": "Add the vegetables in stages so they don't fall apart."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Feijoada (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Feijoada",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-arroz-de-marisco",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 35,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🦐",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Arroz de marisco cabo-verdiano",
+    "en": "Cape Verdean seafood rice"
+   },
+   "description": {
+    "pt": "Arroz úmido cozido num caldo de tomate com camarão, mariscos e lula, perfumado com coentro e piri-piri.",
+    "en": "Moist rice cooked in a tomato broth with shrimp, clams and squid, scented with coriander and piri-piri."
+   },
+   "culturalContext": {
+    "pt": "Os pratos de arroz com frutos do mar são comuns nas ilhas de Cabo Verde, com influência portuguesa e o peixe e marisco do Atlântico. O arroz fica úmido, quase caldoso.",
+    "en": "Rice dishes with seafood are common on the islands of Cape Verde, with Portuguese influence and Atlantic fish and shellfish. The rice stays moist, almost soupy."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "lula",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "caldo-de-legumes",
+     "unit": "ML",
+     "qty": 1200,
+     "note": {
+      "pt": "ou caldo de peixe",
+      "en": "or fish stock"
+     }
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "camarao",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "ameijoa",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola, o alho e o pimentão no azeite, junte o tomate e a pimenta e cozinhe por 5 minutos.",
+     "en": "Sauté the onion, garlic and pepper in the olive oil, add the tomato and chilli and cook for 5 minutes."
+    },
+    {
+     "pt": "Junte a lula e o caldo e ferva.",
+     "en": "Add the squid and stock and bring to a boil."
+    },
+    {
+     "pt": "Adicione o arroz e cozinhe por 12 minutos.",
+     "en": "Add the rice and cook for 12 minutes."
+    },
+    {
+     "pt": "Junte o camarão e as amêijoas e cozinhe por mais 5 minutos, até as conchas abrirem.",
+     "en": "Add the shrimp and clams and cook 5 more minutes, until the shells open."
+    },
+    {
+     "pt": "Finalize com coentro e sirva.",
+     "en": "Finish with coriander and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Sirva logo: o arroz continua absorvendo o caldo.",
+     "en": "Serve right away: the rice keeps absorbing the broth."
+    },
+    {
+     "pt": "Junte o camarão no fim para não endurecer.",
+     "en": "Add the shrimp at the end so it doesn't toughen."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Arroz de marisco (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Arroz%20de%20marisco",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-atum-com-molho",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Atum com molho de cebola",
+    "en": "Atum com molho de cebola (tuna with onion sauce)"
+   },
+   "description": {
+    "pt": "Postas de atum fresco grelhadas e cobertas com cebolada de cebola, tomate, alho e vinagre.",
+    "en": "Fresh tuna steaks grilled and topped with a stewed onion, tomato, garlic and vinegar sauce."
+   },
+   "culturalContext": {
+    "pt": "O atum é um dos peixes mais pescados nas ilhas de Cabo Verde e aparece grelhado, em caldeiradas e na cachupa. A cebolada é herança portuguesa.",
+    "en": "Tuna is one of the most fished species in the Cape Verde islands and appears grilled, in stews and in cachupa. The onion sauce is a Portuguese legacy."
+   },
+   "ingredients": [
+    {
+     "id": "atum-fresco",
+     "unit": "G",
+     "qty": 700,
+     "note": {
+      "pt": "em postas",
+      "en": "steaks"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "vinagre-de-vinho-tinto",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o atum com alho, limão e sal.",
+     "en": "Season the tuna with garlic, lemon and salt."
+    },
+    {
+     "pt": "Refogue a cebola em rodelas no azeite até amaciar.",
+     "en": "Sauté the onion rings in the olive oil until soft."
+    },
+    {
+     "pt": "Junte o tomate, o louro, o vinagre e a pimenta e cozinhe por 10 minutos.",
+     "en": "Add the tomato, bay leaf, vinegar and chilli and cook for 10 minutes."
+    },
+    {
+     "pt": "Grelhe o atum por 2 a 3 minutos de cada lado.",
+     "en": "Grill the tuna for 2 to 3 minutes per side."
+    },
+    {
+     "pt": "Cubra com a cebolada e sirva com batata ou arroz.",
+     "en": "Top with the onion sauce and serve with potatoes or rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não cozinhe demais o atum: fica seco.",
+     "en": "Don't overcook the tuna: it dries out."
+    },
+    {
+     "pt": "A cebolada deve ficar macia e levemente ácida.",
+     "en": "The onion sauce should be soft and slightly tangy."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Verdean cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Verdean%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-doce-de-coco",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 10,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥥",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Doce de coco",
+    "en": "Doce de coco (Cape Verdean coconut sweet)"
+   },
+   "description": {
+    "pt": "Doce de coco ralado cozido em calda de açúcar com canela e casca de limão até ficar pegajoso.",
+    "en": "Grated coconut cooked in sugar syrup with cinnamon and lemon peel until sticky."
+   },
+   "culturalContext": {
+    "pt": "O doce de coco é um dos doces caseiros mais comuns de Cabo Verde, servido com queijo de cabra fresco, como o doce de papaia.",
+    "en": "Doce de coco is one of Cape Verde's most common home sweets, served with fresh goat's cheese, like papaya sweet."
+   },
+   "ingredients": [
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "a casca",
+      "en": "peel"
+     }
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "fresco, se possível",
+      "en": "fresh if possible"
+     }
+    },
+    {
+     "id": "queijo-fresco",
+     "unit": "G",
+     "qty": 150,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva a água com o açúcar, a canela e a casca de limão por 5 minutos.",
+     "en": "Boil the water with the sugar, cinnamon and lemon peel for 5 minutes."
+    },
+    {
+     "pt": "Junte o coco ralado.",
+     "en": "Add the grated coconut."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo, mexendo, por 20 a 25 minutos, até a calda engrossar e o coco ficar brilhante.",
+     "en": "Cook over low heat, stirring, for 20 to 25 minutes, until the syrup thickens and the coconut is glossy."
+    },
+    {
+     "pt": "Retire a canela e a casca.",
+     "en": "Remove the cinnamon and peel."
+    },
+    {
+     "pt": "Sirva morno ou frio, com queijo fresco.",
+     "en": "Serve warm or cold, with fresh cheese."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa no fim para não queimar.",
+     "en": "Stir at the end so it doesn't burn."
+    },
+    {
+     "pt": "Sirva com queijo fresco para contrastar.",
+     "en": "Serve with fresh cheese for contrast."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Verdean cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Verdean%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-galinha-guisada",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Galinha guisada",
+    "en": "Galinha guisada (Cape Verdean chicken stew)"
+   },
+   "description": {
+    "pt": "Frango ensopado com tomate, cebola, pimentão, batata, louro e vinho branco.",
+    "en": "Chicken stewed with tomato, onion, bell pepper, potato, bay leaf and white wine."
+   },
+   "culturalContext": {
+    "pt": "A galinha guisada é um prato caseiro de domingo em Cabo Verde, feito tradicionalmente com galinha de terra, criada solta. É servida com arroz branco.",
+    "en": "Galinha guisada is a Sunday home dish in Cape Verde, traditionally made with free-range chicken (galinha de terra). It is served with white rice."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "vinho-branco-seco",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Marine o frango com o alho, o vinho, o louro e o sal por 1 hora.",
+     "en": "Marinate the chicken with the garlic, wine, bay leaf and salt for 1 hour."
+    },
+    {
+     "pt": "Doure o frango no azeite e reserve.",
+     "en": "Brown the chicken in the olive oil and set aside."
+    },
+    {
+     "pt": "Refogue a cebola, o pimentão e o tomate.",
+     "en": "Sauté the onion, pepper and tomato."
+    },
+    {
+     "pt": "Volte o frango com a marinada e a água e cozinhe tampado por 35 minutos. Junte a batata e cozinhe por mais 20 minutos.",
+     "en": "Return the chicken with the marinade and water and simmer covered for 35 minutes. Add the potato and cook 20 more minutes."
+    },
+    {
+     "pt": "Sirva com arroz branco.",
+     "en": "Serve with white rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine o frango no alho e no vinho por 1 hora.",
+     "en": "Marinate the chicken in garlic and wine for 1 hour."
+    },
+    {
+     "pt": "Cozinhe em fogo baixo para a galinha ficar macia.",
+     "en": "Cook over low heat so the chicken turns tender."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Verdean cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Verdean%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-feijao-congo",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Feijão-congo guisado",
+    "en": "Feijão-congo guisado (Cape Verdean pigeon pea stew)"
+   },
+   "description": {
+    "pt": "Feijão-guandu cozido com chouriço, toucinho, abóbora, batata-doce e couve, temperado com louro.",
+    "en": "Pigeon peas cooked with chouriço, bacon, pumpkin, sweet potato and kale, seasoned with bay leaf."
+   },
+   "culturalContext": {
+    "pt": "O feijão-congo, como o guandu é chamado em Cabo Verde, é usado em guisados e na cachupa. Este guisado é comida de domingo em várias ilhas.",
+    "en": "Feijão-congo, as pigeon peas are called in Cape Verde, are used in stews and cachupa. This stew is Sunday food on several islands."
+   },
+   "ingredients": [
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "chourico",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "feijao-guandu",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "batata-doce",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "couve-galega",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue o toucinho, a cebola e o alho no azeite.",
+     "en": "Sauté the bacon, onion and garlic in the olive oil."
+    },
+    {
+     "pt": "Junte o chouriço e o louro.",
+     "en": "Add the chouriço and bay leaf."
+    },
+    {
+     "pt": "Adicione o feijão-guandu e a água e cozinhe por 30 minutos.",
+     "en": "Add the pigeon peas and water and cook for 30 minutes."
+    },
+    {
+     "pt": "Junte a abóbora e a batata-doce e cozinhe por 20 minutos. Junte a couve nos últimos 5 minutos.",
+     "en": "Add the pumpkin and sweet potato and cook for 20 minutes. Add the kale in the last 5 minutes."
+    },
+    {
+     "pt": "Acerte o sal e sirva.",
+     "en": "Season and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use guandu fresco ou seco demolhado.",
+     "en": "Use fresh pigeon peas or soaked dried ones."
+    },
+    {
+     "pt": "Junte a couve no fim.",
+     "en": "Add the kale at the end."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Verdean cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Verdean%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-bolo-de-milho",
+   "category": "sobremesas",
+   "servings": 10,
+   "prepMinutes": 15,
+   "cookMinutes": 45,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Bolo de milho cabo-verdiano",
+    "en": "Cape Verdean cornmeal cake"
+   },
+   "description": {
+    "pt": "Bolo de farinha de milho com leite de coco, ovos, açúcar e erva-doce.",
+    "en": "Cake of cornmeal with coconut milk, eggs, sugar and aniseed."
+   },
+   "culturalContext": {
+    "pt": "O milho é a base da alimentação de Cabo Verde, presente na cachupa, no xerém e em bolos. O bolo de milho é servido no café da manhã e no lanche.",
+    "en": "Corn is the base of Cape Verdean food, present in cachupa, xerém and cakes. Cornmeal cake is served at breakfast and teatime."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "erva-doce",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "fuba",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata os ovos com o açúcar.",
+     "en": "Whisk the eggs with the sugar."
+    },
+    {
+     "pt": "Junte o leite de coco, a manteiga derretida e a erva-doce.",
+     "en": "Add the coconut milk, melted butter and aniseed."
+    },
+    {
+     "pt": "Adicione a farinha de milho, a farinha de trigo e o fermento.",
+     "en": "Add the cornmeal, wheat flour and baking powder."
+    },
+    {
+     "pt": "Despeje numa forma untada.",
+     "en": "Pour into a greased tin."
+    },
+    {
+     "pt": "Asse a 180 °C por 40 a 45 minutos.",
+     "en": "Bake at 180 °C for 40 to 45 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Peneire a farinha de milho.",
+     "en": "Sift the cornmeal."
+    },
+    {
+     "pt": "Deixe esfriar antes de cortar.",
+     "en": "Let it cool before cutting."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Verdean cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Verdean%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-bafa-de-peixe",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bafa de peixe",
+    "en": "Bafa de peixe (Cape Verdean fried fish bites)"
+   },
+   "description": {
+    "pt": "Petisco de pedacinhos de peixe temperados com alho e limão, fritos e servidos com cebolada.",
+    "en": "Snack of small fish pieces seasoned with garlic and lemon, fried and served with stewed onions."
+   },
+   "culturalContext": {
+    "pt": "Bafa é o nome cabo-verdiano para petiscos servidos com grogue ou cerveja nos bares. O peixe frito em pedaços é um dos mais comuns.",
+    "en": "Bafa is the Cape Verdean name for snacks served with grogue or beer in bars. Fried fish pieces are among the most common."
+   },
+   "ingredients": [
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "vinagre-de-vinho-tinto",
+     "unit": "ML",
+     "qty": 15
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte o peixe em cubos e tempere com alho, limão, sal e pimenta.",
+     "en": "Cube the fish and season with garlic, lemon, salt and pepper."
+    },
+    {
+     "pt": "Passe levemente na farinha.",
+     "en": "Dust lightly in flour."
+    },
+    {
+     "pt": "Frite em óleo quente até dourar.",
+     "en": "Fry in hot oil until golden."
+    },
+    {
+     "pt": "Refogue a cebola em rodelas no azeite com vinagre.",
+     "en": "Sauté the onion rings in olive oil with vinegar."
+    },
+    {
+     "pt": "Sirva o peixe com a cebolada e limão.",
+     "en": "Serve the fish with the onions and lemon."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte o peixe em pedaços pequenos e iguais.",
+     "en": "Cut the fish into small, even pieces."
+    },
+    {
+     "pt": "Sirva quente.",
+     "en": "Serve hot."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Verdean cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Verdean%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-camoca",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 5,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 20,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Camoca",
+    "en": "Camoca (Cape Verdean toasted corn porridge)"
+   },
+   "description": {
+    "pt": "Farinha de milho torrada servida com leite e açúcar, como mingau ou papa, um café da manhã cabo-verdiano.",
+    "en": "Toasted cornmeal served with milk and sugar, as a porridge, a Cape Verdean breakfast."
+   },
+   "culturalContext": {
+    "pt": "A camoca é farinha de milho torrado, tradição das ilhas de Cabo Verde, onde o milho é a base da alimentação. É comida com leite, açúcar ou café.",
+    "en": "Camoca is toasted cornmeal, a tradition of the Cape Verde islands, where corn is the staple food. It's eaten with milk, sugar or coffee."
+   },
+   "ingredients": [
+    {
+     "id": "fuba",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Toste a farinha de milho numa frigideira seca em fogo baixo, mexendo, por 10 minutos, até dourar e perfumar.",
+     "en": "Toast the cornmeal in a dry pan over low heat, stirring, for 10 minutes, until golden and fragrant."
+    },
+    {
+     "pt": "Deixe esfriar.",
+     "en": "Let cool."
+    },
+    {
+     "pt": "Aqueça o leite com o açúcar e a canela.",
+     "en": "Heat the milk with the sugar and cinnamon."
+    },
+    {
+     "pt": "Junte a camoca aos poucos, mexendo, até engrossar como papa.",
+     "en": "Add the camoca gradually, stirring, until thick like porridge."
+    },
+    {
+     "pt": "Sirva morno.",
+     "en": "Serve warm."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Toste a farinha em fogo baixo sem queimar.",
+     "en": "Toast the meal on low heat without burning."
+    },
+    {
+     "pt": "Guarde a farinha torrada num pote fechado.",
+     "en": "Keep the toasted meal in a closed jar."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Verdean cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Verdean%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-chicharro-frito",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Chicharro frito com molho cru",
+    "en": "Chicharro frito (Cape Verdean fried horse mackerel)"
+   },
+   "description": {
+    "pt": "Peixes pequenos inteiros temperados com alho e limão, fritos e servidos com molho cru de cebola, tomate e pimenta.",
+    "en": "Small whole fish seasoned with garlic and lemon, fried and served with a raw onion, tomato and chilli sauce."
+   },
+   "culturalContext": {
+    "pt": "O chicharro, carapau, é um dos peixes mais comuns e baratos de Cabo Verde, frito inteiro e servido com arroz, batata-doce ou mandioca e o molho cru temperado com vinagre.",
+    "en": "Chicharro, horse mackerel, is one of the most common and cheapest fish in Cape Verde, fried whole and served with rice, sweet potato or cassava and the raw sauce dressed with vinegar."
+   },
+   "ingredients": [
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "pequenos e inteiros (carapau)",
+      "en": "small and whole (horse mackerel)"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "fuba",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "mandioca",
+     "unit": "G",
+     "qty": 600
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere os peixes limpos com o alho, o limão e o sal por 30 minutos.",
+     "en": "Season the cleaned fish with the garlic, lemon and salt for 30 minutes."
+    },
+    {
+     "pt": "Misture a cebola, o tomate e a pimenta picados com o vinagre, o azeite e o sal.",
+     "en": "Mix the chopped onion, tomato and chilli with the vinegar, olive oil and salt."
+    },
+    {
+     "pt": "Passe os peixes na farinha de milho.",
+     "en": "Dust the fish in cornmeal."
+    },
+    {
+     "pt": "Frite em óleo quente até ficarem crocantes.",
+     "en": "Fry in hot oil until crisp."
+    },
+    {
+     "pt": "Sirva com o molho cru e mandioca cozida.",
+     "en": "Serve with the raw sauce and boiled cassava."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Seque bem os peixes antes de fritar.",
+     "en": "Dry the fish well before frying."
+    },
+    {
+     "pt": "Faça o molho cru antes para tomar gosto.",
+     "en": "Make the raw sauce first so it develops flavour."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Verdean cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Verdean%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-gufongo",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Gufongo",
+    "en": "Gufongo (Cape Verdean corn fritters)"
+   },
+   "description": {
+    "pt": "Bolinhos alongados de farinha de milho com banana, açúcar, erva-doce e canela, fritos.",
+    "en": "Oblong fritters of cornmeal with banana, sugar, fennel and cinnamon, fried."
+   },
+   "culturalContext": {
+    "pt": "O gufongo é um doce tradicional de Cabo Verde, feito com farinha de milho, base da alimentação das ilhas. É vendido em mercados e feito em festas de santos.",
+    "en": "Gufongo is a traditional Cape Verdean sweet, made with cornmeal, the islands' staple. It's sold at markets and made for saints' festivals."
+   },
+   "ingredients": [
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "70 g na massa e 30 g para cobrir",
+      "en": "70 g in the dough and 30 g for coating"
+     }
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "erva-doce",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "fuba",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "banana",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva a água com o açúcar, a canela e a erva-doce e escalde a farinha de milho, mexendo.",
+     "en": "Boil the water with the sugar, cinnamon and fennel and scald the cornmeal, stirring."
+    },
+    {
+     "pt": "Deixe amornar e junte a banana amassada e a farinha de trigo.",
+     "en": "Let cool slightly and add the mashed banana and wheat flour."
+    },
+    {
+     "pt": "Amasse até formar uma massa que não grude.",
+     "en": "Knead into a dough that doesn't stick."
+    },
+    {
+     "pt": "Modele bolinhos alongados.",
+     "en": "Shape oblong fritters."
+    },
+    {
+     "pt": "Frite até dourar e passe no açúcar.",
+     "en": "Fry until golden and roll in sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Escalde a farinha de milho para dar liga.",
+     "en": "Scald the cornmeal so it binds."
+    },
+    {
+     "pt": "Frite em óleo médio.",
+     "en": "Fry in medium-hot oil."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Verdean cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Verdean%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-carne-guisada",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 90,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍖",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Carne guisada cabo-verdiana",
+    "en": "Carne guisada (Cape Verdean meat stew)"
+   },
+   "description": {
+    "pt": "Carne de porco ou de vaca guisada com cebola, tomate, alho, louro e vinho, com mandioca, batata-doce e banana verde.",
+    "en": "Pork or beef stewed with onion, tomato, garlic, bay leaf and wine, with cassava, sweet potato and green banana."
+   },
+   "culturalContext": {
+    "pt": "A carne guisada com raízes é comida de domingo em Cabo Verde. Mandioca, batata-doce, inhame e banana verde cozinham no mesmo molho, como no cozido.",
+    "en": "Meat stew with root vegetables is Sunday food in Cape Verde. Cassava, sweet potato, yam and green banana cook in the same sauce, as in a cozido."
+   },
+   "ingredients": [
+    {
+     "id": "paleta-suina",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "ou carne de vaca",
+      "en": "or beef"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "vinho-branco-seco",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 700
+    },
+    {
+     "id": "mandioca",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "batata-doce",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "verde",
+      "en": "green"
+     }
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Marine a carne com o alho, o vinho, o louro, o sal e a pimenta.",
+     "en": "Marinate the meat with the garlic, wine, bay leaf, salt and pepper."
+    },
+    {
+     "pt": "Refogue a cebola e o tomate no óleo e junte a carne.",
+     "en": "Sauté the onion and tomato in the oil and add the meat."
+    },
+    {
+     "pt": "Adicione a água e cozinhe por 50 minutos.",
+     "en": "Add the water and simmer for 50 minutes."
+    },
+    {
+     "pt": "Junte a mandioca, a batata-doce e a banana verde e cozinhe por 25 minutos.",
+     "en": "Add the cassava, sweet potato and green banana and cook for 25 minutes."
+    },
+    {
+     "pt": "Acerte o sal e sirva com arroz.",
+     "en": "Season and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine a carne de véspera.",
+     "en": "Marinate the meat the day before."
+    },
+    {
+     "pt": "Junte as raízes na ordem do tempo de cozimento.",
+     "en": "Add the roots in order of cooking time."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Verdean cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Verdean%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-sumo-de-tambarina",
+   "category": "bebidas",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 20,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🟤",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sumo de tambarina",
+    "en": "Sumo de tambarina (Cape Verdean tamarind juice)"
+   },
+   "description": {
+    "pt": "Suco de tamarindo demolhado e coado, adoçado com açúcar e servido bem gelado.",
+    "en": "Juice of soaked and strained tamarind, sweetened with sugar and served very cold."
+   },
+   "culturalContext": {
+    "pt": "Tambarina é como se chama o tamarindo no crioulo de Cabo Verde. O suco é vendido em garrafinhas e saquinhos gelados, e a polpa também vira doce.",
+    "en": "Tambarina is what tamarind is called in Cape Verdean Creole. The juice is sold in little bottles and chilled bags, and the pulp is also made into sweets."
+   },
+   "ingredients": [
+    {
+     "id": "tamarindo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "gelo",
+     "unit": "G",
+     "qty": 200
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Deixe o tamarindo de molho na água morna por 30 minutos.",
+     "en": "Soak the tamarind in the warm water for 30 minutes."
+    },
+    {
+     "pt": "Esprema a polpa com as mãos para soltar das sementes.",
+     "en": "Squeeze the pulp by hand to free it from the seeds."
+    },
+    {
+     "pt": "Coe.",
+     "en": "Strain."
+    },
+    {
+     "pt": "Adoce com açúcar e misture bem.",
+     "en": "Sweeten with sugar and stir well."
+    },
+    {
+     "pt": "Sirva gelado.",
+     "en": "Serve chilled."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esprema bem a polpa para soltar o sabor.",
+     "en": "Squeeze the pulp well to release the flavour."
+    },
+    {
+     "pt": "Ajuste o açúcar ao azedo do tamarindo.",
+     "en": "Adjust the sugar to the tamarind's sourness."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Tamarind (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Tamarind",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-arroz-de-atum",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Arroz de atum",
+    "en": "Arroz de atum (Cape Verdean tuna rice)"
+   },
+   "description": {
+    "pt": "Arroz cozido num refogado de cebola, tomate, pimentão e alho com atum fresco em cubos e louro.",
+    "en": "Rice cooked in a base of onion, tomato, pepper and garlic with cubed fresh tuna and bay leaf."
+   },
+   "culturalContext": {
+    "pt": "O atum é um dos peixes mais pescados em Cabo Verde, base de conservas e da comida diária. O arroz de atum é prato caseiro das ilhas.",
+    "en": "Tuna is one of the most caught fish in Cape Verde, the base of canneries and daily food. Tuna rice is a home dish of the islands."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 750
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "atum-fresco",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola, o alho, o tomate e o pimentão no azeite com o louro.",
+     "en": "Sauté the onion, garlic, tomato and pepper in the olive oil with the bay leaf."
+    },
+    {
+     "pt": "Junte o arroz e refogue.",
+     "en": "Add the rice and sauté."
+    },
+    {
+     "pt": "Adicione a água quente e o sal e cozinhe por 12 minutos.",
+     "en": "Add the hot water and salt and cook for 12 minutes."
+    },
+    {
+     "pt": "Junte o atum em cubos e cozinhe por mais 6 minutos, tampado.",
+     "en": "Add the cubed tuna and cook 6 more minutes, covered."
+    },
+    {
+     "pt": "Finalize com salsa e sirva.",
+     "en": "Finish with parsley and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte o atum no fim para não secar.",
+     "en": "Add the tuna at the end so it doesn't dry out."
+    },
+    {
+     "pt": "Deixe o arroz úmido.",
+     "en": "Keep the rice moist."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Verdean cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Verdean%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "cv-pudim-de-coco",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 15,
+   "cookMinutes": 50,
+   "difficulty": "EASY",
+   "popularity": 25,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥥",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Pudim de coco",
+    "en": "Pudim de coco (Cape Verdean coconut flan)"
+   },
+   "description": {
+    "pt": "Pudim de forno de coco ralado, leite, ovos e açúcar com calda de caramelo.",
+    "en": "Baked flan of grated coconut, milk, eggs and sugar with caramel sauce."
+   },
+   "culturalContext": {
+    "pt": "Os pudins com calda de caramelo são sobremesa de festa em Cabo Verde, herança portuguesa adaptada com ingredientes das ilhas, como o coco e o queijo de cabra.",
+    "en": "Flans with caramel sauce are a festive dessert in Cape Verde, a Portuguese legacy adapted with island ingredients such as coconut and goat's cheese."
+   },
+   "ingredients": [
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "100 g no caramelo e 150 g no pudim",
+      "en": "100 g in the caramel and 150 g in the flan"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 5
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 100
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça um caramelo com parte do açúcar e forre uma forma.",
+     "en": "Make a caramel with some of the sugar and coat a tin."
+    },
+    {
+     "pt": "Bata os ovos com o resto do açúcar, o leite, o leite de coco e o coco ralado.",
+     "en": "Whisk the eggs with the rest of the sugar, the milk, coconut milk and grated coconut."
+    },
+    {
+     "pt": "Despeje na forma.",
+     "en": "Pour into the tin."
+    },
+    {
+     "pt": "Asse em banho-maria a 170 °C por 45 a 50 minutos.",
+     "en": "Bake in a water bath at 170 °C for 45 to 50 minutes."
+    },
+    {
+     "pt": "Gele por 4 horas e desenforme.",
+     "en": "Chill for 4 hours and turn out."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Asse em banho-maria.",
+     "en": "Bake in a water bath."
+    },
+    {
+     "pt": "Gele antes de desenformar.",
+     "en": "Chill before turning out."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cape Verdean cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cape%20Verdean%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

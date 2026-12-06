@@ -1,0 +1,11 @@
+# Usado pelo docker-compose: os endereços apontam para os serviços do Compose (db, minio).
+# Herda as chaves de desenvolvimento do perfil dev (ative "dev,docker").
+spring:
+  datasource:
+    url: jdbc:postgresql://db:5432/sabores
+  flyway:
+    user: sabores_dono
+
+sabores:
+  armazenamento:
+    endpoint: http://minio:9000

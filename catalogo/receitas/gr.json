@@ -1,0 +1,3657 @@
+{
+ "country": "GR",
+ "recipes": [
+  {
+   "id": "gr-spanakopita",
+   "category": "paes-e-salgados",
+   "servings": 8,
+   "prepMinutes": 40,
+   "cookMinutes": 50,
+   "difficulty": "MEDIUM",
+   "popularity": 70,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥧",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Spanakopita",
+    "en": "Spanakopita"
+   },
+   "description": {
+    "pt": "Torta de massa filo recheada com espinafre, queijo feta, ovos e ervas.",
+    "en": "Phyllo pie filled with spinach, feta cheese, eggs and herbs."
+   },
+   "culturalContext": {
+    "pt": "O nome junta spanaki (espinafre) e pita (torta). A torta é consumida na Grécia, na Bósnia e Herzegovina e na Turquia, e a origem exata é discutida. A massa é geralmente filo pincelado com manteiga ou azeite, e a versão de jejum da Quaresma, a nistisimi, não leva ovos nem laticínios. No norte da Grécia, a versão com queijo costuma ser chamada de spanakotiropita.",
+    "en": "The name combines spanaki (spinach) and pita (pie). The pie is eaten in Greece, Bosnia and Herzegovina and Turkey, and its exact origin is debated. The pastry is usually phyllo brushed with butter or olive oil, and the Lenten fasting version, nistisimi, has no eggs or dairy. In northern Greece, the cheese version is often called spanakotiropita."
+   },
+   "ingredients": [
+    {
+     "id": "espinafre",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "lavado, sem talos grossos",
+      "en": "washed, thick stems removed"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 50,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 20,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 15,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "queijo-feta",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "esfarelado",
+      "en": "crumbled"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "ligeiramente batidos",
+      "en": "lightly beaten"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 0.5,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "massa-filo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 80,
+     "note": {
+      "pt": "derretida, para pincelar",
+      "en": "melted, for brushing"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "PINCH",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o forno a 180 °C. Cozinhe o espinafre no vapor por cerca de 2 minutos, até murchar. Escorra e esprema bem para tirar a água.",
+     "en": "Heat the oven to 180 °C. Steam the spinach for about 2 minutes, until wilted. Drain and squeeze well to remove the water."
+    },
+    {
+     "pt": "Refogue a cebola no azeite em fogo médio até amaciar, junte a cebolinha e cozinhe até murchar. Desligue e misture a salsinha, o endro, a noz-moscada, sal e pimenta.",
+     "en": "Sauté the onion in the olive oil over medium heat until soft, add the scallions and cook until wilted. Turn off and mix in the parsley, dill, nutmeg, salt and pepper."
+    },
+    {
+     "pt": "Misture o espinafre, o queijo feta, o suco de limão e, por fim, os ovos, com delicadeza.",
+     "en": "Mix the spinach, feta and lemon juice and, last, gently fold in the eggs."
+    },
+    {
+     "pt": "Unte uma assadeira de cerca de 23 x 33 cm. Forre com 8 folhas de filo, pincelando cada uma com manteiga e deixando as bordas caírem para fora.",
+     "en": "Grease a baking dish of about 23 x 33 cm. Line it with 8 phyllo sheets, brushing each with butter and letting the edges hang over."
+    },
+    {
+     "pt": "Espalhe metade do recheio, cubra com mais 5 folhas pinceladas, espalhe o restante do recheio e termine com outras 5 folhas pinceladas.",
+     "en": "Spread half the filling, cover with 5 more brushed sheets, spread the rest of the filling and finish with another 5 brushed sheets."
+    },
+    {
+     "pt": "Dobre as bordas para dentro, pincele o restante da manteiga e faça cortes rasos na superfície.",
+     "en": "Fold the edges inward, brush with the rest of the butter and score the top lightly."
+    },
+    {
+     "pt": "Asse por cerca de 45 minutos, até ficar dourada e crocante. Deixe descansar por 10 minutos antes de cortar.",
+     "en": "Bake for about 45 minutes, until golden and crisp. Let rest for 10 minutes before cutting."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esprema bem o espinafre depois de murchar: a água é a maior causa de torta molhada.",
+     "en": "Squeeze the spinach well after wilting: water is the main cause of a soggy pie."
+    },
+    {
+     "pt": "Mantenha as folhas de filo cobertas com um pano úmido enquanto monta, para não ressecarem.",
+     "en": "Keep the phyllo sheets covered with a damp towel while assembling so they don't dry out."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/gr-spanakopita.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Savory spinach pie (spanakopita) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Savory_spinach_pie",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Wikibooks Cookbook — Spanakopita",
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Spanakopita",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "gr-tzatziki",
+   "category": "entradas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 70,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥒",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Tzatziki",
+    "en": "Tzatziki"
+   },
+   "description": {
+    "pt": "Creme frio de iogurte coado, pepino, alho e azeite, servido como entrada ou molho para carnes grelhadas.",
+    "en": "Cold dip of strained yogurt, cucumber, garlic and olive oil, served as a starter or sauce for grilled meats."
+   },
+   "culturalContext": {
+    "pt": "Pratos de iogurte com pepino e alho fazem parte de uma tradição que se espalhou pela Anatólia, pelos Bálcãs e pelo Oriente Médio. Um livro de receitas árabe do século X traz três receitas de jājaq, consideradas por uma historiadora como ancestrais do creme moderno de pepino e iogurte. O nome tzatziki chegou ao inglês no século XX vindo do grego moderno, que o tomou do turco cacık; a primeira menção impressa de cacık é de um livro otomano de 1844. A origem exata é discutida, e há parentes próximos como o tarator dos Bálcãs e o raita indiano.",
+    "en": "Yogurt dishes with cucumber and garlic belong to a tradition that spread across Anatolia, the Balkans and the Middle East. A 10th-century Arabic cookbook has three recipes for jājaq, considered by one historian to be ancestors of the modern cucumber and yogurt dip. The name tzatziki entered English in the 20th century from modern Greek, which took it from the Turkish cacık; the first printed mention of cacık is in an 1844 Ottoman book. The exact origin is debated, and there are close relatives such as Balkan tarator and Indian raita."
+   },
+   "ingredients": [
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "ralado e espremido",
+      "en": "grated and squeezed"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes, amassados",
+      "en": "cloves, crushed"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 10
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 5,
+     "note": {
+      "pt": "picado",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 3
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Rale o pepino, misture com uma pitada do sal e deixe escorrer por 15 minutos. Esprema bem com as mãos ou um pano limpo.",
+     "en": "Grate the cucumber, mix with a pinch of the salt and let drain for 15 minutes. Squeeze well with your hands or a clean cloth."
+    },
+    {
+     "pt": "Numa tigela, misture o iogurte, o alho, o azeite, o vinagre e o restante do sal.",
+     "en": "In a bowl, mix the yogurt, garlic, olive oil, vinegar and the rest of the salt."
+    },
+    {
+     "pt": "Junte o pepino e o endro e misture.",
+     "en": "Add the cucumber and dill and mix."
+    },
+    {
+     "pt": "Leve à geladeira por pelo menos 1 hora e sirva gelado, com um fio de azeite por cima.",
+     "en": "Chill for at least 1 hour and serve cold, with a drizzle of olive oil on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Salgue o pepino ralado, espere 15 minutos e esprema bem: o creme fica espesso.",
+     "en": "Salt the grated cucumber, wait 15 minutes and squeeze it well: the dip stays thick."
+    },
+    {
+     "pt": "O sabor melhora depois de 1 hora na geladeira.",
+     "en": "The flavor improves after 1 hour in the fridge."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/gr-tzatziki.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Tzatziki (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Tzatziki",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "gr-moussaka",
+   "category": "pratos-principais",
+   "servings": 8,
+   "prepMinutes": 45,
+   "cookMinutes": 75,
+   "difficulty": "HARD",
+   "popularity": 80,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍆",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Moussaka",
+    "en": "Moussaka"
+   },
+   "description": {
+    "pt": "Camadas de berinjela frita, carne moída ao molho de tomate e béchamel, gratinadas no forno.",
+    "en": "Layers of fried eggplant, ground meat in tomato sauce and béchamel, baked in the oven."
+   },
+   "culturalContext": {
+    "pt": "O nome vem do árabe musaqqa'a, passando pelo turco otomano e pelas línguas dos Bálcãs até o grego e o inglês, em que foi registrado pela primeira vez em 1862. A moussaka grega moderna foi criada pelo chef Nikolaos Tselementes nos anos 1920, e seu livro foi publicado em 1930; a historiadora Aglaia Kremezi afirma que antes dele não existia a moussaka como a conhecemos. Na Grécia são três camadas cozidas separadamente e assadas; nos Bálcãs a batata costuma substituir a berinjela; no Egito e no Líbano o prato é bem diferente, e na Turquia não é em camadas. O molho de carne leva canela e pimenta-da-jamaica.",
+    "en": "The name comes from the Arabic musaqqa'a, through Ottoman Turkish and the Balkan languages into Greek and English, where it was first recorded in 1862. Modern Greek moussaka was created by chef Nikolaos Tselementes in the 1920s, and his book was published in 1930; historian Aglaia Kremezi says that before him moussaka as we know it did not exist. In Greece there are three layers cooked separately and then baked; in the Balkans potato often replaces eggplant; in Egypt and Lebanon the dish is quite different, and in Turkey it is not layered. The meat sauce has cinnamon and allspice."
+   },
+   "ingredients": [
+    {
+     "id": "berinjela",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "em fatias de 1 cm",
+      "en": "in 1 cm slices"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "picados",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 70
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 70
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 800,
+     "note": {
+      "pt": "morno",
+      "en": "warm"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "só as gemas",
+      "en": "yolks only"
+     }
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "parmigiano",
+     "unit": "G",
+     "qty": 80,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "PINCH",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o forno a 200 °C. Pincele as fatias de berinjela com 60 ml de azeite, tempere com sal e asse por 20 minutos, virando uma vez.",
+     "en": "Heat the oven to 200 °C. Brush the eggplant slices with 60 ml of olive oil, season with salt and roast for 20 minutes, turning once."
+    },
+    {
+     "pt": "Refogue a cebola e o alho no restante do azeite por 5 minutos, junte a carne e doure. Acrescente o tomate, o extrato, a canela, a pimenta-da-jamaica, sal e pimenta e cozinhe por 25 minutos.",
+     "en": "Sauté the onion and garlic in the rest of the olive oil for 5 minutes, add the meat and brown. Add the tomato, tomato paste, cinnamon, allspice, salt and pepper and cook for 25 minutes."
+    },
+    {
+     "pt": "Faça o béchamel: derreta a manteiga, junte a farinha, mexa por 1 minuto e adicione o leite morno aos poucos. Cozinhe por 8 minutos e desligue. Misture as gemas, a noz-moscada e metade do queijo.",
+     "en": "Make the béchamel: melt the butter, add the flour, stir for 1 minute and add the warm milk gradually. Cook for 8 minutes and turn off the heat. Mix in the yolks, nutmeg and half the cheese."
+    },
+    {
+     "pt": "Numa travessa, monte uma camada de berinjela, uma de molho de carne, outra de berinjela e cubra com o béchamel e o restante do queijo.",
+     "en": "In a dish, layer eggplant, meat sauce, more eggplant and top with the béchamel and the rest of the cheese."
+    },
+    {
+     "pt": "Asse a 180 °C por 40 minutos, até dourar. Deixe descansar por 20 minutos.",
+     "en": "Bake at 180 °C for 40 minutes, until golden. Let rest for 20 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Asse as berinjelas em vez de fritar, se quiser menos gordura: ficam macias do mesmo jeito.",
+     "en": "Roast the eggplant instead of frying for less fat: it's just as tender."
+    },
+    {
+     "pt": "Deixe descansar por 20 minutos antes de cortar, para as camadas firmarem.",
+     "en": "Let it rest for 20 minutes before cutting so the layers set."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/gr-moussaka.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Moussaka (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Moussaka",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "gr-souvlaki",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 70,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍢",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Souvlaki",
+    "en": "Souvlaki"
+   },
+   "description": {
+    "pt": "Espetinhos de porco marinados em limão, azeite e orégano, servidos na pita com tzatziki.",
+    "en": "Pork skewers marinated in lemon, olive oil and oregano, served in pita with tzatziki."
+   },
+   "culturalContext": {
+    "pt": "Souvlaki é o diminutivo de souvla, espeto em grego. É uma das comidas de rua mais populares da Grécia: pedaços de carne marinada, geralmente porco, grelhados no espeto e servidos no prato ou enrolados em pita, com tomate, cebola e tzatziki.",
+    "en": "Souvlaki is the diminutive of souvla, skewer in Greek. It is one of Greece's most popular street foods: pieces of marinated meat, usually pork, grilled on skewers and served on a plate or wrapped in pita, with tomato, onion and tzatziki."
+   },
+   "ingredients": [
+    {
+     "id": "lombo-suino",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "em cubos de 3 cm",
+      "en": "in 3 cm cubes"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "pao-sirio",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em fatias",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em fatias",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "para o tzatziki rápido",
+      "en": "for a quick tzatziki"
+     }
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 0.5,
+     "note": {
+      "pt": "ralado e espremido",
+      "en": "grated and squeezed"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o azeite, o limão, o alho, o orégano, o sal e a pimenta e marine a carne por 2 horas.",
+     "en": "Mix the olive oil, lemon, garlic, oregano, salt and pepper and marinate the pork for 2 hours."
+    },
+    {
+     "pt": "Misture o iogurte com o pepino e uma pitada de sal para um tzatziki rápido.",
+     "en": "Mix the yogurt with the cucumber and a pinch of salt for a quick tzatziki."
+    },
+    {
+     "pt": "Espete a carne e grelhe em fogo alto por 10 a 12 minutos, virando.",
+     "en": "Skewer the meat and grill over high heat for 10 to 12 minutes, turning."
+    },
+    {
+     "pt": "Aqueça as pitas.",
+     "en": "Warm the pitas."
+    },
+    {
+     "pt": "Sirva a carne na pita com o tomate, a cebola e o tzatziki.",
+     "en": "Serve the meat in the pita with the tomato, onion and tzatziki."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine por pelo menos 2 horas.",
+     "en": "Marinate for at least 2 hours."
+    },
+    {
+     "pt": "Aqueça a pita na grelha com um fio de azeite.",
+     "en": "Warm the pita on the grill with a drizzle of olive oil."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/gr-souvlaki.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Souvlaki (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Souvlaki",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "gr-avgolemono",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 50,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍋",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Avgolemono (αυγολέμονο)",
+    "en": "Avgolemono (αυγολέμονο)"
+   },
+   "description": {
+    "pt": "Sopa de frango e arroz engrossada com ovos batidos e suco de limão.",
+    "en": "Chicken and rice soup thickened with beaten eggs and lemon juice."
+   },
+   "culturalContext": {
+    "pt": "Avgolemono quer dizer ovo e limão, a mistura que dá nome tanto ao molho quanto à sopa. É uma das sopas mais tradicionais da Grécia, feita em casa nos dias frios e para quem está se recuperando de uma gripe. Receitas parecidas existem na culinária judaica sefardita e em outros países do Mediterrâneo.",
+    "en": "Avgolemono means egg and lemon, the mixture that names both the sauce and the soup. It is one of Greece's most traditional soups, made at home on cold days and for anyone recovering from a cold. Similar recipes exist in Sephardic Jewish cooking and in other Mediterranean countries."
+   },
+   "ingredients": [
+    {
+     "id": "peito-de-frango",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "cortada ao meio",
+      "en": "halved"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "salsao",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "talo",
+      "en": "stalk"
+     }
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "só o suco",
+      "en": "juice only"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o frango na água com a cebola, a cenoura e o salsão por 35 minutos. Retire o frango, desfie e coe o caldo.",
+     "en": "Cook the chicken in the water with the onion, carrot and celery for 35 minutes. Remove the chicken, shred it and strain the stock."
+    },
+    {
+     "pt": "Volte o caldo ao fogo, junte o arroz e cozinhe por 15 minutos.",
+     "en": "Return the stock to the heat, add the rice and cook for 15 minutes."
+    },
+    {
+     "pt": "Bata os ovos até espumarem e junte o suco dos limões aos poucos.",
+     "en": "Whisk the eggs until foamy and slowly add the lemon juice."
+    },
+    {
+     "pt": "Sem parar de bater, adicione duas conchas do caldo quente aos ovos.",
+     "en": "Whisking constantly, add two ladles of the hot stock to the eggs."
+    },
+    {
+     "pt": "Desligue o fogo, despeje a mistura de ovos na panela, junte o frango, acerte o sal e a pimenta e sirva.",
+     "en": "Turn off the heat, pour the egg mixture into the pot, add the chicken, adjust salt and pepper and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Despeje o caldo quente nos ovos aos poucos, batendo sem parar: assim eles não talham.",
+     "en": "Pour the hot stock into the eggs little by little, whisking nonstop: that way they won't curdle."
+    },
+    {
+     "pt": "Depois de juntar os ovos, não deixe a sopa ferver.",
+     "en": "Once the eggs are in, don't let the soup boil."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Avgolemono (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Avgolemono",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gr-gemista",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 30,
+   "cookMinutes": 75,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍅",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Gemista",
+    "en": "Gemista (stuffed vegetables)"
+   },
+   "description": {
+    "pt": "Tomates e pimentões recheados com arroz, ervas e o miolo do tomate, assados com batatas.",
+    "en": "Tomatoes and peppers stuffed with rice, herbs and the tomato pulp, baked with potatoes."
+   },
+   "culturalContext": {
+    "pt": "Gemista quer dizer recheados. É um prato de verão na Grécia, quando tomates e pimentões estão no auge, e a versão sem carne é comum também nos dias de jejum da Igreja Ortodoxa.",
+    "en": "Gemista means stuffed. It is a Greek summer dish, when tomatoes and peppers are at their best, and the meatless version is also common on Orthodox fasting days."
+   },
+   "ingredients": [
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "grandes",
+      "en": "large"
+     }
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "de grão médio",
+      "en": "medium grain"
+     }
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte as tampas dos tomates e retire o miolo. Bata o miolo. Corte as tampas dos pimentões e tire as sementes.",
+     "en": "Cut the tops off the tomatoes and scoop out the pulp. Blend the pulp. Cut the tops off the peppers and remove the seeds."
+    },
+    {
+     "pt": "Refogue a cebola no azeite, junte o arroz, o miolo batido, a hortelã, a salsinha, sal e pimenta, e cozinhe por 5 minutos.",
+     "en": "Sauté the onion in the olive oil, add the rice, blended pulp, mint, parsley, salt and pepper, and cook for 5 minutes."
+    },
+    {
+     "pt": "Recheie os legumes até três quartos e cubra com as tampas.",
+     "en": "Fill the vegetables three quarters full and cover with their tops."
+    },
+    {
+     "pt": "Arrume numa assadeira com as batatas em gomos entre eles. Regue com azeite e meio copo de água.",
+     "en": "Arrange in a roasting pan with potato wedges between them. Drizzle with olive oil and half a glass of water."
+    },
+    {
+     "pt": "Asse a 190 °C por cerca de 1 hora e 15 minutos, até o arroz cozinhar e os legumes dourarem.",
+     "en": "Bake at 190 °C for about 1 hour 15 minutes, until the rice is cooked and the vegetables are browned."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Guarde as tampas dos tomates para cobrir os recheados no forno.",
+     "en": "Keep the tomato tops to cover the vegetables in the oven."
+    },
+    {
+     "pt": "O arroz entra cru e cozinha no suco dos legumes, então não encha demais.",
+     "en": "The rice goes in raw and cooks in the vegetable juices, so don't overfill."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Gemista (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Gemista",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gr-fasolada",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 90,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Fasolada",
+    "en": "Fasolada (Greek bean soup)"
+   },
+   "description": {
+    "pt": "Sopa grossa de feijão-branco com tomate, cenoura, salsão e muito azeite.",
+    "en": "Thick white bean soup with tomato, carrot, celery and plenty of olive oil."
+   },
+   "culturalContext": {
+    "pt": "A fasolada é chamada às vezes de prato nacional da Grécia. Barata e nutritiva, é tradicional nos dias de jejum ortodoxo, quando não se come carne.",
+    "en": "Fasolada is sometimes called the national dish of Greece. Cheap and filling, it is traditional on Orthodox fasting days, when meat isn't eaten."
+   },
+   "ingredients": [
+    {
+     "id": "feijao-branco",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "salsao",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "talos",
+      "en": "stalks"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1800
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Deixe o feijão de molho de um dia para o outro. Escorra, cubra com água nova, ferva por 5 minutos e escorra de novo.",
+     "en": "Soak the beans overnight. Drain, cover with fresh water, boil for 5 minutes and drain again."
+    },
+    {
+     "pt": "Refogue a cebola, a cenoura e o salsão picados em metade do azeite por 5 minutos.",
+     "en": "Sauté the chopped onion, carrot and celery in half the olive oil for 5 minutes."
+    },
+    {
+     "pt": "Junte o feijão, o extrato de tomate, o tomate picado, o louro e a água. Cozinhe por cerca de 1 hora e 20 minutos, até o feijão ficar macio.",
+     "en": "Add the beans, tomato paste, chopped tomato, bay leaf and water. Cook for about 1 hour 20 minutes, until the beans are tender."
+    },
+    {
+     "pt": "Tempere com sal e pimenta, junte o restante do azeite e sirva com pão, azeitonas e queijo feta.",
+     "en": "Season with salt and pepper, add the remaining olive oil and serve with bread, olives and feta."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "O azeite entra em boa quantidade e parte dele no fim, cru.",
+     "en": "Olive oil goes in generously, with part of it raw at the end."
+    },
+    {
+     "pt": "Deixe o feijão de molho na véspera.",
+     "en": "Soak the beans the day before."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Fasolada (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Fasolada",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gr-loukoumades",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍯",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Loukoumades",
+    "en": "Loukoumades (Greek honey puffs)"
+   },
+   "description": {
+    "pt": "Bolinhos fritos de massa fermentada, regados com calda de mel e canela e cobertos com nozes.",
+    "en": "Fried yeast-dough puffs drenched in honey-cinnamon syrup and topped with walnuts."
+   },
+   "culturalContext": {
+    "pt": "Bolinhos fritos com mel são descritos desde a Grécia antiga, e versões parecidas existem na Turquia e no Oriente Médio. Hoje os loukoumades são vendidos em casas especializadas e em festas de rua.",
+    "en": "Fried dough with honey is described as far back as ancient Greece, and similar versions exist in Turkey and the Middle East. Today loukoumades are sold in specialist shops and at street festivals."
+   },
+   "ingredients": [
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 400,
+     "note": {
+      "pt": "300 ml morna para a massa e 100 ml para a calda",
+      "en": "300 ml warm for the batter and 100 ml for the syrup"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "mel",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 750,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 50
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Dissolva o fermento na água morna com o açúcar. Junte a farinha e o sal e bata até formar uma massa mole e lisa.",
+     "en": "Dissolve the yeast in the warm water with the sugar. Add the flour and salt and beat into a soft, smooth batter."
+    },
+    {
+     "pt": "Cubra e deixe crescer por 1 hora, até dobrar e ficar cheia de bolhas.",
+     "en": "Cover and let rise for 1 hour, until doubled and full of bubbles."
+    },
+    {
+     "pt": "Ferva o mel com a água e a canela em pau por 5 minutos e deixe amornar.",
+     "en": "Boil the honey with the water and cinnamon stick for 5 minutes and let cool slightly."
+    },
+    {
+     "pt": "Pegue porções de massa com uma colher e frite no óleo quente até dourarem, virando.",
+     "en": "Scoop portions of batter with a spoon and fry in the hot oil until golden, turning."
+    },
+    {
+     "pt": "Escorra, regue com a calda de mel e polvilhe canela e nozes picadas.",
+     "en": "Drain, drizzle with the honey syrup and sprinkle with cinnamon and chopped walnuts."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Molhe a colher em água a cada bolinho, para a massa soltar.",
+     "en": "Dip the spoon in water between puffs so the dough slides off."
+    },
+    {
+     "pt": "Frite em óleo a 175 °C: muito quente, eles douram por fora e ficam crus por dentro.",
+     "en": "Fry in oil at 175 °C: too hot and they brown outside while staying raw inside."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Loukoumades (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Loukoumades",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gr-pastitsio",
+   "category": "massas",
+   "servings": 8,
+   "prepMinutes": 40,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍝",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Pastitsio",
+    "en": "Pastitsio (Greek baked pasta)"
+   },
+   "description": {
+    "pt": "Massa assada em camadas com molho de carne com canela e uma camada grossa de bechamel.",
+    "en": "Layered baked pasta with a cinnamon-spiced meat sauce and a thick layer of béchamel."
+   },
+   "culturalContext": {
+    "pt": "O pastitsio é um dos pratos de forno mais populares da Grécia, servido em almoços de domingo e festas. A versão com bechamel grosso foi difundida pelo chef Nikolaos Tselementes no início do século XX.",
+    "en": "Pastitsio is one of Greece's most popular oven dishes, served at Sunday lunches and celebrations. The version with thick béchamel was popularised by chef Nikolaos Tselementes in the early 20th century."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "vinho-tinto-seco",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "moído",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "macarrao-curto",
+     "unit": "G",
+     "qty": 500,
+     "note": {
+      "pt": "tipo bucatini ou penne",
+      "en": "bucatini or penne type"
+     }
+    },
+    {
+     "id": "pecorino-romano",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "ou kefalotyri",
+      "en": "or kefalotyri"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola e o alho, junte a carne e doure. Adicione o vinho, o extrato, o tomate, a canela, o cravo, sal e pimenta e cozinhe por 25 minutos, até secar.",
+     "en": "Sauté the onion and garlic, add the meat and brown. Add the wine, tomato paste, tomato, cinnamon, clove, salt and pepper and cook for 25 minutes, until dry."
+    },
+    {
+     "pt": "Cozinhe a massa até ficar al dente, escorra e misture com metade do queijo e 1 ovo batido.",
+     "en": "Cook the pasta al dente, drain and mix with half the cheese and 1 beaten egg."
+    },
+    {
+     "pt": "Bechamel: derreta a manteiga, junte a farinha, depois o leite aos poucos e cozinhe até engrossar. Tempere com noz-moscada e, fora do fogo, junte os ovos restantes.",
+     "en": "Béchamel: melt the butter, add the flour, then the milk gradually and cook until thick. Season with nutmeg and, off the heat, add the remaining eggs."
+    },
+    {
+     "pt": "Numa travessa, faça uma camada de massa, o molho de carne, outra camada de massa e cubra com o bechamel e o restante do queijo.",
+     "en": "In a dish, layer pasta, the meat sauce, more pasta and cover with the béchamel and remaining cheese."
+    },
+    {
+     "pt": "Asse a 180 °C por 45 minutos, até dourar.",
+     "en": "Bake at 180 °C for 45 minutes, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o molho de carne bem sequinho para as camadas firmarem.",
+     "en": "Cook the meat sauce quite dry so the layers set."
+    },
+    {
+     "pt": "Espere 30 minutos antes de cortar.",
+     "en": "Wait 30 minutes before cutting."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pastitsio (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pastitsio",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gr-horiatiki",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥗",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Horiatiki",
+    "en": "Horiatiki (Greek village salad)"
+   },
+   "description": {
+    "pt": "A salada grega de verdade: tomate, pepino, cebola, pimentão, azeitonas e um bloco de feta, sem alface.",
+    "en": "The real Greek salad: tomato, cucumber, onion, pepper, olives and a block of feta, no lettuce."
+   },
+   "culturalContext": {
+    "pt": "Horiatiki quer dizer salada da aldeia. Não leva alface e o queijo feta vai em fatia inteira por cima, regado com azeite e orégano. O feta tem denominação de origem na União Europeia desde 2002.",
+    "en": "Horiatiki means village salad. It has no lettuce, and the feta goes on top as a whole slice, drizzled with olive oil and oregano. Feta has had protected origin status in the European Union since 2002."
+   },
+   "ingredients": [
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "azeitona-preta",
+     "unit": "G",
+     "qty": 80,
+     "note": {
+      "pt": "kalamata",
+      "en": "Kalamata"
+     }
+    },
+    {
+     "id": "alcaparras",
+     "unit": "G",
+     "qty": 15,
+     "optional": true
+    },
+    {
+     "id": "queijo-feta",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "em fatia",
+      "en": "one slice"
+     }
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte os tomates em gomos e o pepino em meias-luas grossas.",
+     "en": "Cut the tomatoes into wedges and the cucumber into thick half-moons."
+    },
+    {
+     "pt": "Fatie a cebola e o pimentão em anéis.",
+     "en": "Slice the onion and pepper into rings."
+    },
+    {
+     "pt": "Junte numa saladeira com as azeitonas e as alcaparras e tempere com sal.",
+     "en": "Combine in a bowl with the olives and capers and season with salt."
+    },
+    {
+     "pt": "Coloque a fatia de feta por cima, polvilhe orégano e regue com bastante azeite.",
+     "en": "Place the feta slice on top, sprinkle with oregano and drizzle with plenty of olive oil."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte os legumes em pedaços grandes.",
+     "en": "Cut the vegetables into large pieces."
+    },
+    {
+     "pt": "Não misture o feta: ele vai inteiro por cima.",
+     "en": "Don't toss the feta: it goes whole on top."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Greek salad (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Greek%20salad",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gr-kleftiko",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 210,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍖",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Kleftiko",
+    "en": "Kleftiko (slow-baked lamb parcel)"
+   },
+   "description": {
+    "pt": "Cordeiro assado devagar num pacote fechado com batatas, limão, alho, orégano e feta.",
+    "en": "Lamb slow-baked in a sealed parcel with potatoes, lemon, garlic, oregano and feta."
+   },
+   "culturalContext": {
+    "pt": "O nome vem de kleftes, os rebeldes gregos da época otomana que, segundo a tradição, assavam carne em buracos selados para não deixar fumaça. Hoje é assado em papel no forno.",
+    "en": "The name comes from the klephts, Greek rebels of the Ottoman era who, according to tradition, cooked meat in sealed pits so no smoke would give them away. Today it is baked in paper in the oven."
+   },
+   "ingredients": [
+    {
+     "id": "pernil-de-cordeiro",
+     "unit": "G",
+     "qty": 1500,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "o suco",
+      "en": "juice"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimentao-verde",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "queijo-feta",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere o cordeiro com alho, orégano, suco de limão, azeite, sal e pimenta e deixe por 2 horas.",
+     "en": "Season the lamb with garlic, oregano, lemon juice, olive oil, salt and pepper and leave for 2 hours."
+    },
+    {
+     "pt": "Coloque o cordeiro e as batatas em gomos sobre uma folha grande de papel-manteiga e papel-alumínio.",
+     "en": "Place the lamb and potato wedges on a large sheet of baking paper and foil."
+    },
+    {
+     "pt": "Cubra com o tomate, o pimentão e o feta, regue com a marinada e feche bem.",
+     "en": "Top with the tomato, pepper and feta, pour over the marinade and seal well."
+    },
+    {
+     "pt": "Asse a 160 °C por 3 horas.",
+     "en": "Bake at 160 °C for 3 hours."
+    },
+    {
+     "pt": "Abra o pacote e asse a 200 °C por 20 minutos, até dourar.",
+     "en": "Open the parcel and bake at 200 °C for 20 minutes, until browned."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Feche bem o pacote para a carne cozinhar no próprio vapor.",
+     "en": "Seal the parcel well so the meat cooks in its own steam."
+    },
+    {
+     "pt": "Abra nos últimos 20 minutos para dourar.",
+     "en": "Open it in the last 20 minutes to brown."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kleftiko (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kleftiko",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gr-keftedes",
+   "category": "entradas",
+   "servings": 6,
+   "prepMinutes": 25,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧆",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Keftedes",
+    "en": "Keftedes (Greek meatballs)"
+   },
+   "description": {
+    "pt": "Almôndegas gregas fritas com hortelã, orégano e cebola, servidas com tzatziki.",
+    "en": "Fried Greek meatballs with mint, oregano and onion, served with tzatziki."
+   },
+   "culturalContext": {
+    "pt": "Os keftedes são servidos como meze nas tavernas gregas e em festas de família. A hortelã e o orégano são o tempero característico.",
+    "en": "Keftedes are served as meze in Greek tavernas and at family celebrations. Mint and oregano are the signature seasoning."
+   },
+   "ingredients": [
+    {
+     "id": "pao-amanhecido",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "carne-moida",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "vinagre-de-vinho-tinto",
+     "unit": "ML",
+     "qty": 10
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "como tzatziki",
+      "en": "as tzatziki"
+     },
+     "optional": true
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Molhe o pão na água e esprema.",
+     "en": "Soak the bread in the water and squeeze."
+    },
+    {
+     "pt": "Misture com a carne, a cebola ralada, o alho, a hortelã, o orégano, o ovo, o vinagre, sal e pimenta. Sove bem.",
+     "en": "Mix with the meat, grated onion, garlic, mint, oregano, egg, vinegar, salt and pepper. Knead well."
+    },
+    {
+     "pt": "Faça bolinhas achatadas e passe na farinha.",
+     "en": "Shape flattened balls and dust in flour."
+    },
+    {
+     "pt": "Frite no azeite até dourarem dos dois lados.",
+     "en": "Fry in the olive oil until golden on both sides."
+    },
+    {
+     "pt": "Sirva com tzatziki e limão.",
+     "en": "Serve with tzatziki and lemon."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe a mistura descansar na geladeira por 30 minutos.",
+     "en": "Rest the mixture in the fridge for 30 minutes."
+    },
+    {
+     "pt": "Passe na farinha antes de fritar para criar casquinha.",
+     "en": "Dust in flour before frying for a crust."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Keftedes (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Keftedes",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gr-briam",
+   "category": "acompanhamentos",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 75,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍆",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Briam",
+    "en": "Briam (Greek roasted vegetables)"
+   },
+   "description": {
+    "pt": "Legumes de verão assados no forno com tomate, alho, ervas e muito azeite.",
+    "en": "Summer vegetables roasted in the oven with tomato, garlic, herbs and plenty of olive oil."
+   },
+   "culturalContext": {
+    "pt": "O briam é um prato de legumes assados da Grécia, servido nos dias de jejum ortodoxo e no verão. Os legumes cozinham devagar no azeite até ficarem macios e caramelizados.",
+    "en": "Briam is a Greek roasted vegetable dish, served on Orthodox fasting days and in summer. The vegetables cook slowly in olive oil until soft and caramelised."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "abobrinha",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "berinjela",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 120
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte a batata, a abobrinha, a berinjela e a cebola em fatias ou cubos.",
+     "en": "Slice or cube the potato, zucchini, eggplant and onion."
+    },
+    {
+     "pt": "Misture com o tomate ralado, o alho, a salsinha, o orégano, o azeite, sal e pimenta.",
+     "en": "Mix with the grated tomato, garlic, parsley, oregano, olive oil, salt and pepper."
+    },
+    {
+     "pt": "Espalhe numa assadeira e junte meio copo de água.",
+     "en": "Spread in a roasting pan and add half a glass of water."
+    },
+    {
+     "pt": "Asse a 190 °C por 1 hora e 15 minutos, mexendo na metade, até dourar.",
+     "en": "Roast at 190 °C for 1 hour 15 minutes, stirring halfway, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte todos os legumes do mesmo tamanho.",
+     "en": "Cut all the vegetables the same size."
+    },
+    {
+     "pt": "Sirva morno, com feta e pão.",
+     "en": "Serve warm, with feta and bread."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Briam (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Briam",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gr-galaktoboureko",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 30,
+   "cookMinutes": 45,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥮",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Galaktoboureko",
+    "en": "Galaktoboureko (semolina custard pie)"
+   },
+   "description": {
+    "pt": "Creme de semolina e leite entre camadas de massa filo amanteigada, regado com calda de limão.",
+    "en": "Semolina and milk custard between layers of buttery filo, drizzled with lemon syrup."
+   },
+   "culturalContext": {
+    "pt": "O galaktoboureko é um doce clássico das confeitarias gregas. O nome junta gala, leite em grego, e börek, palavra turca para massas recheadas, sinal da cozinha compartilhada da região.",
+    "en": "Galaktoboureko is a classic of Greek pastry shops. The name combines gala, milk in Greek, and börek, the Turkish word for filled pastries, a sign of the region's shared cooking."
+   },
+   "ingredients": [
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 450,
+     "note": {
+      "pt": "300 g na calda e 150 g no creme",
+      "en": "300 g in the syrup and 150 g in the custard"
+     }
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "a casca",
+      "en": "peel"
+     }
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "semolina",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "50 g no creme e 150 g para pincelar",
+      "en": "50 g in the custard and 150 g for brushing"
+     }
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "massa-filo",
+     "unit": "G",
+     "qty": 450
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva a água com o açúcar, a casca de limão e a canela por 5 minutos e deixe esfriar.",
+     "en": "Boil the water with the sugar, lemon peel and cinnamon for 5 minutes and let cool."
+    },
+    {
+     "pt": "Aqueça o leite, junte a semolina e o açúcar e mexa até engrossar. Fora do fogo, junte os ovos batidos, a manteiga e a baunilha.",
+     "en": "Heat the milk, add the semolina and sugar and stir until thick. Off the heat, add the beaten eggs, butter and vanilla."
+    },
+    {
+     "pt": "Forre uma forma com metade das folhas de filo, pincelando manteiga em cada uma.",
+     "en": "Line a tin with half the filo sheets, brushing each with butter."
+    },
+    {
+     "pt": "Espalhe o creme, cubra com o restante da filo amanteigada e risque o topo.",
+     "en": "Spread the custard, cover with the rest of the buttered filo and score the top."
+    },
+    {
+     "pt": "Asse a 180 °C por 40 a 45 minutos, até dourar, e regue com a calda fria.",
+     "en": "Bake at 180 °C for 40 to 45 minutes, until golden, and pour over the cold syrup."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Despeje a calda fria sobre o doce quente, ou o contrário, para a filo absorver sem amolecer demais.",
+     "en": "Pour cold syrup over the hot pastry, or vice versa, so the filo absorbs it without going too soft."
+    },
+    {
+     "pt": "Pincele bem cada folha de filo com manteiga.",
+     "en": "Brush each filo sheet well with butter."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Galaktoboureko (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Galaktoboureko",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gr-stifado",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 150,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧅",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Stifado",
+    "en": "Stifado (Greek beef and onion stew)"
+   },
+   "description": {
+    "pt": "Carne ensopada com muitas cebolinhas inteiras, vinho tinto, tomate, canela, cravo e louro.",
+    "en": "Beef stewed with lots of whole small onions, red wine, tomato, cinnamon, cloves and bay leaf."
+   },
+   "culturalContext": {
+    "pt": "O stifado é um ensopado grego de inverno, feito com carne bovina, coelho ou polvo. A proporção de cebolas pequenas, quase igual à de carne, é a marca do prato.",
+    "en": "Stifado is a Greek winter stew, made with beef, rabbit or octopus. The proportion of small onions, almost equal to the meat, is the dish's hallmark."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "cebola",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "pequenas, inteiras",
+      "en": "small, whole"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "vinho-tinto-seco",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cravo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-da-jamaica",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "vinagre-de-vinho-tinto",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a carne no azeite e retire.",
+     "en": "Brown the beef in the olive oil and remove."
+    },
+    {
+     "pt": "Doure as cebolas descascadas inteiras e o alho.",
+     "en": "Brown the whole peeled onions and the garlic."
+    },
+    {
+     "pt": "Volte a carne, junte o vinho, o tomate, o extrato, a canela, o cravo, o louro, a pimenta-da-jamaica e o vinagre.",
+     "en": "Return the beef, add the wine, tomato, paste, cinnamon, cloves, bay leaf, allspice and vinegar."
+    },
+    {
+     "pt": "Cozinhe tampado em fogo baixo por 2 horas, até a carne ficar macia e o molho espesso.",
+     "en": "Simmer covered over low heat for 2 hours, until the meat is tender and the sauce thick."
+    },
+    {
+     "pt": "Sirva com batata, arroz ou massa.",
+     "en": "Serve with potatoes, rice or pasta."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use cebolas pequenas inteiras, que ficam doces no cozimento longo.",
+     "en": "Use whole small onions, which turn sweet during the long cooking."
+    },
+    {
+     "pt": "Uma colher de vinagre equilibra a doçura das cebolas.",
+     "en": "A spoonful of vinegar balances the sweetness of the onions."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Stifado (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Stifado",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gr-gigantes-plaki",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Gigantes plaki",
+    "en": "Gigantes plaki (Greek baked giant beans)"
+   },
+   "description": {
+    "pt": "Feijões grandes assados no forno num molho de tomate, cebola, alho, endro e azeite.",
+    "en": "Large beans baked in a sauce of tomato, onion, garlic, dill and olive oil."
+   },
+   "culturalContext": {
+    "pt": "Gigantes plaki, gigantes assados, é um prato vegano comum nas tavernas gregas e nos dias de jejum da Igreja Ortodoxa. Usa os feijões-gigantes, grandes e cremosos.",
+    "en": "Gigantes plaki, baked giants, is a common vegan dish in Greek tavernas and on Orthodox Church fasting days. It uses gigantes beans, large and creamy."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "feijao-manteiga",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "cozido (ou feijão-gigante)",
+      "en": "cooked (or gigantes)"
+     }
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "queijo-feta",
+     "unit": "G",
+     "qty": 100,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola, a cenoura e o alho no azeite.",
+     "en": "Sauté the onion, carrot and garlic in the olive oil."
+    },
+    {
+     "pt": "Junte o tomate, o extrato, o orégano, o açúcar e a água e cozinhe por 10 minutos.",
+     "en": "Add the tomato, paste, oregano, sugar and water and cook for 10 minutes."
+    },
+    {
+     "pt": "Misture o feijão cozido e o endro e coloque num refratário.",
+     "en": "Mix in the cooked beans and dill and put into a baking dish."
+    },
+    {
+     "pt": "Asse a 180 °C por 40 minutos, até o molho reduzir e o topo caramelizar.",
+     "en": "Bake at 180 °C for 40 minutes, until the sauce reduces and the top caramelises."
+    },
+    {
+     "pt": "Sirva morno com pão e queijo feta.",
+     "en": "Serve warm with bread and feta."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o feijão antes até ficar quase macio.",
+     "en": "Cook the beans first until almost tender."
+    },
+    {
+     "pt": "Use azeite generoso: faz parte do prato.",
+     "en": "Use plenty of olive oil: it's part of the dish."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Gigantes plaki (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Gigantes%20plaki",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gr-revithia",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 180,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫘",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Revithia",
+    "en": "Revithia (Sifnos baked chickpeas)"
+   },
+   "description": {
+    "pt": "Grão-de-bico assado devagar num pote de barro com cebola, azeite, louro e limão, de Sifnos.",
+    "en": "Chickpeas slowly baked in a clay pot with onion, olive oil, bay leaf and lemon, from Sifnos."
+   },
+   "culturalContext": {
+    "pt": "A revithada de Sifnos, nas Cíclades, é assada no domingo em potes de barro (skepastaria) no forno a lenha da padaria a noite toda. Em casa, cozinha-se no forno baixo.",
+    "en": "The revithada of Sifnos, in the Cyclades, is baked on Sundays in clay pots (skepastaria) in the bakery's wood oven overnight. At home it is cooked in a low oven."
+   },
+   "ingredients": [
+    {
+     "id": "grao-de-bico-seco",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "bicarbonato",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Escorra o grão demolhado e coloque num pote de barro ou panela de ferro.",
+     "en": "Drain the soaked chickpeas and put them in a clay or cast-iron pot."
+    },
+    {
+     "pt": "Junte a cebola fatiada, o azeite, o louro, o sal e água para cobrir.",
+     "en": "Add the sliced onion, olive oil, bay leaf, salt and water to cover."
+    },
+    {
+     "pt": "Tampe e asse a 150 °C por 3 horas.",
+     "en": "Cover and bake at 150 °C for 3 hours."
+    },
+    {
+     "pt": "Junte o suco de limão.",
+     "en": "Add the lemon juice."
+    },
+    {
+     "pt": "Sirva com pão e azeitonas.",
+     "en": "Serve with bread and olives."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o grão de molho de véspera com bicarbonato.",
+     "en": "Soak the chickpeas overnight with baking soda."
+    },
+    {
+     "pt": "Use azeite generoso.",
+     "en": "Use plenty of olive oil."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Revithada (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Revithada",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Sifnos",
+    "en": "Sifnos"
+   }
+  },
+  {
+   "id": "gr-giouvetsi",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍝",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Giouvetsi",
+    "en": "Giouvetsi (Greek baked orzo with beef)"
+   },
+   "description": {
+    "pt": "Carne cozida com tomate, canela e vinho, assada com massa em formato de arroz (kritharaki) no próprio molho.",
+    "en": "Beef stewed with tomato, cinnamon and wine, baked with rice-shaped pasta (kritharaki) in its own sauce."
+   },
+   "culturalContext": {
+    "pt": "O giouvetsi leva o nome da panela de barro (giouvetsi) em que é assado. É almoço de domingo na Grécia, servido com queijo ralado por cima.",
+    "en": "Giouvetsi is named after the clay pot (giouvetsi) it is baked in. It is Sunday lunch in Greece, served with grated cheese on top."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 50
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "vinho-tinto-seco",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "canela-em-pau",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1200,
+     "note": {
+      "pt": "400 ml no ensopado e 800 ml quente com a massa",
+      "en": "400 ml in the stew and 800 ml hot with the pasta"
+     }
+    },
+    {
+     "id": "macarrao-curto",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "orzo (kritharaki)",
+      "en": "orzo (kritharaki)"
+     }
+    },
+    {
+     "id": "pecorino-romano",
+     "unit": "G",
+     "qty": 60,
+     "note": {
+      "pt": "ou kefalotyri",
+      "en": "or kefalotyri"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a carne no azeite com a cebola.",
+     "en": "Brown the beef in the olive oil with the onion."
+    },
+    {
+     "pt": "Junte o vinho, o tomate, a canela, o louro e a água e cozinhe por 1 hora e 15 minutos.",
+     "en": "Add the wine, tomato, cinnamon, bay leaf and water and simmer for 1 hour 15 minutes."
+    },
+    {
+     "pt": "Passe para um refratário, junte a massa e a água quente.",
+     "en": "Transfer to a baking dish, add the pasta and hot water."
+    },
+    {
+     "pt": "Asse a 190 °C por 30 minutos, mexendo na metade, até a massa absorver o molho.",
+     "en": "Bake at 190 °C for 30 minutes, stirring halfway, until the pasta absorbs the sauce."
+    },
+    {
+     "pt": "Sirva com queijo ralado.",
+     "en": "Serve with grated cheese."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte água quente à massa para não interromper o cozimento.",
+     "en": "Add hot water to the pasta so the cooking isn't interrupted."
+    },
+    {
+     "pt": "Sirva com queijo ralado.",
+     "en": "Serve with grated cheese."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Giouvetsi (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Giouvetsi",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gr-kourabiedes",
+   "category": "sobremesas",
+   "servings": 30,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "❄️",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Kourabiedes",
+    "en": "Kourabiedes (Greek almond shortbread)"
+   },
+   "description": {
+    "pt": "Biscoitos amanteigados de amêndoa torrada, cobertos com bastante açúcar de confeiteiro, do Natal grego.",
+    "en": "Buttery toasted almond cookies covered in plenty of icing sugar, from Greek Christmas."
+   },
+   "culturalContext": {
+    "pt": "Os kourabiedes são os biscoitos do Natal e de casamentos na Grécia, cobertos de açúcar como neve. São parentes dos kurabiye turcos.",
+    "en": "Kourabiedes are the cookies of Christmas and weddings in Greece, covered in sugar like snow. They are cousins of Turkish kurabiye."
+   },
+   "ingredients": [
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "50 g na massa e 200 g para cobrir",
+      "en": "50 g in the dough and 200 g for coating"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só a gema",
+      "en": "yolk only"
+     }
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "amendoas-laminadas",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "torradas",
+      "en": "toasted"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 3
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a manteiga com o açúcar de confeiteiro por 10 minutos, até ficar bem clara.",
+     "en": "Beat the butter with the icing sugar for 10 minutes, until very pale."
+    },
+    {
+     "pt": "Junte a gema, a baunilha e as amêndoas torradas picadas.",
+     "en": "Add the yolk, vanilla and chopped toasted almonds."
+    },
+    {
+     "pt": "Adicione a farinha e o fermento e misture até formar uma massa macia.",
+     "en": "Add the flour and baking powder and mix into a soft dough."
+    },
+    {
+     "pt": "Modele meias-luas ou bolinhas e asse a 170 °C por 18 a 20 minutos, sem dourar muito.",
+     "en": "Shape crescents or balls and bake at 170 °C for 18 to 20 minutes, without browning much."
+    },
+    {
+     "pt": "Polvilhe bastante açúcar de confeiteiro ainda mornos.",
+     "en": "Dust generously with icing sugar while warm."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Bata a manteiga por muito tempo para ficarem leves.",
+     "en": "Beat the butter for a long time so they're light."
+    },
+    {
+     "pt": "Polvilhe o açúcar enquanto mornos e de novo frios.",
+     "en": "Dust with sugar while warm and again when cool."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kourabiedes (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kourabiedes",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gr-fava-santorini",
+   "category": "entradas",
+   "servings": 6,
+   "prepMinutes": 10,
+   "cookMinutes": 50,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🟡",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Fava de Santorini",
+    "en": "Fava Santorini (Greek yellow split pea purée)"
+   },
+   "description": {
+    "pt": "Purê aveludado de ervilha amarela partida com cebola, azeite e limão, coberto com cebola roxa e alcaparras.",
+    "en": "Velvety purée of yellow split peas with onion, olive oil and lemon, topped with red onion and capers."
+   },
+   "culturalContext": {
+    "pt": "A fava de Santorini é feita com uma ervilha amarela cultivada na ilha vulcânica, protegida como produto de origem. Apesar do nome, não é feita com feijão-fava.",
+    "en": "Santorini fava is made with a yellow pea grown on the volcanic island, protected as a product of origin. Despite the name, it isn't made with fava beans."
+   },
+   "ingredients": [
+    {
+     "id": "ervilha-seca-partida",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "amarela",
+      "en": "yellow"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "alcaparras",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Lave a ervilha e cozinhe com a cebola, o louro e a água, tirando a espuma, por 45 minutos.",
+     "en": "Rinse the split peas and cook with the onion, bay leaf and water, skimming, for 45 minutes."
+    },
+    {
+     "pt": "Retire o louro e bata com o azeite, o suco de limão e o sal até ficar liso.",
+     "en": "Remove the bay leaf and blend with the olive oil, lemon juice and salt until smooth."
+    },
+    {
+     "pt": "Espalhe num prato.",
+     "en": "Spread on a plate."
+    },
+    {
+     "pt": "Cubra com cebola roxa picada, alcaparras e orégano.",
+     "en": "Top with chopped red onion, capers and oregano."
+    },
+    {
+     "pt": "Regue com azeite e sirva com pão.",
+     "en": "Drizzle with olive oil and serve with bread."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Tire a espuma no começo do cozimento.",
+     "en": "Skim at the start of cooking."
+    },
+    {
+     "pt": "Bata ainda quente com azeite para ficar liso.",
+     "en": "Blend while hot with olive oil so it's smooth."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Fava (Santorini) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Fava%20%28Santorini%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Santorini",
+    "en": "Santorini"
+   }
+  },
+  {
+   "id": "gr-bougatsa",
+   "category": "cafe-da-manha",
+   "servings": 8,
+   "prepMinutes": 25,
+   "cookMinutes": 40,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥧",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Bougatsa",
+    "en": "Bougatsa (Greek semolina custard filo pie)"
+   },
+   "description": {
+    "pt": "Torta de massa filo amanteigada recheada com creme de semolina, polvilhada com açúcar e canela.",
+    "en": "Pie of buttered filo filled with semolina custard, dusted with sugar and cinnamon."
+   },
+   "culturalContext": {
+    "pt": "A bougatsa é o café da manhã de Tessalônica, vendida em lojas especializadas desde cedo. Chegou com os refugiados gregos da Ásia Menor em 1922 e também tem versões salgadas, com queijo ou carne.",
+    "en": "Bougatsa is Thessaloniki's breakfast, sold at specialist shops from early morning. It arrived with Greek refugees from Asia Minor in 1922 and also has savoury versions, with cheese or meat."
+   },
+   "ingredients": [
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 1000
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "semolina",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 180,
+     "note": {
+      "pt": "30 g no creme e 150 g na filo",
+      "en": "30 g in the custard and 150 g for the filo"
+     }
+    },
+    {
+     "id": "massa-filo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 3
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o leite com o açúcar e a baunilha, junte a semolina em fio e cozinhe mexendo até engrossar.",
+     "en": "Heat the milk with the sugar and vanilla, pour in the semolina and cook, stirring, until thick."
+    },
+    {
+     "pt": "Fora do fogo, junte os ovos batidos e a manteiga. Esfrie levemente.",
+     "en": "Off the heat, add the beaten eggs and butter. Cool slightly."
+    },
+    {
+     "pt": "Forre uma forma com metade das folhas de filo, pincelando manteiga em cada uma.",
+     "en": "Line a tin with half the filo sheets, buttering each one."
+    },
+    {
+     "pt": "Espalhe o creme e cubra com o resto da filo, pincelando manteiga.",
+     "en": "Spread the custard and cover with the rest of the filo, buttering."
+    },
+    {
+     "pt": "Asse a 180 °C por 35 a 40 minutos e polvilhe açúcar de confeiteiro e canela.",
+     "en": "Bake at 180 °C for 35 to 40 minutes and dust with icing sugar and cinnamon."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pincele bem cada folha de filo com manteiga.",
+     "en": "Brush every filo sheet well with butter."
+    },
+    {
+     "pt": "Sirva morna, polvilhada na hora.",
+     "en": "Serve warm, dusted at the last moment."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bougatsa (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bougatsa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Tessalônica",
+    "en": "Thessaloniki"
+   }
+  },
+  {
+   "id": "gr-spanakorizo",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥬",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Spanakorizo",
+    "en": "Spanakorizo (Greek spinach rice)"
+   },
+   "description": {
+    "pt": "Arroz cozido com espinafre, cebola, endro e azeite, finalizado com limão e servido com feta.",
+    "en": "Rice cooked with spinach, onion, dill and olive oil, finished with lemon and served with feta."
+   },
+   "culturalContext": {
+    "pt": "O spanakorizo é um prato de jejum (nistisimo) da cozinha grega ortodoxa, feito na Quaresma e em outros períodos sem carne. É servido com queijo feta fora do jejum.",
+    "en": "Spanakorizo is a fasting (nistisimo) dish of Greek Orthodox cooking, made in Lent and other meat-free periods. It's served with feta outside fasting days."
+   },
+   "ingredients": [
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "espinafre",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "arroz-curto",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "queijo-feta",
+     "unit": "G",
+     "qty": 150,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue a cebola e a cebolinha no azeite.",
+     "en": "Sauté the onion and spring onion in the olive oil."
+    },
+    {
+     "pt": "Junte o espinafre picado e deixe murchar.",
+     "en": "Add the chopped spinach and let it wilt."
+    },
+    {
+     "pt": "Adicione o arroz, o extrato de tomate e a água quente e cozinhe por 18 minutos.",
+     "en": "Add the rice, tomato paste and hot water and cook for 18 minutes."
+    },
+    {
+     "pt": "Junte o endro, o suco de limão, o sal e a pimenta.",
+     "en": "Add the dill, lemon juice, salt and pepper."
+    },
+    {
+     "pt": "Sirva com feta e mais azeite.",
+     "en": "Serve with feta and more olive oil."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o arroz cremoso, sem secar demais.",
+     "en": "Keep the rice creamy, not too dry."
+    },
+    {
+     "pt": "Use bastante limão no fim.",
+     "en": "Use plenty of lemon at the end."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Spanakorizo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Spanakorizo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gr-kolokithokeftedes",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥒",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Kolokithokeftedes",
+    "en": "Kolokithokeftedes (Greek courgette fritters)"
+   },
+   "description": {
+    "pt": "Bolinhos fritos de abobrinha ralada com feta, hortelã, endro e cebolinha, servidos com tzatziki.",
+    "en": "Fried fritters of grated courgette with feta, mint, dill and spring onion, served with tzatziki."
+   },
+   "culturalContext": {
+    "pt": "Os kolokithokeftedes são um meze grego de verão, muito comum nas tavernas de Creta e das ilhas, quando a abobrinha está farta.",
+    "en": "Kolokithokeftedes are a Greek summer meze, very common in the tavernas of Crete and the islands, when courgettes are plentiful."
+   },
+   "ingredients": [
+    {
+     "id": "abobrinha",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "queijo-feta",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "endro-fresco",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "pepino",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "dente",
+      "en": "clove"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Rale a abobrinha, salgue e deixe escorrer por 20 minutos. Esprema bem.",
+     "en": "Grate the courgette, salt it and let drain for 20 minutes. Squeeze well."
+    },
+    {
+     "pt": "Misture com o feta esfarelado, a cebolinha, a hortelã, o endro e o ovo.",
+     "en": "Mix with the crumbled feta, spring onion, mint, dill and egg."
+    },
+    {
+     "pt": "Junte a farinha até dar liga.",
+     "en": "Add flour until it binds."
+    },
+    {
+     "pt": "Frite colheradas achatadas no óleo, 3 minutos de cada lado.",
+     "en": "Fry flattened spoonfuls in the oil, 3 minutes per side."
+    },
+    {
+     "pt": "Escorra e sirva com iogurte com pepino e alho.",
+     "en": "Drain and serve with yoghurt with cucumber and garlic."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Esprema bem a abobrinha.",
+     "en": "Squeeze the courgette well."
+    },
+    {
+     "pt": "Frite em óleo quente para não absorverem óleo.",
+     "en": "Fry in hot oil so they don't soak it up."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kolokithokeftedes (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kolokithokeftedes",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Creta",
+    "en": "Creta"
+   }
+  },
+  {
+   "id": "gr-kotopoulo-lemonato",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 70,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍋",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Kotopoulo lemonato me patates",
+    "en": "Kotopoulo lemonato me patates (Greek lemon chicken and potatoes)"
+   },
+   "description": {
+    "pt": "Frango e batatas assados com limão, azeite, alho e orégano, até as batatas absorverem o molho.",
+    "en": "Chicken and potatoes roasted with lemon, olive oil, garlic and oregano, until the potatoes soak up the juices."
+   },
+   "culturalContext": {
+    "pt": "O frango com limão e batatas é um almoço de domingo comum nas casas gregas. As batatas assam no caldo de limão e azeite e ficam macias por dentro e douradas por fora.",
+    "en": "Lemon chicken with potatoes is a common Sunday lunch in Greek homes. The potatoes roast in the lemon and olive oil juices and turn soft inside and golden outside."
+   },
+   "ingredients": [
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "oregano-seco",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 250
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o suco de limão, o azeite, o alho, o orégano, o sal e a pimenta.",
+     "en": "Mix the lemon juice, olive oil, garlic, oregano, salt and pepper."
+    },
+    {
+     "pt": "Arrume o frango e as batatas numa assadeira e regue com a mistura.",
+     "en": "Arrange the chicken and potatoes in a tray and pour over the mixture."
+    },
+    {
+     "pt": "Junte a água.",
+     "en": "Add the water."
+    },
+    {
+     "pt": "Asse a 200 °C por 1 hora e 10 minutos, virando as batatas na metade.",
+     "en": "Roast at 200 °C for 1 hour 10 minutes, turning the potatoes halfway."
+    },
+    {
+     "pt": "Sirva com o molho da assadeira e salada.",
+     "en": "Serve with the pan juices and salad."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte as batatas em gomos grossos.",
+     "en": "Cut the potatoes into thick wedges."
+    },
+    {
+     "pt": "Junte água para as batatas não secarem.",
+     "en": "Add water so the potatoes don't dry out."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Greek cuisine (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Greek%20cuisine",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gr-tiropita",
+   "category": "paes-e-salgados",
+   "servings": 8,
+   "prepMinutes": 25,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Tiropita",
+    "en": "Tiropita (Greek cheese pie)"
+   },
+   "description": {
+    "pt": "Torta de massa filo amanteigada recheada com feta, ovos e iogurte, dourada e crocante.",
+    "en": "Pie of buttered filo filled with feta, eggs and yoghurt, golden and crisp."
+   },
+   "culturalContext": {
+    "pt": "A tiropita é vendida em padarias gregas no café da manhã, inteira ou em triângulos individuais. É a prima da spanakopita, mas só com queijo.",
+    "en": "Tiropita is sold at Greek bakeries for breakfast, whole or as individual triangles. It's spanakopita's cousin, but with only cheese."
+   },
+   "ingredients": [
+    {
+     "id": "queijo-feta",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "hortela",
+     "unit": "G",
+     "qty": 3,
+     "note": {
+      "pt": "seca",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "massa-filo",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Esfarele o feta e misture com os ovos, o iogurte, a pimenta e a hortelã.",
+     "en": "Crumble the feta and mix with the eggs, yoghurt, pepper and mint."
+    },
+    {
+     "pt": "Forre uma forma com metade da filo, pincelando manteiga em cada folha.",
+     "en": "Line a tin with half the filo, buttering each sheet."
+    },
+    {
+     "pt": "Espalhe o recheio.",
+     "en": "Spread the filling."
+    },
+    {
+     "pt": "Cubra com o resto da filo pincelada e corte em quadrados.",
+     "en": "Cover with the rest of the buttered filo and cut into squares."
+    },
+    {
+     "pt": "Asse a 180 °C por 35 a 40 minutos.",
+     "en": "Bake at 180 °C for 35 to 40 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pincele cada folha de filo com manteiga.",
+     "en": "Brush every filo sheet with butter."
+    },
+    {
+     "pt": "Corte antes de assar para facilitar.",
+     "en": "Cut before baking to make it easier."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Tiropita (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Tiropita",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gr-melomakarona",
+   "category": "sobremesas",
+   "servings": 30,
+   "prepMinutes": 30,
+   "cookMinutes": 25,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍯",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Melomakarona",
+    "en": "Melomakarona (Greek honey Christmas cookies)"
+   },
+   "description": {
+    "pt": "Biscoitos gregos de Natal de azeite, laranja e especiarias, mergulhados em calda de mel e cobertos com nozes.",
+    "en": "Greek Christmas cookies of olive oil, orange and spices, dipped in honey syrup and topped with walnuts."
+   },
+   "culturalContext": {
+    "pt": "Os melomakarona são, com os kourabiedes, os doces do Natal grego. São feitos com azeite em vez de manteiga e mergulhados ainda quentes na calda de mel.",
+    "en": "Melomakarona are, with kourabiedes, the sweets of Greek Christmas. They're made with olive oil instead of butter and dipped while hot in honey syrup."
+   },
+   "ingredients": [
+    {
+     "id": "azeite",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "100 g na massa e 100 g na calda",
+      "en": "100 g in the dough and 100 g in the syrup"
+     }
+    },
+    {
+     "id": "laranja",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "cravo",
+     "unit": "PINCH",
+     "qty": 1,
+     "note": {
+      "pt": "em pó",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 450
+    },
+    {
+     "id": "semolina",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "mel",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "nozes",
+     "unit": "G",
+     "qty": 100
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o azeite, o açúcar, o suco e as raspas de laranja, a canela e o cravo.",
+     "en": "Mix the olive oil, sugar, orange juice and zest, cinnamon and cloves."
+    },
+    {
+     "pt": "Junte a farinha, a semolina e o fermento e misture só até formar massa.",
+     "en": "Add the flour, semolina and baking powder and mix just until it comes together."
+    },
+    {
+     "pt": "Modele biscoitos ovais e asse a 180 °C por 20 a 25 minutos.",
+     "en": "Shape oval cookies and bake at 180 °C for 20 to 25 minutes."
+    },
+    {
+     "pt": "Ferva o mel com a água, o açúcar e a canela por 5 minutos e esfrie.",
+     "en": "Boil the honey with the water, sugar and cinnamon for 5 minutes and cool."
+    },
+    {
+     "pt": "Mergulhe os biscoitos quentes na calda por 30 segundos e cubra com nozes picadas.",
+     "en": "Dip the hot cookies in the syrup for 30 seconds and top with chopped walnuts."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Calda fria nos biscoitos quentes.",
+     "en": "Cold syrup on hot cookies."
+    },
+    {
+     "pt": "Não sove demais a massa.",
+     "en": "Don't overwork the dough."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Melomakarono (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Melomakarono",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

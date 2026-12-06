@@ -1,0 +1,72 @@
+# CI do back-end do Sabores do Mundo: catálogo + testes rápidos -> PostgreSQL real -> Compose de ponta a ponta.
+# As actions estão por versão (tag). Antes de ir para produção, troque cada uma pelo hash do commit
+# correspondente (ex.: actions/checkout@<sha> # v4), conferido no repositório da action.
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  back-rapidos:
+    name: Back — testes rápidos (sem banco)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: sabores-api
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+      - name: Catálogo passa nas regras do importador
+        working-directory: .
+        run: python3 ferramentas/validar_catalogo.py catalogo
+      - run: mvn -B test -Dtest='CriptoTest,ArquiteturaTest' -Dsurefire.failIfNoSpecifiedTests=false
+
+  back-postgres:
+    name: Back — todos os testes em PostgreSQL real (Testcontainers)
+    needs: back-rapidos
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: sabores-api
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+      - run: mvn -B verify
+
+  back-compose:
+    name: Back — Compose de ponta a ponta (API + banco + catálogo de 2.000 receitas)
+    needs: back-postgres
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: sabores-api
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose up -d --build --wait db minio api
+      - run: docker compose --profile importar run --rm importar
+      - name: Saúde, catálogo e cabeçalhos
+        run: |
+          curl -fsS http://127.0.0.1:8080/actuator/health
+          curl -fsS http://127.0.0.1:8080/publico/catalogo/versao | tee /tmp/versao.json
+          grep -q '"versao":3' /tmp/versao.json || grep -q '"versao": 3' /tmp/versao.json
+          curl -sS -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/auth/me | grep -q 401
+          curl -fsSI http://127.0.0.1:8080/publico/planos | grep -qi 'content-security-policy'
+      - name: O banco tem as 2.000 receitas
+        run: |
+          docker compose exec -T db psql -U postgres -d sabores -tAc "SELECT count(*) FROM receita" | grep -qx 2000
+      - if: failure()
+        run: docker compose logs api
+      - if: always()
+        run: docker compose down -v

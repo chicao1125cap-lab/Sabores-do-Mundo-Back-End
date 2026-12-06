@@ -1,0 +1,3488 @@
+{
+ "country": "PH",
+ "recipes": [
+  {
+   "id": "ph-adobo-de-frango",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 80,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Adobo de frango (adobong manok)",
+    "en": "Chicken adobo (adobong manok)"
+   },
+   "description": {
+    "pt": "Frango cozido em vinagre, molho de soja, alho e louro até o molho ficar encorpado, servido com arroz.",
+    "en": "Chicken cooked in vinegar, soy sauce, garlic and bay leaf until the sauce is rich, served with rice."
+   },
+   "culturalContext": {
+    "pt": "Adobo vem do verbo espanhol adobar, e o registro mais antigo do termo em tagalo é de um dicionário de 1613, que fala em adobo dos naturais. O cozimento com vinagre e sal é uma técnica de conservação anterior à chegada dos espanhóis e deu origem a vários pratos filipinos; o adobo filipino é diferente do espanhol e do mexicano e não leva pimentas, páprica nem tomate tradicionalmente. É visto como o prato nacional não oficial, e há muitas versões: o adobong puti usa sal no lugar do molho de soja, o dilaw leva açafrão-da-terra e há adobo com leite de coco. Em 2021 um órgão do governo filipino anunciou uma norma voluntária para padronizar a receita, e a notícia provocou críticas.",
+    "en": "Adobo comes from the Spanish verb adobar, and the earliest record of the term in Tagalog is in a 1613 dictionary that mentions the adobo of the natives. Cooking with vinegar and salt is a preserving technique that predates the Spanish and gave rise to several Filipino dishes; Filipino adobo is different from the Spanish and Mexican ones and traditionally has no chilies, paprika or tomato. It is seen as the unofficial national dish, and there are many versions: adobong puti uses salt instead of soy sauce, dilaw adds turmeric and there is adobo with coconut milk. In 2021 a Philippine government agency announced a voluntary standard for the recipe, and the news drew criticism."
+   },
+   "ingredients": [
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "shoyu",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 80
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes, amassados",
+      "en": "cloves, crushed"
+     }
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 5,
+     "note": {
+      "pt": "opcional, para equilibrar",
+      "en": "optional, to balance"
+     },
+     "optional": true
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "cozido, para servir",
+      "en": "cooked, to serve"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture o frango com o shoyu e metade do alho e deixe marinar por 30 minutos, se tiver tempo.",
+     "en": "Mix the chicken with the soy sauce and half the garlic and marinate for 30 minutes, if you have time."
+    },
+    {
+     "pt": "Aqueça o óleo numa panela e doure o frango por todos os lados, sem tirar a marinada da vasilha.",
+     "en": "Heat the oil in a pot and brown the chicken on all sides, leaving the marinade in the bowl."
+    },
+    {
+     "pt": "Junte a marinada, o vinagre, o restante do alho, o louro e a pimenta. Deixe ferver sem mexer por 5 minutos.",
+     "en": "Add the marinade, vinegar, the rest of the garlic, bay leaf and pepper. Boil without stirring for 5 minutes."
+    },
+    {
+     "pt": "Acrescente a água, tampe e cozinhe em fogo baixo por 25 minutos, virando o frango uma vez.",
+     "en": "Add the water, cover and cook over low heat for 25 minutes, turning the chicken once."
+    },
+    {
+     "pt": "Destampe e deixe o molho reduzir por 10 minutos, até ficar brilhante. Prove e, se quiser, acrescente o açúcar.",
+     "en": "Uncover and let the sauce reduce for 10 minutes, until glossy. Taste and add the sugar if you like."
+    },
+    {
+     "pt": "Sirva com arroz branco, regando com o molho.",
+     "en": "Serve with white rice, spooning the sauce over."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Muitos cozinheiros deixam o vinagre ferver sem mexer por alguns minutos para suavizar a acidez.",
+     "en": "Many cooks let the vinegar boil without stirring for a few minutes to soften the acidity."
+    },
+    {
+     "pt": "Para um molho mais reduzido, destampe nos últimos 10 minutos e deixe encorpar.",
+     "en": "For a more reduced sauce, uncover for the last 10 minutes and let it thicken."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/ph-adobo-de-frango.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Philippine adobo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Philippine_adobo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "ph-sinigang",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 75,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Sinigang na baboy",
+    "en": "Sinigang na baboy"
+   },
+   "description": {
+    "pt": "Sopa azeda de porco com tamarindo, tomate, rabanete, vagem e verduras.",
+    "en": "Sour pork soup with tamarind, tomato, radish, green beans and greens."
+   },
+   "culturalContext": {
+    "pt": "O sinigang é uma das sopas mais queridas das Filipinas, marcada pelo sabor azedo, que vem tradicionalmente do tamarindo verde, mas também de frutas como goiaba ou calamansi. Pode levar porco, camarão ou peixe, e muitos legumes. É comida de conforto, servida com arroz.",
+    "en": "Sinigang is one of the Philippines' best-loved soups, marked by its sour flavor, which traditionally comes from green tamarind but also from fruits such as guava or calamansi. It can have pork, shrimp or fish and plenty of vegetables. It is comfort food, served with rice."
+   },
+   "ingredients": [
+    {
+     "id": "paleta-suina",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "em cubos",
+      "en": "cubed"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em quartos",
+      "en": "quartered"
+     }
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "em quartos",
+      "en": "quartered"
+     }
+    },
+    {
+     "id": "tamarindo",
+     "unit": "G",
+     "qty": 80,
+     "note": {
+      "pt": "polpa dissolvida em 200 ml de água quente e coada",
+      "en": "pulp dissolved in 200 ml of hot water and strained"
+     }
+    },
+    {
+     "id": "daikon",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "em rodelas",
+      "en": "sliced into rounds"
+     }
+    },
+    {
+     "id": "feijao-vagem",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "em pedaços",
+      "en": "in pieces"
+     }
+    },
+    {
+     "id": "quiabo",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "espinafre",
+     "unit": "G",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o porco na água com a cebola e o tomate por 50 minutos, retirando a espuma, até ficar macio.",
+     "en": "Cook the pork in the water with the onion and tomato for 50 minutes, skimming, until tender."
+    },
+    {
+     "pt": "Junte o daikon e cozinhe por 10 minutos.",
+     "en": "Add the daikon and cook for 10 minutes."
+    },
+    {
+     "pt": "Acrescente a vagem, o quiabo e a pimenta verde e cozinhe por 5 minutos.",
+     "en": "Add the green beans, okra and green chili and cook for 5 minutes."
+    },
+    {
+     "pt": "Junte o tamarindo aos poucos e tempere com o molho de peixe até ficar bem azedo e salgado ao gosto.",
+     "en": "Add the tamarind gradually and season with the fish sauce until very sour and salty to taste."
+    },
+    {
+     "pt": "Desligue, junte o espinafre e sirva com arroz.",
+     "en": "Turn off the heat, add the spinach and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Ajuste a acidez aos poucos com o tamarindo: a sopa deve ser bem azeda, mas equilibrada.",
+     "en": "Adjust the sourness gradually with the tamarind: the soup should be very sour but balanced."
+    },
+    {
+     "pt": "Junte as folhas só no final, para continuarem verdes.",
+     "en": "Add the greens only at the end so they stay green."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/ph-sinigang.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Sinigang (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Sinigang",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "ph-lumpia-shanghai",
+   "category": "entradas",
+   "servings": 6,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥢",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Lumpiang Shanghai",
+    "en": "Lumpiang Shanghai"
+   },
+   "description": {
+    "pt": "Rolinhos finos e crocantes recheados com carne de porco e legumes, servidos com molho agridoce.",
+    "en": "Thin, crispy rolls filled with pork and vegetables, served with sweet-and-sour sauce."
+   },
+   "culturalContext": {
+    "pt": "Os lumpia chegaram às Filipinas com imigrantes chineses de Fujian e viraram parte da cozinha local. Os lumpiang Shanghai, finos e recheados com carne de porco, não podem faltar em festas de aniversário, Natal e reuniões de família filipinas, servidos com molho de pimenta agridoce.",
+    "en": "Lumpia came to the Philippines with Chinese immigrants from Fujian and became part of local cuisine. Lumpiang Shanghai, thin and filled with pork, are a must at Filipino birthday parties, Christmas and family gatherings, served with sweet chili sauce."
+   },
+   "ingredients": [
+    {
+     "id": "carne-suina-moida",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada fina",
+      "en": "finely chopped"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada fina",
+      "en": "finely chopped"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "shoyu",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "massa-de-rolinho-primavera",
+     "unit": "UNIT",
+     "qty": 25,
+     "note": {
+      "pt": "folhas",
+      "en": "sheets"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 800,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "molho-de-pimenta-doce",
+     "unit": "ML",
+     "qty": 100
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a carne com a cenoura e a cebola picadas bem fino, o alho, o ovo, o shoyu, o sal e a pimenta.",
+     "en": "Mix the pork with the very finely chopped carrot and onion, garlic, egg, soy sauce, salt and pepper."
+    },
+    {
+     "pt": "Coloque uma tira fina de recheio numa ponta da massa e enrole bem apertado, dobrando as laterais.",
+     "en": "Place a thin strip of filling at one end of a wrapper and roll up very tightly, folding in the sides."
+    },
+    {
+     "pt": "Feche a ponta com um pouco de água.",
+     "en": "Seal the end with a little water."
+    },
+    {
+     "pt": "Frite em óleo a 170 °C por 5 a 6 minutos, até dourar e cozinhar o recheio.",
+     "en": "Fry in oil at 170 °C for 5 to 6 minutes, until golden and the filling is cooked."
+    },
+    {
+     "pt": "Escorra, corte ao meio e sirva com o molho de pimenta doce.",
+     "en": "Drain, cut in half and serve with the sweet chili sauce."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Enrole bem apertado para não entrar óleo.",
+     "en": "Roll them very tight so no oil gets in."
+    },
+    {
+     "pt": "Congele os rolinhos crus se quiser fritar depois.",
+     "en": "Freeze the raw rolls if you want to fry them later."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Lumpia (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Lumpia",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ph-pancit-canton",
+   "category": "massas",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍝",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Pancit canton",
+    "en": "Pancit canton"
+   },
+   "description": {
+    "pt": "Macarrão de trigo salteado com frango, camarão e legumes em molho de shoyu e ostra.",
+    "en": "Stir-fried egg wheat noodles with chicken, shrimp and vegetables in soy and oyster sauce."
+   },
+   "culturalContext": {
+    "pt": "Pancit é o nome filipino para os pratos de macarrão, que chegaram com comerciantes chineses e ganharam muitas versões regionais. Pela tradição, o macarrão longo simboliza vida longa, por isso o pancit é servido em aniversários. O pancit canton usa macarrão de trigo com ovo, salteado com carnes e legumes.",
+    "en": "Pancit is the Filipino name for noodle dishes, which arrived with Chinese traders and developed many regional versions. By tradition, long noodles symbolize long life, which is why pancit is served at birthdays. Pancit canton uses egg wheat noodles, stir-fried with meats and vegetables."
+   },
+   "ingredients": [
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes, picados",
+      "en": "cloves, chopped"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "fatiada",
+      "en": "sliced"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "peito-de-frango",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "em tiras",
+      "en": "in strips"
+     }
+    },
+    {
+     "id": "camarao",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "limpo",
+      "en": "cleaned"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em tiras",
+      "en": "in strips"
+     }
+    },
+    {
+     "id": "feijao-vagem",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "em tiras",
+      "en": "in strips"
+     }
+    },
+    {
+     "id": "caldo-de-galinha",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "shoyu",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "molho-de-ostra",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "macarrao-de-trigo-com-ovo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em gomos",
+      "en": "in wedges"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue o alho e a cebola no óleo, junte o frango e cozinhe até dourar.",
+     "en": "Sauté the garlic and onion in the oil, add the chicken and cook until browned."
+    },
+    {
+     "pt": "Acrescente o camarão e cozinhe por 2 minutos. Junte a cenoura, a vagem e o repolho e salteie por 3 minutos.",
+     "en": "Add the shrimp and cook for 2 minutes. Add the carrot, green beans and cabbage and stir-fry for 3 minutes."
+    },
+    {
+     "pt": "Despeje o caldo, o shoyu e o molho de ostra e deixe ferver.",
+     "en": "Pour in the stock, soy sauce and oyster sauce and bring to a boil."
+    },
+    {
+     "pt": "Junte o macarrão e mexa até ele absorver o caldo e ficar macio.",
+     "en": "Add the noodles and stir until they absorb the broth and soften."
+    },
+    {
+     "pt": "Sirva com gomos de limão.",
+     "en": "Serve with lime wedges."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não cozinhe demais o macarrão: ele termina de cozinhar no caldo.",
+     "en": "Don't overcook the noodles: they finish cooking in the broth."
+    },
+    {
+     "pt": "Esprema calamansi ou limão por cima na hora de comer.",
+     "en": "Squeeze calamansi or lime on top when eating."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pancit (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pancit",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ph-arroz-caldo",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 45,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Arroz caldo",
+    "en": "Arroz caldo"
+   },
+   "description": {
+    "pt": "Mingau de arroz com frango e muito gengibre, coberto com alho frito, cebolinha e ovo cozido.",
+    "en": "Rice porridge with chicken and plenty of ginger, topped with fried garlic, scallions and boiled egg."
+   },
+   "culturalContext": {
+    "pt": "Apesar do nome em espanhol, o arroz caldo é a versão filipina do congee chinês, um mingau de arroz com frango e bastante gengibre. É a comida de conforto das Filipinas nos dias de chuva e para quem está doente, finalizada com alho frito crocante, cebolinha, ovo cozido e calamansi.",
+    "en": "Despite its Spanish name, arroz caldo is the Filipino version of Chinese congee, a rice porridge with chicken and lots of ginger. It is the Philippines' comfort food on rainy days and for the sick, finished with crispy fried garlic, scallions, boiled egg and calamansi."
+   },
+   "ingredients": [
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes, fatiados",
+      "en": "cloves, sliced"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 40,
+     "note": {
+      "pt": "em palitos",
+      "en": "in matchsticks"
+     }
+    },
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "arroz-glutinoso",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "caldo-de-galinha",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "cozidos",
+      "en": "boiled"
+     }
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "em gomos",
+      "en": "in wedges"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Frite o alho fatiado no óleo até dourar e reserve o alho e o óleo.",
+     "en": "Fry the sliced garlic in the oil until golden and set aside the garlic and the oil."
+    },
+    {
+     "pt": "No mesmo óleo, refogue a cebola e o gengibre, junte o frango e o molho de peixe e doure.",
+     "en": "In the same oil, sauté the onion and ginger, add the chicken and fish sauce and brown."
+    },
+    {
+     "pt": "Acrescente os arrozes e mexa por 2 minutos. Junte o caldo e cozinhe em fogo baixo por 35 a 40 minutos, mexendo, até virar um mingau.",
+     "en": "Add both rices and stir for 2 minutes. Add the stock and simmer for 35 to 40 minutes, stirring, into a porridge."
+    },
+    {
+     "pt": "Acerte o sal e a pimenta.",
+     "en": "Adjust salt and pepper."
+    },
+    {
+     "pt": "Sirva com o alho frito, a cebolinha, o ovo cozido em metades e limão.",
+     "en": "Serve with the fried garlic, scallions, halved boiled eggs and lime."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use um pouco de arroz glutinoso: o mingau fica mais cremoso.",
+     "en": "Use a little glutinous rice: the porridge gets creamier."
+    },
+    {
+     "pt": "O alho frito por cima é indispensável: faça bastante.",
+     "en": "The fried garlic on top is essential: make plenty."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Arroz caldo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Arroz%20caldo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ph-kare-kare",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 30,
+   "cookMinutes": 180,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥜",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kare-kare",
+    "en": "Kare-kare (oxtail peanut stew)"
+   },
+   "description": {
+    "pt": "Rabo de boi cozido devagar num molho espesso de amendoim, com legumes e pasta de camarão.",
+    "en": "Oxtail slowly braised in a thick peanut sauce, with vegetables and shrimp paste."
+   },
+   "culturalContext": {
+    "pt": "O kare-kare é um prato de festa das Filipinas, ligado à região de Pampanga. O molho de amendoim e arroz torrado é suave, e o sal vem do bagoong, a pasta de camarão fermentada servida à parte.",
+    "en": "Kare-kare is a Filipino festive dish linked to the Pampanga region. The peanut and toasted rice sauce is mild, and the salt comes from bagoong, fermented shrimp paste served on the side."
+   },
+   "ingredients": [
+    {
+     "id": "rabo-bovino",
+     "unit": "G",
+     "qty": 1500
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "pasta-de-urucum",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "pasta-de-amendoim",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "feijao-vagem",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "berinjela",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pak-choi",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "pasta-de-camarao",
+     "unit": "G",
+     "qty": 60,
+     "note": {
+      "pt": "para servir",
+      "en": "for serving"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o rabo em água com a cebola por 2 horas e 30 minutos, até ficar macio. Guarde o caldo.",
+     "en": "Simmer the oxtail in water with the onion for 2 hours 30 minutes, until tender. Keep the broth."
+    },
+    {
+     "pt": "Toste o arroz numa frigideira seca até dourar e moa.",
+     "en": "Toast the rice in a dry pan until golden and grind."
+    },
+    {
+     "pt": "Refogue o alho e a cebola no óleo com o urucum. Junte o rabo, a pasta de amendoim e 1 litro do caldo e cozinhe por 15 minutos.",
+     "en": "Sauté the garlic and onion in the oil with the annatto. Add the oxtail, peanut butter and 1 litre of the broth and cook for 15 minutes."
+    },
+    {
+     "pt": "Engrosse com o arroz moído e junte a vagem e a berinjela. Cozinhe por 8 minutos e adicione o pak choi por 2 minutos.",
+     "en": "Thicken with the ground rice and add the green beans and eggplant. Cook for 8 minutes and add the bok choy for 2 minutes."
+    },
+    {
+     "pt": "Acerte o sal e sirva com arroz e a pasta de camarão à parte.",
+     "en": "Adjust the salt and serve with rice and the shrimp paste on the side."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o rabo até a carne soltar do osso, sem pressa.",
+     "en": "Cook the oxtail until the meat comes off the bone, without hurrying."
+    },
+    {
+     "pt": "Sirva o bagoong ao lado: cada um tempera o seu prato.",
+     "en": "Serve the bagoong on the side: everyone seasons their own plate."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kare-kare (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kare-kare",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ph-tinola",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 45,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Tinola",
+    "en": "Tinola (ginger chicken soup)"
+   },
+   "description": {
+    "pt": "Caldo leve de frango com gengibre, mamão verde e folhas verdes.",
+    "en": "Light chicken broth with ginger, green papaya and leafy greens."
+   },
+   "culturalContext": {
+    "pt": "A tinola é uma sopa caseira das Filipinas e aparece em Noli Me Tángere, romance de José Rizal publicado em 1887. É considerada comida de conforto, servida em dias de chuva e para quem está doente.",
+    "en": "Tinola is a Filipino home soup and appears in Noli Me Tángere, José Rizal's novel published in 1887. It is considered comfort food, served on rainy days and to people who are ill."
+   },
+   "ingredients": [
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1500
+    },
+    {
+     "id": "mamao-verde",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "ou chuchu",
+      "en": "or chayote"
+     }
+    },
+    {
+     "id": "espinafre",
+     "unit": "G",
+     "qty": 100,
+     "note": {
+      "pt": "ou folhas de pimenteira ou moringa",
+      "en": "or chilli leaves or moringa"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue o alho, a cebola e o gengibre em tiras no óleo até perfumar.",
+     "en": "Sauté the garlic, onion and ginger strips in the oil until fragrant."
+    },
+    {
+     "pt": "Junte o frango e o molho de peixe e refogue por 5 minutos.",
+     "en": "Add the chicken and fish sauce and sauté for 5 minutes."
+    },
+    {
+     "pt": "Adicione a água e cozinhe por 25 minutos.",
+     "en": "Add the water and simmer for 25 minutes."
+    },
+    {
+     "pt": "Junte o mamão verde em pedaços e cozinhe por 10 minutos, até ficar macio.",
+     "en": "Add the green papaya in chunks and cook for 10 minutes, until tender."
+    },
+    {
+     "pt": "Acrescente o espinafre, acerte o sal e sirva com arroz.",
+     "en": "Add the spinach, adjust the salt and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Refogue bem o gengibre: ele é o sabor principal.",
+     "en": "Sauté the ginger well: it is the main flavour."
+    },
+    {
+     "pt": "Junte as folhas no último minuto, só para murchar.",
+     "en": "Add the greens in the last minute, just to wilt."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Tinola (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Tinola",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ph-turon",
+   "category": "comidas-de-rua",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍌",
+   "dietaryTags": [
+    "VEGAN",
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Turon",
+    "en": "Turon (banana spring rolls)"
+   },
+   "description": {
+    "pt": "Rolinhos crocantes de banana-da-terra com açúcar mascavo, fritos até caramelizar.",
+    "en": "Crisp plantain rolls with brown sugar, fried until caramelised."
+   },
+   "culturalContext": {
+    "pt": "O turon é um lanche de rua muito comum nas Filipinas, vendido junto com a banana-cue, a banana frita no espeto. O açúcar derrete na fritura e forma uma casca de caramelo.",
+    "en": "Turon is a very common street snack in the Philippines, sold alongside banana-cue, fried banana on a stick. The sugar melts in the oil and forms a caramel shell."
+   },
+   "ingredients": [
+    {
+     "id": "banana-da-terra",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "madura",
+      "en": "ripe"
+     }
+    },
+    {
+     "id": "acucar-mascavo",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "massa-de-rolinho-primavera",
+     "unit": "UNIT",
+     "qty": 12
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 500,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte as bananas ao meio no comprimento.",
+     "en": "Cut the plantains in half lengthwise."
+    },
+    {
+     "pt": "Passe cada pedaço no açúcar mascavo, coloque sobre uma folha de massa e enrole, fechando as pontas com água.",
+     "en": "Roll each piece in brown sugar, place on a wrapper and roll up, sealing the ends with water."
+    },
+    {
+     "pt": "Frite em óleo médio por 3 minutos, virando, até dourar.",
+     "en": "Fry in medium-hot oil for 3 minutes, turning, until golden."
+    },
+    {
+     "pt": "Polvilhe o açúcar restante no óleo, role os turons até caramelizarem e escorra numa grade.",
+     "en": "Sprinkle the remaining sugar into the oil, roll the turon until caramelised and drain on a rack."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Feche bem as pontas do rolinho com um pouco de água.",
+     "en": "Seal the ends of each roll well with a little water."
+    },
+    {
+     "pt": "Junte o açúcar no óleo só no final para caramelizar.",
+     "en": "Add the sugar to the oil only at the end to caramelise."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Turon (food) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Turon%20%28food%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ph-bistek-tagalog",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥩",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bistek tagalog",
+    "en": "Bistek tagalog (Filipino beef steak)"
+   },
+   "description": {
+    "pt": "Bifes finos marinados em shoyu e calamansi, cozidos com anéis de cebola.",
+    "en": "Thin beef steaks marinated in soy sauce and calamansi, cooked with onion rings."
+   },
+   "culturalContext": {
+    "pt": "O nome vem de bistec, do espanhol, e tagalog, a principal etnia de Luzon. É um prato do dia a dia nas Filipinas, mistura das influências espanhola e chinesa, servido com arroz.",
+    "en": "The name comes from bistec, from Spanish, and Tagalog, the main ethnic group of Luzon. It is an everyday dish in the Philippines, mixing Spanish and Chinese influences, served with rice."
+   },
+   "ingredients": [
+    {
+     "id": "fraldinha-fatiada",
+     "unit": "G",
+     "qty": 600
+    },
+    {
+     "id": "shoyu",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "o suco, ou calamansi",
+      "en": "juice, or calamansi"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em anéis",
+      "en": "in rings"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "arroz-cozido",
+     "unit": "G",
+     "qty": 600,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Marine a carne no shoyu com o suco de limão, o alho e a pimenta por 1 hora.",
+     "en": "Marinate the beef in the soy sauce with the lime juice, garlic and pepper for 1 hour."
+    },
+    {
+     "pt": "Frite os anéis de cebola no óleo por 2 minutos e reserve.",
+     "en": "Fry the onion rings in the oil for 2 minutes and set aside."
+    },
+    {
+     "pt": "Escorra a carne e doure no mesmo óleo em fogo alto.",
+     "en": "Drain the beef and brown in the same oil over high heat."
+    },
+    {
+     "pt": "Junte a marinada e a água e cozinhe em fogo baixo por 20 minutos, até amaciar.",
+     "en": "Add the marinade and water and simmer for 20 minutes, until tender."
+    },
+    {
+     "pt": "Cubra com a cebola e sirva com arroz.",
+     "en": "Top with the onions and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Frite os anéis de cebola à parte, para continuarem levemente crocantes.",
+     "en": "Fry the onion rings separately so they stay slightly crisp."
+    },
+    {
+     "pt": "Use limão-taiti se não achar calamansi.",
+     "en": "Use lime if you can't find calamansi."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bistek (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bistek",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ph-pinakbet",
+   "category": "acompanhamentos",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🎃",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Pinakbet",
+    "en": "Pinakbet (Ilocano vegetable stew)"
+   },
+   "description": {
+    "pt": "Refogado ilocano de abóbora, berinjela, quiabo, vagem e tomate com porco e pasta de camarão.",
+    "en": "Ilocano sauté of squash, eggplant, okra, green beans and tomato with pork and shrimp paste."
+   },
+   "culturalContext": {
+    "pt": "O pinakbet vem da região de Ilocos, no norte de Luzon. O nome quer dizer encolhido, porque os legumes cozinham até murchar. O bagoong, a pasta de camarão ou peixe fermentado, dá o sal.",
+    "en": "Pinakbet comes from the Ilocos region of northern Luzon. The name means shrunk, because the vegetables cook until wilted. Bagoong, fermented shrimp or fish paste, provides the salt."
+   },
+   "ingredients": [
+    {
+     "id": "barriga-suina-com-pele",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pasta-de-camarao",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "feijao-vagem",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "berinjela",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "quiabo",
+     "unit": "G",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Frite a barriga de porco em cubos até dourar e soltar a gordura.",
+     "en": "Fry the cubed pork belly until golden and the fat renders."
+    },
+    {
+     "pt": "Refogue o alho, a cebola e o tomate na gordura.",
+     "en": "Sauté the garlic, onion and tomato in the fat."
+    },
+    {
+     "pt": "Junte a pasta de camarão e a água e ferva.",
+     "en": "Add the shrimp paste and water and bring to a boil."
+    },
+    {
+     "pt": "Adicione a abóbora e cozinhe por 5 minutos, depois a vagem, a berinjela e o quiabo.",
+     "en": "Add the squash and cook for 5 minutes, then the green beans, eggplant and okra."
+    },
+    {
+     "pt": "Tampe e cozinhe por 10 minutos, balançando a panela, até os legumes ficarem macios.",
+     "en": "Cover and cook for 10 minutes, swirling the pot, until the vegetables are tender."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não mexa demais: balance a panela para os legumes não desmancharem.",
+     "en": "Don't stir too much: swirl the pot so the vegetables don't break up."
+    },
+    {
+     "pt": "Junte os legumes do mais duro para o mais macio.",
+     "en": "Add the vegetables from hardest to softest."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pinakbet (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pinakbet",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ph-sisig",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 60,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍳",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Sisig",
+    "en": "Sisig (sizzling pork)"
+   },
+   "description": {
+    "pt": "Carne de porco cozida, grelhada e picada, servida chiando numa chapa com cebola, pimenta, limão e ovo.",
+    "en": "Boiled, grilled and chopped pork, served sizzling on a hot plate with onion, chilli, lime and egg."
+   },
+   "culturalContext": {
+    "pt": "O sisig moderno é atribuído a Lucia Cunanan, de Angeles, na província de Pampanga, que o servia em chapa quente nos anos 1970. A versão tradicional usa partes da cabeça do porco; esta usa barriga.",
+    "en": "Modern sisig is credited to Lucia Cunanan of Angeles, Pampanga province, who served it on a sizzling plate in the 1970s. The traditional version uses parts of the pig's head; this one uses belly."
+   },
+   "ingredients": [
+    {
+     "id": "barriga-suina-com-pele",
+     "unit": "G",
+     "qty": 800
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 2,
+     "note": {
+      "pt": "em grãos",
+      "en": "whole"
+     }
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "shoyu",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "o suco, ou calamansi",
+      "en": "juice, or calamansi"
+     }
+    },
+    {
+     "id": "maionese",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a barriga em água com sal, louro e pimenta por 45 minutos. Escorra e seque.",
+     "en": "Boil the pork belly in water with salt, bay leaf and pepper for 45 minutes. Drain and pat dry."
+    },
+    {
+     "pt": "Grelhe até a pele ficar crocante e pique em pedaços pequenos.",
+     "en": "Grill until the skin is crisp and chop into small pieces."
+    },
+    {
+     "pt": "Refogue a cebola e a pimenta no óleo, junte a carne, o shoyu, o suco de limão e a maionese e salteie.",
+     "en": "Sauté the onion and chilli in the oil, add the pork, soy sauce, lime juice and mayonnaise and toss."
+    },
+    {
+     "pt": "Aqueça uma chapa de ferro, coloque o sisig e quebre um ovo por cima.",
+     "en": "Heat a cast-iron plate, add the sisig and crack an egg on top."
+    },
+    {
+     "pt": "Misture o ovo na mesa e sirva com arroz e limão.",
+     "en": "Mix the egg in at the table and serve with rice and lime."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Grelhe a carne cozida até ficar crocante antes de picar.",
+     "en": "Grill the boiled meat until crisp before chopping."
+    },
+    {
+     "pt": "Sirva na chapa bem quente para chiar.",
+     "en": "Serve on a very hot plate so it sizzles."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Sisig (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sisig",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Pampanga",
+    "en": "Pampanga"
+   }
+  },
+  {
+   "id": "ph-champorado",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 5,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍫",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Champorado",
+    "en": "Champorado (chocolate rice porridge)"
+   },
+   "description": {
+    "pt": "Mingau de arroz glutinoso com chocolate, servido com leite evaporado.",
+    "en": "Sticky rice porridge with chocolate, served with evaporated milk."
+   },
+   "culturalContext": {
+    "pt": "O champorado é um café da manhã filipino de origem mexicana, ligado ao champurrado, bebida de milho com chocolate trazida no comércio dos galeões entre Acapulco e Manila. Nas Filipinas, costuma ser comido com peixe seco salgado (tuyo).",
+    "en": "Champorado is a Filipino breakfast of Mexican origin, linked to champurrado, a corn and chocolate drink brought by the galleon trade between Acapulco and Manila. In the Philippines it is often eaten with salted dried fish (tuyo)."
+   },
+   "ingredients": [
+    {
+     "id": "arroz-glutinoso",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 1200
+    },
+    {
+     "id": "chocolate-amargo",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "cacau-em-po",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "leite-evaporado",
+     "unit": "ML",
+     "qty": 150
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o arroz glutinoso na água por 20 minutos, mexendo, até ficar macio e cremoso.",
+     "en": "Cook the sticky rice in the water for 20 minutes, stirring, until soft and creamy."
+    },
+    {
+     "pt": "Junte o chocolate picado e o cacau e mexa até derreter.",
+     "en": "Add the chopped chocolate and cocoa and stir until melted."
+    },
+    {
+     "pt": "Adicione o açúcar e o sal e cozinhe por mais 5 minutos.",
+     "en": "Add the sugar and salt and cook 5 more minutes."
+    },
+    {
+     "pt": "Sirva quente com leite evaporado por cima.",
+     "en": "Serve hot with evaporated milk on top."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa sempre para o arroz não grudar.",
+     "en": "Stir constantly so the rice doesn't stick."
+    },
+    {
+     "pt": "Ajuste o açúcar ao chocolate usado.",
+     "en": "Adjust the sugar to the chocolate you use."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Champorado (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Champorado",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ph-lechon-kawali",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 75,
+   "difficulty": "MEDIUM",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐖",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Lechon kawali",
+    "en": "Lechon kawali (crispy fried pork belly)"
+   },
+   "description": {
+    "pt": "Barriga de porco cozida e depois frita até a pele estourar e ficar crocante, servida com molho de fígado ou vinagre.",
+    "en": "Pork belly boiled and then fried until the skin blisters and turns crisp, served with liver sauce or vinegar."
+   },
+   "culturalContext": {
+    "pt": "O lechon kawali é a versão caseira do lechon, o porco inteiro assado das festas filipinas. Kawali é a panela funda onde a carne é frita.",
+    "en": "Lechon kawali is the home-style version of lechon, the whole roast pig of Filipino feasts. Kawali is the deep pan in which the meat is fried."
+   },
+   "ingredients": [
+    {
+     "id": "barriga-suina-com-pele",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2000
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 8,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 3,
+     "note": {
+      "pt": "em grãos",
+      "en": "whole"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1500,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "cebola-roxa",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe a barriga em água com o alho, o louro, a pimenta e o sal por 45 minutos.",
+     "en": "Boil the pork belly in water with the garlic, bay leaf, peppercorns and salt for 45 minutes."
+    },
+    {
+     "pt": "Escorra, seque bem e deixe na geladeira sem cobrir por pelo menos 2 horas.",
+     "en": "Drain, dry well and refrigerate uncovered for at least 2 hours."
+    },
+    {
+     "pt": "Frite em óleo quente, com cuidado e tampa, por 10 a 15 minutos, até a pele estourar e ficar crocante.",
+     "en": "Fry in hot oil, carefully and with a lid, for 10 to 15 minutes, until the skin blisters and crisps."
+    },
+    {
+     "pt": "Escorra e corte em pedaços.",
+     "en": "Drain and cut into pieces."
+    },
+    {
+     "pt": "Sirva com vinagre temperado com alho, cebola e pimenta.",
+     "en": "Serve with vinegar seasoned with garlic, onion and chilli."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Seque a carne por completo, de preferência na geladeira por uma noite, antes de fritar.",
+     "en": "Dry the meat completely, ideally uncovered in the fridge overnight, before frying."
+    },
+    {
+     "pt": "Cuidado: a pele estoura e espirra óleo; use tampa ou tela.",
+     "en": "Careful: the skin pops and spatters oil; use a lid or splatter screen."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Lechon kawali (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Lechon%20kawali",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ph-bicol-express",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌶️",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Bicol express",
+    "en": "Bicol express (pork in chilli coconut)"
+   },
+   "description": {
+    "pt": "Carne de porco cozida em leite de coco com muita pimenta, pasta de camarão, alho e cebola.",
+    "en": "Pork cooked in coconut milk with lots of chilli, shrimp paste, garlic and onion."
+   },
+   "culturalContext": {
+    "pt": "O Bicol express é associado à região de Bicol, conhecida pelo uso de leite de coco e pimenta. Segundo a história mais contada, foi criado em Manila nos anos 1960 e batizado com o nome de um trem.",
+    "en": "Bicol express is associated with the Bicol region, known for its use of coconut milk and chillies. According to the most common story, it was created in Manila in the 1960s and named after a train."
+   },
+   "ingredients": [
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pasta-de-camarao",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "barriga-suina-com-pele",
+     "unit": "G",
+     "qty": 700,
+     "note": {
+      "pt": "em cubos",
+      "en": "cubed"
+     }
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "pimenta-verde",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "arroz-cozido",
+     "unit": "G",
+     "qty": 600,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue o alho, a cebola e a pasta de camarão.",
+     "en": "Sauté the garlic, onion and shrimp paste."
+    },
+    {
+     "pt": "Junte a carne e doure.",
+     "en": "Add the pork and brown."
+    },
+    {
+     "pt": "Adicione o leite de coco e cozinhe em fogo baixo por 30 minutos, até a carne ficar macia.",
+     "en": "Add the coconut milk and simmer for 30 minutes, until the pork is tender."
+    },
+    {
+     "pt": "Junte as pimentas e cozinhe até o molho engrossar e soltar óleo.",
+     "en": "Add the chillies and cook until the sauce thickens and releases oil."
+    },
+    {
+     "pt": "Sirva com arroz.",
+     "en": "Serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Reduza até o leite de coco soltar óleo.",
+     "en": "Reduce until the coconut milk releases oil."
+    },
+    {
+     "pt": "Ajuste a pimenta: o prato é bem picante.",
+     "en": "Adjust the chilli: the dish is very hot."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bicol Express (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bicol%20Express",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Bicol",
+    "en": "Bicol"
+   }
+  },
+  {
+   "id": "ph-puto",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 10,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧁",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Puto",
+    "en": "Puto (Filipino steamed rice cakes)"
+   },
+   "description": {
+    "pt": "Bolinhos fofos de farinha de arroz e leite de coco cozidos no vapor, cobertos com queijo.",
+    "en": "Fluffy steamed cakes of rice flour and coconut milk, topped with cheese."
+   },
+   "culturalContext": {
+    "pt": "O puto é um bolinho de arroz cozido no vapor comum nas Filipinas, servido no lanche (merienda) e com o dinuguan, ensopado de porco. Cada região tem sua versão.",
+    "en": "Puto is a steamed rice cake common in the Philippines, served at merienda and with dinuguan, a pork stew. Each region has its version."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-arroz",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 12
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 10
+    },
+    {
+     "id": "queijo-cheddar",
+     "unit": "G",
+     "qty": 60,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha de arroz, o açúcar e o fermento.",
+     "en": "Mix the rice flour, sugar and baking powder."
+    },
+    {
+     "pt": "Junte o leite de coco, a água e o ovo e bata até ficar liso.",
+     "en": "Add the coconut milk, water and egg and whisk until smooth."
+    },
+    {
+     "pt": "Distribua em forminhas untadas até 3/4.",
+     "en": "Divide among greased moulds, three-quarters full."
+    },
+    {
+     "pt": "Cozinhe no vapor por 12 a 15 minutos.",
+     "en": "Steam for 12 to 15 minutes."
+    },
+    {
+     "pt": "Coloque um pedacinho de queijo em cima no último minuto e sirva.",
+     "en": "Put a small piece of cheese on top in the last minute and serve."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não encha as forminhas até a borda.",
+     "en": "Don't fill the moulds to the brim."
+    },
+    {
+     "pt": "Cozinhe com um pano sob a tampa para a água não pingar.",
+     "en": "Cook with a cloth under the lid so water doesn't drip."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Puto (food) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Puto%20%28food%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ph-leche-flan",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 15,
+   "cookMinutes": 50,
+   "difficulty": "EASY",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍮",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Leche flan",
+    "en": "Leche flan (Filipino caramel custard)"
+   },
+   "description": {
+    "pt": "Pudim filipino muito denso e cremoso de gemas, leite condensado e leite evaporado, com calda de caramelo.",
+    "en": "Very dense, creamy Filipino custard of egg yolks, condensed milk and evaporated milk, with caramel."
+   },
+   "culturalContext": {
+    "pt": "O leche flan veio com os espanhóis e virou presença obrigatória nas festas filipinas. A versão local usa só gemas e leite enlatado, o que deixa o pudim muito denso.",
+    "en": "Leche flan came with the Spanish and became a must at Filipino celebrations. The local version uses only yolks and canned milk, making it very dense."
+   },
+   "ingredients": [
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 10,
+     "note": {
+      "pt": "só as gemas",
+      "en": "yolks only"
+     }
+    },
+    {
+     "id": "leite-condensado",
+     "unit": "G",
+     "qty": 395
+    },
+    {
+     "id": "leite-evaporado",
+     "unit": "ML",
+     "qty": 350
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Derreta o açúcar até virar caramelo e espalhe no fundo da forma (llanera).",
+     "en": "Melt the sugar into caramel and spread over the bottom of the tin (llanera)."
+    },
+    {
+     "pt": "Misture as gemas com o leite condensado, o leite evaporado e a baunilha, sem bater.",
+     "en": "Mix the yolks with the condensed milk, evaporated milk and vanilla, without beating."
+    },
+    {
+     "pt": "Coe sobre o caramelo e cubra com papel-alumínio.",
+     "en": "Strain over the caramel and cover with foil."
+    },
+    {
+     "pt": "Cozinhe no vapor em fogo baixo por 40 a 50 minutos, até firmar.",
+     "en": "Steam over low heat for 40 to 50 minutes, until set."
+    },
+    {
+     "pt": "Esfrie, leve à geladeira e desenforme.",
+     "en": "Cool, chill and unmould."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Coe a mistura para ficar liso.",
+     "en": "Strain the mixture so it's smooth."
+    },
+    {
+     "pt": "Cozinhe no vapor em fogo baixo para não formar furos.",
+     "en": "Steam over low heat so no holes form."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Leche flan (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Leche%20flan",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ph-pancit-bihon",
+   "category": "massas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍜",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Pancit bihon",
+    "en": "Pancit bihon (Filipino rice noodles)"
+   },
+   "description": {
+    "pt": "Macarrão de arroz fino salteado com frango, camarão, repolho, cenoura e vagem num molho de shoyu.",
+    "en": "Thin rice noodles stir-fried with chicken, shrimp, cabbage, carrot and green beans in a soy sauce."
+   },
+   "culturalContext": {
+    "pt": "O pancit é servido em aniversários filipinos porque o macarrão longo simboliza vida longa. A tradição veio com imigrantes chineses de Fujian.",
+    "en": "Pancit is served at Filipino birthdays because long noodles symbolise long life. The tradition came with Chinese immigrants from Fujian."
+   },
+   "ingredients": [
+    {
+     "id": "macarrao-de-arroz",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "fino (bihon)",
+      "en": "thin (bihon)"
+     }
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "peito-de-frango",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "camarao",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "feijao-vagem",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "caldo-de-galinha",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "shoyu",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "molho-de-ostra",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Hidrate o macarrão em água morna por 10 minutos e escorra.",
+     "en": "Soak the noodles in warm water for 10 minutes and drain."
+    },
+    {
+     "pt": "Refogue o alho e a cebola, junte o frango em tiras e o camarão.",
+     "en": "Sauté the garlic and onion, add the chicken strips and shrimp."
+    },
+    {
+     "pt": "Adicione a cenoura, a vagem e o repolho e salteie por 3 minutos.",
+     "en": "Add the carrot, green beans and cabbage and stir-fry for 3 minutes."
+    },
+    {
+     "pt": "Junte o caldo, o shoyu e o molho de ostra, depois o macarrão, e mexa até absorver.",
+     "en": "Add the stock, soy sauce and oyster sauce, then the noodles, and toss until absorbed."
+    },
+    {
+     "pt": "Sirva com limão (calamansi).",
+     "en": "Serve with lime (calamansi)."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Hidrate o macarrão em água morna, sem cozinhar.",
+     "en": "Soak the noodles in warm water, without boiling."
+    },
+    {
+     "pt": "Junte o macarrão ao caldo e deixe absorver.",
+     "en": "Add the noodles to the stock and let them absorb it."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Pancit (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Pancit",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ph-chicken-inasal",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 20,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍗",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Chicken inasal",
+    "en": "Chicken inasal (Bacolod grilled chicken)"
+   },
+   "description": {
+    "pt": "Frango marinado em vinagre, capim-limão, gengibre e alho, grelhado e pincelado com óleo de urucum.",
+    "en": "Chicken marinated in vinegar, lemongrass, ginger and garlic, grilled and basted with annatto oil."
+   },
+   "culturalContext": {
+    "pt": "O chicken inasal é a especialidade de Bacolod, na ilha de Negros. O óleo de urucum dá a cor laranja, e é servido com arroz, calamansi e molho de soja.",
+    "en": "Chicken inasal is the speciality of Bacolod, on Negros island. Annatto oil gives the orange colour, and it is served with rice, calamansi and soy sauce."
+   },
+   "ingredients": [
+    {
+     "id": "capim-limao",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "coxa-de-frango",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "com osso",
+      "en": "bone-in"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "pasta-de-urucum",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata o capim-limão, o gengibre, o alho, o vinagre, o suco de limão, o açúcar, o sal e a pimenta.",
+     "en": "Blend the lemongrass, ginger, garlic, vinegar, lime juice, sugar, salt and pepper."
+    },
+    {
+     "pt": "Marine o frango por pelo menos 3 horas.",
+     "en": "Marinate the chicken for at least 3 hours."
+    },
+    {
+     "pt": "Aqueça o óleo com o urucum e a manteiga.",
+     "en": "Heat the oil with the annatto and butter."
+    },
+    {
+     "pt": "Grelhe o frango em brasa média por 25 a 30 minutos, pincelando com o óleo de urucum.",
+     "en": "Grill the chicken over medium coals for 25 to 30 minutes, basting with the annatto oil."
+    },
+    {
+     "pt": "Sirva com arroz, limão e shoyu com pimenta.",
+     "en": "Serve with rice, lime and soy sauce with chilli."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine por pelo menos 3 horas.",
+     "en": "Marinate for at least 3 hours."
+    },
+    {
+     "pt": "Pincele o óleo de urucum várias vezes.",
+     "en": "Baste with the annatto oil several times."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chicken inasal (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Chicken%20inasal",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Bacolod",
+    "en": "Bacolod"
+   }
+  },
+  {
+   "id": "ph-pork-menudo",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 50,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍅",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Pork menudo",
+    "en": "Pork menudo (Filipino pork stew)"
+   },
+   "description": {
+    "pt": "Ensopado de porco em cubos com fígado, batata, cenoura, pimentão e grão-de-bico em molho de tomate.",
+    "en": "Stew of cubed pork with liver, potato, carrot, pepper and chickpeas in tomato sauce."
+   },
+   "culturalContext": {
+    "pt": "O menudo filipino é um ensopado de influência espanhola servido em festas (handaan) e aniversários. Não tem relação com o menudo mexicano, de tripa.",
+    "en": "Filipino menudo is a stew of Spanish influence served at feasts (handaan) and birthdays. It's unrelated to Mexican menudo, made with tripe."
+   },
+   "ingredients": [
+    {
+     "id": "paleta-suina",
+     "unit": "G",
+     "qty": 700,
+     "note": {
+      "pt": "em cubinhos",
+      "en": "diced"
+     }
+    },
+    {
+     "id": "shoyu",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "limao-tahiti",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "grao-de-bico-cozido",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Marine a carne com o shoyu e o limão por 30 minutos.",
+     "en": "Marinate the pork with the soy sauce and lime for 30 minutes."
+    },
+    {
+     "pt": "Refogue o alho e a cebola, junte a carne e doure.",
+     "en": "Sauté the garlic and onion, add the meat and brown."
+    },
+    {
+     "pt": "Adicione o tomate, a água e o louro e cozinhe por 30 minutos.",
+     "en": "Add the tomato, water and bay leaf and simmer for 30 minutes."
+    },
+    {
+     "pt": "Junte a batata, a cenoura e o grão-de-bico e cozinhe por 15 minutos.",
+     "en": "Add the potato, carrot and chickpeas and cook for 15 minutes."
+    },
+    {
+     "pt": "Adicione o pimentão e as passas, cozinhe por 5 minutos e sirva com arroz.",
+     "en": "Add the pepper and raisins, cook for 5 minutes and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte tudo em cubos pequenos do mesmo tamanho.",
+     "en": "Cut everything into small cubes of the same size."
+    },
+    {
+     "pt": "O fígado é opcional, mas tradicional.",
+     "en": "The liver is optional but traditional."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Menudo (stew) (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Menudo%20%28stew%29",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ph-bulalo",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 240,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🦴",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bulalo",
+    "en": "Bulalo (Filipino beef marrow soup)"
+   },
+   "description": {
+    "pt": "Caldo claro de ossobuco bovino com tutano, milho, repolho e vagem, cozido por horas.",
+    "en": "Clear broth of beef shank with marrow, corn, cabbage and green beans, simmered for hours."
+   },
+   "culturalContext": {
+    "pt": "O bulalo é a sopa da província de Batangas, região de criação de gado, servida em restaurantes de beira de estrada, com o tutano comido direto do osso.",
+    "en": "Bulalo is the soup of Batangas province, a cattle-raising region, served at roadside restaurants, with the marrow eaten straight from the bone."
+   },
+   "ingredients": [
+    {
+     "id": "ossobuco-bovino",
+     "unit": "G",
+     "qty": 1500
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 3000
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "G",
+     "qty": 5,
+     "note": {
+      "pt": "em grão",
+      "en": "whole"
+     }
+    },
+    {
+     "id": "espiga-de-milho",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "feijao-vagem",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "repolho",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Ferva o ossobuco por 5 minutos, descarte a água e lave.",
+     "en": "Boil the shank for 5 minutes, discard the water and rinse."
+    },
+    {
+     "pt": "Cozinhe a carne em água nova com a cebola e a pimenta em grão por 3 horas e 30 minutos, tirando a espuma.",
+     "en": "Simmer the meat in fresh water with the onion and peppercorns for 3 hours 30 minutes, skimming."
+    },
+    {
+     "pt": "Junte o milho em pedaços e cozinhe por 15 minutos.",
+     "en": "Add the corn in pieces and cook for 15 minutes."
+    },
+    {
+     "pt": "Adicione a vagem e o repolho e cozinhe por 5 minutos.",
+     "en": "Add the green beans and cabbage and cook for 5 minutes."
+    },
+    {
+     "pt": "Tempere com molho de peixe e sirva com arroz.",
+     "en": "Season with fish sauce and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Tire a espuma sempre para o caldo ficar claro.",
+     "en": "Skim constantly so the broth stays clear."
+    },
+    {
+     "pt": "Sirva com molho de peixe e limão à parte.",
+     "en": "Serve with fish sauce and lime on the side."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bulalo (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bulalo",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Batangas",
+    "en": "Batangas"
+   }
+  },
+  {
+   "id": "ph-bibingka",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥮",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Bibingka",
+    "en": "Bibingka (Filipino rice flour coconut cake)"
+   },
+   "description": {
+    "pt": "Bolo de farinha de arroz e leite de coco assado sobre folha de bananeira, coberto com queijo e ovo salgado.",
+    "en": "Rice flour and coconut milk cake baked on banana leaf, topped with cheese and salted egg."
+   },
+   "culturalContext": {
+    "pt": "A bibingka é o bolo das missas de madrugada do Natal filipino (Simbang Gabi), vendido na porta das igrejas. É assado em fornos de barro com brasa por cima e por baixo.",
+    "en": "Bibingka is the cake of the Filipino Christmas dawn masses (Simbang Gabi), sold at church doors. It's baked in clay ovens with embers above and below."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-arroz",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 170,
+     "note": {
+      "pt": "150 g na massa e 20 g por cima",
+      "en": "150 g in the batter and 20 g on top"
+     }
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 70
+    },
+    {
+     "id": "queijo-edam",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 30
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a farinha de arroz, o açúcar, o fermento, o sal, os ovos, o leite de coco e a manteiga derretida.",
+     "en": "Whisk the rice flour, sugar, baking powder, salt, eggs, coconut milk and melted butter."
+    },
+    {
+     "pt": "Forre forminhas com folha de bananeira ou papel e despeje a massa.",
+     "en": "Line moulds with banana leaf or paper and pour in the batter."
+    },
+    {
+     "pt": "Asse a 190 °C por 15 minutos.",
+     "en": "Bake at 190 °C for 15 minutes."
+    },
+    {
+     "pt": "Cubra com queijo ralado e asse por mais 10 minutos, até dourar.",
+     "en": "Top with grated cheese and bake 10 more minutes, until golden."
+    },
+    {
+     "pt": "Pincele manteiga, polvilhe açúcar e coco e sirva quente.",
+     "en": "Brush with butter, sprinkle with sugar and coconut and serve hot."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pincele manteiga e açúcar por cima ainda quente.",
+     "en": "Brush with butter and sugar while still hot."
+    },
+    {
+     "pt": "Sem folha de bananeira, use papel-manteiga.",
+     "en": "Without banana leaf, use baking paper."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bibingka (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bibingka",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ph-kaldereta",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 120,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍖",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kaldereta",
+    "en": "Kaldereta (Filipino tomato beef stew)"
+   },
+   "description": {
+    "pt": "Ensopado de carne em molho de tomate com batata, cenoura, pimentão, azeitonas, queijo e pasta de fígado.",
+    "en": "Meat stew in tomato sauce with potato, carrot, pepper, olives, cheese and liver spread."
+   },
+   "culturalContext": {
+    "pt": "A kaldereta é um ensopado de festa das Filipinas, de influência espanhola (caldera, caldeirão). A versão de cabrito é tradicional em Luzon; a pasta de fígado engrossa o molho.",
+    "en": "Kaldereta is a festive Filipino stew of Spanish influence (caldera, cauldron). The goat version is traditional in Luzon; liver spread thickens the sauce."
+   },
+   "ingredients": [
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "ou cabrito",
+      "en": "or goat"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 40
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimenta-malagueta",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "pimentao-vermelho",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "azeitona-verde",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "pasta-de-amendoim",
+     "unit": "G",
+     "qty": 40,
+     "note": {
+      "pt": "ou patê de fígado",
+      "en": "or liver spread"
+     }
+    },
+    {
+     "id": "queijo-cheddar",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 400
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure a carne no óleo com o alho e a cebola.",
+     "en": "Brown the meat in the oil with the garlic and onion."
+    },
+    {
+     "pt": "Junte o tomate, o extrato, a água, o louro e a pimenta e cozinhe por 1 hora e 30 minutos.",
+     "en": "Add the tomato, paste, water, bay leaf and chilli and simmer for 1 hour 30 minutes."
+    },
+    {
+     "pt": "Adicione a batata e a cenoura e cozinhe por 15 minutos.",
+     "en": "Add the potato and carrot and cook for 15 minutes."
+    },
+    {
+     "pt": "Junte o pimentão, as azeitonas, o patê de fígado ou pasta de amendoim e o queijo ralado.",
+     "en": "Add the pepper, olives, liver pâté or peanut butter and grated cheese."
+    },
+    {
+     "pt": "Cozinhe por 5 minutos e sirva com arroz.",
+     "en": "Cook for 5 minutes and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe a carne até ficar macia antes dos legumes.",
+     "en": "Cook the meat until tender before the vegetables."
+    },
+    {
+     "pt": "O queijo derrete no molho no fim.",
+     "en": "The cheese melts into the sauce at the end."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Caldereta (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Caldereta",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ph-maja-blanca",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 10,
+   "cookMinutes": 20,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌽",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Maja blanca",
+    "en": "Maja blanca (Filipino coconut corn pudding)"
+   },
+   "description": {
+    "pt": "Pudim firme de leite de coco com milho e leite condensado, coberto com coco tostado (latik).",
+    "en": "Firm pudding of coconut milk with sweetcorn and condensed milk, topped with toasted coconut (latik)."
+   },
+   "culturalContext": {
+    "pt": "A maja blanca é uma sobremesa filipina de festas e do Natal, de origem espanhola (manjar blanco). A versão com milho é a mais comum nas Filipinas.",
+    "en": "Maja blanca is a Filipino dessert for celebrations and Christmas, of Spanish origin (manjar blanco). The version with corn is the most common in the Philippines."
+   },
+   "ingredients": [
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 800
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "leite-condensado",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "milho-cozido",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "coco-ralado",
+     "unit": "G",
+     "qty": 40,
+     "note": {
+      "pt": "tostado",
+      "en": "toasted"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Dissolva o amido no leite.",
+     "en": "Dissolve the starch in the milk."
+    },
+    {
+     "pt": "Aqueça o leite de coco com o açúcar e o leite condensado.",
+     "en": "Heat the coconut milk with the sugar and condensed milk."
+    },
+    {
+     "pt": "Junte o amido dissolvido e o milho e cozinhe mexendo até ficar bem espesso.",
+     "en": "Add the dissolved starch and the corn and cook, stirring, until very thick."
+    },
+    {
+     "pt": "Despeje numa forma untada e alise.",
+     "en": "Pour into a greased tin and smooth."
+    },
+    {
+     "pt": "Esfrie, cubra com coco ralado tostado e corte em quadrados.",
+     "en": "Cool, top with toasted grated coconut and cut into squares."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mexa sempre para não empelotar.",
+     "en": "Stir constantly so it doesn't go lumpy."
+    },
+    {
+     "pt": "Coco tostado na manteiga por cima.",
+     "en": "Coconut toasted in butter on top."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Maja blanca (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Maja%20blanca",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ph-ginataang-kalabasa",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🎃",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Ginataang kalabasa at sitaw",
+    "en": "Ginataang kalabasa at sitaw (Filipino squash and beans in coconut milk)"
+   },
+   "description": {
+    "pt": "Abóbora e vagem cozidas em leite de coco com camarão, alho, cebola e molho de peixe.",
+    "en": "Squash and green beans cooked in coconut milk with prawns, garlic, onion and fish sauce."
+   },
+   "culturalContext": {
+    "pt": "O ginataang kalabasa é comida de casa nas Filipinas. Ginataan quer dizer cozido em gata, leite de coco, técnica usada em muitos pratos do país.",
+    "en": "Ginataang kalabasa is home food in the Philippines. Ginataan means cooked in gata, coconut milk, a technique used in many of the country's dishes."
+   },
+   "ingredients": [
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "camarao",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "molho-de-peixe",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "leite-de-coco",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "abobora",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "feijao-vagem",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Refogue o alho e a cebola no óleo.",
+     "en": "Sauté the garlic and onion in oil."
+    },
+    {
+     "pt": "Junte o camarão e o molho de peixe e refogue.",
+     "en": "Add the prawns and fish sauce and sauté."
+    },
+    {
+     "pt": "Adicione o leite de coco e a abóbora em cubos e cozinhe por 12 minutos.",
+     "en": "Add the coconut milk and cubed squash and cook for 12 minutes."
+    },
+    {
+     "pt": "Junte a vagem e cozinhe por 5 minutos.",
+     "en": "Add the green beans and cook for 5 minutes."
+    },
+    {
+     "pt": "Acerte o sal e sirva com arroz.",
+     "en": "Season and serve with rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte a vagem depois da abóbora.",
+     "en": "Add the beans after the squash."
+    },
+    {
+     "pt": "Não deixe o leite de coco ferver forte.",
+     "en": "Don't let the coconut milk boil hard."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ginataan (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ginataan",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ph-tortang-talong",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍆",
+   "dietaryTags": [
+    "VEGETARIAN",
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Tortang talong",
+    "en": "Tortang talong (Filipino eggplant omelette)"
+   },
+   "description": {
+    "pt": "Berinjela grelhada, descascada e achatada, passada no ovo batido e frita como omelete, servida com ketchup de banana.",
+    "en": "Grilled eggplant, peeled and flattened, dipped in beaten egg and fried like an omelette, served with banana ketchup."
+   },
+   "culturalContext": {
+    "pt": "O tortang talong é comida de casa barata nas Filipinas, servida no café da manhã ou almoço com arroz e ketchup de banana, um condimento filipino.",
+    "en": "Tortang talong is cheap home food in the Philippines, served at breakfast or lunch with rice and banana ketchup, a Filipino condiment."
+   },
+   "ingredients": [
+    {
+     "id": "berinjela",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "compridas",
+      "en": "long"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "ketchup",
+     "unit": "G",
+     "qty": 40
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Grelhe as berinjelas inteiras na chama ou no forno até amaciar e a pele queimar.",
+     "en": "Grill the whole eggplants over a flame or in the oven until soft and the skin is charred."
+    },
+    {
+     "pt": "Descasque mantendo o cabo e achate com um garfo.",
+     "en": "Peel keeping the stem and flatten with a fork."
+    },
+    {
+     "pt": "Bata os ovos com o sal e a pimenta.",
+     "en": "Beat the eggs with salt and pepper."
+    },
+    {
+     "pt": "Mergulhe a berinjela no ovo e frite no óleo, 3 minutos de cada lado, regando com mais ovo.",
+     "en": "Dip the eggplant in the egg and fry in oil, 3 minutes per side, spooning over more egg."
+    },
+    {
+     "pt": "Sirva com arroz e ketchup.",
+     "en": "Serve with rice and ketchup."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Grelhe a berinjela na chama para o sabor defumado.",
+     "en": "Grill the eggplant over a flame for smokiness."
+    },
+    {
+     "pt": "Achate com um garfo mantendo o cabo.",
+     "en": "Flatten with a fork keeping the stem."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Tortang talong (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Tortang%20talong",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "ph-ensaymada",
+   "category": "paes-e-salgados",
+   "servings": 12,
+   "prepMinutes": 40,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧈",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Ensaymada",
+    "en": "Ensaymada (Filipino sweet brioche)"
+   },
+   "description": {
+    "pt": "Pão doce macio em espiral, coberto com manteiga, açúcar e queijo ralado.",
+    "en": "Soft spiral sweet bread topped with butter, sugar and grated cheese."
+   },
+   "culturalContext": {
+    "pt": "A ensaymada filipina vem da ensaïmada de Maiorca, levada pelos espanhóis. Nas Filipinas ficou mais macia e ganhou cobertura de manteiga, açúcar e queijo, muito servida no Natal.",
+    "en": "Filipino ensaymada comes from Majorca's ensaïmada, brought by the Spanish. In the Philippines it became softer and gained a butter, sugar and cheese topping, widely served at Christmas."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "fermento-biologico",
+     "unit": "G",
+     "qty": 7,
+     "note": {
+      "pt": "seco",
+      "en": "dried"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "100 g na massa e 50 g por cima",
+      "en": "100 g in the dough and 50 g on top"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "só as gemas",
+      "en": "yolks only"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 180,
+     "note": {
+      "pt": "100 g na massa e 80 g para pincelar",
+      "en": "100 g in the dough and 80 g for brushing"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "queijo-edam",
+     "unit": "G",
+     "qty": 100
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, o fermento, o leite morno, o açúcar, as gemas, a manteiga e o sal e sove por 10 minutos.",
+     "en": "Make the dough with the flour, yeast, warm milk, sugar, yolks, butter and salt and knead for 10 minutes."
+    },
+    {
+     "pt": "Deixe crescer por 1 hora e 30 minutos.",
+     "en": "Let rise for 1 hour 30 minutes."
+    },
+    {
+     "pt": "Divida em 12 partes, abra em tiras, pincele manteiga, enrole e forme espirais em forminhas.",
+     "en": "Divide into 12, roll into strips, brush with butter, roll up and coil into spirals in moulds."
+    },
+    {
+     "pt": "Deixe crescer por 1 hora e asse a 180 °C por 15 a 20 minutos.",
+     "en": "Prove for 1 hour and bake at 180 °C for 15 to 20 minutes."
+    },
+    {
+     "pt": "Pincele manteiga, polvilhe açúcar e cubra com queijo ralado.",
+     "en": "Brush with butter, sprinkle with sugar and top with grated cheese."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Massa bem macia e amanteigada.",
+     "en": "Very soft, buttery dough."
+    },
+    {
+     "pt": "Cubra com manteiga ainda mornos.",
+     "en": "Top with butter while still warm."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ensaïmada (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ensa%C3%AFmada",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}

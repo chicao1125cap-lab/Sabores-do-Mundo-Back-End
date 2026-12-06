@@ -1,0 +1,3425 @@
+{
+ "country": "GB",
+ "recipes": [
+  {
+   "id": "gb-scones",
+   "category": "paes-e-salgados",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 15,
+   "difficulty": "EASY",
+   "popularity": 70,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🫖",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Scones",
+    "en": "Scones"
+   },
+   "description": {
+    "pt": "Pãezinhos fofos de forno, de massa amanteigada, servidos mornos com geleia e creme.",
+    "en": "Fluffy baked buttery buns, served warm with jam and cream."
+   },
+   "culturalContext": {
+    "pt": "Os scones têm raízes na Escócia, onde no século XVII os mais pobres assavam bolinhos de aveia ou cevada na chapa. A origem do nome é discutida: a explicação mais aceita é o gaélico escocês sgonn, massa grande; há quem o ligue à cidade de Scone. A palavra aparece por escrito em 1480, e a receita mais antiga conhecida é de 1669. O scone doce britânico atual surgiu depois de 1843, quando o fermento químico se popularizou. O primeiro registro de um cream tea, o scone servido com geleia e creme, é de 1932, num jornal da Cornualha.",
+    "en": "Scones have roots in Scotland, where in the 17th century the poor baked oat or barley cakes on the griddle. The origin of the name is debated: the most accepted explanation is the Scottish Gaelic sgonn, a large lump; some link it to the town of Scone. The word appears in writing in 1480, and the oldest known recipe is from 1669. Today's sweet British scone emerged after 1843, when baking powder became common. The first record of a cream tea, a scone served with jam and cream, is from 1932, in a Cornish newspaper."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 45
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 75,
+     "note": {
+      "pt": "gelada, em cubos",
+      "en": "cold, diced"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 150,
+     "note": {
+      "pt": "mais um pouco para pincelar",
+      "en": "plus a little for brushing"
+     }
+    },
+    {
+     "id": "geleia-de-morango",
+     "unit": "G",
+     "qty": 120,
+     "note": {
+      "pt": "para servir",
+      "en": "to serve"
+     }
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 150,
+     "note": {
+      "pt": "batido, para servir",
+      "en": "whipped, to serve"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Aqueça o forno a 220 °C. Peneire a farinha com o fermento, o açúcar e o sal.",
+     "en": "Heat the oven to 220 °C. Sift the flour with the baking powder, sugar and salt."
+    },
+    {
+     "pt": "Esfarele a manteiga gelada na farinha com a ponta dos dedos, até virar uma farofa fina.",
+     "en": "Rub the cold butter into the flour with your fingertips until it looks like fine crumbs."
+    },
+    {
+     "pt": "Bata o ovo com o leite e junte à farinha, misturando só até a massa se unir.",
+     "en": "Beat the egg with the milk and add to the flour, mixing just until the dough comes together."
+    },
+    {
+     "pt": "Abra a massa com 3 cm de altura numa bancada enfarinhada e corte discos com um cortador de 6 cm, sem torcer.",
+     "en": "Pat the dough out 3 cm thick on a floured counter and cut rounds with a 6 cm cutter, without twisting."
+    },
+    {
+     "pt": "Coloque numa assadeira forrada, pincele a superfície com leite e asse por 12 a 15 minutos, até dourar.",
+     "en": "Place on a lined tray, brush the tops with milk and bake for 12 to 15 minutes, until golden."
+    },
+    {
+     "pt": "Sirva mornos, com geleia e creme de leite batido.",
+     "en": "Serve warm, with jam and whipped cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não sove: manipule a massa o mínimo possível para os scones crescerem altos.",
+     "en": "Don't knead: handle the dough as little as possible so the scones rise tall."
+    },
+    {
+     "pt": "Para subirem retos, corte com o cortador sem torcer e coloque lado a lado na assadeira.",
+     "en": "To rise straight, cut without twisting the cutter and place them side by side on the tray."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/gb-scones.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Scone (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Scone",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "gb-fish-and-chips",
+   "category": "comidas-de-rua",
+   "servings": 4,
+   "prepMinutes": 25,
+   "cookMinutes": 25,
+   "difficulty": "MEDIUM",
+   "popularity": 85,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Fish and chips",
+    "en": "Fish and chips"
+   },
+   "description": {
+    "pt": "Filé de peixe empanado em massa leve e frito, com batatas fritas grossas, sal e vinagre.",
+    "en": "Fish fillet in a light batter, fried, with thick chips, salt and vinegar."
+   },
+   "culturalContext": {
+    "pt": "O fish and chips nasceu na Inglaterra no século XIX e muitas vezes é considerado o prato nacional do Reino Unido. O peixe frito foi levado por imigrantes judeus dos Países Baixos, e em 1845 o livro de Alexis Soyer traz uma receita de peixe frito à moda judaica. A primeira loja é disputada: Joseph Malin, em Bow, Londres, por volta de 1860; John Lees, em Mossley, em 1863; Oldham e Dundee também reivindicam. Foi um dos poucos alimentos que não foram racionados na Primeira e na Segunda Guerra Mundial. A massa tradicional é de farinha e água, com bicarbonato e vinagre; o bacalhau (cod) e o haddock são os peixes mais usados. O tradicional é servir com sal e vinagre de malte.",
+    "en": "Fish and chips was born in England in the 19th century and is often considered the national dish of the United Kingdom. Fried fish was brought by Jewish immigrants from the Netherlands, and in 1845 Alexis Soyer's book has a recipe for fried fish in the Jewish fashion. The first shop is disputed: Joseph Malin, in Bow, London, around 1860; John Lees, in Mossley, in 1863; Oldham and Dundee also claim it. It was one of the few foods not rationed in the First and Second World Wars. The traditional batter is flour and water, with baking soda and vinegar; cod and haddock are the most used fish. It is traditionally served with salt and malt vinegar."
+   },
+   "ingredients": [
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 800,
+     "note": {
+      "pt": "em 4 filés",
+      "en": "4 fillets"
+     }
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "em palitos grossos",
+      "en": "in thick sticks"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1500,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 220,
+     "note": {
+      "pt": "mais um pouco para empanar",
+      "en": "plus a little for dredging"
+     }
+    },
+    {
+     "id": "bicarbonato",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 250,
+     "note": {
+      "pt": "bem gelada",
+      "en": "ice-cold"
+     }
+    },
+    {
+     "id": "vinagre-branco",
+     "unit": "ML",
+     "qty": 15,
+     "note": {
+      "pt": "mais para servir",
+      "en": "plus more to serve"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "ervilha",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "cozida e amassada, para servir",
+      "en": "cooked and mashed, to serve"
+     },
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Lave e seque bem as batatas. Frite a 150 °C por 6 a 8 minutos, sem dourar, e escorra. Reserve.",
+     "en": "Wash and dry the potatoes well. Fry at 150 °C for 6 to 8 minutes, without browning, and drain. Set aside."
+    },
+    {
+     "pt": "Misture a farinha, o bicarbonato e uma pitada de sal. Junte a água gelada e o vinagre e mexa só até a massa ficar lisa.",
+     "en": "Mix the flour, baking soda and a pinch of salt. Add the ice-cold water and vinegar and stir just until smooth."
+    },
+    {
+     "pt": "Seque os filés, passe-os por um pouco de farinha e mergulhe na massa.",
+     "en": "Dry the fillets, dust them with a little flour and dip in the batter."
+    },
+    {
+     "pt": "Frite o peixe a 180 °C por 6 a 8 minutos, virando uma vez, até ficar dourado e crocante. Escorra em papel.",
+     "en": "Fry the fish at 180 °C for 6 to 8 minutes, turning once, until golden and crisp. Drain on paper."
+    },
+    {
+     "pt": "Aumente o óleo para 190 °C e frite as batatas por 3 a 4 minutos até dourarem.",
+     "en": "Raise the oil to 190 °C and fry the chips for 3 to 4 minutes until golden."
+    },
+    {
+     "pt": "Tempere com sal e vinagre e sirva com a ervilha amassada, se quiser.",
+     "en": "Season with salt and vinegar and serve with mushy peas, if you like."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Gelo na água da massa deixa a casquinha mais crocante.",
+     "en": "Ice in the batter water makes the coating crisper."
+    },
+    {
+     "pt": "Frite as batatas duas vezes: primeiro cozinhando, depois dourando.",
+     "en": "Fry the chips twice: first to cook, then to brown."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/gb-fish-and-chips.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Fish and chips (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Fish_and_chips",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Inglaterra",
+    "en": "England"
+   },
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "gb-shepherds-pie",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 25,
+   "cookMinutes": 60,
+   "difficulty": "EASY",
+   "popularity": 70,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥧",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Shepherd's pie",
+    "en": "Shepherd's pie"
+   },
+   "description": {
+    "pt": "Carne de cordeiro moída ao molho com legumes, coberta com purê de batata gratinado.",
+    "en": "Ground lamb in gravy with vegetables, topped with mashed potato and browned."
+   },
+   "culturalContext": {
+    "pt": "Cottage pie já era um nome em uso em 1791, quando a batata estava sendo introduzida como cultivo barato para os pobres; as primeiras receitas aproveitavam sobras de carne assada, com purê forrando o prato e cobrindo-o. O nome shepherd's pie aparece pela primeira vez em 1877. Pela tradição, cottage pie é feito de carne bovina e shepherd's pie de cordeiro, mas os nomes costumam ser usados como sinônimos. Há variações como a shepherdess pie (sem carne) e a Cumberland pie (com farinha de rosca).",
+    "en": "Cottage pie was already a name in use in 1791, when potatoes were being introduced as a cheap crop for the poor; the first recipes used leftover roast meat, with mashed potato lining the dish and covering it. The name shepherd's pie first appears in 1877. By tradition, cottage pie is made with beef and shepherd's pie with lamb, but the names are often used interchangeably. There are variations such as shepherdess pie (meatless) and Cumberland pie (with breadcrumbs)."
+   },
+   "ingredients": [
+    {
+     "id": "cordeiro",
+     "unit": "G",
+     "qty": 600,
+     "note": {
+      "pt": "moído",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "picada",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "em cubinhos",
+      "en": "diced"
+     }
+    },
+    {
+     "id": "ervilha",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "extrato-de-tomate",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "molho-ingles",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "tomilho-seco",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 900
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 100,
+     "note": {
+      "pt": "morno",
+      "en": "warm"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe as batatas em água com sal até ficarem macias, escorra e amasse com a manteiga e o leite morno. Tempere com sal.",
+     "en": "Cook the potatoes in salted water until tender, drain and mash with the butter and warm milk. Season with salt."
+    },
+    {
+     "pt": "Aqueça o forno a 200 °C. Refogue a cebola e a cenoura no óleo por 5 minutos, junte a carne e frite até dourar.",
+     "en": "Heat the oven to 200 °C. Sauté the onion and carrot in the oil for 5 minutes, add the meat and fry until browned."
+    },
+    {
+     "pt": "Acrescente o extrato de tomate e a farinha, mexa por 1 minuto e adicione o caldo, o molho inglês, o tomilho, sal e pimenta. Cozinhe por 15 minutos até encorpar. Junte a ervilha.",
+     "en": "Add the tomato paste and flour, stir for 1 minute and add the stock, Worcestershire sauce, thyme, salt and pepper. Cook for 15 minutes until thick. Add the peas."
+    },
+    {
+     "pt": "Passe a carne para uma travessa, cubra com o purê e passe um garfo para fazer sulcos.",
+     "en": "Transfer the meat to a dish, cover with the mash and run a fork over it to make ridges."
+    },
+    {
+     "pt": "Asse por 25 a 30 minutos, até dourar.",
+     "en": "Bake for 25 to 30 minutes, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Misture o purê com manteiga e leite quentes: ele fica mais cremoso e dourado.",
+     "en": "Mix the mash with hot butter and milk: it gets creamier and browns better."
+    },
+    {
+     "pt": "Faça sulcos com o garfo no purê antes de assar: as cristas ficam crocantes.",
+     "en": "Make ridges in the mash with a fork before baking: the peaks get crisp."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/gb-shepherds-pie.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Shepherd's pie (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Shepherd's_pie",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "gb-sticky-toffee-pudding",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 20,
+   "cookMinutes": 35,
+   "difficulty": "EASY",
+   "popularity": 55,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍰",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Sticky toffee pudding",
+    "en": "Sticky toffee pudding"
+   },
+   "description": {
+    "pt": "Bolo úmido de tâmaras coberto com calda quente de caramelo toffee.",
+    "en": "Moist date sponge covered with hot toffee sauce."
+   },
+   "culturalContext": {
+    "pt": "O sticky toffee pudding é uma das sobremesas mais populares do Reino Unido. Ficou famoso nos anos 1970 graças a um hotel do Lake District, no noroeste da Inglaterra, embora outras casas da região reivindiquem a receita. As tâmaras deixam o bolo escuro e úmido, e a calda de toffee é servida quente por cima.",
+    "en": "Sticky toffee pudding is one of the most popular desserts in the United Kingdom. It became famous in the 1970s thanks to a Lake District hotel in northwest England, although other places in the region claim the recipe. The dates make the sponge dark and moist, and the toffee sauce is served hot on top."
+   },
+   "ingredients": [
+    {
+     "id": "tamara",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "picadas",
+      "en": "chopped"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 250,
+     "note": {
+      "pt": "fervente",
+      "en": "boiling"
+     }
+    },
+    {
+     "id": "bicarbonato",
+     "unit": "G",
+     "qty": 5
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 160,
+     "note": {
+      "pt": "60 g no bolo e 100 g na calda",
+      "en": "60 g in the sponge and 100 g in the sauce"
+     }
+    },
+    {
+     "id": "acucar-mascavo",
+     "unit": "G",
+     "qty": 300,
+     "note": {
+      "pt": "150 g no bolo e 150 g na calda",
+      "en": "150 g in the sponge and 150 g in the sauce"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 180
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 200
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cubra as tâmaras com a água fervente e o bicarbonato e deixe 10 minutos. Amasse levemente.",
+     "en": "Cover the dates with the boiling water and baking soda and leave for 10 minutes. Mash lightly."
+    },
+    {
+     "pt": "Aqueça o forno a 180 °C. Bata 60 g de manteiga com 150 g de açúcar, junte os ovos e a baunilha.",
+     "en": "Heat the oven to 180 °C. Beat 60 g of butter with 150 g of sugar, add the eggs and vanilla."
+    },
+    {
+     "pt": "Misture a farinha e o fermento e depois as tâmaras com o líquido. Asse numa forma de 20 cm untada por 30 a 35 minutos.",
+     "en": "Mix in the flour and baking powder and then the dates with their liquid. Bake in a greased 20 cm pan for 30 to 35 minutes."
+    },
+    {
+     "pt": "Para a calda, ferva 100 g de manteiga, 150 g de açúcar e o creme por 5 minutos, mexendo.",
+     "en": "For the sauce, boil 100 g of butter, 150 g of sugar and the cream for 5 minutes, stirring."
+    },
+    {
+     "pt": "Fure o bolo, regue com parte da calda e sirva em pedaços com o restante da calda quente.",
+     "en": "Prick the sponge, pour some of the sauce over and serve in squares with the rest of the hot sauce."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Fure o bolo quente e regue com parte da calda: ele absorve e fica ainda mais úmido.",
+     "en": "Prick the warm sponge and pour some of the sauce over: it soaks it up and gets even moister."
+    },
+    {
+     "pt": "Sirva com sorvete de creme ou creme de leite fresco.",
+     "en": "Serve with vanilla ice cream or heavy cream."
+    }
+   ],
+   "nutrition": null,
+   "photo": "receitas/gb-sticky-toffee-pudding.webp",
+   "sources": [
+    {
+     "title": "Wikipedia — Sticky toffee pudding (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Sticky_toffee_pudding",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "photoCredit": {
+    "pt": "Imagem ilustrativa gerada por inteligência artificial",
+    "en": "Illustrative image generated by artificial intelligence"
+   }
+  },
+  {
+   "id": "gb-victoria-sponge",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 25,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍰",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Victoria sponge",
+    "en": "Victoria sponge"
+   },
+   "description": {
+    "pt": "Bolo amanteigado em duas camadas, recheado com geleia de morango e creme batido.",
+    "en": "Two-layer buttery sponge cake filled with strawberry jam and whipped cream."
+   },
+   "culturalContext": {
+    "pt": "O bolo leva o nome da rainha Vitória e se popularizou no século XIX, quando o chá da tarde virou costume na Inglaterra. A receita clássica usa pesos iguais de manteiga, açúcar, farinha e ovos. É presença certa em feiras e concursos de confeitaria britânicos.",
+    "en": "The cake is named after Queen Victoria and became popular in the 19th century, when afternoon tea became a custom in England. The classic recipe uses equal weights of butter, sugar, flour and eggs. It is a fixture at British fairs and baking contests."
+   },
+   "ingredients": [
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 225,
+     "note": {
+      "pt": "em temperatura ambiente",
+      "en": "at room temperature"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 225
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 225
+    },
+    {
+     "id": "fermento-quimico",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "geleia-de-morango",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 200,
+     "note": {
+      "pt": "bem gelado",
+      "en": "well chilled"
+     }
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 10,
+     "note": {
+      "pt": "para polvilhar",
+      "en": "for dusting"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a manteiga com o açúcar por 5 minutos, até ficar clara e fofa.",
+     "en": "Beat the butter with the sugar for 5 minutes, until pale and fluffy."
+    },
+    {
+     "pt": "Junte os ovos um a um, batendo bem. Peneire a farinha com o fermento e incorpore delicadamente, com o leite.",
+     "en": "Add the eggs one at a time, beating well. Sift the flour with the baking powder and gently fold in, with the milk."
+    },
+    {
+     "pt": "Divida em duas formas redondas de 20 cm untadas e asse a 180 °C por 22 a 25 minutos.",
+     "en": "Divide between two greased 20 cm round pans and bake at 180 °C for 22 to 25 minutes."
+    },
+    {
+     "pt": "Espere esfriar, bata o creme até formar picos e espalhe a geleia sobre um dos bolos.",
+     "en": "Let cool, whip the cream to stiff peaks and spread the jam over one of the cakes."
+    },
+    {
+     "pt": "Cubra com o creme, feche com o outro bolo e polvilhe açúcar de confeiteiro.",
+     "en": "Top with the cream, close with the other cake and dust with powdered sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Pese os ovos com casca e use o mesmo peso de manteiga, açúcar e farinha.",
+     "en": "Weigh the eggs in their shells and use the same weight of butter, sugar and flour."
+    },
+    {
+     "pt": "Recheie só quando os bolos estiverem frios, para o creme não derreter.",
+     "en": "Fill only when the cakes are cold, so the cream doesn't melt."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Victoria sponge (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Victoria%20sponge",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gb-cornish-pasty",
+   "category": "paes-e-salgados",
+   "servings": 4,
+   "prepMinutes": 40,
+   "cookMinutes": 55,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥟",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Cornish pasty",
+    "en": "Cornish pasty"
+   },
+   "description": {
+    "pt": "Pastel assado em forma de meia-lua, recheado com carne, batata, nabo e cebola crus.",
+    "en": "Half-moon baked pastry filled with raw beef, potato, swede and onion."
+   },
+   "culturalContext": {
+    "pt": "O pasty da Cornualha era a marmita dos mineiros de estanho: a borda grossa servia de alça e era descartada. Desde 2011 o nome tem proteção de origem na União Europeia, com a receita de carne, batata, nabo e cebola. O recheio entra cru e cozinha dentro da massa.",
+    "en": "The Cornish pasty was the lunch of tin miners: the thick crimped edge served as a handle and was thrown away. Since 2011 the name has had protected status in the European Union, with the beef, potato, swede and onion filling. The filling goes in raw and cooks inside the pastry."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "gelada",
+      "en": "cold"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 150,
+     "note": {
+      "pt": "gelada",
+      "en": "ice-cold"
+     }
+    },
+    {
+     "id": "acem-em-cubos",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "ou fraldinha",
+      "en": "or skirt steak"
+     }
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "nabo",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "ou rutabaga",
+      "en": "swede (rutabaga)"
+     }
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "para pincelar",
+      "en": "for brushing"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture a farinha com o sal, junte a manteiga gelada em cubos e esfarele com as pontas dos dedos. Adicione água gelada até formar uma massa, embrulhe e leve à geladeira por 30 minutos.",
+     "en": "Mix the flour with the salt, add the cold diced butter and rub in with your fingertips. Add ice water until a dough forms, wrap and chill for 30 minutes."
+    },
+    {
+     "pt": "Corte a carne em cubos pequenos e fatie a batata, o nabo e a cebola bem finos. Tempere tudo com sal e bastante pimenta.",
+     "en": "Dice the beef small and slice the potato, swede and onion very thin. Season everything with salt and plenty of pepper."
+    },
+    {
+     "pt": "Divida a massa em 4 e abra discos de 20 cm. Coloque o recheio em metade de cada disco: nabo e batata embaixo, carne e cebola por cima.",
+     "en": "Divide the dough into 4 and roll out 20 cm rounds. Put the filling on half of each round: swede and potato at the bottom, beef and onion on top."
+    },
+    {
+     "pt": "Feche em meia-lua, dobre a borda em pequenas torções e pincele com ovo batido.",
+     "en": "Fold into half-moons, crimp the edge with small twists and brush with beaten egg."
+    },
+    {
+     "pt": "Asse a 200 °C por 20 minutos e depois a 170 °C por mais 35 minutos, até dourar.",
+     "en": "Bake at 200 °C for 20 minutes, then at 170 °C for another 35 minutes, until golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Corte a carne e os legumes em pedaços pequenos e finos, para cozinharem por igual dentro da massa.",
+     "en": "Cut the meat and vegetables small and thin, so they cook evenly inside the pastry."
+    },
+    {
+     "pt": "Faça a dobra da borda bem apertada, para o vapor não escapar.",
+     "en": "Crimp the edge tightly so the steam doesn't escape."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cornish pasty (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cornish%20pasty",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Cornualha",
+    "en": "Cornwall"
+   }
+  },
+  {
+   "id": "gb-toad-in-the-hole",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌭",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Toad in the hole",
+    "en": "Toad in the hole"
+   },
+   "description": {
+    "pt": "Linguiças assadas dentro de uma massa de Yorkshire pudding que cresce e fica crocante.",
+    "en": "Sausages baked in a Yorkshire pudding batter that puffs up and turns crisp."
+   },
+   "culturalContext": {
+    "pt": "O nome curioso, algo como sapo no buraco, aparece em livros de cozinha ingleses desde o século XVIII. É um prato de família barato, servido com molho de cebola (gravy) e legumes.",
+    "en": "The odd name appears in English cookbooks from the 18th century on. It is a cheap family dish, served with onion gravy and vegetables."
+   },
+   "ingredients": [
+    {
+     "id": "salsicha-de-porco",
+     "unit": "UNIT",
+     "qty": 8
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 140
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata a farinha, os ovos, o leite e uma pitada de sal até ficar liso. Deixe a massa descansar por 30 minutos.",
+     "en": "Whisk the flour, eggs, milk and a pinch of salt until smooth. Rest the batter for 30 minutes."
+    },
+    {
+     "pt": "Coloque as linguiças e o óleo numa forma refratária e asse a 220 °C por 10 minutos, até dourarem.",
+     "en": "Put the sausages and oil in a baking dish and roast at 220 °C for 10 minutes, until browned."
+    },
+    {
+     "pt": "Com a forma ainda no forno quente, despeje a massa rapidamente ao redor das linguiças.",
+     "en": "With the dish still in the hot oven, quickly pour the batter around the sausages."
+    },
+    {
+     "pt": "Asse por 25 a 30 minutos, até a massa crescer e ficar dourada.",
+     "en": "Bake for 25 to 30 minutes, until the batter is puffed and golden."
+    },
+    {
+     "pt": "Enquanto isso, doure a cebola fatiada na manteiga, junte uma colher de farinha e o caldo, e cozinhe até engrossar. Sirva com o molho.",
+     "en": "Meanwhile, brown the sliced onion in the butter, add a spoonful of flour and the stock, and cook until thick. Serve with the gravy."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "O segredo é a gordura muito quente: a massa precisa chiar ao entrar na forma.",
+     "en": "The secret is very hot fat: the batter should sizzle as it goes into the dish."
+    },
+    {
+     "pt": "Não abra o forno nos primeiros 25 minutos, ou a massa murcha.",
+     "en": "Don't open the oven for the first 25 minutes, or the batter will collapse."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Toad in the hole (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Toad%20in%20the%20hole",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gb-eton-mess",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 90,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍓",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Eton mess",
+    "en": "Eton mess"
+   },
+   "description": {
+    "pt": "Morangos, suspiro quebrado e creme batido misturados de propósito, sem cerimônia.",
+    "en": "Strawberries, broken meringue and whipped cream deliberately mixed together, no fuss."
+   },
+   "culturalContext": {
+    "pt": "A sobremesa é associada ao Eton College, onde é servida num jogo anual de críquete contra a escola de Harrow desde o fim do século XIX. A versão com suspiro, como se faz hoje, se firmou no século XX.",
+    "en": "The dessert is linked to Eton College, where it has been served at the annual cricket match against Harrow since the late 19th century. The meringue version made today took hold in the 20th century."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "só as claras",
+      "en": "whites only"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 180
+    },
+    {
+     "id": "morango",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 400,
+     "note": {
+      "pt": "bem gelado",
+      "en": "well chilled"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata as claras em neve firme e junte o açúcar aos poucos, batendo até brilhar.",
+     "en": "Whisk the egg whites to stiff peaks and add the sugar gradually, whisking until glossy."
+    },
+    {
+     "pt": "Faça montinhos numa assadeira com papel-manteiga e asse a 110 °C por 1 hora e 30 minutos. Deixe esfriar no forno desligado.",
+     "en": "Spoon mounds onto a lined baking sheet and bake at 110 °C for 1 hour 30 minutes. Let cool in the switched-off oven."
+    },
+    {
+     "pt": "Corte os morangos e misture metade deles com uma colher de açúcar de confeiteiro. Amasse alguns com um garfo.",
+     "en": "Cut the strawberries and mix half of them with a spoonful of icing sugar. Crush some with a fork."
+    },
+    {
+     "pt": "Bata o creme de leite até ficar macio, sem endurecer demais.",
+     "en": "Whip the cream until soft, without making it too stiff."
+    },
+    {
+     "pt": "Quebre os suspiros em pedaços e misture tudo levemente: creme, morangos e suspiro. Sirva em taças.",
+     "en": "Break the meringues into pieces and gently fold everything together: cream, strawberries and meringue. Serve in glasses."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Monte na hora de servir, para o suspiro continuar crocante.",
+     "en": "Assemble just before serving so the meringue stays crisp."
+    },
+    {
+     "pt": "Pode usar suspiro pronto e pular a etapa do forno.",
+     "en": "You can use store-bought meringues and skip the oven step."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Eton mess (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Eton%20mess",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gb-welsh-rarebit",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 10,
+   "cookMinutes": 10,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Welsh rarebit",
+    "en": "Welsh rarebit"
+   },
+   "description": {
+    "pt": "Torradas cobertas com um molho grosso de cheddar, cerveja escura, mostarda e molho inglês, gratinadas.",
+    "en": "Toast topped with a thick sauce of cheddar, dark beer, mustard and Worcestershire sauce, grilled."
+   },
+   "culturalContext": {
+    "pt": "O Welsh rarebit, ou Welsh rabbit, aparece em livros de cozinha britânicos desde o século XVIII. Apesar do nome antigo, coelho galês, não leva carne: é um queijo derretido temperado sobre pão.",
+    "en": "Welsh rarebit, or Welsh rabbit, appears in British cookbooks from the 18th century. Despite the old name, it has no meat: it is seasoned melted cheese on bread."
+   },
+   "ingredients": [
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 25
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 25
+    },
+    {
+     "id": "cerveja-escura",
+     "unit": "ML",
+     "qty": 100
+    },
+    {
+     "id": "queijo-cheddar",
+     "unit": "G",
+     "qty": 250,
+     "note": {
+      "pt": "ralado",
+      "en": "grated"
+     }
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "molho-ingles",
+     "unit": "ML",
+     "qty": 10
+    },
+    {
+     "id": "pao-de-forma-inteiro",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "fatias grossas",
+      "en": "thick slices"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Derreta a manteiga, junte a farinha e mexa por 1 minuto.",
+     "en": "Melt the butter, add the flour and stir for 1 minute."
+    },
+    {
+     "pt": "Adicione a cerveja aos poucos, mexendo, e depois o queijo ralado, a mostarda e o molho inglês, até derreter e ficar grosso.",
+     "en": "Add the beer gradually, stirring, then the grated cheese, mustard and Worcestershire sauce, until melted and thick."
+    },
+    {
+     "pt": "Toste as fatias de pão.",
+     "en": "Toast the bread slices."
+    },
+    {
+     "pt": "Espalhe o molho sobre as torradas e gratine no forno bem quente até borbulhar e dourar.",
+     "en": "Spread the sauce over the toast and grill in a very hot oven until bubbling and golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Derreta o queijo em fogo baixo para o molho não talhar.",
+     "en": "Melt the cheese over low heat so the sauce doesn't split."
+    },
+    {
+     "pt": "Toste bem o pão antes, para aguentar o molho.",
+     "en": "Toast the bread well first so it holds the sauce."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Welsh rarebit (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Welsh%20rarebit",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "País de Gales",
+    "en": "Wales"
+   }
+  },
+  {
+   "id": "gb-scotch-eggs",
+   "category": "entradas",
+   "servings": 4,
+   "prepMinutes": 25,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥚",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Scotch eggs",
+    "en": "Scotch eggs"
+   },
+   "description": {
+    "pt": "Ovos cozidos envoltos em carne de linguiça, empanados e fritos.",
+    "en": "Boiled eggs wrapped in sausage meat, breaded and fried."
+   },
+   "culturalContext": {
+    "pt": "Os scotch eggs são vendidos em lojas de alimentos e pubs britânicos, comidos frios em piqueniques ou quentes no prato. Uma tradicional loja de Londres diz tê-los criado em 1738, mas há outras versões para a origem.",
+    "en": "Scotch eggs are sold in British food shops and pubs, eaten cold at picnics or hot on the plate. A long-established London store claims to have created them in 1738, but there are other accounts of their origin."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 5,
+     "note": {
+      "pt": "4 para cozinhar e 1 para empanar",
+      "en": "4 to boil and 1 for coating"
+     }
+    },
+    {
+     "id": "carne-suina-moida",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "ou carne de linguiça",
+      "en": "or sausage meat"
+     }
+    },
+    {
+     "id": "tomilho-seco",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 1000,
+     "note": {
+      "pt": "para fritar",
+      "en": "for frying"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe os ovos por 6 a 7 minutos, esfrie em água gelada e descasque.",
+     "en": "Boil the eggs for 6 to 7 minutes, cool in ice water and peel."
+    },
+    {
+     "pt": "Tempere a carne com o tomilho, a noz-moscada, sal e pimenta e divida em 4.",
+     "en": "Season the meat with the thyme, nutmeg, salt and pepper and divide into 4."
+    },
+    {
+     "pt": "Achate cada porção na mão, coloque um ovo no centro e envolva por completo.",
+     "en": "Flatten each portion in your hand, place an egg in the centre and wrap it completely."
+    },
+    {
+     "pt": "Passe na farinha, no ovo batido e na farinha de rosca.",
+     "en": "Dust in flour, dip in beaten egg and coat in breadcrumbs."
+    },
+    {
+     "pt": "Frite em óleo a 170 °C por 6 a 7 minutos, até dourar e a carne cozinhar.",
+     "en": "Fry in oil at 170 °C for 6 to 7 minutes, until golden and the meat is cooked."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe os ovos por 6 minutos se quiser a gema mole no centro.",
+     "en": "Boil the eggs for 6 minutes if you want a soft centre."
+    },
+    {
+     "pt": "Molhe as mãos para envolver o ovo na carne.",
+     "en": "Wet your hands to wrap the egg in the meat."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Scotch egg (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Scotch%20egg",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gb-bangers-and-mash",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 35,
+   "difficulty": "EASY",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🌭",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Bangers and mash",
+    "en": "Bangers and mash"
+   },
+   "description": {
+    "pt": "Linguiças grelhadas com purê de batata cremoso e molho de cebola.",
+    "en": "Grilled sausages with creamy mashed potato and onion gravy."
+   },
+   "culturalContext": {
+    "pt": "Bangers and mash é um prato clássico de pubs britânicos. O apelido bangers viria da Primeira Guerra, quando as linguiças, com muita água, estouravam na frigideira.",
+    "en": "Bangers and mash is a classic British pub dish. The nickname bangers supposedly dates from the First World War, when water-heavy sausages burst in the pan."
+   },
+   "ingredients": [
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "salsicha-de-porco",
+     "unit": "UNIT",
+     "qty": 8
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 400
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe as batatas em água com sal até ficarem macias, escorra e amasse com a manteiga e o leite quente.",
+     "en": "Boil the potatoes in salted water until tender, drain and mash with the butter and hot milk."
+    },
+    {
+     "pt": "Doure as linguiças numa frigideira em fogo médio por 15 a 20 minutos, virando.",
+     "en": "Brown the sausages in a pan over medium heat for 15 to 20 minutes, turning."
+    },
+    {
+     "pt": "Refogue a cebola fatiada na manteiga em fogo baixo por 15 minutos, até ficar marrom.",
+     "en": "Cook the sliced onion in butter over low heat for 15 minutes, until brown."
+    },
+    {
+     "pt": "Polvilhe a farinha, junte o caldo e cozinhe até engrossar.",
+     "en": "Sprinkle in the flour, add the stock and cook until thick."
+    },
+    {
+     "pt": "Sirva as linguiças sobre o purê, cobertas com o molho.",
+     "en": "Serve the sausages on the mash, covered with the gravy."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe as linguiças em fogo médio, sem furar, para ficarem suculentas.",
+     "en": "Cook the sausages over medium heat without pricking so they stay juicy."
+    },
+    {
+     "pt": "Doure bem a cebola: é ela que dá cor ao molho.",
+     "en": "Brown the onion well: it gives the gravy its colour."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bangers and mash (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bangers%20and%20mash",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gb-trifle",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 40,
+   "cookMinutes": 15,
+   "difficulty": "MEDIUM",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍓",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Trifle",
+    "en": "English trifle"
+   },
+   "description": {
+    "pt": "Sobremesa em camadas de pão de ló, geleia, frutas, creme de baunilha e chantili.",
+    "en": "Layered dessert of sponge, jam, fruit, vanilla custard and whipped cream."
+   },
+   "culturalContext": {
+    "pt": "O trifle aparece em livros de cozinha ingleses desde o século XVI e virou a sobremesa das festas de Natal britânicas. Costuma ser montado numa tigela de vidro para mostrar as camadas.",
+    "en": "Trifle appears in English cookbooks from the 16th century and became the dessert of British Christmas celebrations. It is usually assembled in a glass bowl to show the layers."
+   },
+   "ingredients": [
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "só as gemas",
+      "en": "yolks only"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "amido-de-milho",
+     "unit": "G",
+     "qty": 25
+    },
+    {
+     "id": "geleia-de-framboesa",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "biscoito-savoiardi",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "ou pão de ló",
+      "en": "or sponge cake"
+     }
+    },
+    {
+     "id": "laranja",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "o suco",
+      "en": "juice"
+     }
+    },
+    {
+     "id": "frutas-vermelhas",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 300,
+     "note": {
+      "pt": "batido",
+      "en": "whipped"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça o creme: aqueça o leite com a baunilha, bata as gemas com o açúcar e o amido, junte o leite e cozinhe até engrossar. Deixe esfriar.",
+     "en": "Make the custard: heat the milk with the vanilla, whisk the yolks with the sugar and cornstarch, add the milk and cook until thick. Let cool."
+    },
+    {
+     "pt": "Espalhe geleia nos biscoitos e forre o fundo de uma tigela de vidro.",
+     "en": "Spread jam on the sponge fingers and line the bottom of a glass bowl."
+    },
+    {
+     "pt": "Regue com o suco de laranja e cubra com as frutas vermelhas.",
+     "en": "Drizzle with the orange juice and cover with the berries."
+    },
+    {
+     "pt": "Despeje o creme frio por cima.",
+     "en": "Pour the cold custard over."
+    },
+    {
+     "pt": "Cubra com o creme de leite batido e leve à geladeira por 4 horas.",
+     "en": "Top with the whipped cream and chill for 4 hours."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Monte com o creme frio, para as camadas não se misturarem.",
+     "en": "Assemble with cold custard so the layers don't blend."
+    },
+    {
+     "pt": "Prepare na véspera.",
+     "en": "Make it the day before."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Trifle (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Trifle",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gb-chicken-tikka-masala",
+   "category": "pratos-principais",
+   "servings": 4,
+   "prepMinutes": 25,
+   "cookMinutes": 40,
+   "difficulty": "MEDIUM",
+   "popularity": 55,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍛",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Chicken tikka masala",
+    "en": "Chicken tikka masala"
+   },
+   "description": {
+    "pt": "Frango marinado em iogurte e especiarias, grelhado e servido num molho cremoso de tomate.",
+    "en": "Chicken marinated in yogurt and spices, grilled and served in a creamy tomato sauce."
+   },
+   "culturalContext": {
+    "pt": "O chicken tikka masala é um dos pratos mais pedidos no Reino Unido. A origem é disputada: uma versão popular atribui o prato a um restaurante de Glasgow nos anos 1970; outras dizem que ele já existia no norte da Índia.",
+    "en": "Chicken tikka masala is one of the most ordered dishes in the UK. Its origin is disputed: a popular version credits a Glasgow restaurant in the 1970s; others say it already existed in northern India."
+   },
+   "ingredients": [
+    {
+     "id": "peito-de-frango",
+     "unit": "G",
+     "qty": 700,
+     "note": {
+      "pt": "em cubos",
+      "en": "cubed"
+     }
+    },
+    {
+     "id": "iogurte-grego",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "gengibre",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "garam-masala",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "pimenta-vermelha-em-po",
+     "unit": "G",
+     "qty": 4
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "curcuma",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "tomate-pelado",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 150
+    },
+    {
+     "id": "coentro",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Marine o frango no iogurte com metade do alho, do gengibre e do garam masala, a pimenta em pó, o suco de limão e sal.",
+     "en": "Marinate the chicken in the yogurt with half the garlic, ginger and garam masala, the chilli powder, lemon juice and salt."
+    },
+    {
+     "pt": "Grelhe ou asse o frango em fogo alto até tostar nas bordas.",
+     "en": "Grill or roast the chicken over high heat until charred at the edges."
+    },
+    {
+     "pt": "Refogue a cebola na manteiga, junte o restante do alho, do gengibre e do garam masala e a cúrcuma.",
+     "en": "Sauté the onion in the butter, add the rest of the garlic, ginger and garam masala and the turmeric."
+    },
+    {
+     "pt": "Adicione o tomate e cozinhe por 15 minutos. Bata, junte o creme e o frango e cozinhe por mais 10 minutos.",
+     "en": "Add the tomato and cook for 15 minutes. Blend, add the cream and chicken and cook 10 more minutes."
+    },
+    {
+     "pt": "Finalize com coentro e sirva com arroz ou naan.",
+     "en": "Finish with coriander and serve with rice or naan."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Marine o frango por pelo menos 4 horas.",
+     "en": "Marinate the chicken for at least 4 hours."
+    },
+    {
+     "pt": "Doure bem o frango para ganhar sabor de grelha.",
+     "en": "Char the chicken well for a grilled flavour."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Chicken tikka masala (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Chicken%20tikka%20masala",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gb-yorkshire-pudding",
+   "category": "acompanhamentos",
+   "servings": 12,
+   "prepMinutes": 10,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧁",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Yorkshire pudding",
+    "en": "Yorkshire pudding"
+   },
+   "description": {
+    "pt": "Pãezinhos ocos e crocantes de massa de ovos, leite e farinha, assados em gordura bem quente.",
+    "en": "Hollow, crisp little puddings of egg, milk and flour batter, baked in very hot fat."
+   },
+   "culturalContext": {
+    "pt": "O Yorkshire pudding acompanha o rosbife do assado de domingo no Reino Unido, regado com gravy. No passado, era servido antes da carne para matar a fome.",
+    "en": "Yorkshire pudding goes with the roast beef of the British Sunday roast, drizzled with gravy. In the past it was served before the meat to fill people up."
+   },
+   "ingredients": [
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 140
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "sal",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 60
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Bata os ovos, a farinha, o leite e o sal até ficar liso e deixe descansar por 30 minutos.",
+     "en": "Whisk the eggs, flour, milk and salt until smooth and rest for 30 minutes."
+    },
+    {
+     "pt": "Coloque um pouco de óleo em cada cavidade de uma forma de muffins e aqueça no forno a 230 °C por 10 minutos.",
+     "en": "Put a little oil in each cup of a muffin tin and heat in the oven at 230 °C for 10 minutes."
+    },
+    {
+     "pt": "Despeje a massa rapidamente na gordura quente, até a metade.",
+     "en": "Quickly pour the batter into the hot fat, halfway up."
+    },
+    {
+     "pt": "Asse por 20 a 25 minutos, sem abrir o forno, até crescer e dourar.",
+     "en": "Bake for 20 to 25 minutes, without opening the oven, until risen and golden."
+    },
+    {
+     "pt": "Sirva na hora com gravy.",
+     "en": "Serve immediately with gravy."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "A gordura deve estar soltando fumaça antes de despejar a massa.",
+     "en": "The fat should be smoking before you pour in the batter."
+    },
+    {
+     "pt": "Não abra o forno durante o cozimento.",
+     "en": "Don't open the oven while they bake."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Yorkshire pudding (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Yorkshire%20pudding",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Yorkshire",
+    "en": "Yorkshire"
+   }
+  },
+  {
+   "id": "gb-bread-and-butter-pudding",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 40,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍞",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Bread and butter pudding",
+    "en": "Bread and butter pudding"
+   },
+   "description": {
+    "pt": "Fatias de pão com manteiga e passas, assadas num creme de ovos, leite e baunilha.",
+    "en": "Buttered bread slices with raisins, baked in a custard of eggs, milk and vanilla."
+   },
+   "culturalContext": {
+    "pt": "O bread and butter pudding é uma sobremesa britânica antiga, citada em livros de receitas do século 18, feita para aproveitar pão amanhecido.",
+    "en": "Bread and butter pudding is an old British dessert, found in 18th-century cookbooks, made to use up stale bread."
+   },
+   "ingredients": [
+    {
+     "id": "pao-de-forma-inteiro",
+     "unit": "UNIT",
+     "qty": 8,
+     "note": {
+      "pt": "fatias amanhecidas",
+      "en": "stale slices"
+     }
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "creme-de-leite-fresco",
+     "unit": "ML",
+     "qty": 200
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Passe manteiga nas fatias de pão e corte em triângulos.",
+     "en": "Butter the bread slices and cut into triangles."
+    },
+    {
+     "pt": "Arrume em camadas num refratário com as passas.",
+     "en": "Layer in a baking dish with the raisins."
+    },
+    {
+     "pt": "Bata os ovos, o açúcar, o leite, o creme e a baunilha e despeje sobre o pão. Deixe descansar por 20 minutos.",
+     "en": "Whisk the eggs, sugar, milk, cream and vanilla and pour over the bread. Rest for 20 minutes."
+    },
+    {
+     "pt": "Polvilhe noz-moscada e açúcar.",
+     "en": "Sprinkle with nutmeg and sugar."
+    },
+    {
+     "pt": "Asse em banho-maria a 170 °C por 35 a 40 minutos, até firmar e dourar.",
+     "en": "Bake in a water bath at 170 °C for 35 to 40 minutes, until set and golden."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Deixe o pão embeber o creme por 20 minutos antes do forno.",
+     "en": "Let the bread soak in the custard for 20 minutes before baking."
+    },
+    {
+     "pt": "Asse em banho-maria para o creme ficar macio.",
+     "en": "Bake in a water bath so the custard stays soft."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bread and butter pudding (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bread%20and%20butter%20pudding",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gb-cock-a-leekie",
+   "category": "sopas",
+   "servings": 6,
+   "prepMinutes": 15,
+   "cookMinutes": 90,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍲",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Cock-a-leekie",
+    "en": "Cock-a-leekie (Scottish chicken and leek soup)"
+   },
+   "description": {
+    "pt": "Sopa escocesa de frango e alho-poró, tradicionalmente com ameixas secas.",
+    "en": "Scottish chicken and leek soup, traditionally with prunes."
+   },
+   "culturalContext": {
+    "pt": "A cock-a-leekie é considerada uma sopa nacional da Escócia, servida no Burns Night e no Ano-Novo (Hogmanay). As ameixas são tradicionais, mas há quem as dispense.",
+    "en": "Cock-a-leekie is considered a national soup of Scotland, served at Burns Night and New Year (Hogmanay). The prunes are traditional, though some leave them out."
+   },
+   "ingredients": [
+    {
+     "id": "frango-em-pedacos",
+     "unit": "G",
+     "qty": 1200
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 2500
+    },
+    {
+     "id": "folha-de-louro",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "tomilho",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "alho-poro",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "cenoura",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "arroz-branco",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "ameixa-seca",
+     "unit": "UNIT",
+     "qty": 8,
+     "optional": true
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 10
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o frango na água com o louro e o tomilho por 1 hora, tirando a espuma.",
+     "en": "Simmer the chicken in the water with the bay leaf and thyme for 1 hour, skimming."
+    },
+    {
+     "pt": "Retire o frango, desfie a carne e descarte a pele e os ossos.",
+     "en": "Remove the chicken, shred the meat and discard skin and bones."
+    },
+    {
+     "pt": "Junte ao caldo a parte branca do alho-poró, a cenoura e o arroz e cozinhe por 20 minutos.",
+     "en": "Add the white part of the leek, the carrot and rice to the broth and cook for 20 minutes."
+    },
+    {
+     "pt": "Volte o frango, junte a parte verde do alho-poró e as ameixas e cozinhe por 5 minutos.",
+     "en": "Return the chicken, add the green leek and prunes and cook for 5 minutes."
+    },
+    {
+     "pt": "Acerte sal e pimenta e sirva com salsinha.",
+     "en": "Season and serve with parsley."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Junte a parte verde do alho-poró só no fim para manter a cor.",
+     "en": "Add the green part of the leek only at the end to keep its colour."
+    },
+    {
+     "pt": "As ameixas dão um toque doce que contrasta com o caldo.",
+     "en": "The prunes add a sweet note that contrasts with the broth."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cock-a-leekie (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cock-a-leekie",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Escócia",
+    "en": "Scotland"
+   }
+  },
+  {
+   "id": "gb-kedgeree",
+   "category": "cafe-da-manha",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍚",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Kedgeree",
+    "en": "Kedgeree"
+   },
+   "description": {
+    "pt": "Arroz com peixe defumado, curry suave, ovos cozidos e salsinha, um café da manhã anglo-indiano.",
+    "en": "Rice with smoked fish, mild curry, boiled eggs and parsley, an Anglo-Indian breakfast."
+   },
+   "culturalContext": {
+    "pt": "O kedgeree vem do khichri indiano, um prato de arroz com lentilha, e foi adaptado pelos britânicos na era colonial com peixe defumado. Era servido no café da manhã vitoriano.",
+    "en": "Kedgeree comes from Indian khichri, a dish of rice and lentils, and was adapted by the British in the colonial era with smoked fish. It was served at the Victorian breakfast."
+   },
+   "ingredients": [
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "defumado (hadoque)",
+      "en": "smoked (haddock)"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 40
+    },
+    {
+     "id": "curry-em-po",
+     "unit": "G",
+     "qty": 8
+    },
+    {
+     "id": "arroz-basmati",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 250
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "salsinha",
+     "unit": "G",
+     "qty": 15
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o peixe no leite por 6 minutos, retire e desfie.",
+     "en": "Poach the fish in the milk for 6 minutes, remove and flake."
+    },
+    {
+     "pt": "Refogue a cebola na manteiga com o curry.",
+     "en": "Sauté the onion in the butter with the curry powder."
+    },
+    {
+     "pt": "Junte o arroz, o leite do peixe e a água e cozinhe tampado por 15 minutos.",
+     "en": "Add the rice, the fish milk and the water and cook covered for 15 minutes."
+    },
+    {
+     "pt": "Cozinhe os ovos e corte em quartos.",
+     "en": "Boil the eggs and quarter them."
+    },
+    {
+     "pt": "Misture o peixe, os ovos, a salsinha e o suco de limão ao arroz.",
+     "en": "Mix the fish, eggs, parsley and lemon juice into the rice."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Cozinhe o peixe no leite e use o leite no arroz.",
+     "en": "Poach the fish in milk and use the milk in the rice."
+    },
+    {
+     "pt": "Mexa com garfo para não esfarelar o peixe.",
+     "en": "Mix with a fork so the fish doesn't crumble."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Kedgeree (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Kedgeree",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gb-full-english-breakfast",
+   "category": "cafe-da-manha",
+   "servings": 2,
+   "prepMinutes": 10,
+   "cookMinutes": 25,
+   "difficulty": "EASY",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍳",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Full English breakfast",
+    "en": "Full English breakfast"
+   },
+   "description": {
+    "pt": "Ovos, bacon, salsicha, feijão em molho de tomate, cogumelos, tomate grelhado e torrada.",
+    "en": "Eggs, bacon, sausage, baked beans, mushrooms, grilled tomato and toast."
+   },
+   "culturalContext": {
+    "pt": "O full English breakfast, ou fry-up, é o café da manhã completo da Inglaterra, servido em cafés (caffs) e hotéis. Escócia, País de Gales e Irlanda têm versões próprias.",
+    "en": "The full English breakfast, or fry-up, is England's complete breakfast, served in cafés (caffs) and hotels. Scotland, Wales and Ireland have their own versions."
+   },
+   "ingredients": [
+    {
+     "id": "salsicha-de-porco",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "bacon",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "tomate",
+     "unit": "UNIT",
+     "qty": 2
+    },
+    {
+     "id": "champignon",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "feijao-em-molho-de-tomate",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 4
+    },
+    {
+     "id": "pao-de-forma-inteiro",
+     "unit": "UNIT",
+     "qty": 4,
+     "note": {
+      "pt": "fatias",
+      "en": "slices"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "morcela",
+     "unit": "G",
+     "qty": 100,
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Frite as salsichas em fogo médio por 15 minutos, virando.",
+     "en": "Fry the sausages over medium heat for 15 minutes, turning."
+    },
+    {
+     "pt": "Frite o bacon e grelhe o tomate cortado ao meio e os cogumelos.",
+     "en": "Fry the bacon and grill the halved tomato and the mushrooms."
+    },
+    {
+     "pt": "Aqueça o feijão em molho de tomate.",
+     "en": "Heat the baked beans."
+    },
+    {
+     "pt": "Frite os ovos e toste o pão.",
+     "en": "Fry the eggs and toast the bread."
+    },
+    {
+     "pt": "Monte o prato com tudo e sirva com chá.",
+     "en": "Plate everything and serve with tea."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mantenha tudo aquecido no forno baixo enquanto prepara o resto.",
+     "en": "Keep everything warm in a low oven while you cook the rest."
+    },
+    {
+     "pt": "Comece pelas salsichas, que demoram mais.",
+     "en": "Start with the sausages, which take longest."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Full breakfast (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Full%20breakfast",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gb-beef-wellington",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 60,
+   "cookMinutes": 40,
+   "difficulty": "HARD",
+   "popularity": 45,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥩",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Beef Wellington",
+    "en": "Beef Wellington"
+   },
+   "description": {
+    "pt": "Filé-mignon selado envolto em duxelles de cogumelos e presunto cru, embrulhado em massa folhada e assado.",
+    "en": "Seared beef fillet wrapped in mushroom duxelles and prosciutto, encased in puff pastry and baked."
+   },
+   "culturalContext": {
+    "pt": "O beef Wellington é um prato festivo britânico, servido no Natal e em ocasiões especiais. A ligação do nome com o duque de Wellington é popular, mas não há prova histórica.",
+    "en": "Beef Wellington is a festive British dish, served at Christmas and on special occasions. The link between the name and the Duke of Wellington is popular but historically unproven."
+   },
+   "ingredients": [
+    {
+     "id": "file-mignon",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "peça inteira",
+      "en": "whole piece"
+     }
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "mostarda",
+     "unit": "G",
+     "qty": 30,
+     "note": {
+      "pt": "inglesa ou Dijon",
+      "en": "English or Dijon"
+     }
+    },
+    {
+     "id": "champignon",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "alho",
+     "unit": "UNIT",
+     "qty": 2,
+     "note": {
+      "pt": "dentes",
+      "en": "cloves"
+     }
+    },
+    {
+     "id": "tomilho",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "presunto-cru",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "massa-folhada",
+     "unit": "G",
+     "qty": 500
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "só a gema",
+      "en": "yolk only"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Tempere e sele o filé em fogo alto por todos os lados. Pincele mostarda e esfrie.",
+     "en": "Season and sear the fillet over high heat on all sides. Brush with mustard and cool."
+    },
+    {
+     "pt": "Pique os cogumelos bem fino e cozinhe na manteiga com o alho e o tomilho até secar (duxelles).",
+     "en": "Chop the mushrooms very finely and cook in butter with garlic and thyme until dry (duxelles)."
+    },
+    {
+     "pt": "Sobre filme plástico, arrume o presunto cru, espalhe a duxelles, coloque o filé e enrole apertado. Gele por 20 minutos.",
+     "en": "On cling film, lay out the prosciutto, spread the duxelles, place the fillet and roll tightly. Chill for 20 minutes."
+    },
+    {
+     "pt": "Embrulhe na massa folhada, pincele gema e gele mais 15 minutos.",
+     "en": "Wrap in the puff pastry, brush with yolk and chill 15 more minutes."
+    },
+    {
+     "pt": "Asse a 210 °C por 35 a 40 minutos e descanse 10 minutos antes de fatiar.",
+     "en": "Bake at 210 °C for 35 to 40 minutes and rest 10 minutes before slicing."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Gele o embrulho antes de assar para manter a forma.",
+     "en": "Chill the parcel before baking so it keeps its shape."
+    },
+    {
+     "pt": "Use termômetro: 52 °C no centro para ao ponto para mal.",
+     "en": "Use a thermometer: 52 °C in the centre for medium-rare."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Beef Wellington (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Beef%20Wellington",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gb-apple-crumble",
+   "category": "sobremesas",
+   "servings": 6,
+   "prepMinutes": 20,
+   "cookMinutes": 40,
+   "difficulty": "EASY",
+   "popularity": 50,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🍏",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Apple crumble",
+    "en": "Apple crumble"
+   },
+   "description": {
+    "pt": "Maçãs com açúcar e canela cobertas com uma farofa amanteigada de farinha, açúcar e aveia, assadas até dourar.",
+    "en": "Apples with sugar and cinnamon covered in a buttery topping of flour, sugar and oats, baked until golden."
+   },
+   "culturalContext": {
+    "pt": "O crumble se popularizou no Reino Unido durante a Segunda Guerra Mundial, quando o racionamento tornava difícil fazer tortas. É servido quente com custard ou sorvete.",
+    "en": "Crumble became popular in the UK during the Second World War, when rationing made pies difficult. It is served hot with custard or ice cream."
+   },
+   "ingredients": [
+    {
+     "id": "maca",
+     "unit": "UNIT",
+     "qty": 6
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 0.5
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "acucar-mascavo",
+     "unit": "G",
+     "qty": 80
+    },
+    {
+     "id": "aveia-em-flocos",
+     "unit": "G",
+     "qty": 50
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte as maçãs em pedaços e misture com o açúcar, a canela e o suco de limão. Coloque num refratário.",
+     "en": "Cut the apples into pieces and toss with the sugar, cinnamon and lemon juice. Put in a baking dish."
+    },
+    {
+     "pt": "Esfregue a farinha com a manteiga gelada até virar farofa.",
+     "en": "Rub the flour with the cold butter into crumbs."
+    },
+    {
+     "pt": "Junte o açúcar mascavo e a aveia.",
+     "en": "Add the brown sugar and oats."
+    },
+    {
+     "pt": "Espalhe a farofa sobre as maçãs sem apertar.",
+     "en": "Scatter the crumble over the apples without pressing."
+    },
+    {
+     "pt": "Asse a 190 °C por 35 a 40 minutos e sirva com creme ou sorvete.",
+     "en": "Bake at 190 °C for 35 to 40 minutes and serve with custard or ice cream."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Mantenha a manteiga gelada para a farofa ficar crocante.",
+     "en": "Keep the butter cold so the crumble stays crisp."
+    },
+    {
+     "pt": "Use maçãs ácidas que mantêm a forma.",
+     "en": "Use tart apples that hold their shape."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Crumble (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Crumble",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gb-lancashire-hotpot",
+   "category": "pratos-principais",
+   "servings": 6,
+   "prepMinutes": 25,
+   "cookMinutes": 150,
+   "difficulty": "EASY",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥘",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Lancashire hotpot",
+    "en": "Lancashire hotpot"
+   },
+   "description": {
+    "pt": "Cordeiro e cebola cozidos lentamente no forno sob uma cobertura de batatas fatiadas que douram por cima.",
+    "en": "Lamb and onion slowly baked under a topping of sliced potatoes that brown on top."
+   },
+   "culturalContext": {
+    "pt": "O Lancashire hotpot é um ensopado de forno do noroeste da Inglaterra, ligado às famílias de operários das fábricas têxteis, que o deixavam assando o dia todo.",
+    "en": "Lancashire hotpot is an oven stew from northwest England, linked to the families of textile mill workers, who left it baking all day."
+   },
+   "ingredients": [
+    {
+     "id": "pernil-de-cordeiro",
+     "unit": "G",
+     "qty": 1000,
+     "note": {
+      "pt": "em cubos",
+      "en": "cubed"
+     }
+    },
+    {
+     "id": "oleo-vegetal",
+     "unit": "ML",
+     "qty": 30
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 3
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 20
+    },
+    {
+     "id": "caldo-de-carne",
+     "unit": "ML",
+     "qty": 500
+    },
+    {
+     "id": "molho-ingles",
+     "unit": "ML",
+     "qty": 15
+    },
+    {
+     "id": "tomilho",
+     "unit": "G",
+     "qty": 3
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 1000
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Doure o cordeiro em cubos no óleo e reserve.",
+     "en": "Brown the cubed lamb in the oil and set aside."
+    },
+    {
+     "pt": "Doure a cebola, junte a farinha, o caldo, o molho inglês e o tomilho.",
+     "en": "Brown the onion, add the flour, stock, Worcestershire sauce and thyme."
+    },
+    {
+     "pt": "Coloque o cordeiro e o molho numa panela de forno.",
+     "en": "Put the lamb and sauce in an ovenproof pot."
+    },
+    {
+     "pt": "Cubra com as batatas em fatias finas sobrepostas e pincele manteiga.",
+     "en": "Cover with overlapping thin potato slices and brush with butter."
+    },
+    {
+     "pt": "Asse tampado a 160 °C por 2 horas e descoberto a 200 °C por 30 minutos.",
+     "en": "Bake covered at 160 °C for 2 hours and uncovered at 200 °C for 30 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Arrume as batatas sobrepostas como escamas.",
+     "en": "Overlap the potatoes like scales."
+    },
+    {
+     "pt": "Descubra no fim para dourar.",
+     "en": "Uncover at the end to brown."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Lancashire hotpot (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Lancashire%20hotpot",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Lancashire",
+    "en": "Lancashire"
+   }
+  },
+  {
+   "id": "gb-bakewell-tart",
+   "category": "sobremesas",
+   "servings": 10,
+   "prepMinutes": 30,
+   "cookMinutes": 40,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥧",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Bakewell tart",
+    "en": "Bakewell tart"
+   },
+   "description": {
+    "pt": "Torta de massa amanteigada com geleia de framboesa e recheio de amêndoa (frangipane), coberta com amêndoas laminadas.",
+    "en": "Buttery pastry tart with raspberry jam and almond filling (frangipane), topped with flaked almonds."
+   },
+   "culturalContext": {
+    "pt": "A Bakewell tart vem da cidade de Bakewell, em Derbyshire, derivada do Bakewell pudding, mais antigo. Várias lojas da cidade disputam a receita original.",
+    "en": "The Bakewell tart comes from the town of Bakewell in Derbyshire, derived from the older Bakewell pudding. Several shops in the town claim the original recipe."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 225,
+     "note": {
+      "pt": "100 g na massa e 125 g no recheio",
+      "en": "100 g in the pastry and 125 g in the filling"
+     }
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 150,
+     "note": {
+      "pt": "25 g na massa e 125 g no recheio",
+      "en": "25 g in the pastry and 125 g in the filling"
+     }
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 3,
+     "note": {
+      "pt": "1 gema na massa e 2 inteiros no recheio",
+      "en": "1 yolk in the pastry and 2 whole in the filling"
+     }
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 30,
+     "note": {
+      "pt": "gelada",
+      "en": "iced"
+     }
+    },
+    {
+     "id": "geleia-de-framboesa",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "farinha-de-amendoa",
+     "unit": "G",
+     "qty": 125
+    },
+    {
+     "id": "baunilha",
+     "unit": "ML",
+     "qty": 5
+    },
+    {
+     "id": "amendoas-laminadas",
+     "unit": "G",
+     "qty": 30
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, a manteiga, o açúcar, a gema e água gelada, forre uma forma e pré-asse a 190 °C por 12 minutos.",
+     "en": "Make the pastry with the flour, butter, sugar, yolk and iced water, line a tin and blind-bake at 190 °C for 12 minutes."
+    },
+    {
+     "pt": "Espalhe a geleia de framboesa sobre a massa.",
+     "en": "Spread the raspberry jam over the pastry."
+    },
+    {
+     "pt": "Bata a manteiga com o açúcar, junte os ovos, a farinha de amêndoa e a essência de amêndoa ou baunilha.",
+     "en": "Beat the butter with the sugar, add the eggs, ground almonds and almond or vanilla extract."
+    },
+    {
+     "pt": "Espalhe sobre a geleia e cubra com as amêndoas laminadas.",
+     "en": "Spread over the jam and top with the flaked almonds."
+    },
+    {
+     "pt": "Asse a 180 °C por 25 a 30 minutos.",
+     "en": "Bake at 180 °C for 25 to 30 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Gele a massa antes de pré-assar.",
+     "en": "Chill the pastry before blind-baking."
+    },
+    {
+     "pt": "Espalhe a geleia em camada fina.",
+     "en": "Spread the jam thinly."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Bakewell tart (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bakewell%20tart",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Bakewell",
+    "en": "Bakewell"
+   }
+  },
+  {
+   "id": "gb-cullen-skink",
+   "category": "sopas",
+   "servings": 4,
+   "prepMinutes": 15,
+   "cookMinutes": 30,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🐟",
+   "dietaryTags": [
+    "GLUTEN_FREE"
+   ],
+   "name": {
+    "pt": "Cullen skink",
+    "en": "Cullen skink (Scottish smoked fish soup)"
+   },
+   "description": {
+    "pt": "Sopa escocesa cremosa de peixe defumado, batata, cebola e leite.",
+    "en": "Creamy Scottish soup of smoked fish, potato, onion and milk."
+   },
+   "culturalContext": {
+    "pt": "O cullen skink vem da vila pesqueira de Cullen, no nordeste da Escócia, e é feito com hadoque defumado. Skink é uma palavra escocesa antiga para sopa.",
+    "en": "Cullen skink comes from the fishing village of Cullen in northeast Scotland and is made with smoked haddock. Skink is an old Scots word for soup."
+   },
+   "ingredients": [
+    {
+     "id": "peixe-branco",
+     "unit": "G",
+     "qty": 400,
+     "note": {
+      "pt": "defumado (hadoque)",
+      "en": "smoked (haddock)"
+     }
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 600
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "batata",
+     "unit": "G",
+     "qty": 400
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 300
+    },
+    {
+     "id": "sal",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "pimenta-do-reino",
+     "unit": "TO_TASTE"
+    },
+    {
+     "id": "cebolinha",
+     "unit": "G",
+     "qty": 10
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Cozinhe o peixe no leite por 5 minutos. Retire, lasque e reserve o leite.",
+     "en": "Poach the fish in the milk for 5 minutes. Remove, flake and keep the milk."
+    },
+    {
+     "pt": "Refogue a cebola na manteiga.",
+     "en": "Sauté the onion in the butter."
+    },
+    {
+     "pt": "Junte a batata em cubos e a água e cozinhe por 15 minutos.",
+     "en": "Add the cubed potato and water and cook for 15 minutes."
+    },
+    {
+     "pt": "Adicione o leite do peixe e amasse parte da batata.",
+     "en": "Add the fish milk and mash part of the potato."
+    },
+    {
+     "pt": "Junte o peixe, o sal e a pimenta, aqueça e sirva com cebolinha.",
+     "en": "Add the fish, salt and pepper, heat through and serve with chives."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use peixe defumado; sem ele, um pouco de páprica defumada ajuda.",
+     "en": "Use smoked fish; without it, a little smoked paprika helps."
+    },
+    {
+     "pt": "Amasse parte da batata para engrossar.",
+     "en": "Mash part of the potato to thicken."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Cullen skink (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Cullen%20skink",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ],
+   "region": {
+    "pt": "Escócia",
+    "en": "Scotland"
+   }
+  },
+  {
+   "id": "gb-ploughmans-lunch",
+   "category": "entradas",
+   "servings": 2,
+   "prepMinutes": 15,
+   "cookMinutes": 0,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🧀",
+   "dietaryTags": [],
+   "name": {
+    "pt": "Ploughman's lunch",
+    "en": "Ploughman's lunch"
+   },
+   "description": {
+    "pt": "Prato frio de pub com queijo cheddar, pão crocante, manteiga, picles de cebola, chutney, maçã e presunto.",
+    "en": "Cold pub plate of cheddar, crusty bread, butter, pickled onions, chutney, apple and ham."
+   },
+   "culturalContext": {
+    "pt": "O ploughman's lunch, almoço do lavrador, é servido nos pubs ingleses. Apesar da imagem rústica, o nome foi popularizado por uma campanha do conselho de queijos britânico nos anos 1950 e 1960.",
+    "en": "The ploughman's lunch is served in English pubs. Despite its rustic image, the name was popularised by a British cheese council campaign in the 1950s and 1960s."
+   },
+   "ingredients": [
+    {
+     "id": "queijo-cheddar",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "pao-italiano",
+     "unit": "G",
+     "qty": 200
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 30
+    },
+    {
+     "id": "presunto",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "cebola",
+     "unit": "UNIT",
+     "qty": 6,
+     "note": {
+      "pt": "pequenas, em conserva",
+      "en": "small, pickled"
+     }
+    },
+    {
+     "id": "pepino-em-conserva",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "maca",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "alface",
+     "unit": "G",
+     "qty": 60
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Corte o queijo em pedaços grandes.",
+     "en": "Cut the cheese into large pieces."
+    },
+    {
+     "pt": "Fatie o pão e a maçã.",
+     "en": "Slice the bread and apple."
+    },
+    {
+     "pt": "Arrume na tábua com a manteiga, o presunto e os picles.",
+     "en": "Arrange on the board with the butter, ham and pickles."
+    },
+    {
+     "pt": "Junte o chutney ou picles de pepino.",
+     "en": "Add the chutney or pickled cucumber."
+    },
+    {
+     "pt": "Sirva com salada verde.",
+     "en": "Serve with green salad."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Use um cheddar maturado.",
+     "en": "Use a mature cheddar."
+    },
+    {
+     "pt": "Monte tudo numa tábua.",
+     "en": "Arrange everything on a board."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Ploughman's lunch (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ploughman%27s%20lunch",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gb-treacle-tart",
+   "category": "sobremesas",
+   "servings": 8,
+   "prepMinutes": 25,
+   "cookMinutes": 35,
+   "difficulty": "EASY",
+   "popularity": 30,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥧",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Treacle tart",
+    "en": "Treacle tart"
+   },
+   "description": {
+    "pt": "Torta de massa amanteigada recheada com xarope dourado, farinha de rosca, limão e gengibre.",
+    "en": "Buttery pastry tart filled with golden syrup, breadcrumbs, lemon and ginger."
+   },
+   "culturalContext": {
+    "pt": "A treacle tart é uma sobremesa britânica tradicional, possível depois da invenção do golden syrup em 1883. Ficou conhecida como a sobremesa preferida de Harry Potter nos livros.",
+    "en": "Treacle tart is a traditional British dessert, made possible by the invention of golden syrup in 1883. It became known as Harry Potter's favourite dessert in the books."
+   },
+   "ingredients": [
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 250
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 125
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 25
+    },
+    {
+     "id": "agua",
+     "unit": "ML",
+     "qty": 40,
+     "note": {
+      "pt": "gelada",
+      "en": "iced"
+     }
+    },
+    {
+     "id": "xarope-dourado",
+     "unit": "ML",
+     "qty": 350
+    },
+    {
+     "id": "farinha-de-rosca",
+     "unit": "G",
+     "qty": 120
+    },
+    {
+     "id": "limao-siciliano",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "gengibre-em-po",
+     "unit": "G",
+     "qty": 1
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Faça a massa com a farinha, a manteiga, o açúcar e a água gelada e forre uma forma. Gele por 20 minutos.",
+     "en": "Make the pastry with the flour, butter, sugar and iced water and line a tin. Chill for 20 minutes."
+    },
+    {
+     "pt": "Aqueça o xarope até ficar fluido.",
+     "en": "Warm the syrup until runny."
+    },
+    {
+     "pt": "Junte a farinha de rosca, as raspas e o suco de limão, o gengibre e o ovo batido.",
+     "en": "Add the breadcrumbs, lemon zest and juice, ginger and beaten egg."
+    },
+    {
+     "pt": "Despeje na massa e faça uma grade com tiras de massa.",
+     "en": "Pour into the pastry and make a lattice with pastry strips."
+    },
+    {
+     "pt": "Asse a 190 °C por 30 a 35 minutos.",
+     "en": "Bake at 190 °C for 30 to 35 minutes."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Não asse demais para o recheio não endurecer.",
+     "en": "Don't overbake so the filling doesn't harden."
+    },
+    {
+     "pt": "Sirva morna com creme.",
+     "en": "Serve warm with cream."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Treacle tart (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Treacle%20tart",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  },
+  {
+   "id": "gb-mince-pies",
+   "category": "sobremesas",
+   "servings": 12,
+   "prepMinutes": 30,
+   "cookMinutes": 20,
+   "difficulty": "MEDIUM",
+   "popularity": 35,
+   "featured": false,
+   "exclusivaAssinante": false,
+   "emoji": "🥧",
+   "dietaryTags": [
+    "VEGETARIAN"
+   ],
+   "name": {
+    "pt": "Mince pies",
+    "en": "Mince pies"
+   },
+   "description": {
+    "pt": "Tortinhas de Natal de massa amanteigada recheadas com mincemeat, mistura de frutas secas, maçã, especiarias e manteiga.",
+    "en": "Christmas tartlets of buttery pastry filled with mincemeat, a mix of dried fruit, apple, spices and butter."
+   },
+   "culturalContext": {
+    "pt": "As mince pies são o doce de Natal no Reino Unido. O mincemeat antigamente levava carne picada; hoje leva frutas secas, maçã e gordura. É tradição deixar uma para o Papai Noel.",
+    "en": "Mince pies are the Christmas sweet in the UK. Mincemeat once contained minced meat; today it has dried fruit, apple and fat. It's tradition to leave one out for Father Christmas."
+   },
+   "ingredients": [
+    {
+     "id": "passas",
+     "unit": "G",
+     "qty": 150
+    },
+    {
+     "id": "frutas-secas-mistas",
+     "unit": "G",
+     "qty": 100
+    },
+    {
+     "id": "maca",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "acucar-mascavo",
+     "unit": "G",
+     "qty": 60
+    },
+    {
+     "id": "manteiga",
+     "unit": "G",
+     "qty": 200,
+     "note": {
+      "pt": "40 g no recheio e 160 g na massa",
+      "en": "40 g in the filling and 160 g in the pastry"
+     }
+    },
+    {
+     "id": "canela-em-po",
+     "unit": "G",
+     "qty": 2
+    },
+    {
+     "id": "noz-moscada",
+     "unit": "PINCH",
+     "qty": 1
+    },
+    {
+     "id": "cravo",
+     "unit": "PINCH",
+     "qty": 1,
+     "note": {
+      "pt": "em pó",
+      "en": "ground"
+     }
+    },
+    {
+     "id": "laranja",
+     "unit": "UNIT",
+     "qty": 1,
+     "note": {
+      "pt": "raspas",
+      "en": "zest"
+     }
+    },
+    {
+     "id": "farinha-de-trigo",
+     "unit": "G",
+     "qty": 300
+    },
+    {
+     "id": "acucar",
+     "unit": "G",
+     "qty": 50
+    },
+    {
+     "id": "ovo",
+     "unit": "UNIT",
+     "qty": 1
+    },
+    {
+     "id": "leite",
+     "unit": "ML",
+     "qty": 20
+    },
+    {
+     "id": "acucar-de-confeiteiro",
+     "unit": "G",
+     "qty": 15
+    }
+   ],
+   "steps": [
+    {
+     "pt": "Misture as passas, as frutas cristalizadas, a maçã ralada, o açúcar mascavo, a manteiga derretida, as especiarias e as raspas de laranja.",
+     "en": "Mix the raisins, candied fruit, grated apple, brown sugar, melted butter, spices and orange zest."
+    },
+    {
+     "pt": "Faça a massa com a farinha, a manteiga, o açúcar, o ovo e um pouco de água.",
+     "en": "Make the pastry with the flour, butter, sugar, egg and a little water."
+    },
+    {
+     "pt": "Forre forminhas com a massa e encha com o recheio.",
+     "en": "Line tartlet tins with the pastry and fill."
+    },
+    {
+     "pt": "Cubra com estrelinhas de massa e pincele leite.",
+     "en": "Top with pastry stars and brush with milk."
+    },
+    {
+     "pt": "Asse a 200 °C por 18 a 20 minutos e polvilhe açúcar.",
+     "en": "Bake at 200 °C for 18 to 20 minutes and dust with sugar."
+    }
+   ],
+   "tips": [
+    {
+     "pt": "Faça o recheio uns dias antes para os sabores se misturarem.",
+     "en": "Make the filling a few days ahead so the flavours meld."
+    },
+    {
+     "pt": "Polvilhe açúcar de confeiteiro.",
+     "en": "Dust with icing sugar."
+    }
+   ],
+   "nutrition": null,
+   "photo": null,
+   "sources": [
+    {
+     "title": "Wikipedia — Mince pie (referência histórica)",
+     "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Mince%20pie",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "title": "Receita: texto original da equipe Sabores do Mundo, adaptado de preparos tradicionais amplamente documentados",
+     "license": "Conteúdo próprio"
+    }
+   ]
+  }
+ ]
+}
