@@ -9,6 +9,12 @@ spring:
     user: ${FLYWAY_USER:sabores_dono}
     password: ${FLYWAY_PASSWORD:dono-local}
 
+# Aqui o e-mail só vai para o log (modo: log). Sem servidor SMTP, a checagem derrubaria o /actuator/health.
+management:
+  health:
+    mail:
+      enabled: false
+
 springdoc:
   api-docs:
     enabled: true
