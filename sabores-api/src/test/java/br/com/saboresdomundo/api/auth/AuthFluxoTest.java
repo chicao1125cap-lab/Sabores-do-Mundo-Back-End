@@ -58,7 +58,7 @@ class AuthFluxoTest extends IntegracaoBase {
 
         Navegador outro = navegador();
         outro.get("/auth/me");
-        assertThat(outro.post("/auth/register", Map.of("name", "B", "email", email.toUpperCase(), "password", SENHA))
+        assertThat(outro.post("/auth/register", Map.of("name", "Bia", "email", email.toUpperCase(), "password", SENHA))
                 .getResponse().getStatus()).as("e-mail igual com outra caixa").isEqualTo(409);
         assertThat(outro.post("/auth/login", Map.of("email", email, "password", "errada-123"))
                 .getResponse().getStatus()).isEqualTo(401);
