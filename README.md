@@ -130,42 +130,25 @@ mvn verify
 
 1. Crie o banco e rode `db/usuarios.sql` UMA vez como superusuário (cria os usuários dono e app, com senhas suas).
 2. Configure as variáveis de `sabores-api/.env.exemplo` no painel da hospedagem. Gere cada chave com
-   `openssl rand -base64 32`. Nunca coloque essas chaves no código nem no chat.
+   `openssl rand -base64 32`. Nunca coloque essas chaves no código.
 3. Suba a imagem do `Dockerfile` com `SPRING_PROFILES_ACTIVE=prod`. As migrações rodam sozinhas na subida.
 4. Importe o catálogo: `java -jar app.jar --spring.profiles.active=prod,importar --catalogo=/caminho/catalogo`.
 5. Hospedagem que desliga o servidor sem acesso: `sabores.tarefas.agendadas=false` e agende chamadas a
    `POST /interno/tarefas/emails` (a cada minuto), `fotos` e `assinaturas` (de hora em hora) e `limpeza`
    (1x por dia), com o cabeçalho `X-Tarefa-Segredo`.
 
-## Decisões em aberto (precisam de você)
+## Decisões técnicas
 
-- **Provedor de pagamento** (web e Google Play). Até escolher, só existe o provedor `demo` (teste grátis de
-  7 dias, sem dinheiro), que é recusado em produção. Ligar um real = uma classe nova que implementa
-  `ProvedorPagamento`.
+- As rotas de conta ficam em `/auth/*`, no formato que o front já chama.
+- A sessão vai em cookie HttpOnly com renovação silenciosa no servidor, e não em cabeçalho `Bearer`.
+- Os dados de cada pessoa ficam em uma tabela genérica (`dado_usuario`: tipo, chave e conteúdo) com cursor de
+  sincronização. Um tipo novo no front não exige tabela nova.
+- Os ids do catálogo são textos legíveis (`br-feijoada`), e não UUID, porque são estáveis e o front já usa.
+- Os limites de requisição ficam na memória. Com duas ou mais instâncias, é preciso trocar por Redis.
+
+## Em aberto
+
+- **Provedor de pagamento.** Hoje só existe o provedor `demo` (teste grátis de 7 dias, sem dinheiro), que é
+  recusado em produção. Ligar um provedor real exige uma classe nova que implemente `ProvedorPagamento`.
 - **Domínio** do site e da API (veja a regra de domínio acima).
-- **Nutrição por receita**: o catálogo foi gerado com o campo de nutrição vazio. Preencher exige uma fonte de dados confiável (ex.: TACO/USDA).
-
-## Diferenças em relação ao Dossiê técnico
-
-- As rotas de conta seguem o formato que o front já usa (`/auth/*`), não `/api/auth/*`.
-- A sessão vai em cookie HttpOnly com renovação silenciosa no servidor (o front não tem rota de "renovar"),
-  não em cabeçalho `Bearer`.
-- Os dados de cada pessoa ficam numa tabela genérica (`dado_usuario`: tipo + chave + conteúdo) com cursor de
-  sincronização, em vez de uma tabela por tipo. Um tipo novo no front não exige tabela nova.
-- Ids do catálogo são os slugs do artifact (`br-feijoada`), não uuid: são estáveis e o front já usa.
-- Limites de requisição ficam na memória: com 2 ou mais instâncias, trocar por Redis.
-
-## Subir para o GitHub
-
-Crie no GitHub um repositório **privado** e vazio chamado `sabores-do-mundo-backend`. Depois, nesta pasta:
-
-```bash
-git init -b main
-git add .
-git status            # confira: NÃO pode aparecer .env nem *-teste.html
-git commit -m "Sabores do Mundo: backend"
-git remote add origin https://github.com/chicao1125cap-lab/sabores-do-mundo-backend.git
-git push -u origin main
-```
-
-Para um amigo ver um repositório privado: **Settings → Collaborators → Add people**.
+- **Nutrição por receita.** O campo está vazio no catálogo até haver uma fonte confiável, como TACO ou USDA.
